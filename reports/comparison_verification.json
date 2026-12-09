@@ -1,0 +1,181 @@
+[
+  {
+    "description": "Paid for pizza delivery",
+    "results": [
+      {
+        "model": "Linear SVM",
+        "category": "Food",
+        "confidence": 0.9837462868698204,
+        "score_type": "Estimated probability",
+        "words": [
+          "pizza",
+          "for",
+          "delivery"
+        ],
+        "scores": {
+          "Bills": 0.01108445518599617,
+          "Entertainment": 0.0002620910933540123,
+          "Food": 0.9837462868698204,
+          "Health": 0.0003497993404268581,
+          "Other": 0.0026444851247047936,
+          "Shopping": 0.0018874250456709844,
+          "Transport": 2.5457340026765032e-05
+        }
+      },
+      {
+        "model": "Logistic Regression",
+        "category": "Food",
+        "confidence": 0.9651911854743958,
+        "score_type": "Estimated probability",
+        "words": [
+          "pizza",
+          "delivery"
+        ],
+        "scores": {
+          "Bills": 0.006039418280124664,
+          "Entertainment": 0.005625425837934017,
+          "Food": 0.9651911854743958,
+          "Health": 0.00876730028539896,
+          "Other": 0.005049497354775667,
+          "Shopping": 0.006708462256938219,
+          "Transport": 0.0026186758186668158
+        }
+      },
+      {
+        "model": "Voting (Hard)",
+        "category": "Food",
+        "confidence": 1.0,
+        "score_type": "Vote share",
+        "words": [],
+        "scores": {
+          "Bills": 0.0,
+          "Entertainment": 0.0,
+          "Food": 1.0,
+          "Health": 0.0,
+          "Other": 0.0,
+          "Shopping": 0.0,
+          "Transport": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "description": "دفعت فاتورة الإنترنت",
+    "results": [
+      {
+        "model": "Linear SVM",
+        "category": "Bills",
+        "confidence": 0.999346356555197,
+        "score_type": "Estimated probability",
+        "words": [
+          "فاتورة",
+          "الإنترنت",
+          "دفعت"
+        ],
+        "scores": {
+          "Bills": 0.999346356555197,
+          "Entertainment": 1.688252347808095e-05,
+          "Food": 0.0001822164752770053,
+          "Health": 5.46496103189146e-07,
+          "Other": 0.0001497998171412714,
+          "Shopping": 0.0002955869040863939,
+          "Transport": 8.6112287170669e-06
+        }
+      },
+      {
+        "model": "Logistic Regression",
+        "category": "Bills",
+        "confidence": 0.9997840523719788,
+        "score_type": "Estimated probability",
+        "words": [
+          "الإنترنت",
+          "فاتورة"
+        ],
+        "scores": {
+          "Bills": 0.9997840523719788,
+          "Entertainment": 2.7002854039892554e-05,
+          "Food": 2.9970671675982885e-05,
+          "Health": 5.6165594287449494e-05,
+          "Other": 3.7013778637629e-05,
+          "Shopping": 2.580818545538932e-05,
+          "Transport": 3.987894888268784e-05
+        }
+      },
+      {
+        "model": "Voting (Hard)",
+        "category": "Bills",
+        "confidence": 1.0,
+        "score_type": "Vote share",
+        "words": [],
+        "scores": {
+          "Bills": 1.0,
+          "Entertainment": 0.0,
+          "Food": 0.0,
+          "Health": 0.0,
+          "Other": 0.0,
+          "Shopping": 0.0,
+          "Transport": 0.0
+        }
+      }
+    ]
+  },
+  {
+    "description": "طلبت pizza للبيت",
+    "results": [
+      {
+        "model": "Linear SVM",
+        "category": "Food",
+        "confidence": 0.8238139196288076,
+        "score_type": "Estimated probability",
+        "words": [
+          "pizza"
+        ],
+        "scores": {
+          "Bills": 0.01215401614041668,
+          "Entertainment": 0.00024464424013181024,
+          "Food": 0.8238139196288076,
+          "Health": 3.015918960746272e-06,
+          "Other": 0.0016010753747710135,
+          "Shopping": 0.16215832294064328,
+          "Transport": 2.5005756268914892e-05
+        }
+      },
+      {
+        "model": "Logistic Regression",
+        "category": "Food",
+        "confidence": 0.8923640847206116,
+        "score_type": "Estimated probability",
+        "words": [
+          "pizza"
+        ],
+        "scores": {
+          "Bills": 0.015648575499653816,
+          "Entertainment": 0.008990333415567875,
+          "Food": 0.8923640847206116,
+          "Health": 0.010485523380339146,
+          "Other": 0.00894678384065628,
+          "Shopping": 0.0577877014875412,
+          "Transport": 0.005777075421065092
+        }
+      },
+      {
+        "model": "Voting (Hard)",
+        "category": "Food",
+        "confidence": 1.0,
+        "score_type": "Vote share",
+        "words": [
+          "pizza"
+        ],
+        "scores": {
+          "Bills": 0.0,
+          "Entertainment": 0.0,
+          "Food": 1.0,
+          "Health": 0.0,
+          "Other": 0.0,
+          "Shopping": 0.0,
+          "Transport": 0.0
+        }
+      }
+    ]
+  }
+]

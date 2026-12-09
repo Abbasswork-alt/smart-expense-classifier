@@ -6,17 +6,17 @@ import 'arabic_features.dart';
 
 typedef Prediction = ({String category, double probability});
 
-class ArabicClassifier {
+class ExpenseClassifier {
   final ArabicFeatures _features;
   final Interpreter _interpreter;
 
-  ArabicClassifier._(this._features, this._interpreter);
+  ExpenseClassifier._(this._features, this._interpreter);
 
-  static Future<ArabicClassifier> load() async {
+  static Future<ExpenseClassifier> load() async {
     final features = ArabicFeatures.fromJson(
-      await rootBundle.loadString('assets/arabic_features.json'),
+      await rootBundle.loadString('assets/unified_features.json'),
     );
-    final interpreter = await Interpreter.fromAsset('assets/arabic.tflite');
+    final interpreter = await Interpreter.fromAsset('assets/unified.tflite');
     try {
       final input = interpreter.getInputTensors().single;
       final output = interpreter.getOutputTensors().single;
@@ -25,9 +25,9 @@ class ArabicClassifier {
           !listEquals(input.shape, [1, features.size]) ||
           !listEquals(output.shape, [1, features.classes.length])) {
         throw FormatException(
-            'Arabic feature metadata and model tensors disagree.');
+            'Expense feature metadata and model tensors disagree.');
       }
-      return ArabicClassifier._(features, interpreter);
+      return ExpenseClassifier._(features, interpreter);
     } catch (_) {
       interpreter.close();
       rethrow;

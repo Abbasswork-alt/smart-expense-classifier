@@ -1,0 +1,1253 @@
+{
+  "files": [
+    {
+      "file": "src\\dataset.py",
+      "lines": 56,
+      "functions": [
+        {
+          "name": "bank_labels",
+          "line": 14,
+          "end": 19
+        },
+        {
+          "name": "everyday_labels",
+          "line": 22,
+          "end": 34
+        },
+        {
+          "name": "remove_bank_conflicts",
+          "line": 37,
+          "end": 39
+        },
+        {
+          "name": "group_split",
+          "line": 42,
+          "end": 45
+        },
+        {
+          "name": "model_splits",
+          "line": 48,
+          "end": 56
+        }
+      ]
+    },
+    {
+      "file": "src\\language_predict.py",
+      "lines": 33,
+      "functions": [
+        {
+          "name": "load_language",
+          "line": 9,
+          "end": 10
+        },
+        {
+          "name": "explain_language",
+          "line": 13,
+          "end": 33
+        }
+      ]
+    },
+    {
+      "file": "src\\model_comparison.py",
+      "lines": 76,
+      "functions": [
+        {
+          "name": "_read_bundle",
+          "line": 18,
+          "end": 20
+        },
+        {
+          "name": "load_bundle",
+          "line": 23,
+          "end": 24
+        },
+        {
+          "name": "category_scores",
+          "line": 27,
+          "end": 39
+        },
+        {
+          "name": "compare_expense",
+          "line": 42,
+          "end": 76
+        }
+      ]
+    },
+    {
+      "file": "src\\predict.py",
+      "lines": 95,
+      "functions": [
+        {
+          "name": "UnrecognizedDescription",
+          "line": 16,
+          "end": 17
+        },
+        {
+          "name": "_notes_model",
+          "line": 21,
+          "end": 24
+        },
+        {
+          "name": "_bank_statement",
+          "line": 27,
+          "end": 28
+        },
+        {
+          "name": "_scores",
+          "line": 31,
+          "end": 36
+        },
+        {
+          "name": "predict",
+          "line": 39,
+          "end": 61
+        },
+        {
+          "name": "explain",
+          "line": 64,
+          "end": 95
+        }
+      ]
+    },
+    {
+      "file": "src\\scenario_generation.py",
+      "lines": 351,
+      "functions": [
+        {
+          "name": "digest",
+          "line": 179,
+          "end": 180
+        },
+        {
+          "name": "load_catalog",
+          "line": 183,
+          "end": 208
+        },
+        {
+          "name": "perturb",
+          "line": 211,
+          "end": 226
+        },
+        {
+          "name": "build_plans",
+          "line": 229,
+          "end": 256
+        },
+        {
+          "name": "render",
+          "line": 259,
+          "end": 351
+        }
+      ]
+    },
+    {
+      "file": "src\\semantic_encoder.py",
+      "lines": 32,
+      "functions": [
+        {
+          "name": "Encoder",
+          "line": 7,
+          "end": 32
+        },
+        {
+          "name": "__init__",
+          "line": 8,
+          "end": 16
+        },
+        {
+          "name": "encode",
+          "line": 18,
+          "end": 32
+        }
+      ]
+    },
+    {
+      "file": "src\\text_processing.py",
+      "lines": 10,
+      "functions": [
+        {
+          "name": "clean_text",
+          "line": 5,
+          "end": 10
+        }
+      ]
+    },
+    {
+      "file": "src\\unified_review.py",
+      "lines": 71,
+      "functions": [
+        {
+          "name": "decisions",
+          "line": 12,
+          "end": 26
+        },
+        {
+          "name": "review",
+          "line": 29,
+          "end": 32
+        },
+        {
+          "name": "serving_threshold",
+          "line": 35,
+          "end": 36
+        },
+        {
+          "name": "read_csv",
+          "line": 39,
+          "end": 49
+        },
+        {
+          "name": "classify_csv",
+          "line": 52,
+          "end": 70
+        }
+      ]
+    },
+    {
+      "file": "src\\violet_v3_models.py",
+      "lines": 176,
+      "functions": [
+        {
+          "name": "checkpoint_path",
+          "line": 26,
+          "end": 28
+        },
+        {
+          "name": "read_checkpoint",
+          "line": 32,
+          "end": 33
+        },
+        {
+          "name": "checkpoint",
+          "line": 36,
+          "end": 37
+        },
+        {
+          "name": "metadata",
+          "line": 40,
+          "end": 57
+        },
+        {
+          "name": "empty_result",
+          "line": 60,
+          "end": 62
+        },
+        {
+          "name": "comparison_result",
+          "line": 65,
+          "end": 68
+        },
+        {
+          "name": "all_candidates",
+          "line": 71,
+          "end": 88
+        },
+        {
+          "name": "check_english_encoder",
+          "line": 91,
+          "end": 99
+        },
+        {
+          "name": "standalone_result",
+          "line": 102,
+          "end": 128
+        },
+        {
+          "name": "purchase_boundary",
+          "line": 132,
+          "end": 141
+        },
+        {
+          "name": "purchase_segments",
+          "line": 144,
+          "end": 153
+        },
+        {
+          "name": "analyze",
+          "line": 156,
+          "end": 176
+        }
+      ]
+    },
+    {
+      "file": "src\\__init__.py",
+      "lines": 1,
+      "functions": []
+    },
+    {
+      "file": "app\\api.py",
+      "lines": 26,
+      "functions": [
+        {
+          "name": "predict",
+          "line": 11,
+          "end": 23
+        }
+      ]
+    },
+    {
+      "file": "app\\comparison.py",
+      "lines": 50,
+      "functions": [
+        {
+          "name": "home",
+          "line": 18,
+          "end": 19
+        },
+        {
+          "name": "models",
+          "line": 22,
+          "end": 27
+        },
+        {
+          "name": "compare",
+          "line": 30,
+          "end": 42
+        }
+      ]
+    },
+    {
+      "file": "app\\main.py",
+      "lines": 150,
+      "functions": [
+        {
+          "name": "reset_page",
+          "line": 25,
+          "end": 27
+        },
+        {
+          "name": "clear_result",
+          "line": 69,
+          "end": 70
+        },
+        {
+          "name": "choose_example",
+          "line": 72,
+          "end": 75
+        }
+      ]
+    },
+    {
+      "file": "app\\violet_v3.py",
+      "lines": 107,
+      "functions": [
+        {
+          "name": "error",
+          "line": 24,
+          "end": 25
+        },
+        {
+          "name": "limited_body",
+          "line": 28,
+          "end": 34
+        },
+        {
+          "name": "home",
+          "line": 37,
+          "end": 38
+        },
+        {
+          "name": "model_list",
+          "line": 41,
+          "end": 45
+        },
+        {
+          "name": "classify_note",
+          "line": 48,
+          "end": 66
+        },
+        {
+          "name": "process_batch",
+          "line": 69,
+          "end": 80
+        },
+        {
+          "name": "batch",
+          "line": 83,
+          "end": 97
+        }
+      ]
+    },
+    {
+      "file": "experiments\\arabic_features.py",
+      "lines": 51,
+      "functions": [
+        {
+          "name": "evaluate",
+          "line": 16,
+          "end": 24
+        },
+        {
+          "name": "main",
+          "line": 27,
+          "end": 47
+        }
+      ]
+    },
+    {
+      "file": "experiments\\authentic_benchmark.py",
+      "lines": 93,
+      "functions": [
+        {
+          "name": "development",
+          "line": 19,
+          "end": 29
+        },
+        {
+          "name": "screen",
+          "line": 32,
+          "end": 51
+        },
+        {
+          "name": "main",
+          "line": 54,
+          "end": 89
+        }
+      ]
+    },
+    {
+      "file": "experiments\\benchmark_android.py",
+      "lines": 102,
+      "functions": [
+        {
+          "name": "run",
+          "line": 23,
+          "end": 26
+        },
+        {
+          "name": "main",
+          "line": 29,
+          "end": 98
+        },
+        {
+          "name": "adb",
+          "line": 31,
+          "end": 31
+        },
+        {
+          "name": "network_state",
+          "line": 35,
+          "end": 40
+        }
+      ]
+    },
+    {
+      "file": "experiments\\build_comparison_notebook.py",
+      "lines": 155,
+      "functions": [
+        {
+          "name": "md",
+          "line": 8,
+          "end": 8
+        },
+        {
+          "name": "code",
+          "line": 9,
+          "end": 9
+        }
+      ]
+    },
+    {
+      "file": "experiments\\build_scaled_comparison_notebook.py",
+      "lines": 102,
+      "functions": []
+    },
+    {
+      "file": "experiments\\build_scaled_dataset.py",
+      "lines": 260,
+      "functions": [
+        {
+          "name": "write_json",
+          "line": 26,
+          "end": 27
+        },
+        {
+          "name": "file_hash",
+          "line": 30,
+          "end": 35
+        },
+        {
+          "name": "dataset_card",
+          "line": 38,
+          "end": 150
+        },
+        {
+          "name": "main",
+          "line": 153,
+          "end": 256
+        }
+      ]
+    },
+    {
+      "file": "experiments\\compare_expansion_baseline.py",
+      "lines": 28,
+      "functions": []
+    },
+    {
+      "file": "experiments\\expense_audit.py",
+      "lines": 106,
+      "functions": [
+        {
+          "name": "score",
+          "line": 23,
+          "end": 25
+        },
+        {
+          "name": "rates",
+          "line": 28,
+          "end": 38
+        },
+        {
+          "name": "analyze",
+          "line": 41,
+          "end": 89
+        }
+      ]
+    },
+    {
+      "file": "experiments\\package_scaled_dataset.py",
+      "lines": 73,
+      "functions": [
+        {
+          "name": "main",
+          "line": 11,
+          "end": 69
+        }
+      ]
+    },
+    {
+      "file": "experiments\\run_scaled_comparison.py",
+      "lines": 25,
+      "functions": [
+        {
+          "name": "save_cell",
+          "line": 14,
+          "end": 16
+        }
+      ]
+    },
+    {
+      "file": "experiments\\semantic_comparison.py",
+      "lines": 58,
+      "functions": [
+        {
+          "name": "compare",
+          "line": 24,
+          "end": 40
+        }
+      ]
+    },
+    {
+      "file": "experiments\\serve_scaled_comparison.py",
+      "lines": 26,
+      "functions": [
+        {
+          "name": "main",
+          "line": 12,
+          "end": 22
+        }
+      ]
+    },
+    {
+      "file": "experiments\\train_language_models.py",
+      "lines": 52,
+      "functions": [
+        {
+          "name": "train_language",
+          "line": 20,
+          "end": 47
+        }
+      ]
+    },
+    {
+      "file": "experiments\\train_unified.py",
+      "lines": 110,
+      "functions": [
+        {
+          "name": "read_dataset",
+          "line": 24,
+          "end": 37
+        },
+        {
+          "name": "evaluate",
+          "line": 40,
+          "end": 52
+        },
+        {
+          "name": "main",
+          "line": 55,
+          "end": 106
+        }
+      ]
+    },
+    {
+      "file": "experiments\\validate_scaled_dataset.py",
+      "lines": 312,
+      "functions": [
+        {
+          "name": "sha256_file",
+          "line": 28,
+          "end": 33
+        },
+        {
+          "name": "signature",
+          "line": 36,
+          "end": 47
+        },
+        {
+          "name": "audit",
+          "line": 50,
+          "end": 294
+        },
+        {
+          "name": "main",
+          "line": 297,
+          "end": 308
+        },
+        {
+          "name": "check",
+          "line": 58,
+          "end": 62
+        },
+        {
+          "name": "quantiles",
+          "line": 241,
+          "end": 251
+        }
+      ]
+    },
+    {
+      "file": "experiments\\verify_authentic_benchmark.py",
+      "lines": 78,
+      "functions": [
+        {
+          "name": "main",
+          "line": 13,
+          "end": 74
+        },
+        {
+          "name": "write",
+          "line": 35,
+          "end": 39
+        },
+        {
+          "name": "run",
+          "line": 41,
+          "end": 46
+        }
+      ]
+    },
+    {
+      "file": "experiments\\verify_comparison.py",
+      "lines": 60,
+      "functions": [
+        {
+          "name": "request",
+          "line": 15,
+          "end": 19
+        }
+      ]
+    },
+    {
+      "file": "experiments\\verify_scaled_comparison.py",
+      "lines": 110,
+      "functions": [
+        {
+          "name": "main",
+          "line": 20,
+          "end": 106
+        }
+      ]
+    },
+    {
+      "file": "tests\\audit_classifier.py",
+      "lines": 189,
+      "functions": [
+        {
+          "name": "fit",
+          "line": 59,
+          "end": 62
+        },
+        {
+          "name": "score",
+          "line": 65,
+          "end": 69
+        },
+        {
+          "name": "check_demo",
+          "line": 72,
+          "end": 96
+        },
+        {
+          "name": "main",
+          "line": 99,
+          "end": 185
+        }
+      ]
+    },
+    {
+      "file": "tests\\test_scenario_audit.py",
+      "lines": 47,
+      "functions": [
+        {
+          "name": "AuditTamperingTests",
+          "line": 15,
+          "end": 43
+        },
+        {
+          "name": "test_offset_leakage_and_multi_label_corruption_are_detected",
+          "line": 16,
+          "end": 43
+        }
+      ]
+    },
+    {
+      "file": "tests\\test_scenario_generation.py",
+      "lines": 76,
+      "functions": [
+        {
+          "name": "ScenarioTests",
+          "line": 12,
+          "end": 72
+        },
+        {
+          "name": "setUpClass",
+          "line": 14,
+          "end": 16
+        },
+        {
+          "name": "test_purchase_meaning_overrides_location",
+          "line": 18,
+          "end": 28
+        },
+        {
+          "name": "test_all_cardinalities_and_languages_keep_catalog_splits",
+          "line": 30,
+          "end": 53
+        },
+        {
+          "name": "test_family_ids_survive_the_existing_training_cleaner",
+          "line": 55,
+          "end": 61
+        },
+        {
+          "name": "test_deterministic_rebuild_and_seed_variation",
+          "line": 63,
+          "end": 67
+        },
+        {
+          "name": "test_invalid_size_is_rejected",
+          "line": 69,
+          "end": 72
+        }
+      ]
+    },
+    {
+      "file": "tests\\test_text_processing.py",
+      "lines": 17,
+      "functions": [
+        {
+          "name": "ExpenseCleaningTests",
+          "line": 6,
+          "end": 17
+        },
+        {
+          "name": "test_expense_descriptions",
+          "line": 7,
+          "end": 17
+        }
+      ]
+    },
+    {
+      "file": "mobile\\export_arabic.py",
+      "lines": 128,
+      "functions": [
+        {
+          "name": "scoring_graph",
+          "line": 18,
+          "end": 77
+        },
+        {
+          "name": "main",
+          "line": 80,
+          "end": 124
+        },
+        {
+          "name": "tensor",
+          "line": 30,
+          "end": 39
+        },
+        {
+          "name": "op",
+          "line": 41,
+          "end": 51
+        }
+      ]
+    },
+    {
+      "file": "mobile\\verify_dart.py",
+      "lines": 39,
+      "functions": []
+    },
+    {
+      "file": "notebooks\\02_final_project.ipynb.ipynb",
+      "cells": [
+        {
+          "cell": 1,
+          "execution_count": 1,
+          "errors": []
+        },
+        {
+          "cell": 2,
+          "execution_count": 2,
+          "errors": []
+        },
+        {
+          "cell": 3,
+          "execution_count": 3,
+          "errors": []
+        },
+        {
+          "cell": 4,
+          "execution_count": 4,
+          "errors": []
+        },
+        {
+          "cell": 5,
+          "execution_count": 5,
+          "errors": []
+        },
+        {
+          "cell": 6,
+          "execution_count": 6,
+          "errors": []
+        },
+        {
+          "cell": 7,
+          "execution_count": 7,
+          "errors": []
+        },
+        {
+          "cell": 8,
+          "execution_count": 8,
+          "errors": []
+        },
+        {
+          "cell": 9,
+          "execution_count": 9,
+          "errors": []
+        },
+        {
+          "cell": 10,
+          "execution_count": 10,
+          "errors": []
+        },
+        {
+          "cell": 11,
+          "execution_count": 11,
+          "errors": []
+        },
+        {
+          "cell": 12,
+          "execution_count": 12,
+          "errors": []
+        },
+        {
+          "cell": 13,
+          "execution_count": 13,
+          "errors": []
+        },
+        {
+          "cell": 14,
+          "execution_count": 14,
+          "errors": []
+        },
+        {
+          "cell": 15,
+          "execution_count": 18,
+          "errors": []
+        },
+        {
+          "cell": 16,
+          "execution_count": null,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "notebooks\\03_model_recovery.ipynb",
+      "cells": [
+        {
+          "cell": 1,
+          "execution_count": 1,
+          "errors": []
+        },
+        {
+          "cell": 2,
+          "execution_count": 2,
+          "errors": []
+        },
+        {
+          "cell": 3,
+          "execution_count": null,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "notebooks\\04_unified_model_comparison.ipynb",
+      "cells": [
+        {
+          "cell": 1,
+          "execution_count": 1,
+          "errors": []
+        },
+        {
+          "cell": 2,
+          "execution_count": 2,
+          "errors": []
+        },
+        {
+          "cell": 4,
+          "execution_count": 3,
+          "errors": []
+        },
+        {
+          "cell": 5,
+          "execution_count": 4,
+          "errors": []
+        },
+        {
+          "cell": 6,
+          "execution_count": 5,
+          "errors": []
+        },
+        {
+          "cell": 8,
+          "execution_count": 6,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "notebooks\\05_scaled_unified_model_comparison.ipynb",
+      "cells": [
+        {
+          "cell": 1,
+          "execution_count": 1,
+          "errors": []
+        },
+        {
+          "cell": 2,
+          "execution_count": 2,
+          "errors": []
+        },
+        {
+          "cell": 4,
+          "execution_count": 3,
+          "errors": []
+        },
+        {
+          "cell": 5,
+          "execution_count": 4,
+          "errors": []
+        },
+        {
+          "cell": 6,
+          "execution_count": 5,
+          "errors": []
+        },
+        {
+          "cell": 8,
+          "execution_count": 6,
+          "errors": []
+        }
+      ]
+    },
+    {
+      "file": "model_health\\check_gates.py",
+      "lines": 37,
+      "functions": [
+        {
+          "name": "main",
+          "line": 6,
+          "end": 33
+        },
+        {
+          "name": "read",
+          "line": 7,
+          "end": 8
+        },
+        {
+          "name": "verdict",
+          "line": 12,
+          "end": 13
+        }
+      ]
+    },
+    {
+      "file": "model_health\\check_live.py",
+      "lines": 40,
+      "functions": [
+        {
+          "name": "post",
+          "line": 18,
+          "end": 20
+        }
+      ]
+    },
+    {
+      "file": "model_health\\check_provenance.py",
+      "lines": 37,
+      "functions": []
+    },
+    {
+      "file": "model_health\\check_stress.py",
+      "lines": 50,
+      "functions": [
+        {
+          "name": "subset",
+          "line": 15,
+          "end": 16
+        },
+        {
+          "name": "post",
+          "line": 35,
+          "end": 40
+        }
+      ]
+    },
+    {
+      "file": "model_health\\check_training_cli.py",
+      "lines": 35,
+      "functions": []
+    },
+    {
+      "file": "model_health\\preflight.py",
+      "lines": 233,
+      "functions": [
+        {
+          "name": "dump",
+          "line": 38,
+          "end": 39
+        },
+        {
+          "name": "digest",
+          "line": 40,
+          "end": 41
+        },
+        {
+          "name": "score",
+          "line": 42,
+          "end": 43
+        },
+        {
+          "name": "gpu",
+          "line": 44,
+          "end": 47
+        },
+        {
+          "name": "sample",
+          "line": 61,
+          "end": 65
+        },
+        {
+          "name": "cross",
+          "line": 79,
+          "end": 79
+        },
+        {
+          "name": "subset",
+          "line": 123,
+          "end": 127
+        },
+        {
+          "name": "fit",
+          "line": 133,
+          "end": 138
+        },
+        {
+          "name": "objective",
+          "line": 158,
+          "end": 160
+        },
+        {
+          "name": "summarize",
+          "line": 186,
+          "end": 187
+        },
+        {
+          "name": "post",
+          "line": 203,
+          "end": 208
+        }
+      ]
+    },
+    {
+      "file": "01_data_inspection.ipynb",
+      "cells": [
+        {
+          "cell": 1,
+          "execution_count": 1,
+          "errors": []
+        },
+        {
+          "cell": 2,
+          "execution_count": 2,
+          "errors": []
+        },
+        {
+          "cell": 3,
+          "execution_count": 3,
+          "errors": []
+        },
+        {
+          "cell": 4,
+          "execution_count": 4,
+          "errors": []
+        },
+        {
+          "cell": 5,
+          "execution_count": 5,
+          "errors": []
+        },
+        {
+          "cell": 6,
+          "execution_count": 6,
+          "errors": []
+        },
+        {
+          "cell": 7,
+          "execution_count": 7,
+          "errors": []
+        },
+        {
+          "cell": 8,
+          "execution_count": 8,
+          "errors": []
+        },
+        {
+          "cell": 9,
+          "execution_count": 9,
+          "errors": []
+        },
+        {
+          "cell": 10,
+          "execution_count": 10,
+          "errors": []
+        },
+        {
+          "cell": 11,
+          "execution_count": 11,
+          "errors": []
+        },
+        {
+          "cell": 12,
+          "execution_count": 12,
+          "errors": []
+        },
+        {
+          "cell": 13,
+          "execution_count": 13,
+          "errors": []
+        },
+        {
+          "cell": 14,
+          "execution_count": 14,
+          "errors": []
+        },
+        {
+          "cell": 15,
+          "execution_count": 15,
+          "errors": []
+        },
+        {
+          "cell": 16,
+          "execution_count": 16,
+          "errors": []
+        },
+        {
+          "cell": 17,
+          "execution_count": 17,
+          "errors": []
+        },
+        {
+          "cell": 18,
+          "execution_count": 18,
+          "errors": []
+        },
+        {
+          "cell": 19,
+          "execution_count": 19,
+          "errors": []
+        },
+        {
+          "cell": 20,
+          "execution_count": 20,
+          "errors": []
+        },
+        {
+          "cell": 21,
+          "execution_count": 21,
+          "errors": []
+        },
+        {
+          "cell": 22,
+          "execution_count": 22,
+          "errors": []
+        },
+        {
+          "cell": 23,
+          "execution_count": 23,
+          "errors": []
+        },
+        {
+          "cell": 24,
+          "execution_count": 24,
+          "errors": []
+        },
+        {
+          "cell": 25,
+          "execution_count": 25,
+          "errors": []
+        },
+        {
+          "cell": 26,
+          "execution_count": 26,
+          "errors": []
+        },
+        {
+          "cell": 27,
+          "execution_count": 27,
+          "errors": []
+        },
+        {
+          "cell": 28,
+          "execution_count": 28,
+          "errors": []
+        },
+        {
+          "cell": 29,
+          "execution_count": 29,
+          "errors": []
+        },
+        {
+          "cell": 30,
+          "execution_count": 30,
+          "errors": []
+        },
+        {
+          "cell": 31,
+          "execution_count": 31,
+          "errors": []
+        },
+        {
+          "cell": 32,
+          "execution_count": 32,
+          "errors": []
+        }
+      ]
+    }
+  ],
+  "syntax_errors": []
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8fb">
+  <title>Expense Lab · Model comparison</title>
+  <link rel="stylesheet" href="/static/comparison.css">
+  <script src="/static/comparison.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>Expense Lab</div>
+    <span class="masthead-rule"></span><span class="masthead-label">Model comparison</span>
+    <span class="connection" id="connection" role="status">Connecting…</span>
+  </header>
+  <main class="workspace">
+    <aside class="rail" aria-labelledby="charts-heading">
+      <div class="rail-header"><h2 id="charts-heading">Model scores</h2><p id="chart-context">Category scores for the latest expense.</p></div>
+      <div id="charts"></div>
+    </aside>
+    <section class="chat" aria-label="Comparison chat">
+      <div id="scroll-region" class="scroll-region">
+        <div id="welcome" class="welcome">
+          <div class="welcome-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+          <h1>What did you spend on?</h1>
+          <p>Describe an expense in English, Arabic, or both.<br>See how the three models classify it.</p>
+          <div class="examples" aria-label="Try an example">
+            <button type="button" dir="auto">Coffee before work</button>
+            <button type="button" dir="auto" lang="ar">دفعت فاتورة الإنترنت</button>
+            <button type="button" dir="auto">طلبت pizza للبيت</button>
+          </div>
+        </div>
+        <div id="messages" class="messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+      </div>
+      <form id="composer" class="composer">
+        <label for="description">Expense description</label>
+        <div class="input-box"><textarea id="description" rows="2" dir="auto" maxlength="1000" placeholder="Type an expense…" required></textarea>
+          <button id="send" type="submit" aria-label="Send expense" disabled>
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <p id="status" role="status" class="form-status"></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

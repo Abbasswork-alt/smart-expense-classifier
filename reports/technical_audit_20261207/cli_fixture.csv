@@ -1,0 +1,722 @@
+description,source,target_category,split,family
+دفعت فاتورة الرسائل النصية,arabic,Bills,train,حساب رسائل هاتفية
+دفعت حصتي من كهربا الدرج,arabic,Bills,train,دفعت حصتي من كهربا الدرج
+دفعت مقابل باقة الإنترنت للتابلت لهالشهر من المحفظة الإلكترونية,arabic,Bills,train,اشتراك بيانات للجهاز اللوحي
+دفعت بدل تشغيل النت بالصيف للبيت الجبلي من حسابي,arabic,Bills,train,اشتراك إنترنت موسمي
+دفعت رسوم اتصال مرئي خلوي,arabic,Bills,train,رصيد مكالمات مرئية عبر شبكة الهاتف
+دفعت رسم تعليق خط الهاتف مؤقتا أثناء السفر,arabic,Bills,train,رسم تعليق خط الهاتف مؤقتا
+رسم إعادة وصل الكهرباء,arabic,Bills,train,رسم إعادة وصل الكهرباء
+اشتريت بطاقة تشريج للموبايل لخط الشغل نقداً,arabic,Bills,train,تعبئة رصيد خلوي
+دفعت مقابل فرق اشتراك النت الأسرع لهالدورة من مصروفي,arabic,Bills,train,زيادة سرعة الإنترنت
+تأمين توصيل المياه,arabic,Bills,train,تأمين توصيل المياه
+دفعت حساب استخدام الخط خارج البلد,arabic,Bills,train,تعرفة التجوال
+حساب رسائل هاتفية على خطي نقداً,arabic,Bills,train,حساب رسائل هاتفية
+دفعت بدل تشغيل مضخة المياه بالكهرباء بالبناية,arabic,Bills,train,بدل تشغيل مضخة المياه بالكهرباء
+دفعت رسم ربط المنزل بشبكة المياه,arabic,Bills,train,تأمين توصيل المياه
+دفعت اشتراك نت بديل للمكتب المنزلي من المحفظة الإلكترونية,arabic,Bills,train,خط إنترنت احتياطي
+دفعت اشتراك إنترنت موسمي للبيت الجبلي,arabic,Bills,train,اشتراك إنترنت موسمي
+بدل تشغيل النت بالصيف للبيت الجبلي,arabic,Bills,train,اشتراك إنترنت موسمي
+بدل اشتراك الأمبيرات لشقة أهلي,arabic,Bills,train,اشتراك مولد خمسة أمبير
+فاتورة تدفئة وكهربا البيت,arabic,Bills,train,heat and power for the flat
+اشتراك اتصال صوتي,arabic,Bills,train,اشتراك اتصال صوتي
+دفعت مقابل استئجار وثائقي للمشاهدة,arabic,Entertainment,train,إيجار فيلم وثائقي
+تذكرة عرض سيرك للصغار,arabic,Entertainment,train,تذكرة عرض سيرك للصغار
+اشتريت تذكرة ألعاب الكرنفال بالساحة من مصروفي,arabic,Entertainment,train,دخول كرنفال
+دفعت مقابل دخول متحف الدمى مع العيلة من المحفظة الإلكترونية,arabic,Entertainment,train,تذكرة متحف ألعاب
+اشتريت بطاقة عروض سينمائية,arabic,Entertainment,train,رسم دخول مهرجان أفلام
+دفعت مقابل مشاهدة فيلم بالهواء الطلق بالحديقة,arabic,Entertainment,train,مشاهدة فيلم بالهواء الطلق
+رسم دخول حفلة غنائية,arabic,Entertainment,train,رسم دخول حفلة غنائية
+دفعت مقابل ساعة لعب بولينغ مع الشباب كاش,arabic,Entertainment,train,حجز ملعب بولينغ
+دفعت مقابل حجز قاعة كاريوكي مع الرفقات من حسابي,arabic,Entertainment,train,سهرة غناء جماعي
+لعبة سباق مدفوعة,arabic,Entertainment,train,لعبة سباق مدفوعة
+اشتريت بطاقة أمسية إنشادية,arabic,Entertainment,train,دخول حفلة إنشاد
+إيجار فيلم وثائقي بالبيت كاش,arabic,Entertainment,train,إيجار فيلم وثائقي
+اشتريت تذكرة عرض دمى للصغار,arabic,Entertainment,train,تذكرة عرض دمى
+دفعت مقابل تنزيل لعبة سيارات,arabic,Entertainment,train,لعبة سباق مدفوعة
+اشتريت بطاقة زيارة حديقة الحيوانات مع الأولاد من مصروفي,arabic,Entertainment,train,دخول حديقة حيوانات
+اشتريت تذكرة متحف ألعاب مع العيلة,arabic,Entertainment,train,تذكرة متحف ألعاب
+دخول متحف الدمى مع العيلة,arabic,Entertainment,train,تذكرة متحف ألعاب
+تذكرة مسرحية للصغار لحفلة العصر,arabic,Entertainment,train,بطاقة مسرح أطفال
+نزّلت لعبة السباق الجديدة ودفعت حقها,arabic,Entertainment,train,bought the latest racing game
+بطاقة نادي أفلام,arabic,Entertainment,train,بطاقة نادي أفلام
+اشتريت مشروب يانسون,arabic,Food,train,فنجان ينسون
+قطعة كنافة من محل الحلويات,arabic,Food,train,قطعة كنافة من محل الحلويات
+اشتريت فطر طازج للعجة من المحفظة الإلكترونية,arabic,Food,train,علبة فطر
+اشتريت حليب طازج من الملبنة من حسابي,arabic,Food,train,قنينة حليب
+اشتريت لفائف مسخن دجاج,arabic,Food,train,وجبة مسخن
+اشتريت رغيف لحم بعجين من فرن الحارة,arabic,Food,train,رغيف لحم بعجين
+كيس معكرونة,arabic,Food,train,كيس معكرونة
+اشتريت برتقان للعصير من بسطة الفواكه نقداً,arabic,Food,train,كيلو برتقال
+اشتريت حبات سمبوسك بالجبنة للسفرة من مصروفي,arabic,Food,train,طبق سمبوسك
+قطعة جبنة عكاوي,arabic,Food,train,قطعة جبنة عكاوي
+اشتريت سمك سردين معلب,arabic,Food,train,علبة سردين
+فنجان ينسون بالمقهى نقداً,arabic,Food,train,فنجان ينسون
+اشتريت مرطبان دبس رمان من سوق المونة,arabic,Food,train,مرطبان دبس رمان
+اشتريت عكاوي للفرن,arabic,Food,train,قطعة جبنة عكاوي
+اشتريت معمول تمر للضيافة من المحفظة الإلكترونية,arabic,Food,train,قطعة كعك بالتمر
+اشتريت قنينة حليب من الملبنة,arabic,Food,train,قنينة حليب
+حليب طازج من الملبنة,arabic,Food,train,قنينة حليب
+لبن رائب من البراد,arabic,Food,train,علبة زبادي
+حساب تلات وجبات عشا بالمطعم اللبناني,arabic,Food,train,dinner for three at the lebanese restaurant
+نص كيلو كوسا,arabic,Food,train,نص كيلو كوسا
+دفعت مقابل استئصال اللوز,arabic,Health,train,عملية لوزتين
+تكلفة تخطيط القلب,arabic,Health,train,تكلفة تخطيط القلب
+دفعت مقابل تحليل السكر التراكمي بالمختبر نقداً,arabic,Health,train,فحص سكر تراكمي
+دفعت مقابل نقط للأذن بوصفة من الصيدلية بالبطاقة,arabic,Health,train,قطرة أذن
+دفعت مقابل كشفية متابعة للطفل,arabic,Health,train,مراجعة طبيب أطفال
+دفعت مقابل جلسة متابعة نفسية بالعيادة,arabic,Health,train,جلسة متابعة نفسية
+استشارة تغذية علاجية,arabic,Health,train,استشارة تغذية علاجية
+دفعت مقابل إزالة جير الأسنان بالعيادة من حسابي,arabic,Health,train,تنظيف أسنان
+دفعت مقابل محلول تعقيم الجرح من الصيدلية كاش,arabic,Health,train,مطهر للجروح
+معاينة طبيبة نسائية,arabic,Health,train,معاينة طبيبة نسائية
+دفعت مقابل أقراص مضادة للحساسية,arabic,Health,train,دواء حساسية
+عملية لوزتين بالمستشفى من حسابي,arabic,Health,train,عملية لوزتين
+دفعت مقابل تجبير كسر بالطوارئ,arabic,Health,train,تجبير كسر
+دفعت مقابل استشارة عند اختصاصية نسائية,arabic,Health,train,معاينة طبيبة نسائية
+دفعت مقابل عكاز طبي بعد العملية نقداً,arabic,Health,train,عكاز للمشي
+اشتريت قطرة أذن من الصيدلية,arabic,Health,train,قطرة أذن
+نقط للأذن بوصفة من الصيدلية,arabic,Health,train,قطرة أذن
+كشفية عند دكتور الأعصاب بالعيادة,arabic,Health,train,معاينة طبيب أعصاب
+مراجعة طبية بعد الجراحة,arabic,Health,train,follow up examination after surgery
+رسوم غرفة العمليات,arabic,Health,train,رسوم غرفة العمليات
+دفعت كلفة ترجمة ورقة رسمية,arabic,Other,train,أجرة مترجم محلف
+بدل اشتراك ببرنامج لإدارة المخزون,arabic,Other,train,بدل اشتراك ببرنامج لإدارة المخزون
+دفعت غرامة مخالفة وقوف للبلدية نقداً,arabic,Other,train,غرامة صف ممنوع
+دفعت رسوم إنشاء الحساب بالمصرف بالبطاقة,arabic,Other,train,بدل فتح حساب مصرفي
+دفعت بدل امتحان شهادة مهنية,arabic,Other,train,رسوم فحص مهني
+دفعت أجرة تدوين محضر اجتماع لاجتماع الجمعية,arabic,Other,train,أجرة تدوين محضر اجتماع
+أجرة تعديل فستان,arabic,Other,train,أجرة تعديل فستان
+دفعت مقابل مساهمة لدعم الأيتام بحملة الحي من حسابي,arabic,Other,train,تبرع لصندوق اليتامى
+دفعت رسوم دروس التصوير بالمعهد كاش,arabic,Other,train,قسط دورة تصوير
+رسوم استخراج شهادة جامعية,arabic,Other,train,رسوم استخراج شهادة جامعية
+دفعت بدل إصلاح بوابة الحديد,arabic,Other,train,أجرة حداد لتصليح البوابة
+أجرة مترجم محلف للمعاملة من حسابي,arabic,Other,train,أجرة مترجم محلف
+دفعت قسط قرض السكن لهالشهر,arabic,Other,train,قسط قرض السكن
+دفعت بدل إفادة تخرج,arabic,Other,train,رسوم استخراج شهادة جامعية
+دفعت كلفة نسخ الأوراق الرسمية لملف التسجيل نقداً,arabic,Other,train,بدل تصوير مستند رسمي
+دفعت بدل فتح حساب مصرفي بالمصرف,arabic,Other,train,بدل فتح حساب مصرفي
+رسوم إنشاء الحساب بالمصرف,arabic,Other,train,بدل فتح حساب مصرفي
+بوليصة تأمين الشقة عن السنة,arabic,Other,train,قسط تأمين المنزل
+دفعت أتعاب تصديق توقيع,arabic,Other,train,legal fee for certifying a signature
+بدل حجز قاعة اجتماع,arabic,Other,train,بدل حجز قاعة اجتماع
+اشتريت نظارات شمسية,arabic,Shopping,train,نظارة شمس
+طقم فوط للحمام,arabic,Shopping,train,طقم فوط للحمام
+اشتريت مكنسة شفط للشقة من مصروفي,arabic,Shopping,train,مكنسة كهربائية
+اشتريت فرامة خضار كهربائية للمطبخ من المحفظة الإلكترونية,arabic,Shopping,train,محضرة طعام
+اشتريت أقلام تلوين,arabic,Shopping,train,مجموعة ألوان
+اشتريت مضخة للدراجة من متجر الدراجات,arabic,Shopping,train,مضخة للدراجة
+إطار صورة,arabic,Shopping,train,إطار صورة
+اشتريت مروحة للسقف لغرفة القعدة كاش,arabic,Shopping,train,مروحة سقف
+اشتريت شاكوش للبيت من محل العدد من حسابي,arabic,Shopping,train,مطرقة صغيرة
+حزام جلد,arabic,Shopping,train,حزام جلد
+اشتريت جرس للمدخل,arabic,Shopping,train,جرس باب
+نظارة شمس من محل الإكسسوارات كاش,arabic,Shopping,train,نظارة شمس
+اشتريت طقم صحون من سوق الخزف,arabic,Shopping,train,طقم صحون
+اشتريت قشاط جلد,arabic,Shopping,train,حزام جلد
+اشتريت حامل لنشر التياب للبلكون من مصروفي,arabic,Shopping,train,منشر غسيل
+اشتريت محضرة طعام للمطبخ,arabic,Shopping,train,محضرة طعام
+فرامة خضار كهربائية للمطبخ,arabic,Shopping,train,محضرة طعام
+مكواية للتياب من محل الكهربائيات,arabic,Shopping,train,مكواة بخار
+جبت ضو للقراءة هدية لخيي,arabic,Shopping,train,a reading light for my brother
+شنطة سفر,arabic,Shopping,train,شنطة سفر
+دفعت مقابل تعبئة خزان السيارة,arabic,Transport,train,تكلفة بنزين السيارة
+اشتراك النقل المدرسي لهالشهر,arabic,Transport,train,اشتراك النقل المدرسي لهالشهر
+دفعت رسوم اختيار مقعد بالطائرة للرحلة الصباحية بالبطاقة,arabic,Transport,train,بدل حجز مقعد طيران
+دفعت مقابل تأجير ميني باص للمجموعة كاش,arabic,Transport,train,إيجار حافلة صغيرة
+دفعت بدل تاكسي مع الشنط,arabic,Transport,train,أجرة سيارة مع الأمتعة
+دفعت بدل نقل الصناديق إلى المستودع,arabic,Transport,train,بدل نقل الصناديق
+موقف دراجات مدفوع,arabic,Transport,train,موقف دراجات مدفوع
+دفعت مقابل وقود للشاحنة الصغيرة قبل التوزيع من مصروفي,arabic,Transport,train,تعبئة مازوت للشاحنة
+دفعت بدل موقف سيارة ثابت حد المكتب نقداً,arabic,Transport,train,اشتراك مرأب شهري
+أجرة سائق خاص,arabic,Transport,train,أجرة سائق خاص
+دفعت أجرة باص سريع,arabic,Transport,train,حجز مقعد بالحافلة السريعة
+تكلفة بنزين السيارة قبل طلعة الجبل من مصروفي,arabic,Transport,train,تكلفة بنزين السيارة
+دفعت رسوم عبور الطريق السريع قبل السفر,arabic,Transport,train,رسوم عبور الطريق السريع
+دفعت بدل قيادة السائق,arabic,Transport,train,أجرة سائق خاص
+دفعت بدل نقلة بالفان إلى الميناء بالبطاقة,arabic,Transport,train,أجرة فان صغير
+دفعت مقابل إيجار حافلة صغيرة للمجموعة,arabic,Transport,train,إيجار حافلة صغيرة
+تأجير ميني باص للمجموعة,arabic,Transport,train,إيجار حافلة صغيرة
+بدل سيارة الأجرة للمطار,arabic,Transport,train,أجرة تاكسي
+تذكرة لآخر قطار قبل ما يسكّر الخط,arabic,Transport,train,ticket for the last train out
+تذكرة نقل من المطار,arabic,Transport,train,تذكرة نقل من المطار
+[debit] AMERICAN WATER BILL PAY WEB ID: KMKD3F4P,bank,Bills,train,debit american water bill pay web id kmkd f p
+[debit] Centurylink 7957,bank,Bills,train,debit centurylink
+[debit] COMCAST AUTOPAY WEB ID: VH4428GE,bank,Bills,train,debit comcast autopay web id vh ge
+[debit] PG AND E BILL PAY WEB ID: WLF1S5Y7,bank,Bills,train,debit pg and e bill pay web id wlf s y
+[debit] Eversource 374 Broadway Rd Brooklyn 11201-0751ny Usa,bank,Bills,train,debit eversource broadway rd brooklyn ny usa
+[debit] CRICKET BILL PAY WEB ID: 2EIJJX26,bank,Bills,train,debit cricket bill pay web id eijjx
+[debit] WITHDRAWAL FROM AT&T ELECTRIC,bank,Bills,train,debit withdrawal from at t electric
+[debit] AMERICAN WATER 575772,bank,Bills,train,debit american water
+[debit] Ting 1956 Main Ln Dallas 75201 Tx Usa,bank,Bills,train,debit ting main ln dallas tx usa
+[debit] recology refuse,bank,Bills,train,debit recology refuse
+[debit] AT&T AUTOPAY WEB ID: L8K90HN1,bank,Bills,train,debit at t autopay web id l k hn
+[debit] city water 827545,bank,Bills,train,debit city water
+[debit] FRONTIER PHONE SVC WEB ID: 40VA7QUP,bank,Bills,train,debit frontier phone svc web id va qup
+[debit] MUNICIPAL WATER ONLINE PMT WEB ID: WWT88NFM,bank,Bills,train,debit municipal water online pmt web id wwt nfm
+[debit] TING BILL PAY WEB ID: 81MU84MP,bank,Bills,train,debit ting bill pay web id mu mp
+[debit] Cricket 2147 Market Ln Union City 94587 Ca Usa,bank,Bills,train,debit cricket market ln union city ca usa
+[debit] VERIZON 7377 ELM AVE SALT LAKE CITY84101 UT USA,bank,Bills,train,debit verizon elm ave salt lake city ut usa
+[debit] BOOST MOBILE INTERNET WEB ID: HL4TN0FP,bank,Bills,train,debit boost mobile internet web id hl tn fp
+[debit] WITHDRAWAL FROM REPUBLIC SERVICES REFUSE,bank,Bills,train,debit withdrawal from republic services refuse
+[debit] CRICKET BILL PAY WEB ID: E44LGL99,bank,Bills,train,debit cricket bill pay web id e lgl
+[debit] MINI GOLF #59273 ATLANTA,bank,Entertainment,train,debit mini golf atlanta
+[debit] PAYPAL INST XFER SPOTIFY WEB ID: PAYPALSI51,bank,Entertainment,train,debit paypal inst xfer spotify web id paypalsi
+[debit] barstool sportsbook 2646 university ave denver 80201-6717co usa,bank,Entertainment,train,debit barstool sportsbook university ave denver co usa
+[debit] PAYPAL *Regal Cinemas,bank,Entertainment,train,debit paypal regal cinemas
+[debit] Withdrawal from ESPN+,bank,Entertainment,train,debit withdrawal from espn
+[debit] Netflix,bank,Entertainment,train,debit netflix
+[debit] paypal *theme park v7jjn9dwg0,bank,Entertainment,train,debit paypal theme park v jjn dwg
+[debit] PAYPAL INST XFER CINEMARK WEB ID: PAYPALSI94,bank,Entertainment,train,debit paypal inst xfer cinemark web id paypalsi
+[debit] EA GAMES GAME,bank,Entertainment,train,debit ea games game
+[debit] HBO MAX,bank,Entertainment,train,debit hbo max
+[debit] Fubotv,bank,Entertainment,train,debit fubotv
+[debit] Withdrawal from DRIVING RANGE,bank,Entertainment,train,debit withdrawal from driving range
+[debit] Withdrawal from SWIMMING POOL,bank,Entertainment,train,debit withdrawal from swimming pool
+[debit] Valve Game,bank,Entertainment,train,debit valve game
+[debit] Go Kart*erjxj6qayt,bank,Entertainment,train,debit go kart erjxj qayt
+[debit] VALVE 22538,bank,Entertainment,train,debit valve
+[debit] LIVENATION 1262 MARKET LN PHILADELPHIA 19101 PA USA,bank,Entertainment,train,debit livenation market ln philadelphia pa usa
+[debit] REGAL CINEMAS 2218 BROADWAY RD NEW YORK10001 NY USA,bank,Entertainment,train,debit regal cinemas broadway rd new york ny usa
+[debit] DAVE & BUSTER'S 209848,bank,Entertainment,train,debit dave buster s
+[debit] PARAMOUNT+* Monthly,bank,Entertainment,train,debit paramount monthly
+[debit] shaw's 8173 oak ave hayward 94541-7659ca usa,bank,Food,train,debit shaw s oak ave hayward ca usa
+[debit] SAN PEDRO MARKET,bank,Food,train,debit san pedro market
+[debit] Paypal *pypl Costco Whse,bank,Food,train,debit paypal pypl costco whse
+[debit] HAIDILAO - ATLANTA,bank,Food,train,debit haidilao atlanta
+[debit] CULVER'S 2083 OAK DR LAS VEGAS89101 NV USA,bank,Food,train,debit culver s oak dr las vegas nv usa
+[debit] WHOLE FOODS #6501 PITTSBURGH,bank,Food,train,debit whole foods pittsburgh
+[debit] PIGGLY WIGGLY #274,bank,Food,train,debit piggly wiggly
+[debit] 365 MARKET 5121762,bank,Food,train,debit market
+[debit] H-E-B 6575 NEWARK,bank,Food,train,debit h e b newark
+[debit] LUCKY 93264,bank,Food,train,debit lucky
+[debit] EL TORITO #107 DALLAS,bank,Food,train,debit el torito dallas
+[debit] CHIPOTLE #334 BROOKLYN,bank,Food,train,debit chipotle brooklyn
+[debit] SAMSCLU #745,bank,Food,train,debit samsclu
+[debit] GEN KOREAN BBQ 7607 PARK ST PHILADELPHIA19101 PA USA,bank,Food,train,debit gen korean bbq park st philadelphia pa usa
+[debit] INTELLIGENTSIA 719165,bank,Food,train,debit intelligentsia
+[debit] Pandaexpress 25267,bank,Food,train,debit pandaexpress
+[debit] LUCKY 7127 ELM RD SAN DIEGO 92101 CA USA,bank,Food,train,debit lucky elm rd san diego ca usa
+[debit] PAYPAL INST XFER PEET'S COFFEE WEB ID: PAYPALSI71,bank,Food,train,debit paypal inst xfer peet s coffee web id paypalsi
+[debit] paypal *island grill ck8h7cgzsk,bank,Food,train,debit paypal island grill ck h cgzsk
+[debit] ranch99 #4980,bank,Food,train,debit ranch
+[debit] WESTERN DENTAL 2072 UNIVERSITY AVE NASHVILLE 37201 TN USA,bank,Health,train,debit western dental university ave nashville tn usa
+[debit] Dr Walker Orthopedics,bank,Health,train,debit dr walker orthopedics
+[debit] Betterhelp.com,bank,Health,train,debit betterhelp com
+[debit] Dr Taylor Psychiatry,bank,Health,train,debit dr taylor psychiatry
+[debit] paypal *mdlive 4sf65ta0i5,bank,Health,train,debit paypal mdlive sf ta i
+[debit] heartland dental 6662 industrial blvd houston77001 tx usa,bank,Health,train,debit heartland dental industrial blvd houston tx usa
+[debit] PAYPAL INST XFER MDLIVE WEB ID: PAYPALSI06,bank,Health,train,debit paypal inst xfer mdlive web id paypalsi
+[debit] DENTAL365 1030 CENTER CT PORTLAND97201 OR USA,bank,Health,train,debit dental center ct portland or usa
+[debit] PREAUTHORIZED WITHDRAWAL TO LENSCRAFTERS,bank,Health,train,debit preauthorized withdrawal to lenscrafters
+[debit] WALKER FAMILY MEDICINE,bank,Health,train,debit walker family medicine
+[debit] TALKSPACE #694 DALLAS,bank,Health,train,debit talkspace dallas
+[debit] miller family medicine,bank,Health,train,debit miller family medicine
+[debit] Dental365 1129 Center Pkwy Atlanta 30301 Ga Usa,bank,Health,train,debit dental center pkwy atlanta ga usa
+[debit] EXPRESS CHECKOUT PAYMENT: DONE HEALTH,bank,Health,train,debit express checkout payment done health
+[debit] lewis dermatology,bank,Health,train,debit lewis dermatology
+[debit] WANG ORTHOPEDICS,bank,Health,train,debit wang orthopedics
+[debit] CEREBRAL 7311 MISSION ST LAS VEGAS 89101-1278NV USA,bank,Health,train,debit cerebral mission st las vegas nv usa
+[debit] THOMPSON PSYCHIATRY,bank,Health,train,debit thompson psychiatry
+[debit] PAYPAL *PYPL COSTCO PHARMACY,bank,Health,train,debit paypal pypl costco pharmacy
+[debit] DR. SANCHEZ CARDIOLOGY,bank,Health,train,debit dr sanchez cardiology
+[debit] ROCKET MORTGAGE MORTGAGE 26921251 PPD ID: 537080039,bank,Other,train,debit rocket mortgage mortgage ppd id
+[debit] Withdrawal From Udemy,bank,Other,train,debit withdrawal from udemy
+[debit] Help.assemblyai.com,bank,Other,train,debit help assemblyai com
+[debit] COST CUTTERS; PURCHASE,bank,Other,train,debit cost cutters purchase
+[debit] UDR INC APT RENT PPD ID: 9344196926,bank,Other,train,debit udr inc apt rent ppd id
+[debit] state farm 664 market ln indianapolis 46201-7079in usa,bank,Other,train,debit state farm market ln indianapolis in usa
+[debit] AVALON COMMUNITIESRENT PMT 65362435 PPD ID: 604055279,bank,Other,train,debit avalon communitiesrent pmt ppd id
+[debit] PACKT PUBLISHING 9516 UNIVERSITY WAY SAN JOSE 95101 CA USA,bank,Other,train,debit packt publishing university way san jose ca usa
+[debit] HAVEN LIFE INS PREMIUM PPD ID: 1839049013,bank,Other,train,debit haven life ins premium ppd id
+[debit] Express Checkout Payment: RADISSON,bank,Other,train,debit express checkout payment radisson
+[debit] PAYPAL INST XFER ASSEMBLYAI WEB ID: PAYPALSI10,bank,Other,train,debit paypal inst xfer assemblyai web id paypalsi
+[debit] DAILY CASH ADJUSTMENT - 46/18,bank,Other,train,debit daily cash adjustment
+[debit] MAA RENT PMT 14200868 WEB ID: YP0V4HEO,bank,Other,train,debit maa rent pmt web id yp v heo
+[debit] PLANET FITNESS 35294326,bank,Other,train,debit planet fitness
+[debit] PAYPAL INST XFER MASTERCLASS WEB ID: PAYPALSI92,bank,Other,train,debit paypal inst xfer masterclass web id paypalsi
+[debit] Lincoln Property Rent Pmt 31052238 Ppd Id: 281131403,bank,Other,train,debit lincoln property rent pmt ppd id
+[debit] PAYPAL *PLURALSIGHT,bank,Other,train,debit paypal pluralsight
+[debit] Dermalogica Inc.,bank,Other,train,debit dermalogica inc
+[debit] INTERNATIONAL WIRE FEE - 65/50,bank,Other,train,debit international wire fee
+[debit] PreApproved Payment Bill User Payment: LEMONSQUEEZY,bank,Other,train,debit preapproved payment bill user payment lemonsqueezy
+[debit] NORTHWEST REGISTERED AGENT #238,bank,Shopping,train,debit northwest registered agent
+[debit] AMAZON MKTPL*GIJG3IFHP,bank,Shopping,train,debit amazon mktpl gijg ifhp
+[debit] AMAZON MKTPL*UIII4O06XRC,bank,Shopping,train,debit amazon mktpl uiii o xrc
+[debit] PreApproved Payment Bill User Payment: FIVE BELOW,bank,Shopping,train,debit preapproved payment bill user payment five below
+[debit] Amazon.com*G725W61YUP,bank,Shopping,train,debit amazon com g w yup
+[debit] CORPORATE FILINGS #0789,bank,Shopping,train,debit corporate filings
+[debit] WALMART 2159 ELM DR SAN DIEGO 92101-0608CA USA,bank,Shopping,train,debit walmart elm dr san diego ca usa
+[debit] TARGET #9243 PHOENIX,bank,Shopping,train,debit target phoenix
+[debit] dillard's 451233,bank,Shopping,train,debit dillard s
+[debit] AMAZON MKTPL*CEF03P4I3VT,bank,Shopping,train,debit amazon mktpl cef p i vt
+[debit] WALMART SUPERCENTER #4463,bank,Shopping,train,debit walmart supercenter
+[debit] ROSS DRESS FOR LESS 3201,bank,Shopping,train,debit ross dress for less
+[debit] ross dress for less #32051,bank,Shopping,train,debit ross dress for less
+[debit] LIFETOUCH*X19DIAGR26A5,bank,Shopping,train,debit lifetouch x diagr a
+[debit] PARTSELECT #944,bank,Shopping,train,debit partselect
+[debit] TARGET 82865878,bank,Shopping,train,debit target
+[debit] AMZN DIGITAL*FGI6K1HX8S,bank,Shopping,train,debit amzn digital fgi k hx s
+[debit] Casper #3978 Salt Lake City,bank,Shopping,train,debit casper salt lake city
+[debit] Amazon.com*P706APY8P8,bank,Shopping,train,debit amazon com p apy p
+[debit] NAME.COM #41713,bank,Shopping,train,debit name com
+[debit] UBER *TRIP HOUSTON 79T9BK,bank,Transport,train,debit uber trip houston t bk
+[debit] arco #73781 san diego,bank,Transport,train,debit arco san diego
+[debit] JETBLUE #270 SACRAMENTO,bank,Transport,train,debit jetblue sacramento
+[debit] chevron 4027,bank,Transport,train,debit chevron
+[debit] MIDAS 5790 INDUSTRIAL CT BROOKLYN 11201-7247NY USA,bank,Transport,train,debit midas industrial ct brooklyn ny usa
+[debit] MOBIL 483198,bank,Transport,train,debit mobil
+[debit] 76 1855639,bank,Transport,train,debit
+[debit] CHEVRON*M7WQXJIMQ,bank,Transport,train,debit chevron m wqxjimq
+[debit] SPIRIT AIRLINES 1728 BROADWAY PKWY RALEIGH27601 NC USA,bank,Transport,train,debit spirit airlines broadway pkwy raleigh nc usa
+[debit] PAYPAL INST XFER PARKME WEB ID: PAYPALSI54,bank,Transport,train,debit paypal inst xfer parkme web id paypalsi
+[debit] MTA 9962 OAK WAY RALEIGH 27601-4011NC USA,bank,Transport,train,debit mta oak way raleigh nc usa
+[debit] CHEVRON #56751 PORTLAND,bank,Transport,train,debit chevron portland
+[debit] DMV REGISTRATION 2029 PARK LN BOSTON02101 MA USA,bank,Transport,train,debit dmv registration park ln boston ma usa
+[debit] QUIKTRIP*X9PD8Q0CH,bank,Transport,train,debit quiktrip x pd q ch
+[debit] Uber *trip Charlotte 74puqu,bank,Transport,train,debit uber trip charlotte puqu
+[debit] Withdrawal from PARKSMART,bank,Transport,train,debit withdrawal from parksmart
+[debit] UBER *TRIP HAYWARD 90GKVZ,bank,Transport,train,debit uber trip hayward gkvz
+[debit] ARCO*EKA8NUUNB,bank,Transport,train,debit arco eka nuunb
+[debit] OIL CHANGERS - COLUMBUS,bank,Transport,train,debit oil changers columbus
+[debit] american airlines corp,bank,Transport,train,debit american airlines corp
+Annual internet service fee,everyday,Bills,train,annual internet service fee
+Electric company statement,everyday,Bills,train,electric company statement
+Paid for extra minutes on my mobile,everyday,Bills,train,paid for extra minutes on my mobile
+Fiber connection monthly fee,everyday,Bills,train,fiber connection monthly fee
+Home phone connection charge,everyday,Bills,train,home phone connection charge
+Internet service for our flat,everyday,Bills,train,internet service for our flat
+Provider billed us for extra phone data,everyday,Bills,train,provider billed us for extra phone data
+Paid for home WiFi service,everyday,Bills,train,paid for home wifi service
+Broadband installation charge,everyday,Bills,train,broadband installation charge
+Topped up my prepaid phone,everyday,Bills,train,topped up my prepaid phone
+Heat and power for the flat,everyday,Bills,train,heat and power for the flat
+Water service reconnection fee,everyday,Bills,train,water service reconnection fee
+Settled the meter reading for our flat,everyday,Bills,train,settled the meter reading for our flat
+Paid the apartment electricity supplier,everyday,Bills,train,paid the apartment electricity supplier
+Bill for wastewater collection,everyday,Bills,train,bill for wastewater collection
+Electric power for the apartment,everyday,Bills,train,electric power for the apartment
+Renewed my cellular data plan,everyday,Bills,train,renewed my cellular data plan
+Natural gas standing charge,everyday,Bills,train,natural gas standing charge
+Renewed cable internet service,everyday,Bills,train,renewed cable internet service
+Quarterly water usage charges,everyday,Bills,train,quarterly water usage charges
+Show tickets at the box office,everyday,Entertainment,train,show tickets at the box office
+Bowling lane rental,everyday,Entertainment,train,bowling lane rental
+Ticket for the evening film screening,everyday,Entertainment,train,ticket for the evening film screening
+Festival admission on Saturday,everyday,Entertainment,train,festival admission on saturday
+Paid admission to the history museum,everyday,Entertainment,train,paid admission to the history museum
+Bought a video game online,everyday,Entertainment,train,bought a video game online
+Paid to see the band play live,everyday,Entertainment,train,paid to see the band play live
+Booked seats at the theatre,everyday,Entertainment,train,booked seats at the theatre
+Balcony seats at the musical,everyday,Entertainment,train,balcony seats at the musical
+Museum entry for the family,everyday,Entertainment,train,museum entry for the family
+Bought the latest racing game,everyday,Entertainment,train,bought the latest racing game
+Billiards hall table rental,everyday,Entertainment,train,billiards hall table rental
+Entry to the summer comedy festival,everyday,Entertainment,train,entry to the summer comedy festival
+Paid to stream a documentary,everyday,Entertainment,train,paid to stream a documentary
+Entry to the dance performance,everyday,Entertainment,train,entry to the dance performance
+Cinema popcorn-free movie pass,everyday,Entertainment,train,cinema popcorn free movie pass
+Admission to the local aquarium,everyday,Entertainment,train,admission to the local aquarium
+Live jazz show at the club,everyday,Entertainment,train,live jazz show at the club
+Monthly subscription to watch films,everyday,Entertainment,train,monthly subscription to watch films
+Movie rental for the evening,everyday,Entertainment,train,movie rental for the evening
+Bottle of apple juice to go,everyday,Food,train,bottle of apple juice to go
+Bottled water with my meal,everyday,Food,train,bottled water with my meal
+Paid the butcher for minced beef,everyday,Food,train,paid the butcher for minced beef
+Pizza delivery to the office,everyday,Food,train,pizza delivery to the office
+Our order of cheese pastries arrived,everyday,Food,train,our order of cheese pastries arrived
+Bag of rice and a carton of eggs,everyday,Food,train,bag of rice and a carton of eggs
+I picked up lentil soup for lunch,everyday,Food,train,i picked up lentil soup for lunch
+Bagels at the corner bakery,everyday,Food,train,bagels at the corner bakery
+A bunch of bananas and some grapes,everyday,Food,train,a bunch of bananas and some grapes
+Sandwich and soup on my lunch break,everyday,Food,train,sandwich and soup on my lunch break
+Dinner for three at the Lebanese restaurant,everyday,Food,train,dinner for three at the lebanese restaurant
+Smoothie made with berries,everyday,Food,train,smoothie made with berries
+Bag of spinach from the produce stall,everyday,Food,train,bag of spinach from the produce stall
+Burgers and fries after the match,everyday,Food,train,burgers and fries after the match
+Lunch special at the diner,everyday,Food,train,lunch special at the diner
+Falafel wrap from the sandwich stand,everyday,Food,train,falafel wrap from the sandwich stand
+Takeout sushi for two,everyday,Food,train,takeout sushi for two
+Breakfast burrito before class,everyday,Food,train,breakfast burrito before class
+Herbal tea and biscuits,everyday,Food,train,herbal tea and biscuits
+Catering trays for Sunday's lunch,everyday,Food,train,catering trays for sunday s lunch
+Fee for testing a blood sample,everyday,Health,train,fee for testing a blood sample
+Emergency room copay,everyday,Health,train,emergency room copay
+Treatment for a chipped tooth,everyday,Health,train,treatment for a chipped tooth
+Medical checkup with my physician,everyday,Health,train,medical checkup with my physician
+Booked a scan at the diagnostic center,everyday,Health,train,booked a scan at the diagnostic center
+Antibiotics prescribed by my doctor,everyday,Health,train,antibiotics prescribed by my doctor
+Prescription collected after the appointment,everyday,Health,train,prescription collected after the appointment
+Medical appointment for my child,everyday,Health,train,medical appointment for my child
+Routine medical screening at the clinic,everyday,Health,train,routine medical screening at the clinic
+Prescription medicine for allergies,everyday,Health,train,prescription medicine for allergies
+Follow-up examination after surgery,everyday,Health,train,follow up examination after surgery
+Consultation with a physiotherapist,everyday,Health,train,consultation with a physiotherapist
+Consultation fee for a specialist,everyday,Health,train,consultation fee for a specialist
+Appointment with my dermatologist,everyday,Health,train,appointment with my dermatologist
+Pain relief tablets from the pharmacy,everyday,Health,train,pain relief tablets from the pharmacy
+Child's vaccine appointment,everyday,Health,train,child s vaccine appointment
+Paid for a diagnostic ultrasound,everyday,Health,train,paid for a diagnostic ultrasound
+Physical therapy for knee pain,everyday,Health,train,physical therapy for knee pain
+Dental treatment for a cracked tooth,everyday,Health,train,dental treatment for a cracked tooth
+Purchased an asthma inhaler,everyday,Health,train,purchased an asthma inhaler
+Paid my course fees for next term,everyday,Other,train,paid my course fees for next term
+Hotel room for one night,everyday,Other,train,hotel room for one night
+Personal grooming at the hairdresser,everyday,Other,train,personal grooming at the hairdresser
+Monthly bank account fee,everyday,Other,train,monthly bank account fee
+Rent paid to the building owner,everyday,Other,train,rent paid to the building owner
+Renewed the home insurance policy,everyday,Other,train,renewed the home insurance policy
+Mailed a signed agreement by registered post,everyday,Other,train,mailed a signed agreement by registered post
+Annual work software subscription,everyday,Other,train,annual work software subscription
+An envelope of money for my aunt,everyday,Other,train,an envelope of money for my aunt
+Haircut at the barber,everyday,Other,train,haircut at the barber
+Legal fee for certifying a signature,everyday,Other,train,legal fee for certifying a signature
+Transfer to Alex,everyday,Other,train,transfer to alex
+Premium on my motor insurance policy,everyday,Other,train,premium on my motor insurance policy
+Money transfer to a friend,everyday,Other,train,money transfer to a friend
+Money sent to my nephew,everyday,Other,train,money sent to my nephew
+Fee for a replacement passport,everyday,Other,train,fee for a replacement passport
+Paid my university tuition,everyday,Other,train,paid my university tuition
+University course registration fee,everyday,Other,train,university course registration fee
+Renter insurance premium,everyday,Other,train,renter insurance premium
+Paid the guesthouse for two nights,everyday,Other,train,paid the guesthouse for two nights
+I ordered a mattress for the spare room,everyday,Shopping,train,i ordered a mattress for the spare room
+Frying pan and kitchen utensils,everyday,Shopping,train,frying pan and kitchen utensils
+A new belt for my work clothes,everyday,Shopping,train,a new belt for my work clothes
+New duvet and pillowcases,everyday,Shopping,train,new duvet and pillowcases
+Got myself a phone stand,everyday,Shopping,train,got myself a phone stand
+Winter jacket and a scarf,everyday,Shopping,train,winter jacket and a scarf
+Replacement wheels for my suitcase,everyday,Shopping,train,replacement wheels for my suitcase
+New bedsheets and a blanket,everyday,Shopping,train,new bedsheets and a blanket
+Shopping for plates and cutlery,everyday,Shopping,train,shopping for plates and cutlery
+Phone charging cable,everyday,Shopping,train,phone charging cable
+A reading light for my brother,everyday,Shopping,train,a reading light for my brother
+A rug for the hallway,everyday,Shopping,train,a rug for the hallway
+Bought a mixer for making cakes,everyday,Shopping,train,bought a mixer for making cakes
+Backpack for school,everyday,Shopping,train,backpack for school
+Bought a second monitor,everyday,Shopping,train,bought a second monitor
+Bought a replacement keyboard,everyday,Shopping,train,bought a replacement keyboard
+Shopping for boots and a belt,everyday,Shopping,train,shopping for boots and a belt
+Ordered a game console,everyday,Shopping,train,ordered a game console
+New coat for cold weather,everyday,Shopping,train,new coat for cold weather
+Sofa for the living room,everyday,Shopping,train,sofa for the living room
+Paid the parking attendant in coins,everyday,Transport,train,paid the parking attendant in coins
+Parking meter outside the clinic,everyday,Transport,train,parking meter outside the clinic
+Airport cab including the luggage fee,everyday,Transport,train,airport cab including the luggage fee
+Overnight parking at the terminal,everyday,Transport,train,overnight parking at the terminal
+Scooter rental by the minute,everyday,Transport,train,scooter rental by the minute
+Bus ticket to the university,everyday,Transport,train,bus ticket to the university
+Reserved an aisle seat on the plane,everyday,Transport,train,reserved an aisle seat on the plane
+Gasoline for my motorbike,everyday,Transport,train,gasoline for my motorbike
+Paid for the drive to the port,everyday,Transport,train,paid for the drive to the port
+Filled the car with petrol,everyday,Transport,train,filled the car with petrol
+Ticket for the last train out,everyday,Transport,train,ticket for the last train out
+Car fare for a shared ride,everyday,Transport,train,car fare for a shared ride
+Commuter fare on the morning bus,everyday,Transport,train,commuter fare on the morning bus
+Subway card top up,everyday,Transport,train,subway card top up
+Rideshare from the restaurant,everyday,Transport,train,rideshare from the restaurant
+Rail pass for the work commute,everyday,Transport,train,rail pass for the work commute
+Airport express bus to downtown,everyday,Transport,train,airport express bus to downtown
+Rented a car for the weekend,everyday,Transport,train,rented a car for the weekend
+Taxi ride across the city,everyday,Transport,train,taxi ride across the city
+Paid for the airport car park,everyday,Transport,train,paid for the airport car park
+جدّدت mobile plan,mixed,Bills,train,جددت mobile plan
+رصيد prepaid لخط أمي,mixed,Bills,train,رصيد prepaid لخط أمي
+شحن data للموبايل,mixed,Bills,train,شحن data للموبايل
+جدّدت WiFi للمحل,mixed,Bills,train,جددت wifi للمحل
+حزمة broadband للنت,mixed,Bills,train,حزمة broadband للنت
+mobile recharge للولد,mixed,Bills,train,mobile recharge للولد
+فاتورة electricity لهالشهر,mixed,Bills,train,فاتورة electricity لهالشهر
+water bill للشقة,mixed,Bills,train,water bill للشقة
+دفعت internet للبيت,mixed,Bills,train,دفعت internet للبيت
+دفعت landline للمكتب,mixed,Bills,train,دفعت landline للمكتب
+اشتراك generator للبناية,mixed,Bills,train,اشتراك generator للبناية
+فاتورة الغاز heating,mixed,Bills,train,فاتورة الغاز heating
+حجز concert مع رفقاتي,mixed,Entertainment,train,حجز concert مع رفقاتي
+مقعد theater للمسرحية,mixed,Entertainment,train,مقعد theater للمسرحية
+اشتراك music streaming,mixed,Entertainment,train,اشتراك music streaming
+دخول festival بالصيف,mixed,Entertainment,train,دخول festival بالصيف
+حفل jazz بالساحة,mixed,Entertainment,train,حفل jazz بالساحة
+بطاقة comedy show,mixed,Entertainment,train,بطاقة comedy show
+اشتريت video game,mixed,Entertainment,train,اشتريت video game
+movie rental للسهرة,mixed,Entertainment,train,movie rental للسهرة
+تذكرتين cinema لليلة,mixed,Entertainment,train,تذكرتين cinema لليلة
+رسم museum entry,mixed,Entertainment,train,رسم museum entry
+لعبنا bowling بالنادي,mixed,Entertainment,train,لعبنا bowling بالنادي
+دفعت arcade credits,mixed,Entertainment,train,دفعت arcade credits
+اشتريت groceries من السوبرماركت,mixed,Food,train,اشتريت groceries من السوبرماركت
+كيس rice من الدكان,mixed,Food,train,كيس rice من الدكان
+حق espresso عالمفرق,mixed,Food,train,حق espresso عالمفرق
+دفعت حق breakfast,mixed,Food,train,دفعت حق breakfast
+فنجان tea عالبلكون,mixed,Food,train,فنجان tea عالبلكون
+fresh fruit للسفرة,mixed,Food,train,fresh fruit للسفرة
+coffee قبل الدوام,mixed,Food,train,coffee قبل الدوام
+سندويشة chicken للغدا,mixed,Food,train,سندويشة chicken للغدا
+طلبت pizza للبيت,mixed,Food,train,طلبت pizza للبيت
+خبز و cheese للفطور,mixed,Food,train,خبز و cheese للفطور
+دفعنا lunch بالمطعم,mixed,Food,train,دفعنا lunch بالمطعم
+وجبة takeaway للعيلة,mixed,Food,train,وجبة takeaway للعيلة
+حق medicine للصغير,mixed,Health,train,حق medicine للصغير
+اشتريت insulin للصيدلية بوصفة,mixed,Health,train,اشتريت insulin للصيدلية بوصفة
+حساب pharmacy للدوا,mixed,Health,train,حساب pharmacy للدوا
+دواء antibiotics للالتهاب,mixed,Health,train,دواء antibiotics للالتهاب
+حق vaccine للطفل,mixed,Health,train,حق vaccine للطفل
+حجزت ultrasound للبطن,mixed,Health,train,حجزت ultrasound للبطن
+دفعت dental cleaning,mixed,Health,train,دفعت dental cleaning
+فحص blood test,mixed,Health,train,فحص blood test
+كشفية doctor اليوم,mixed,Health,train,كشفية doctor اليوم
+علاج physical therapy لظهري,mixed,Health,train,علاج physical therapy لظهري
+زيارة clinic للمعاينة,mixed,Health,train,زيارة clinic للمعاينة
+دفعت eye exam,mixed,Health,train,دفعت eye exam
+حوالة transfer لأخي,mixed,Other,train,حوالة transfer لأخي
+رسم passport renewal,mixed,Other,train,رسم passport renewal
+حق hotel room للسفر,mixed,Other,train,حق hotel room للسفر
+أجرة laundry للبدلة,mixed,Other,train,أجرة laundry للبدلة
+دفعت haircut عند الحلاق,mixed,Other,train,دفعت haircut عند الحلاق
+قسط mortgage للشقة,mixed,Other,train,قسط mortgage للشقة
+جددت insurance للسيارة,mixed,Other,train,جددت insurance للسيارة
+تبرّع charity للجمعية,mixed,Other,train,تبرع charity للجمعية
+دفعت rent للبيت,mixed,Other,train,دفعت rent للبيت
+bank fee عالحساب,mixed,Other,train,bank fee عالحساب
+قسط tuition للمعهد,mixed,Other,train,قسط tuition للمعهد
+اشتراك accounting software,mixed,Other,train,اشتراك accounting software
+جبت shoes للعيد,mixed,Shopping,train,جبت shoes للعيد
+بطلب keyboard للكمبيوتر,mixed,Shopping,train,بطلب keyboard للكمبيوتر
+phone case للموبايل,mixed,Shopping,train,phone case للموبايل
+كنزة sweater للصبي,mixed,Shopping,train,كنزة sweater للصبي
+شاحن USB جديد,mixed,Shopping,train,شاحن usb جديد
+كرسي office chair,mixed,Shopping,train,كرسي office chair
+طلبت desk للغرفة,mixed,Shopping,train,طلبت desk للغرفة
+دفعت حق laptop,mixed,Shopping,train,دفعت حق laptop
+شريت headphones للشغل,mixed,Shopping,train,شريت headphones للشغل
+طقم towels للحمام,mixed,Shopping,train,طقم towels للحمام
+اشتريت jacket للبرد,mixed,Shopping,train,اشتريت jacket للبرد
+كاسة coffee mug للمكتب,mixed,Shopping,train,كاسة coffee mug للمكتب
+دفعت parking عند الجامعة,mixed,Transport,train,دفعت parking عند الجامعة
+عبّيت diesel عالطريق,mixed,Transport,train,عبيت diesel عالطريق
+مشوار Uber عالشغل,mixed,Transport,train,مشوار uber عالشغل
+ركبت tram للوسط,mixed,Transport,train,ركبت tram للوسط
+train fare لطرابلس,mixed,Transport,train,train fare لطرابلس
+تأجير bike للمشوار,mixed,Transport,train,تأجير bike للمشوار
+عبّيت fuel للسيارة,mixed,Transport,train,عبيت fuel للسيارة
+bus ticket للرجعة,mixed,Transport,train,bus ticket للرجعة
+taxi من المطار,mixed,Transport,train,taxi من المطار
+حجزت flight ع بيروت,mixed,Transport,train,حجزت flight ع بيروت
+اشتراك metro بالشهر,mixed,Transport,train,اشتراك metro بالشهر
+حق shuttle للفندق,mixed,Transport,train,حق shuttle للفندق
+فاتورة كهرباء الورشة,arabic,Bills,validation,electricity for the workshop
+فاتورة شبكة الصرف الصحي للمحل,arabic,Bills,validation,فاتورة شبكة الصرف الصحي للمحل
+بطاقة تعبئة لعداد الكهربا المسبق الدفع,arabic,Bills,validation,بطاقة تعبئة لعداد الكهربا المسبق الدفع
+دفعت لنشوف عرض تزلج فني,arabic,Entertainment,validation,دفعت لنشوف عرض تزلج فني
+حضرت عرض كوميدي مع رفقاتي,arabic,Entertainment,validation,comedy show with friends
+ثمن بطاقة منصة قصص صوتية للتسلية,arabic,Entertainment,validation,ثمن بطاقة منصة قصص صوتية للتسلية
+حجز دخول لحفلة تنكرية,arabic,Entertainment,validation,حجز دخول لحفلة تنكرية
+اشترينا توسعة للعبة المغامرات,arabic,Entertainment,validation,اشترينا توسعة للعبة المغامرات
+حجزنا جلسة لعب بمقهى الشطرنج,arabic,Entertainment,validation,حجزنا جلسة لعب بمقهى الشطرنج
+نص كيلو لب دوار الشمس للضيافة,arabic,Food,validation,نص كيلو لب دوار الشمس للضيافة
+علبة تمر محشي بالجوز,arabic,Food,validation,علبة تمر محشي بالجوز
+تقاسمنا حق البيتزا بالمكتب,arabic,Food,validation,shared a pizza with colleagues
+طلبت من الصيدلي محلول ملحي للأنف,arabic,Health,validation,طلبت من الصيدلي محلول ملحي للأنف
+أجرة تبديل أنبوب التغذية بالمركز الصحي,arabic,Health,validation,أجرة تبديل أنبوب التغذية بالمركز الصحي
+صورة أشعة للأسنان بالعيادة,arabic,Health,validation,dental x ray at the surgery
+حق ترميم سن مكسور بعد الوقعة,arabic,Health,validation,حق ترميم سن مكسور بعد الوقعة
+فحص مخبري للجرثومة بطلب الدكتور,arabic,Health,validation,فحص مخبري للجرثومة بطلب الدكتور
+دفعت لشركة نقل البريد حق إرسال مستنداتي,arabic,Other,validation,دفعت لشركة نقل البريد حق إرسال مستنداتي
+جددت تأمين السيارة,arabic,Other,validation,car insurance renewal
+تبرع لحملة توفير بطانيات للنازحين,arabic,Other,validation,تبرع لحملة توفير بطانيات للنازحين
+دفعة ضمان لشقة الإيجار,arabic,Other,validation,دفعة ضمان لشقة الإيجار
+زيارة لصالون الشعر,arabic,Other,validation,hair salon visit
+مفرش لسفرة العيد,arabic,Shopping,validation,مفرش لسفرة العيد
+تذكرتي بالحافلة اللي بتوصل بين مباني المطار,arabic,Transport,validation,تذكرتي بالحافلة اللي بتوصل بين مباني المطار
+بدل رحلة العودة على باص المعمل,arabic,Transport,validation,بدل رحلة العودة على باص المعمل
+عبّيت وقود لدراجتي النارية,arabic,Transport,validation,refueled my motorbike
+أجرة سيارة نقلت دراجتي من السباق عالبيت,arabic,Transport,validation,أجرة سيارة نقلت دراجتي من السباق عالبيت
+دفعت بدل النقل من الفندق للمعرض,arabic,Transport,validation,دفعت بدل النقل من الفندق للمعرض
+أجرة مركب نقلنا للضفة الثانية,arabic,Transport,validation,أجرة مركب نقلنا للضفة الثانية
+[debit] PG AND E 6327,bank,Bills,validation,debit pg and e
+[debit] TING 4368204,bank,Bills,validation,debit ting
+[debit] WASTE CONNECTIONSREFUSE WEB ID: HDOFIXTL,bank,Bills,validation,debit waste connectionsrefuse web id hdofixtl
+[debit] WITHDRAWAL FROM AQUA AMERICA PHONE,bank,Bills,validation,debit withdrawal from aqua america phone
+[debit] Gfl Environmental Recycling,bank,Bills,validation,debit gfl environmental recycling
+[debit] METRO BY T-MOBILE 819194,bank,Bills,validation,debit metro by t mobile
+[debit] WITHDRAWAL FROM OPTIMUM INTERNET,bank,Bills,validation,debit withdrawal from optimum internet
+[debit] WITHDRAWAL FROM CRICKET PHONE,bank,Bills,validation,debit withdrawal from cricket phone
+[debit] NBA LEAGUE PASS; Subscription,bank,Entertainment,validation,debit nba league pass subscription
+[debit] APPLE TV+.COM,bank,Entertainment,validation,debit apple tv com
+[debit] TRAMPOLINE PARK LLC,bank,Entertainment,validation,debit trampoline park llc
+[debit] BOWLING*PKFPOXMP58,bank,Entertainment,validation,debit bowling pkfpoxmp
+[debit] go kart; service,bank,Entertainment,validation,debit go kart service
+[debit] PAYPAL INST XFER HBO MAX WEB ID: PAYPALSI65,bank,Entertainment,validation,debit paypal inst xfer hbo max web id paypalsi
+[debit] H-E-B 9223 ATLANTA,bank,Food,validation,debit h e b atlanta
+[debit] TST*POKE BOWL #096,bank,Food,validation,debit tst poke bowl
+[debit] Whole Foods 9924 Los Angeles,bank,Food,validation,debit whole foods los angeles
+[debit] TST* PIZZA PLACE,bank,Food,validation,debit tst pizza place
+[debit] aldi 1287 pittsburgh,bank,Food,validation,debit aldi pittsburgh
+[debit] BJ'S WHOLESALE 2625 ELM WAY SAN JOSE 95101 CA USA,bank,Food,validation,debit bj s wholesale elm way san jose ca usa
+[debit] Tgi Friday's 8937 Mission St Denver80201 Co Usa,bank,Food,validation,debit tgi friday s mission st denver co usa
+[debit] rite aid 7828 main rd minneapolis 55401 mn usa,bank,Health,validation,debit rite aid main rd minneapolis mn usa
+[debit] Sutter Health Medical,bank,Health,validation,debit sutter health medical
+[debit] CLEVELAND CLINIC MEDICAL PMT WEB ID: LGLTHEL9,bank,Health,validation,debit cleveland clinic medical pmt web id lglthel
+[debit] TALKSPACE 6899 ELM DR OAKLAND94601 CA USA,bank,Health,validation,debit talkspace elm dr oakland ca usa
+[debit] PAYPAL INST XFER DENTAL365 WEB ID: PAYPALSI64,bank,Health,validation,debit paypal inst xfer dental web id paypalsi
+[debit] Withdrawal from PROVIDENCE HEALTH,bank,Health,validation,debit withdrawal from providence health
+[debit] TALKSPACE 5122 OAK BLVD TAMPA 33601-4040FL USA,bank,Health,validation,debit talkspace oak blvd tampa fl usa
+[debit] WITHDRAWAL FROM HEARTLAND DENTAL,bank,Health,validation,debit withdrawal from heartland dental
+[debit] nationwide ins,bank,Other,validation,debit nationwide ins
+[debit] CAMDEN PROPERTY RENT PPD ID: 2811106333,bank,Other,validation,debit camden property rent ppd id
+[debit] farmers ins 7763 center dr salt lake city84101 ut usa,bank,Other,validation,debit farmers ins center dr salt lake city ut usa
+[debit] Related Cos Rent Pmt 99340484 Ppd Id: 868239037,bank,Other,validation,debit related cos rent pmt ppd id
+[debit] GEICO INSPAYMENT PPD ID: 2083108192,bank,Other,validation,debit geico inspayment ppd id
+[debit] ERIE INSURANCE INSPAYMENT PPD ID: 4063889074,bank,Other,validation,debit erie insurance inspayment ppd id
+[debit] AMERICAN HOME SHIELDINSPAYMENT PPD ID: 6331132259,bank,Other,validation,debit american home shieldinspayment ppd id
+[debit] target t-4206,bank,Shopping,validation,debit target t
+[debit] TARGET #0541 FREMONT,bank,Shopping,validation,debit target fremont
+[debit] OFFERUP 7986 CENTER AVE MINNEAPOLIS 55401-7993MN USA,bank,Shopping,validation,debit offerup center ave minneapolis mn usa
+[debit] TWIN LIQUORS #1301 NEWARK,bank,Shopping,validation,debit twin liquors newark
+[debit] TARGET T-8616,bank,Shopping,validation,debit target t
+[debit] walmart 8934 indianapolis,bank,Shopping,validation,debit walmart indianapolis
+[debit] AMAZON MARKTPLACE*NHHO4ASXK,bank,Shopping,validation,debit amazon marktplace nhho asxk
+[debit] target t-1874,bank,Shopping,validation,debit target t
+[debit] TARGET T-7248,bank,Shopping,validation,debit target t
+[debit] AMERICAN AIRLINES.com,bank,Transport,validation,debit american airlines com
+[debit] MTA; SUBSCRIPTION,bank,Transport,validation,debit mta subscription
+[debit] valero #31633 san diego,bank,Transport,validation,debit valero san diego
+[debit] American Airlines.com,bank,Transport,validation,debit american airlines com
+[debit] PP*PARKME,bank,Transport,validation,debit pp parkme
+[debit] QUICK SMOG 5850 INDUSTRIAL ST PORTLAND 97201 OR USA,bank,Transport,validation,debit quick smog industrial st portland or usa
+[debit] national car rental,bank,Transport,validation,debit national car rental
+Monthly broadband direct debit,everyday,Bills,validation,monthly broadband direct debit
+Water rates for the house,everyday,Bills,validation,water rates for the house
+Recharge for my phone line,everyday,Bills,validation,recharge for my phone line
+Electricity for the workshop,everyday,Bills,validation,electricity for the workshop
+Comedy show with friends,everyday,Entertainment,validation,comedy show with friends
+Music streaming renewal,everyday,Entertainment,validation,music streaming renewal
+New console game for the weekend,everyday,Entertainment,validation,new console game for the weekend
+Pantry groceries for the month,everyday,Food,validation,pantry groceries for the month
+Shared a pizza with colleagues,everyday,Food,validation,shared a pizza with colleagues
+Dental x-ray at the surgery,everyday,Health,validation,dental x ray at the surgery
+Refilled my asthma medicine,everyday,Health,validation,refilled my asthma medicine
+Hair salon visit,everyday,Other,validation,hair salon visit
+Car insurance renewal,everyday,Other,validation,car insurance renewal
+Sent my uncle money,everyday,Other,validation,sent my uncle money
+Bed sheets for the guest room,everyday,Shopping,validation,bed sheets for the guest room
+Bought a wooden shelf,everyday,Shopping,validation,bought a wooden shelf
+Replacement monitor for my computer,everyday,Shopping,validation,replacement monitor for my computer
+Hired a cab after dinner,everyday,Transport,validation,hired a cab after dinner
+Refueled my motorbike,everyday,Transport,validation,refueled my motorbike
+electric bill عن آب,mixed,Bills,validation,electric bill عن آب
+حجزنا cinema للصغار,mixed,Entertainment,validation,حجزنا cinema للصغار
+بيتزا delivery بعد الشغل,mixed,Food,validation,بيتزا delivery بعد الشغل
+اشتريت inhaler للربو,mixed,Health,validation,اشتريت inhaler للربو
+مصاريف notary للوكالة,mixed,Other,validation,مصاريف notary للوكالة
+تجديد home insurance,mixed,Other,validation,تجديد home insurance
+حق sneakers من السوق,mixed,Shopping,validation,حق sneakers من السوق
+اشتريت monitor مستعمل,mixed,Shopping,validation,اشتريت monitor مستعمل
+حساب taxi بعد السهرة,mixed,Transport,validation,حساب taxi بعد السهرة
+تذكرة bus لأختي,mixed,Transport,validation,تذكرة bus لأختي
+دفعة على حساب اشتراك شبكة المياه المشتركة بالحي,arabic,Bills,test,دفعة على حساب اشتراك شبكة المياه المشتركة بالحي
+دفعت رسم استرجاع خط الموبايل بعد ما توقف,arabic,Bills,test,دفعت رسم استرجاع خط الموبايل بعد ما توقف
+باقة مكالمات لخط الحارس,arabic,Bills,test,باقة مكالمات لخط الحارس
+حصة الشقة من استهلاك مضخة التدفئة بالكهربا,arabic,Bills,test,حصة الشقة من استهلاك مضخة التدفئة بالكهربا
+دفعت رسم خدمة الغاز,arabic,Bills,test,gas service charge
+مقعد بسهرة ارتجال مسرحي,arabic,Entertainment,test,مقعد بسهرة ارتجال مسرحي
+دخول معرض فني,arabic,Entertainment,test,entry to an exhibition
+قنينة مي للشرب من محطة السفر,arabic,Food,test,قنينة مي للشرب من محطة السفر
+شاي وتوست قبل ما روح عالشغل,arabic,Food,test,tea and toast before work
+جمعت حساب العصير والمعجنات بالقهوة,arabic,Food,test,جمعت حساب العصير والمعجنات بالقهوة
+طلبية كبة وورق عنب من مطبخ الحي,arabic,Food,test,طلبية كبة وورق عنب من مطبخ الحي
+حساب صحني المقلوبة من مطبخ الجامعة,arabic,Food,test,حساب صحني المقلوبة من مطبخ الجامعة
+مسكن وجع من الصيدلية المناوبة,arabic,Health,test,مسكن وجع من الصيدلية المناوبة
+رسوم فحص السمع للوالد,arabic,Health,test,رسوم فحص السمع للوالد
+موعد مدفوع لفحص النظر عند الأخصائي,arabic,Health,test,booked a visit with the optometrist
+رسوم امتحان رخصة قيادة,arabic,Other,test,رسوم امتحان رخصة قيادة
+دفعت للكاتب العدل على وكالة,arabic,Other,test,دفعت للكاتب العدل على وكالة
+رسم تقديم طلب انتساب للجامعة,arabic,Other,test,رسم تقديم طلب انتساب للجامعة
+فرشة يوغا قابلة للطي,arabic,Shopping,test,فرشة يوغا قابلة للطي
+ملاقط للغسيل من محل البلاستيك,arabic,Shopping,test,ملاقط للغسيل من محل البلاستيك
+خلاط لحتى حضّر شوربة بالبيت,arabic,Shopping,test,blender for homemade soup
+غطاء مقود لسيارة الوالد,arabic,Shopping,test,غطاء مقود لسيارة الوالد
+اشتريت بطارية للمصباح,arabic,Shopping,test,اشتريت بطارية للمصباح
+اشتريت جزمة مطاطية للبستان,arabic,Shopping,test,اشتريت جزمة مطاطية للبستان
+طلبت حذاء رياضة من المتجر الإلكتروني,arabic,Shopping,test,ordered sneakers online
+دفعت فرق ترقية المقعد على الرحلة الجوية,arabic,Transport,test,دفعت فرق ترقية المقعد على الرحلة الجوية
+تذكرة قطار ذهاب وإياب,arabic,Transport,test,return rail ticket
+[debit] DUKE ENERGY PHONE SVC WEB ID: DM9UJMHK,bank,Bills,test,debit duke energy phone svc web id dm ujmhk
+[debit] Withdrawal From American Water Web Online,bank,Bills,test,debit withdrawal from american water web online
+[debit] AT&T 7803,bank,Bills,test,debit at t
+[debit] T-MOBILE ONLINE PMT WEB ID: 166ZN7P8,bank,Bills,test,debit t mobile online pmt web id zn p
+[debit] METRO BY T-MOBILE 9867 BROADWAY BLVD NEWARK 07101 NJ USA,bank,Bills,test,debit metro by t mobile broadway blvd newark nj usa
+[debit] SOUTHERN CALIFORNIA EDISON 2560,bank,Bills,test,debit southern california edison
+[debit] GOOGLE FIBER CABLE SVC WEB ID: 592A0YUU,bank,Bills,test,debit google fiber cable svc web id a yuu
+[debit] THEME PARK 77083967,bank,Entertainment,test,debit theme park
+[debit] Express Checkout Payment: ESCAPE ROOM,bank,Entertainment,test,debit express checkout payment escape room
+[debit] REGAL CINEMAS 8220 MAIN PKWY SALT LAKE CITY 84101-6799UT USA,bank,Entertainment,test,debit regal cinemas main pkwy salt lake city ut usa
+[debit] SKATING RINK - NEW YORK,bank,Entertainment,test,debit skating rink new york
+[debit] Escape Room.com,bank,Entertainment,test,debit escape room com
+[debit] Withdrawal from IMAX,bank,Entertainment,test,debit withdrawal from imax
+[debit] xbox purchase,bank,Entertainment,test,debit xbox purchase
+[debit] MYBOOKIE ONLINE,bank,Entertainment,test,debit mybookie online
+[debit] HARRAH'S,bank,Entertainment,test,debit harrah s
+[debit] ALDI ATL #6562,bank,Food,test,debit aldi atl
+[debit] CARDENAS #386,bank,Food,test,debit cardenas
+[debit] RALPH'S 4150 OAK RD ORLANDO 32801 FL USA,bank,Food,test,debit ralph s oak rd orlando fl usa
+[debit] SQ *WING SHACK,bank,Food,test,debit sq wing shack
+[debit] WINN-DIXIE*SR60HEV4,bank,Food,test,debit winn dixie sr hev
+[debit] ARBY'S 40007,bank,Food,test,debit arby s
+[debit] TST*Noodle House,bank,Food,test,debit tst noodle house
+[debit] CULVER'S*KABRY0NUU,bank,Food,test,debit culver s kabry nuu
+[debit] PACIFIC DENTAL 9687 MAIN BLVD LOS ANGELES 90001-0749CA USA,bank,Health,test,debit pacific dental main blvd los angeles ca usa
+[debit] SUTTER HEALTH MEDICAL PMT WEB ID: K366XJXI,bank,Health,test,debit sutter health medical pmt web id k xjxi
+[debit] DR. RAMIREZ DENTAL,bank,Health,test,debit dr ramirez dental
+[debit] MAYO CLINIC 2625068,bank,Health,test,debit mayo clinic
+[debit] Sanchez Psychiatry,bank,Health,test,debit sanchez psychiatry
+[debit] SUTTER HEALTH MEDICAL PMT WEB ID: 5DMQH9D1,bank,Health,test,debit sutter health medical pmt web id dmqh d
+[debit] WALMART PHARMACY.COM,bank,Health,test,debit walmart pharmacy com
+[debit] 24 HOUR FITNESS 2238 INDUSTRIAL WAY HOUSTON77001 TX USA,bank,Other,test,debit hour fitness industrial way houston tx usa
+[debit] Sports Clips Llc,bank,Other,test,debit sports clips llc
+[debit] NHP FOUNDATION RENT PAYMENT,bank,Other,test,debit nhp foundation rent payment
+[debit] HOMESITE EFT PYMT PPD ID: 5245191787,bank,Other,test,debit homesite eft pymt ppd id
+[debit] LOANDEPOT MORTGAGE 18209833 PPD ID: 765086744,bank,Other,test,debit loandepot mortgage ppd id
+[debit] LEMONADE INSURANCE PPD ID: 5271112786,bank,Other,test,debit lemonade insurance ppd id
+[debit] cigna 4701 center rd sacramento 95814 ca usa,bank,Other,test,debit cigna center rd sacramento ca usa
+[debit] PROGRESSIVE INS PREMIUM PPD ID: 8474967484,bank,Other,test,debit progressive ins premium ppd id
+[debit] AMAZON MKTPL*M7TDHKMLW71,bank,Shopping,test,debit amazon mktpl m tdhkmlw
+[debit] SAVERS #9934 LAS VEGAS,bank,Shopping,test,debit savers las vegas
+[debit] ANTHROPOLOGIE #8779 SACRAMENTO,bank,Shopping,test,debit anthropologie sacramento
+[debit] SAMSUNG 4387,bank,Shopping,test,debit samsung
+[debit] Paypal *petco Bscnq39wcm,bank,Shopping,test,debit paypal petco bscnq wcm
+[debit] Amazon.com*5Y4E3Y15,bank,Shopping,test,debit amazon com y e y
+[debit] uber *trip nashville e0kebe,bank,Transport,test,debit uber trip nashville e kebe
+[debit] UBER *TRIP ORLANDO BGJ9UY,bank,Transport,test,debit uber trip orlando bgj uy
+[debit] Withdrawal from DOLLAR RENT A CAR,bank,Transport,test,debit withdrawal from dollar rent a car
+[debit] PAYPAL INST XFER JETBLUE WEB ID: PAYPALSI90,bank,Transport,test,debit paypal inst xfer jetblue web id paypalsi
+[debit] COSTCO GAS 89032,bank,Transport,test,debit costco gas
+[debit] Subscription Payment: DELTA AIR LINES,bank,Transport,test,debit subscription payment delta air lines
+[debit] Chargepoint *tesla Supercharger Station 9354,bank,Transport,test,debit chargepoint tesla supercharger station
+[debit] PYPL*ALASKA AIRLINES,bank,Transport,test,debit pypl alaska airlines
+Gas service charge,everyday,Bills,test,gas service charge
+Cinema seats for two,everyday,Entertainment,test,cinema seats for two
+Entry to an exhibition,everyday,Entertainment,test,entry to an exhibition
+Tea and toast before work,everyday,Food,test,tea and toast before work
+Lunch at Blue Maple,everyday,Food,test,lunch at blue maple
+Fruit from the greengrocer,everyday,Food,test,fruit from the greengrocer
+Clinic fee for a checkup,everyday,Health,test,clinic fee for a checkup
+Booked a visit with the optometrist,everyday,Health,test,booked a visit with the optometrist
+Paid the physiotherapist,everyday,Health,test,paid the physiotherapist
+Paid the apartment landlord,everyday,Other,test,paid the apartment landlord
+Gift to a local charity,everyday,Other,test,gift to a local charity
+Blender for homemade soup,everyday,Shopping,test,blender for homemade soup
+Ordered sneakers online,everyday,Shopping,test,ordered sneakers online
+Bus fare across town,everyday,Transport,test,bus fare across town
+Station car park for the morning,everyday,Transport,test,station car park for the morning
+Return rail ticket,everyday,Transport,test,return rail ticket
+حسموا فاتورة internet,mixed,Bills,test,حسموا فاتورة internet
+رسوم sewer للمبنى,mixed,Bills,test,رسوم sewer للمبنى
+دخول معرض art exhibition,mixed,Entertainment,test,دخول معرض art exhibition
+حق game download,mixed,Entertainment,test,حق game download
+طلبية sushi من المطعم,mixed,Food,test,طلبية sushi من المطعم
+coffee مع رفقاتي,mixed,Food,test,coffee مع رفقاتي
+موعد dentist للضرس,mixed,Health,test,موعد dentist للضرس
+تحليل lab للدم,mixed,Health,test,تحليل lab للدم
+دفعت apartment rent,mixed,Other,test,دفعت apartment rent
+فستان dress للسهرة,mixed,Shopping,test,فستان dress للسهرة
+دفعت highway toll,mixed,Transport,test,دفعت highway toll

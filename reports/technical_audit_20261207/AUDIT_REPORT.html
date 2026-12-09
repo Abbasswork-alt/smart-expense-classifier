@@ -1,0 +1,1001 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Expense classification project technical audit</title><style>body{font:16px/1.6 system-ui,Segoe UI,sans-serif;color:#202735;background:#f5f6f8;margin:0}main{max-width:1120px;margin:36px auto;background:white;padding:44px 52px;border:1px solid #dce0e7;border-radius:12px}h1{font-size:2.2rem;line-height:1.15;color:#172846}h2{margin-top:2.4em;border-bottom:1px solid #dce0e7;padding-bottom:.4em}h3{margin-top:2em;color:#283d65}p{max-width:100ch}a{color:#205bb2}table{border-collapse:collapse;width:100%;font-size:.9rem;display:block;overflow-x:auto;margin:1.2em 0}th,td{text-align:left;vertical-align:top;padding:10px 12px;border:1px solid #dce0e7}th{background:#eaf0f9}tr:nth-child(even){background:#f7f9fc}pre{background:#f0f3f8;padding:18px;overflow-x:auto;line-height:1.4}code{font-size:.86em;overflow-wrap:anywhere}li{margin:.4em 0}strong{color:#172846}@media(max-width:700px){main{margin:0;padding:24px 18px;border:0;border-radius:0}h1{font-size:1.8rem}}@media print{body{background:white}main{margin:0;max-width:none;border:0;padding:0}h2,h3{break-after:avoid}pre,table{font-size:9pt}a{color:inherit;text-decoration:none}}</style></head><body><main><h1>Expense classification project technical audit</h1>
+<p>7 December 2026 · Local checkout audit · Original source, datasets and model weights preserved</p>
+<h2>Executive summary</h2>
+<p>The project is a functioning, reproducible local classification demonstration with material validation and integration gaps. It is <strong>not ready for unattended deployment or a real-world accuracy claim</strong>. Controlled single-expense research can continue with isolated outputs after correcting the preflight and artifact-binding defects. The current Multiple Unified implementation needs an extraction-specific development and evaluation cycle.</p>
+<p>The saved comparison results are numerically credible for their declared development data: all 12 full validation result dictionaries and all three selected-winner test dictionaries reproduced exactly. Historical Unified validation/test dictionaries also reproduced. This does not establish independently sampled real-expense accuracy. There are zero verified authentic holdout notes.</p>
+<p>This audit identified <strong>28 findings: 4 High, 22 Medium and 2 Low; no Critical finding was confirmed</strong>. High priorities are an independent benchmark, Multiple Unified correctness, per-partition training validation, and complete feature/checkpoint identity. Confirmed defects include the Unicode mobile mismatch, stale standalone caches, unchecked policy binding, a failing legacy UI audit and the lineage validator's fail-open behavior. Potential risks and recommended improvements are identified separately below.</p>
+<p>No full expensive training run was launched. A fresh 1,960-row model, tiny-subset fits and a 504-row CLI smoke fit wrote only new audit artifacts. No production fix, promotion, dataset edit, Android rebuild or network/device reconfiguration was performed. Final hash verification checked 313 original files and found 0 changed.</p>
+<h2>Scope and evidence</h2>
+<p>The scope covers the active Python source, training/experiment scripts, five notebooks, three web/API applications, web JavaScript, Flutter feature/inference code, mobile exporter, dataset generator/validator, existing tests, model-health tools, current artifacts and model reports. The function inventory is in static_inventory.json. Notebook references give physical JSON line numbers and cell numbers where appropriate.</p>
+<p>Third-party .venv code, generated build outputs, redundant notebook checkpoints, unrelated resume/weekly-report formatting utilities and historical archive copies were not treated as independently authored classifier implementations. ZIP packages were not rebuilt. The current APK was inspected for asset parity; no Android device run was performed in this audit. Existing dated reports were read as historical evidence and are distinguished from newly executed measurements.</p>
+<p>Environment: Python 3.13.3, scikit-learn 1.9.1, NumPy 2.5.4, pandas 3.1.1, LiteRT 2.4.0. The full installed package inventory is in environment.json. pip check passed. No fresh network dependency installation was attempted. New diagnostic fixtures are explicitly synthetic and cannot be represented as an authentic benchmark.</p>
+<h2>Complete workflow map</h2>
+<pre><code class="language-text">68,000 synthetic bank rows
+  -&gt; notebook 01: remove literal duplicates, keep eligible debit expenses,
+     map 17 raw labels to 12, apply Travel/Subscription rules
+  -&gt; 38,314 processed bank rows
+  -&gt; src.dataset: collapse five labels to Other, remove conflicting keys,
+     split normalized description groups, add fixed authored English rows
+  -&gt; notebook 02: lexical baselines, grouped GridSearchCV,
+     grouped calibrated SVM -&gt; expense_classifier_final.joblib
+     + frozen ONNX encoder / English head -&gt; served English note blend
+
+Arabic CSV + source-parent groups -&gt; train_language_models -&gt; arabic.joblib
+Mixed CSV                       -&gt; logistic regression    -&gt; mixed.joblib
+
+Editable unified CSV (40,924 rows, fixed source/split/family)
+  -&gt; train_unified: train-only word/char TF-IDF, C in [2,8],
+     mean source validation macro-F1 -&gt; unified.joblib
+  -&gt; Streamlit, basic API, Violet single/batch
+  -&gt; exported vocabulary + TFLite -&gt; offline Android
+  -&gt; rule splitter + per-chunk Unified -&gt; Violet Multiple Unified
+
+168 purchase concepts + split-specific frames/contexts + source registry
+  -&gt; scenario generator/builder -&gt; 300,000 annotated synthetic records
+     240,000 single-category + 60,000 multi-category
+  -&gt; single-category + unchanged legacy -&gt; 280,924 training export
+  -&gt; notebook 05: train-only shared TF-IDF -&gt; 12 candidates
+     validation source-macro-F1 ranking -&gt; three frozen test winners
+  -&gt; comparison_top3_scaled_v1.joblib -&gt; explicit verification/publish
+  -&gt; comparison_top3.joblib -&gt; comparison chat / Violet Top 3
+     individual checkpoints -&gt; Violet All 12
+
+Authentic import template -&gt; manual provenance/annotation/overlap review
+  -&gt; frozen prospective benchmark -&gt; NOT YET AVAILABLE
+</code></pre>
+<p>Standalone Unified/Android and the expanded comparison winners are different trained artifacts. Their scores must not be interchanged. Multi-category records are correctly excluded from single-label training.</p>
+<h2>Dataset quality and splitting</h2>
+<table>
+<thead>
+<tr>
+  <th>Input</th>
+  <th style="text-align:right">Rows</th>
+  <th>Important result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Raw synthetic bank</td>
+  <td style="text-align:right">68,000</td>
+  <td>22,298 literal duplicate rows; 39,979 repeated normalized rows before processing</td>
+</tr>
+<tr>
+  <td>Processed bank</td>
+  <td style="text-align:right">38,314</td>
+  <td>No blank fields; 14 conflicting normalized 12-label groups before seven-label collapse</td>
+</tr>
+<tr>
+  <td>Seven-label bank retained by current builder</td>
+  <td style="text-align:right">38,215</td>
+  <td>99 conflicting rows excluded after collapse; no claim that exclusion validates all remaining weak labels</td>
+</tr>
+<tr>
+  <td>Authored English source</td>
+  <td style="text-align:right">343</td>
+  <td>252 train / 35 validation / 56 test; seven labels</td>
+</tr>
+<tr>
+  <td>Arabic specialist source</td>
+  <td style="text-align:right">2,128</td>
+  <td>2,016 / 56 / 56; no normalized duplicate or parent-group split crossing</td>
+</tr>
+<tr>
+  <td>Mixed specialist source</td>
+  <td style="text-align:right">126</td>
+  <td>84 / 21 / 21; three test examples per class</td>
+</tr>
+<tr>
+  <td>Legacy Unified</td>
+  <td style="text-align:right">40,924</td>
+  <td>25,152 / 8,044 / 7,728; 14,756 repeated normalized descriptions</td>
+</tr>
+<tr>
+  <td>Expanded single-label training export</td>
+  <td style="text-align:right">280,924</td>
+  <td>217,152 / 32,044 / 31,728; same legacy duplicates plus 240,000 generated singles</td>
+</tr>
+<tr>
+  <td>Canonical generated records</td>
+  <td style="text-align:right">300,000</td>
+  <td>100,000 per language; 240,000 singles / 60,000 multi-event; structural audit passed</td>
+</tr>
+</tbody>
+</table>
+<p>The CSV scan found no empty normalized descriptions or conflicting normalized labels in either unified export. Exact normalized text and family keys had zero train/validation/test crossings. Canonical family, normalized family, parallel-plan ID, concept, frame and context constraints passed, as did event spans, legal labels, record hashes, manifest hashes, CSV coverage/content and legacy preservation. All 300,000 records received explicit cross-field checks; full JSON Schema validation was sampled every 1,000 master rows and applied to all previews, matching the validator's declared scope. This is not 300,000 independent human label reviews.</p>
+<p>The generator's sampled character similarity check used 1,200 training and 300 held-out single examples per language/split. It is not an exhaustive nearest-neighbor or cross-language semantic leakage proof. Group-level independence currently concerns known synthetic/description families. Unknown real authors, shared events and time dependence cannot be audited without real metadata.</p>
+<p>Legacy training class max/min is 9,517/1,730 (5.50×); expanded training is 36,946/29,159 (1.27×). The legacy test has 7,595 bank rows and only 133 everyday-language rows. Consequently its overall 99.5% score is primarily a bank-template score. Report source/category cohorts and natural traffic weights separately. No oversampling or training augmentation leaking outer holdouts was found; generation assigned concept families before rendering.</p>
+<h2>Model architecture and training review</h2>
+<p>The chosen TF-IDF linear models are reasonable CPU baselines for mutually exclusive short-text labels. The current saved outputs have seven aligned classes. Logistic-regression softmax, SVM calibration and hard-vote fraction conversion were verified. Trees operate on 1,500 training-selected features, while Gradient Boosting uses 400 features and bounded depth/stages; this is a documented configuration comparison, not proof one algorithm family is universally inferior.</p>
+<p>Outer TF-IDF fitting and supervised chi-square selection use training rows. The comparison's inner calibration preprocessing exception is A10. English notebook tuning keeps text transformations inside its grouped search pipeline. Arabic calibration uses source-parent groups and a text pipeline; current parent-group split crossings are zero. Mixed training contains only 84 rows and should remain a small-data baseline.</p>
+<p>There is no end-to-end neural classifier training here. Neural learning-rate schedules, dropout, BatchNorm, gradient accumulation, train/eval mode switching, GPU mixed precision and exploding/vanishing deep gradients do not apply to scikit-learn SAGA/SVM/tree fits. The ONNX sentence encoder is frozen and used for inference. The analogous solver, logits, objective, numerical-gradient and update checks below were executed instead of claiming a neural backward pass.</p>
+<p>Seeds are explicit in principal training/splitting paths. Current fixed-seed small fits were repeatable, but this does not guarantee bitwise reproduction under changed libraries/hardware or independent data resampling. Full-scale runtime/RAM and target-device budgets remain open. The full environment is pinned for Python runtime requirements; optional Flutter/Node/mobile-export toolchains have separate documented setup rather than one portable lock.</p>
+<h2>Practical verification executed</h2>
+<table>
+<thead>
+<tr>
+  <th>Check</th>
+  <th>Measured result</th>
+  <th>Scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Python static parsing</td>
+  <td>Zero syntax failures across the 49 inventoried Python/notebook entries</td>
+  <td>Syntax, not a complete external lint/type/security analysis</td>
+</tr>
+<tr>
+  <td>JavaScript parsing</td>
+  <td>node --check passed for all three app JS files and two CJS verification scripts</td>
+  <td>No fresh browser visual QA</td>
+</tr>
+<tr>
+  <td>Existing dependency consistency</td>
+  <td>pip check exit 0</td>
+  <td>Installed environment only</td>
+</tr>
+<tr>
+  <td>Existing unit discovery</td>
+  <td>7/7 passed in 14.34 s</td>
+  <td>Includes a 1,500-record synthetic tamper-test release</td>
+</tr>
+<tr>
+  <td>Full canonical integrity</td>
+  <td>Passed, 300,000 records, 87.23 s</td>
+  <td>No original report overwritten</td>
+</tr>
+<tr>
+  <td>All 12 model score contracts</td>
+  <td>Finite 168×7 outputs, class mapping/argmax parity, normalized scores within float32 tolerance</td>
+  <td>168 stratified validation rows</td>
+</tr>
+<tr>
+  <td>HTTP handlers</td>
+  <td>60 JSON/invalid-body probes across three ASGI TestClients</td>
+  <td>Actual application routes; no new network server</td>
+</tr>
+<tr>
+  <td>CSV routes</td>
+  <td>11 cases</td>
+  <td>Empty/header-only, blank/ragged, duplicate headers, quoted newline, malformed quoting, UTF-8 failure, long fields, formula-shaped input</td>
+</tr>
+<tr>
+  <td>Single/batch Unified parity</td>
+  <td>168 labels equal, max confidence delta 0</td>
+  <td>Same current artifact</td>
+</tr>
+<tr>
+  <td>Fresh diagnostic fit</td>
+  <td>1,960 train / 840 validation, float32 CSR 1,960×32,917, no empty validation vectors</td>
+  <td>Stratified development smoke sample, not a new deployment estimate</td>
+</tr>
+<tr>
+  <td>Solver</td>
+  <td>42/500 SAGA iterations, 1.03 s, no convergence warning</td>
+  <td>Small fit only</td>
+</tr>
+<tr>
+  <td>Diagnostic accuracy/F1</td>
+  <td>80.24% accuracy, macro-F1 0.79369</td>
+  <td>Majority 14.29% / 0.03571; NB 77.02% / 0.75941</td>
+</tr>
+<tr>
+  <td>Tiny overfit</td>
+  <td>42/42 correct</td>
+  <td>Six training samples per class</td>
+</tr>
+<tr>
+  <td>Actual one-epoch update</td>
+  <td>Loss 1.09281 versus uniform 1.94591; nonzero weights</td>
+  <td>One SAGA epoch on tiny data</td>
+</tr>
+<tr>
+  <td>Forward/gradient</td>
+  <td>Softmax delta 0; finite-difference error 7.24e-12 on one influential coordinate</td>
+  <td>Correct multinomial cross-entropy plus L2 scaling</td>
+</tr>
+<tr>
+  <td>Stability/control</td>
+  <td>Seeds 17/42/91 macro-F1 0.79204 / 0.79369 / 0.79321; shuffled labels 0.12997 / 0.12845 / 0.13975</td>
+  <td>Fixed features and validation rows; not independent repeated datasets</td>
+</tr>
+<tr>
+  <td>Checkpoint round trip</td>
+  <td>Labels identical, max probability delta 0</td>
+  <td>New diagnostic pipeline only</td>
+</tr>
+<tr>
+  <td>Actual training CLI</td>
+  <td>Exit 0; 504 train / 110 validation / 107 disposable evaluation; metrics and input hash independently matched</td>
+  <td>Disposable evaluation was split from validation families; official test did not select the diagnostic model</td>
+</tr>
+<tr>
+  <td>Deployed Unified TF-IDF provenance</td>
+  <td>Both vocabulary indices and every IDF matched train-only refits exactly</td>
+  <td>27,547 word + 53,368 character features</td>
+</tr>
+<tr>
+  <td>Historical Unified scores</td>
+  <td>Full validation and test dictionaries matched exactly</td>
+  <td>Existing fixed cohorts</td>
+</tr>
+<tr>
+  <td>Comparison scores</td>
+  <td>All 12 full validation dictionaries and all three test-winner dictionaries matched exactly</td>
+  <td>32,044 validation / 31,728 test; no new selection</td>
+</tr>
+<tr>
+  <td>Dart feature parity</td>
+  <td>Arabic 97/97 index matches; Unified 96/97, with one demonstrated Unicode mismatch</td>
+  <td>Current metadata; no mobile rebuild</td>
+</tr>
+<tr>
+  <td>Actual LiteRT runtime</td>
+  <td>Correct Python feature vectors gave matching labels for all 97 inputs per artifact; max score delta &lt;=3.58e-7</td>
+  <td>Export scoring graph is numerically correct on this sample</td>
+</tr>
+<tr>
+  <td>APK assets</td>
+  <td>Both Unified assets byte-identical to checkout; SHA-256 matches historical APK report</td>
+  <td>No device inference/latency rerun</td>
+</tr>
+<tr>
+  <td>Source preservation</td>
+  <td>313 original files checked; zero changed</td>
+  <td>New audit artifacts only</td>
+</tr>
+</tbody>
+</table>
+<p>The diagnostic fit's Shopping recall was 53/120 (44.17%) and Other recall 68/120 (56.67%). These bounded small-fit weaknesses show why aggregate learning success is insufficient; they are not the expanded deployed model's per-class scores. Training loss fell rapidly (0.30398 at one epoch to about 0.07379 at convergence) while validation loss plateaued near 0.819. More iterations alone did not resolve generalization errors.</p>
+<p>NaN and Inf numeric feature matrices were rejected by the estimator. Empty direct predict_proba batches raise a library error; the batch CSV API explicitly handled a header-only file with zero results. Blank/numeric/punctuation requests were rejected or marked for review as designed. Same-source unknown text, missing classes, malformed policies, OOD text and Unicode exposed the specific exceptions documented in the findings. No inference updates model weights.</p>
+<h2>Reproduced evaluation and metric interpretation</h2>
+<table>
+<thead>
+<tr>
+  <th>Frozen comparison winner</th>
+  <th style="text-align:right">Test correct / rows</th>
+  <th style="text-align:right">Accuracy</th>
+  <th style="text-align:right">Macro-F1</th>
+  <th style="text-align:right">Unique-normalized accuracy</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Linear SVM</td>
+  <td style="text-align:right">29,806 / 31,728</td>
+  <td style="text-align:right">93.9423%</td>
+  <td style="text-align:right">0.93724</td>
+  <td style="text-align:right">93.3495%</td>
+</tr>
+<tr>
+  <td>Logistic Regression</td>
+  <td style="text-align:right">29,723 / 31,728</td>
+  <td style="text-align:right">93.6807%</td>
+  <td style="text-align:right">0.93338</td>
+  <td style="text-align:right">93.0650%</td>
+</tr>
+<tr>
+  <td>Voting (Hard)</td>
+  <td style="text-align:right">29,792 / 31,728</td>
+  <td style="text-align:right">93.8981%</td>
+  <td style="text-align:right">0.93531</td>
+  <td style="text-align:right">93.3044%</td>
+</tr>
+</tbody>
+</table>
+<p>The validation selection rule is the unweighted mean of four source-specific macro-F1 values, with overall macro-F1 and name tie-breaks. It is not overall accuracy or traffic-weighted risk. Macro precision/recall/F1 correctly include the fixed seven-label set in the current Unified/comparison evaluator. No inappropriate binary threshold or multilabel argmax was found in the active single-label outputs. Micro-F1 adds little beyond accuracy for complete mutually exclusive multiclass predictions; weighted-F1 can mask minority cohorts. Confusion matrices and per-class precision/recall remain essential.</p>
+<p>Additional validation diagnostics are saved in score_reproduction.json. SVM/LR macro one-versus-rest ROC-AUC were 0.99160/0.99423 and macro one-versus-rest average precision 0.97531/0.97507. Average precision is the reported PR summary, not trapezoidal PR area. Scores were checked for finiteness and row normalization; float32 outputs were explicitly normalized in float64 for these auxiliary metrics. These values describe this development cohort and do not remove A01, A13 or A17. Hard voting produces fractions including exact zeros, so its log loss is a clipped diagnostic and should not be marketed as a calibrated probability model.</p>
+<h2>Prioritized findings table</h2>
+<table>
+<thead>
+<tr>
+  <th>ID</th>
+  <th>Severity</th>
+  <th>Classification</th>
+  <th>Finding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><a href="#a01">A01</a></td>
+  <td>High</td>
+  <td>Cannot be verified with available resources</td>
+  <td>Real expense generalization is unverified</td>
+</tr>
+<tr>
+  <td><a href="#a02">A02</a></td>
+  <td>High</td>
+  <td>Confirmed bug</td>
+  <td>Multiple Unified misses purchases and ordered labels</td>
+</tr>
+<tr>
+  <td><a href="#a03">A03</a></td>
+  <td>High</td>
+  <td>Confirmed bug</td>
+  <td>Training preflight accepts invalid class and source coverage</td>
+</tr>
+<tr>
+  <td><a href="#a07">A07</a></td>
+  <td>High</td>
+  <td>Potential risk</td>
+  <td>Resumable checkpoints are not bound to feature identity</td>
+</tr>
+<tr>
+  <td><a href="#a04">A04</a></td>
+  <td>Medium</td>
+  <td>Confirmed bug</td>
+  <td>Dart and Python disagree on Unicode lowercasing</td>
+</tr>
+<tr>
+  <td><a href="#a05">A05</a></td>
+  <td>Medium</td>
+  <td>Confirmed bug</td>
+  <td>The documented legacy UI audit fails on the current default page</td>
+</tr>
+<tr>
+  <td><a href="#a06">A06</a></td>
+  <td>Medium</td>
+  <td>Confirmed bug</td>
+  <td>Standalone models remain stale after checkpoint replacement</td>
+</tr>
+<tr>
+  <td><a href="#a08">A08</a></td>
+  <td>Medium</td>
+  <td>Confirmed bug</td>
+  <td>Review policy does not verify its recorded model hash</td>
+</tr>
+<tr>
+  <td><a href="#a09">A09</a></td>
+  <td>Medium</td>
+  <td>Potential risk</td>
+  <td>Unified review decisions differ across serving interfaces</td>
+</tr>
+<tr>
+  <td><a href="#a10">A10</a></td>
+  <td>Medium</td>
+  <td>Confirmed methodological error</td>
+  <td>Comparison SVM calibration sees fold-held-out TF-IDF statistics</td>
+</tr>
+<tr>
+  <td><a href="#a11">A11</a></td>
+  <td>Medium</td>
+  <td>Confirmed bug</td>
+  <td>Dataset audit silently skips mismatched legacy lineage</td>
+</tr>
+<tr>
+  <td><a href="#a12">A12</a></td>
+  <td>Medium</td>
+  <td>Potential risk</td>
+  <td>Packaging trusts a possibly stale quality report</td>
+</tr>
+<tr>
+  <td><a href="#a13">A13</a></td>
+  <td>Medium</td>
+  <td>Potential risk</td>
+  <td>Synthetic volume overstates independent semantic diversity</td>
+</tr>
+<tr>
+  <td><a href="#a14">A14</a></td>
+  <td>Medium</td>
+  <td>Potential risk</td>
+  <td>Normalized bank duplicates change sample weighting and headline metrics</td>
+</tr>
+<tr>
+  <td><a href="#a15">A15</a></td>
+  <td>Medium</td>
+  <td>Potential risk</td>
+  <td>Legacy tests have already been exposed to development</td>
+</tr>
+<tr>
+  <td><a href="#a16">A16</a></td>
+  <td>Medium</td>
+  <td>Recommended improvement</td>
+  <td>Probability calibration and accepted-error rates need stronger evidence</td>
+</tr>
+<tr>
+  <td><a href="#a17">A17</a></td>
+  <td>Medium</td>
+  <td>Recommended improvement</td>
+  <td>Small legacy cohorts need uncertainty and cluster-aware comparisons</td>
+</tr>
+<tr>
+  <td><a href="#a18">A18</a></td>
+  <td>Medium</td>
+  <td>Potential risk</td>
+  <td>Benchmark records can lack explicit adjudication of reviewer disagreement</td>
+</tr>
+<tr>
+  <td><a href="#a19">A19</a></td>
+  <td>Medium</td>
+  <td>Potential risk</td>
+  <td>Multi-purchase data excludes repeated categories</td>
+</tr>
+<tr>
+  <td><a href="#a20">A20</a></td>
+  <td>Medium</td>
+  <td>Recommended improvement</td>
+  <td>Written multi-category labeling policy conflicts with the extraction task</td>
+</tr>
+<tr>
+  <td><a href="#a21">A21</a></td>
+  <td>Medium</td>
+  <td>Recommended improvement</td>
+  <td>Historical artifact and source provenance are incomplete</td>
+</tr>
+<tr>
+  <td><a href="#a22">A22</a></td>
+  <td>Medium</td>
+  <td>Potential risk</td>
+  <td>Input and resource budgets differ and are not established at scale</td>
+</tr>
+<tr>
+  <td><a href="#a23">A23</a></td>
+  <td>Medium</td>
+  <td>Potential risk</td>
+  <td>Training defaults overwrite active artifacts and publishing is not one transaction</td>
+</tr>
+<tr>
+  <td><a href="#a25">A25</a></td>
+  <td>Medium</td>
+  <td>Potential risk</td>
+  <td>Recognized character features do not establish a valid expense</td>
+</tr>
+<tr>
+  <td><a href="#a27">A27</a></td>
+  <td>Medium</td>
+  <td>Recommended improvement</td>
+  <td>English notebook metrics do not describe the full served blend</td>
+</tr>
+<tr>
+  <td><a href="#a28">A28</a></td>
+  <td>Medium</td>
+  <td>Confirmed bug</td>
+  <td>Basic API does not handle missing serving artifacts</td>
+</tr>
+<tr>
+  <td><a href="#a24">A24</a></td>
+  <td>Low</td>
+  <td>Recommended improvement</td>
+  <td>Android release still uses development signing</td>
+</tr>
+<tr>
+  <td><a href="#a26">A26</a></td>
+  <td>Low</td>
+  <td>Potential risk</td>
+  <td>CSV downloads preserve spreadsheet formula cells</td>
+</tr>
+</tbody>
+</table>
+<h2>Detailed findings and proposed corrections</h2>
+<p>Corrections below are reviewable proposals. They were not applied to project files. Existing diagnostics reproduce the findings; verification steps describe the acceptance test for a later fix.</p>
+<p><a id="a01"></a></p>
+<h3>A01 Real expense generalization is unverified</h3>
+<p><strong>High · Cannot be verified with available resources</strong></p>
+<p><strong>Location:</strong> <code>data/benchmark/README.md:3; data/scaled/v1/README.md; data/raw/transactions-synthetic.csv</code></p>
+<p><strong>Problem:</strong> No verified independent authentic holdout exists. Synthetic bank records, authored examples and generated stories cannot establish performance on naturally collected expense notes.</p>
+<p><strong>Evidence:</strong> The benchmark directory contains only its guide and empty import template. The canonical audit confirms 300,000 synthetic records. The raw bank file contains 68,000 synthetic rows. No authentic accuracy was measured in this audit.</p>
+<p><strong>Root cause:</strong> The available evidence is development data and procedural augmentation, without independently sampled users, events or natural language prevalence.</p>
+<p><strong>Trigger:</strong> Any claim of production accuracy, real Lebanese Arabic coverage, robustness to new contributors, or future temporal generalization.</p>
+<p><strong>Impact:</strong> Even perfectly reproduced 93–99% development scores may differ substantially from real traffic. Author, event and time leakage cannot be excluded for future real imports without their metadata.</p>
+<p><strong>Correction and reasoning:</strong> Collect consented, redacted original notes, independently annotate and adjudicate them, split by author/event before fitting, and freeze a new final holdout. Use prospective time separation if deployment predicts future expenses. The existing proposed 60-note collection is a pilot, not a precise seven-class certification.</p>
+<p><strong>Verification after correction:</strong> Freeze contributor/event IDs and artifact hashes before predictions; verify zero group overlap and a bilingual semantic-overlap review. Report per-language and per-class counts with uncertainty and abstention coverage. Do not reuse the final holdout to tune.</p>
+<p><a id="a02"></a></p>
+<h3>A02 Multiple Unified misses purchases and ordered labels</h3>
+<p><strong>High · Confirmed bug</strong></p>
+<p><strong>Location:</strong> <code>src/violet_v3_models.py:132 purchase_boundary; :144 purchase_segments; :156 analyze</code></p>
+<p><strong>Problem:</strong> The rule splitter misses noun-list purchases and sometimes splits narrative text incorrectly. A single-label classifier applied to the resulting chunks cannot correct missing boundaries.</p>
+<p><strong>Evidence:</strong> &quot;paid for Netflix and coffee&quot; returns one Food purchase. A new fixed-seed validation reservoir of 180 synthetic multi-purchase messages yielded 174 correct counts but only 112 correct complete ordered category sequences: Arabic 44/60, English 30/60, mixed 38/60. Exact annotated event text plus labels matched 0/180; outer context contributes to that strict span result. Gold event texts alone had 411/467 correct labels. See semantic_diagnostics.json and behavior.json.</p>
+<p><strong>Root cause:</strong> Boundaries depend on learned connector strings and a limited purchase-verb regex. There is no trained event extractor, and gold-event classification remains imperfect even with oracle boundaries.</p>
+<p><strong>Trigger:</strong> Noun lists, unseen conjunctions, clauses sharing a verb, same-category purchases, or semantic ambiguity in a segment.</p>
+<p><strong>Impact:</strong> Incorrect purchase counts and category sequences can silently distort downstream expense records. Segmentation-count accuracy overstates integrated correctness.</p>
+<p><strong>Correction and reasoning:</strong> Define the intended purchase unit, train and evaluate span/boundary extraction separately from per-event classification, then evaluate the integrated ordered output. Until acceptance gates pass, present this as an experimental helper with an explicit review path. Increasing single-label training volume alone does not train a boundary detector.</p>
+<p><strong>Verification after correction:</strong> Add fixed English/Arabic/mixed fixtures for shared verbs, repeated categories, negation, delimiter ambiguity and false splits. Measure ordered sequence exact match, event/span precision/recall/F1, and classification on gold spans. Keep strict text-span and user-facing purchase correctness separate.</p>
+<p><a id="a03"></a></p>
+<h3>A03 Training preflight accepts invalid class and source coverage</h3>
+<p><strong>High · Confirmed bug</strong></p>
+<p><strong>Location:</strong> <code>experiments/train_unified.py:23 read_dataset; :29–36 checks; experiments/train_language_models.py:20–42 train_language</code></p>
+<p><strong>Problem:</strong> Global label/source/split sets are checked, but coverage within each training and evaluation partition is not. A file may pass --validate-only while training lacks a class or contains one class.</p>
+<p><strong>Evidence:</strong> New diagnostic fixtures with no Bills in train, Food as the only training class, no Arabic validation rows, or no Bills validation rows all passed read_dataset. See behavior.json. The current real datasets contain all seven classes; this is a confirmed input-validation defect rather than evidence of a current six-class artifact.</p>
+<p><strong>Root cause:</strong> Validation aggregates over the entire CSV. evaluate later rejects an absent source, while a missing training class can yield a six-output model or solver failure. Specialist training relies on assert for uniqueness and has weaker schema checks.</p>
+<p><strong>Trigger:</strong> Manual edits, small imports, incomplete folds, extreme imbalance, or optimized Python execution disabling assertions.</p>
+<p><strong>Impact:</strong> Delayed crashes, misleading validation success, missing output categories, or broken seven-class deployment assumptions.</p>
+<p><strong>Correction and reasoning:</strong> Use a shared explicit schema validator. Require all seven training labels, expected source coverage in each scored partition, and adequate independent groups per calibration fold. Missing evaluation classes should be rejected when the benchmark requires coverage or explicitly reported as unsupported. Replace data-safety asserts with exceptions.</p>
+<p><strong>Verification after correction:</strong> The malformed fixtures in behavior.py should be rejected with actionable ValueErrors; valid current files should still pass. Add fold-level fit/calibration label and group checks.</p>
+<p>Proposed code sketch (not installed):</p>
+<pre><code class="language-python">for split in (&quot;train&quot;, &quot;validation&quot;, &quot;test&quot;):
+    part = rows.loc[rows.split.eq(split)]
+    if part.empty:
+        raise ValueError(f&quot;Empty {split} partition&quot;)
+    if set(part.source) != SOURCES:
+        raise ValueError(f&quot;Missing source in {split}&quot;)
+if set(rows.loc[rows.split.eq(&quot;train&quot;), &quot;target_category&quot;]) != CATEGORIES:
+    raise ValueError(&quot;Training must contain all seven classes&quot;)
+# Separately enforce or report evaluation-class coverage for the benchmark contract.
+</code></pre>
+<p><a id="a04"></a></p>
+<h3>A04 Dart and Python disagree on Unicode lowercasing</h3>
+<p><strong>Medium · Confirmed bug</strong></p>
+<p><strong>Location:</strong> <code>src/text_processing.py:5 clean_text; mobile/lib/arabic_features.dart:26 encode; mobile/verify_dart.py:22; mobile/tool/check_vectors.dart:7</code></p>
+<p><strong>Problem:</strong> Accepted Unicode strings can produce different feature vectors on Python and Android. The existing Dart regression helper targets Arabic assets, while the app uses Unified assets.</p>
+<p><strong>Evidence:</strong> For İSTANBUL coffee, Python cleans to &quot;i stanbul coffee&quot; and Dart to &quot;istanbul coffee&quot;. Unified produced 24 versus 25 nonzero features, a maximum feature difference 0.29060784 and maximum score difference 0.01710171. No label changed in this 97-input sample. All other sampled Unified vectors matched within float32 tolerance; Arabic vectors matched. See mobile_parity.json and unicode_clean.dart.</p>
+<p><strong>Root cause:</strong> Python full Unicode lower expands U+0130 to i plus a combining dot; the current cleaner replaces that mark with a space. Dart lowercases it to plain i.</p>
+<p><strong>Trigger:</strong> Names/notes containing this Unicode character or other runtime-specific case mappings.</p>
+<p><strong>Impact:</strong> The same saved weights can return different confidence and potentially different labels or threshold decisions across platforms.</p>
+<p><strong>Correction and reasoning:</strong> Specify a canonical cross-runtime Unicode transform. Preserve the learned Python feature contract for current weights; an explicit Dart U+0130 expansion before lowercasing is a narrow correction for this demonstrated case. A broader normalization change requires retraining and re-export. Run parity against the deployed Unified metadata as well as Arabic.</p>
+<p><strong>Verification after correction:</strong> Include İSTANBUL coffee, combining marks, supplementary letters, accents, Arabic vowels/tatweel and empty inputs in both vector and probability parity tests. Require matching feature indices and &lt;=1e-6 value differences before an Android release.</p>
+<p>Proposed code sketch (not installed):</p>
+<pre><code class="language-dart">// Narrow compatibility correction for the current Python cleaner.
+// Validate broader Unicode behavior with the shared parity corpus.
+final pythonCompatible = text.replaceAll(&quot;İ&quot;, &quot;i̇&quot;);
+final clean = unicode.nfc(pythonCompatible.toLowerCase())
+    .replaceAll(_marks, '');
+</code></pre>
+<p><a id="a05"></a></p>
+<h3>A05 The documented legacy UI audit fails on the current default page</h3>
+<p><strong>Medium · Confirmed bug</strong></p>
+<p><strong>Location:</strong> <code>tests/audit_classifier.py:72 check_demo, especially :78; app/main.py:30–38</code></p>
+<p><strong>Problem:</strong> check_demo assumes the default page contains 20 English examples. The default page is now Unified and contains three multilingual examples.</p>
+<p><strong>Evidence:</strong> Calling check_demo alone, without its expensive training main(), raised AssertionError. AppTest observed Unified, three examples and a correct blank-input review warning. The failing set comparison is at line 78. See behavior.json and legacy_ui_test_detail.json.</p>
+<p><strong>Root cause:</strong> The UI changed while the older audit fixture retained its previous page assumptions. The seven discoverable unit tests do not call this script.</p>
+<p><strong>Trigger:</strong> Running the audit command documented in labeling_rules.md or using this test as a release gate.</p>
+<p><strong>Impact:</strong> A failing gate blocks later checks and a passing unit-test discovery run gives incomplete serving coverage.</p>
+<p><strong>Correction and reasoning:</strong> Select English explicitly before checking English examples, and add a separate Unified expectation and review-policy checks. Run targeted serving tests in the standard discovery suite without refitting many models.</p>
+<p><strong>Verification after correction:</strong> check_demo must pass for both selected pages; changing the default page must not silently switch the test target. Include API, CSV and mobile contract coverage in CI.</p>
+<p><a id="a06"></a></p>
+<h3>A06 Standalone models remain stale after checkpoint replacement</h3>
+<p><strong>Medium · Confirmed bug</strong></p>
+<p><strong>Location:</strong> <code>src/language_predict.py:8 load_language; src/predict.py:13,46; src/predict.py:20 _notes_model</code></p>
+<p><strong>Problem:</strong> The standalone loaders cache only a language name or global object and never notice an updated artifact. Comparison models already use modification-time keys.</p>
+<p><strong>Evidence:</strong> In an isolated fixture, load_language read version one, the file was replaced by version two, and the next read still returned version one. No production model was replaced. See behavior.json.</p>
+<p><strong>Root cause:</strong> Process-lifetime caches are not keyed by artifact identity and have no reload protocol.</p>
+<p><strong>Trigger:</strong> Retraining or replacing Unified, Arabic, mixed, English, or semantic-head artifacts while the application remains running.</p>
+<p><strong>Impact:</strong> Different workers can serve different generations; updated metrics or thresholds can be displayed with old weights.</p>
+<p><strong>Correction and reasoning:</strong> Adopt immutable version directories and a deliberate process reload, or cache a complete bundle by a verified artifact fingerprint. Keep model, features, encoder, labels and policy on the same version. Document restart requirements if hot reload is not supported.</p>
+<p><strong>Verification after correction:</strong> Replace only a temporary test artifact, confirm version change is observed, and verify one response never mixes policy and model versions.</p>
+<p>Proposed code sketch (not installed):</p>
+<pre><code class="language-python">@lru_cache(maxsize=4)
+def _load_version(path, mtime_ns, size):
+    return joblib.load(path)
+
+def load_language(language):
+    path = MODEL_PATH.parent / f&quot;{language}.joblib&quot;
+    stat = path.stat()
+    return _load_version(path, stat.st_mtime_ns, stat.st_size)
+# Prefer immutable, hash-verified bundles for deployment.
+</code></pre>
+<p><a id="a07"></a></p>
+<h3>A07 Resumable checkpoints are not bound to feature identity</h3>
+<p><strong>High · Potential risk</strong></p>
+<p><strong>Location:</strong> <code>experiments/build_scaled_comparison_notebook.py:32–38; notebooks/05_scaled_unified_model_comparison.ipynb:614–618, cell 4</code></p>
+<p><strong>Problem:</strong> Checkpoint reuse tests dataset hash, feature count and estimator parameters, but not vocabulary order, IDF values, preprocessing code, feature-union settings, class mapping, folds or dependency versions.</p>
+<p><strong>Evidence:</strong> The notebook refits and saves features before deciding whether to reuse each estimator. Two feature spaces can have the same width and different meanings. Current saved validation/test metrics reproduced exactly, so stale reuse was not demonstrated for this checkout.</p>
+<p><strong>Root cause:</strong> A dimension count is treated as proof of identical feature semantics. SVM fold arrays are stored through repr, which may abbreviate large arrays.</p>
+<p><strong>Trigger:</strong> Changing cleaning, tokenization, n-grams, feature weights, library behavior or code while keeping the dataset and feature count unchanged.</p>
+<p><strong>Impact:</strong> A loaded estimator may accept the matrix and silently apply coefficients to the wrong columns, invalidating rankings and predictions.</p>
+<p><strong>Correction and reasoning:</strong> Fingerprint the fitted feature state, ordered class list, explicit fold membership, training code and dependency lock. Store a full self-contained pipeline per immutable candidate or validate a shared feature fingerprint before reuse.</p>
+<p><strong>Verification after correction:</strong> Construct two equal-width vocabularies with different column meanings; reuse must be rejected. Unchanged exact fingerprints should permit reuse. Verify artifact hashes when publishing.</p>
+<p><a id="a08"></a></p>
+<h3>A08 Review policy does not verify its recorded model hash</h3>
+<p><strong>Medium · Confirmed bug</strong></p>
+<p><strong>Location:</strong> <code>src/unified_review.py:29 review; :35 serving_threshold; reports/expense_audit/review_policy.json</code></p>
+<p><strong>Problem:</strong> The policy records a model path and digest, but serving_threshold ignores them. It also accepts unvalidated threshold values, and review(NaN, .6) returns Accepted.</p>
+<p><strong>Evidence:</strong> A new policy fixture with an all-zero model hash and nonexistent path still returned 0.6. Current policy hash matches current Unified, and current measured scores are finite. See focused_checks.json and behavior.json.</p>
+<p><strong>Root cause:</strong> Only the threshold key is read and the comparison confidence &lt; threshold is the entire review decision.</p>
+<p><strong>Trigger:</strong> Model replacement without reselecting policy, malformed policy configuration, or nonfinite scores from a future numerical failure.</p>
+<p><strong>Impact:</strong> A validation-derived policy can silently be applied to incompatible weights; nonfinite scores can pass the acceptance branch.</p>
+<p><strong>Correction and reasoning:</strong> Load a versioned model-policy bundle, validate model digest once per version, require finite threshold in [0,1], and fail to review on nonfinite scores. Re-estimate coverage/risk on validation when changing weights.</p>
+<p><strong>Verification after correction:</strong> Wrong digest and NaN/out-of-range thresholds must fail clearly; NaN confidence must require review; the current matching bundle must still serve.</p>
+<p>Proposed code sketch (not installed):</p>
+<pre><code class="language-python">import math
+def review(confidence, threshold):
+    if not math.isfinite(threshold) or not 0 &lt;= threshold &lt;= 1:
+        raise ValueError(&quot;Invalid review threshold&quot;)
+    if not math.isfinite(confidence):
+        return &quot;Needs review&quot;, &quot;Invalid model score&quot;
+    if confidence &lt; threshold:
+        return &quot;Needs review&quot;, f&quot;Confidence below {threshold:.0%}&quot;
+    return &quot;Accepted&quot;, &quot;&quot;
+# Also verify the policy's digest against the loaded model version.
+</code></pre>
+<p><a id="a09"></a></p>
+<h3>A09 Unified review decisions differ across serving interfaces</h3>
+<p><strong>Medium · Potential risk</strong></p>
+<p><strong>Location:</strong> <code>app/api.py:20–23 predict; mobile/lib/expense_classifier.dart:40 classify; mobile/lib/main.dart:121; src/unified_review.py:12 decisions</code></p>
+<p><strong>Problem:</strong> Violet/Streamlit/CSV expose the 0.60 review policy. The basic API returns category and confidence only, and Android displays a result without the policy or a review status.</p>
+<p><strong>Evidence:</strong> The basic API returned Shopping at 45.5061% for a ceramic-plate note; Violet returned the same score with Needs review. The current Android Prediction record contains no review field. See behavior.json. This is a contract gap, not a numerical score disagreement.</p>
+<p><strong>Root cause:</strong> Each interface implements a separate serving contract around the same model. The README currently scopes the policy to Streamlit rather than promising it on every interface.</p>
+<p><strong>Trigger:</strong> A consumer assumes API or Android outputs satisfy the same review rule as the web workspace.</p>
+<p><strong>Impact:</strong> Low-confidence outputs may be automatically booked by one client while being flagged by another.</p>
+<p><strong>Correction and reasoning:</strong> Define one explicit output schema containing category, score kind, confidence, model version and review status. Either implement the same policy across Unified clients or make the different contract explicit at each integration.</p>
+<p><strong>Verification after correction:</strong> Replay valid, blank, zero-feature and low-confidence fixtures across API, web batch, standalone and Android; verify identical classification and declared review semantics.</p>
+<p><a id="a10"></a></p>
+<h3>A10 Comparison SVM calibration sees fold-held-out TF-IDF statistics</h3>
+<p><strong>Medium · Confirmed methodological error</strong></p>
+<p><strong>Location:</strong> <code>experiments/build_comparison_notebook.py:60–72; notebooks/05_scaled_unified_model_comparison.ipynb:216–228, cell 2</code></p>
+<p><strong>Problem:</strong> TF-IDF is fitted on all outer training rows before inner calibration folds are made. Consequently each inner fitting estimator uses vocabulary and IDF informed by its calibration rows.</p>
+<p><strong>Evidence:</strong> The first expanded fold has 143,862 fit and 73,290 calibration rows with zero shared families, but globally fitted terms such as pmt guaranteed occur in calibration examples and not in that fold fit corpus. See semantic_diagnostics.json.</p>
+<p><strong>Root cause:</strong> Calibration wraps only LinearSVC over precomputed features, instead of a pipeline that refits text transformations within each inner fold.</p>
+<p><strong>Trigger:</strong> Comparison SVM and the calibrated SVM members of hard/soft voting in notebooks 04 and 05.</p>
+<p><strong>Impact:</strong> Inner calibration is not fully out of sample with respect to preprocessing. The magnitude or direction of probability bias is unmeasured. This does not demonstrate leakage from the outer validation or test partitions, whose scores reproduced.</p>
+<p><strong>Correction and reasoning:</strong> Calibrate a text Pipeline containing cloned TF-IDF and LinearSVC with family-aware folds, or use an independent calibration set after fitting features and the classifier. Preserve train-only feature selection for each relevant fold. See scikit-learn common-pitfalls and calibration references below.</p>
+<p><strong>Verification after correction:</strong> Use a token confined to an inner calibration fold and assert it is absent from that fold estimator vocabulary. Re-evaluate probability metrics on untouched outer validation.</p>
+<p>Proposed code sketch (not installed):</p>
+<pre><code class="language-python">base = Pipeline([
+    (&quot;features&quot;, clone(feature_template)),
+    (&quot;classifier&quot;, LinearSVC(C=2, random_state=42)),
+])
+calibrated = CalibratedClassifierCV(base, cv=family_folds,
+                                  method=&quot;sigmoid&quot;, n_jobs=1)
+calibrated.fit(train.description, train_labels)
+# This changes the shared-matrix architecture and requires candidate retraining.
+</code></pre>
+<p><a id="a11"></a></p>
+<h3>A11 Dataset audit silently skips mismatched legacy lineage</h3>
+<p><strong>Medium · Confirmed bug</strong></p>
+<p><strong>Location:</strong> <code>experiments/validate_scaled_dataset.py:224–229 audit</code></p>
+<p><strong>Problem:</strong> Legacy content verification runs only if the current legacy file exists and already matches the declared lineage digest. A missing or mismatched prerequisite produces no issue.</p>
+<p><strong>Evidence:</strong> A new 1,500-record fixture passed its audit after only its declared legacy digest was changed to 64 zeros. audit returned passed=true and issues={}. Original release data and manifest were unchanged. See lineage_probe.json.</p>
+<p><strong>Root cause:</strong> The prerequisite is an if guard rather than a checked invariant; failure skips the comparison.</p>
+<p><strong>Trigger:</strong> A moved package, stale legacy file, incorrect manifest lineage, or manual manifest regeneration.</p>
+<p><strong>Impact:</strong> A passed audit can incorrectly imply verified legacy provenance. This checkout currently has matching lineage and passed the full audit.</p>
+<p><strong>Correction and reasoning:</strong> Record explicit legacy_file_missing and legacy_lineage_mismatch issues before comparing fingerprints. If standalone validation intentionally permits unavailable source data, return an explicit unverified state rather than passed provenance.</p>
+<p><strong>Verification after correction:</strong> The tampered fixture must fail a lineage-specific check; a missing source must be unverified or fail according to the chosen contract; valid current releases must pass.</p>
+<p>Proposed code sketch (not installed):</p>
+<pre><code class="language-python">if not original.is_file():
+    check(False, &quot;legacy_file_missing&quot;)
+elif sha256_file(original) != manifest[&quot;lineage&quot;][&quot;legacy_dataset_sha256&quot;]:
+    check(False, &quot;legacy_lineage_mismatch&quot;)
+else:
+    # Compute and compare the original/export fingerprints here.
+    check(expected_fingerprint.digest() == legacy_fingerprint.digest(),
+          &quot;legacy_content_preserved&quot;)
+</code></pre>
+<p><a id="a12"></a></p>
+<h3>A12 Packaging trusts a possibly stale quality report</h3>
+<p><strong>Medium · Potential risk</strong></p>
+<p><strong>Location:</strong> <code>experiments/package_scaled_dataset.py:17–33 main</code></p>
+<p><strong>Problem:</strong> The packager accepts quality_report.json passed=true without rerunning the audit or binding the report to hashes of the files currently being archived.</p>
+<p><strong>Evidence:</strong> Only the legacy input hash is checked before packaging. ZIP CRC verifies archive bytes, not semantic validity against the release manifest. No corrupt original archive was observed.</p>
+<p><strong>Root cause:</strong> An earlier audit result is used as a current gate without file identity verification.</p>
+<p><strong>Trigger:</strong> A release asset changes after auditing, while its old quality report remains.</p>
+<p><strong>Impact:</strong> A corrupted or inconsistent release may be distributed with a passed audit label.</p>
+<p><strong>Correction and reasoning:</strong> Rerun read-only audit before packaging or verify a signed/fingerprinted audit record covering all included files and implementation versions. Package source files against recorded release lineage too.</p>
+<p><strong>Verification after correction:</strong> Change one byte only in a copied fixture after a successful audit; packaging must refuse before creating its final archive. Preserve the existing exclusive-create behavior.</p>
+<p><a id="a13"></a></p>
+<h3>A13 Synthetic volume overstates independent semantic diversity</h3>
+<p><strong>Medium · Potential risk</strong></p>
+<p><strong>Location:</strong> <code>src/scenario_generation.py:183 load_catalog, :231 build_plans, :262 render; data/scaled/v1/catalog_snapshot.json</code></p>
+<p><strong>Problem:</strong> The 300k stories expand 168 meanings with fixed concept-specific place and reason clauses. The 240k single-label stories represent 112 train, 28 validation and 28 test concept families, with three parallel languages per plan.</p>
+<p><strong>Evidence:</strong> In 105 non-noisy validation examples, expanded LR scored 100/105 on full descriptions, 90/105 on item phrases alone and 92/105 after the purchased item was removed. SVM scored 96, 87 and 88 respectively. See semantic_diagnostics.json. Remaining reason/place text can legitimately reveal the category; this is a shortcut-risk diagnostic, not proof that those features are always spurious.</p>
+<p><strong>Root cause:</strong> Procedural contexts and repeated meanings provide much more wording variation than independent event diversity. Labels are generated by the same catalog that defines the stories.</p>
+<p><strong>Trigger:</strong> Short real notes, unfamiliar merchants, misleading locations, missing reason clauses, dialect variation or changed natural prevalence.</p>
+<p><strong>Impact:</strong> High synthetic scores can fail to transfer. Row-level sample size does not justify treating thousands of variants as independent semantic observations.</p>
+<p><strong>Correction and reasoning:</strong> Increase independently annotated meanings and real users, include paired location-versus-object counterfactuals and item-only short notes, and report concept/parallel grouping. Keep synthetic and authentic results separate.</p>
+<p><strong>Verification after correction:</strong> Freeze a new set of concepts and independently written notes. Compare full, item-only and context-swapped versions by language. Bootstrap concept/author clusters instead of treating all generated rows as independent.</p>
+<p><a id="a14"></a></p>
+<h3>A14 Normalized bank duplicates change sample weighting and headline metrics</h3>
+<p><strong>Medium · Potential risk</strong></p>
+<p><strong>Location:</strong> <code>src/dataset.py:14 bank_labels, :37 remove_bank_conflicts, :48 model_splits; experiments/train_unified.py:80–87</code></p>
+<p><strong>Problem:</strong> Exact raw duplicates are removed, but descriptions differing only in stripped digits/punctuation remain repeated after clean_text. They stay within one split, which protects against exact normalized train/test leakage, but repeated templates receive more weight.</p>
+<p><strong>Evidence:</strong> The unified and expanded exports each contain 14,756 repeated normalized descriptions, all in bank data. Expanded SVM test accuracy is 93.9423% by rows versus 93.3495% by unique normalized descriptions. Bank-only values are 99.6050% versus 99.4672%. See integrity_csv.json and score_reproduction.json.</p>
+<p><strong>Root cause:</strong> Deduplication precedes the model normalization and is not aligned with the sampling unit used for fitting/evaluation.</p>
+<p><strong>Trigger:</strong> Training on duplicate-heavy templates or interpreting a row-weighted score as performance on new expense meanings.</p>
+<p><strong>Impact:</strong> Template frequency can dominate fitting and uncertainty; bank-heavy legacy overall accuracy hides small everyday cohorts.</p>
+<p><strong>Correction and reasoning:</strong> Retain row-level scores when transaction frequency is meaningful, but add normalized-group and source-level metrics. Compare group-balanced sample weights or train deduplication on validation; do not alter held-out data to maximize results.</p>
+<p><strong>Verification after correction:</strong> Verify every normalized duplicate remains in one split, then report both row and unique-group denominators. Compare a weighted/deduplicated candidate on identical validation groups.</p>
+<p><a id="a15"></a></p>
+<h3>A15 Legacy tests have already been exposed to development</h3>
+<p><strong>Medium · Potential risk</strong></p>
+<p><strong>Location:</strong> <code>01_data_inspection.ipynb cells 30–31; notebooks/02_final_project.ipynb.ipynb:661 cell 13; experiments/semantic_comparison.py:30; reports/scaled_v1_comparison/README.md</code></p>
+<p><strong>Problem:</strong> Legacy test errors and probe outcomes have been inspected across multiple experiments. They are useful regression fixtures but cannot serve as a fresh final confirmation for another model choice.</p>
+<p><strong>Evidence:</strong> The notebooks print test mistakes, semantic_comparison reports baseline/encoder/blend on validation and test in the same workflow, and the comparison report discusses individual legacy test regressions. Current notebook 05 ranks by validation before reporting frozen test winners; no contrary test-based selection was established.</p>
+<p><strong>Root cause:</strong> Iterative development makes previously observed holdouts part of engineering knowledge even when they are not passed to fit().</p>
+<p><strong>Trigger:</strong> Future tuning, data additions or model decisions guided by already viewed examples/scores.</p>
+<p><strong>Impact:</strong> A repeatedly consulted test score has weaker evidential independence and may be optimistic for future behavior.</p>
+<p><strong>Correction and reasoning:</strong> Retain exposed sets as development/regression cohorts. Collect and freeze a new independent final holdout with versioned access and a predefined selection procedure. Do not erase the old evidence or claim a new random split restores user independence.</p>
+<p><strong>Verification after correction:</strong> Record holdout version, artifact hashes and one final run after freezing choices. Audit all selection code for test metrics or manually curated test-error additions.</p>
+<p><a id="a16"></a></p>
+<h3>A16 Probability calibration and accepted-error rates need stronger evidence</h3>
+<p><strong>Medium · Recommended improvement</strong></p>
+<p><strong>Location:</strong> <code>experiments/train_unified.py:39 evaluate; src/unified_review.py:29 review; src/model_comparison.py:28 category_scores</code></p>
+<p><strong>Problem:</strong> Accuracy/macro-F1 do not establish confidence reliability. A 0.60 cutoff is a validation-derived operating point for one artifact, and hard-vote agreement is not a probability guarantee.</p>
+<p><strong>Evidence:</strong> On full expanded validation, top-label 10-bin ECE was 0.08634 for SVM and 0.07390 for LR. Both were generally underconfident on this synthetic cohort. SVM log loss 0.27851, Brier 0.13002; LR 0.26762 and 0.12092. &quot;دفعت اشتراك نتفلكس&quot; was Bills at 84.13% and Accepted by Unified, although the taxonomy says Entertainment; all three comparison winners also predicted Bills. The generator and business label remain more important than a high score.</p>
+<p><strong>Root cause:</strong> Existing reports emphasize discrimination; reliability varies by source, language and distribution. A single validation target does not bind unseen operating risk.</p>
+<p><strong>Trigger:</strong> Using confidence for automatic acceptance, comparing percentages across estimators, or shifting language/domain prevalence.</p>
+<p><strong>Impact:</strong> Confident semantic errors can pass review, and displayed percentages may be misinterpreted as real-world correctness rates.</p>
+<p><strong>Correction and reasoning:</strong> Track risk-versus-coverage, accepted error counts, reliability by source/class/language, and proper scoring rules. Fit any calibrator using only separate development calibration data and evaluate it on untouched data. Preserve Vote share labeling for hard voting; its computed log loss is diagnostic rather than evidence of calibrated probabilities.</p>
+<p><strong>Verification after correction:</strong> Reproduce reliability bins and Brier/log-loss from saved scores. Freeze threshold choices on validation only and report accepted errors on a new final holdout. Add independently labeled subscription-versus-utility counterexamples.</p>
+<p><a id="a17"></a></p>
+<h3>A17 Small legacy cohorts need uncertainty and cluster-aware comparisons</h3>
+<p><strong>Medium · Recommended improvement</strong></p>
+<p><strong>Location:</strong> <code>reports/scaled_v1_comparison/comparison_metrics.json test_by_origin; reports/expense_audit/review_validation.csv; experiments/train_unified.py:39 evaluate</code></p>
+<p><strong>Problem:</strong> Point estimates obscure uncertainty in tiny language/class cohorts and differences among related models.</p>
+<p><strong>Evidence:</strong> Legacy mixed test has 21 notes, three per category. A score of 20/21 has an illustrative 95% Wilson interval 77.33–99.15%; 51/56 English notes gives 80.74–96.13%. Policy selection 73/75 accepted validation notes gives 90.79–99.27%, so it does not establish a population lower bound of 95%. These intervals assume independent Bernoulli observations and do not repair authored-family dependence.</p>
+<p><strong>Root cause:</strong> Reports omit interval estimates and often have much fewer independent concepts than rows. Algorithm candidates share training features and related inductive biases.</p>
+<p><strong>Trigger:</strong> Declaring one winner materially better from a few errors or interpreting empirical accepted accuracy as a guaranteed minimum.</p>
+<p><strong>Impact:</strong> Unstable rankings and unjustified certainty about per-class or per-language quality.</p>
+<p><strong>Correction and reasoning:</strong> Report support and error counts with intervals; use paired cluster bootstrap/permutation comparisons by concept/family/author as appropriate. Predefine meaningful improvement and workload targets.</p>
+<p><strong>Verification after correction:</strong> Verify the resampling unit keeps translations and paraphrases together; report paired intervals for winner differences and accepted accuracy, including cases with no accepted samples.</p>
+<p><a id="a18"></a></p>
+<h3>A18 Benchmark records can lack explicit adjudication of reviewer disagreement</h3>
+<p><strong>Medium · Potential risk</strong></p>
+<p><strong>Location:</strong> <code>experiments/authentic_benchmark.py:68–71 main; data/benchmark/import_template.csv</code></p>
+<p><strong>Problem:</strong> The importer checks distinct reviewers and legal labels, but neither agreement nor a recorded adjudication decision. The supplied guide requires resolution before evaluation.</p>
+<p><strong>Evidence:</strong> A synthetic input with reviewer labels Bills and Health and expected_category Shopping reached screening when screening was replaced with a recorder. This checks input validation only; no real overlap screen or authentic evaluation was claimed. See focused_checks.json.</p>
+<p><strong>Root cause:</strong> The schema has original labels and a final label but no explicit adjudication marker/reference or check for unresolved cases.</p>
+<p><strong>Trigger:</strong> Mistaken imports, unresolved disagreement, or a final category changed without the required review process.</p>
+<p><strong>Impact:</strong> A structurally valid benchmark can contain unreviewed target noise and misleading scores.</p>
+<p><strong>Correction and reasoning:</strong> Allow agreement when all labels match; otherwise require a nonempty adjudication status/reference and an explicit resolved label. Keep detailed sensitive reasoning in the restricted source log. Do not assume every disagreement is invalid after adjudication.</p>
+<p><strong>Verification after correction:</strong> Reject unresolved disagreement; accept a documented adjudication even if the final label differs from both initial labels. Exercise this validation independently of costly overlap retrieval.</p>
+<p><a id="a19"></a></p>
+<h3>A19 Multi-purchase data excludes repeated categories</h3>
+<p><strong>Medium · Potential risk</strong></p>
+<p><strong>Location:</strong> <code>src/scenario_generation.py:246 build_plans; experiments/validate_scaled_dataset.py:109 distinct_event_categories</code></p>
+<p><strong>Problem:</strong> Multi-event plans sample categories without replacement and the validator requires event_count to equal the number of distinct category labels.</p>
+<p><strong>Evidence:</strong> The canonical validator checks all 300,000 records against this invariant. The current generator cannot represent two separate Food purchases or two Shopping purchases in a multi-event record.</p>
+<p><strong>Root cause:</strong> Multi-category generation is being used as the only annotated source for a broader multiple-purchase interface.</p>
+<p><strong>Trigger:</strong> Two same-category purchases, multiple items in one purchase, or deciding whether a noun list denotes one event or several.</p>
+<p><strong>Impact:</strong> Training and evaluation can miss common purchase-boundary cases and conflate category-set size with event count.</p>
+<p><strong>Correction and reasoning:</strong> Define purchases independently from category cardinality. Permit repeated event labels, preserve ordered events, and compute distinct categories separately. Revise schema/validator/tests together in a new release.</p>
+<p><strong>Verification after correction:</strong> Add two separate Food events, two Shopping events and one basket containing several food items; verify event counts, distinct-category counts and ordered labels separately.</p>
+<p><a id="a20"></a></p>
+<h3>A20 Written multi-category labeling policy conflicts with the extraction task</h3>
+<p><strong>Medium · Recommended improvement</strong></p>
+<p><strong>Location:</strong> <code>labeling_rules.md:24; src/scenario_generation.py:338 target_category and task</code></p>
+<p><strong>Problem:</strong> The general labeling rules say multiple categories without a main purpose become Other. The generated extraction dataset correctly leaves target_category null and stores event/category lists.</p>
+<p><strong>Evidence:</strong> The full canonical audit verified 60,000 multi-category rows are not Other training examples. Existing data is correctly separated; the ambiguity concerns future human imports and task interpretation.</p>
+<p><strong>Root cause:</strong> One policy text covers mutually exclusive single-label classification and event extraction without a clear task-specific distinction.</p>
+<p><strong>Trigger:</strong> New curators follow the general rules while building multi-event data or fill an empty target field with Other.</p>
+<p><strong>Impact:</strong> Contradictory supervision could silently enter a later release.</p>
+<p><strong>Correction and reasoning:</strong> Create explicit single-expense and extraction labeling contracts. Reject multi-purchase rows from single-label training; retain null single-label target and ordered events for extraction. Explain when genuinely unspecified purpose is Other.</p>
+<p><strong>Verification after correction:</strong> Validate that no extraction row enters training_unified and no missing target is automatically filled with Other. Run independent annotation agreement on event boundaries and categories.</p>
+<p><a id="a21"></a></p>
+<h3>A21 Historical artifact and source provenance are incomplete</h3>
+<p><strong>Medium · Recommended improvement</strong></p>
+<p><strong>Location:</strong> <code>reports/unified_metrics.json; data/arabic_expense_sources.csv; experiments/train_language_models.py:47</code></p>
+<p><strong>Problem:</strong> Historical standalone metrics are not bound to model, dataset, preprocessing and environment digests. The Arabic source ledger does not cover every specialist example.</p>
+<p><strong>Evidence:</strong> Current Unified validation/test numbers exactly reproduced and its TF-IDF vocabularies/IDFs exactly matched a fresh training-only fit. However its saved metrics lack dataset/model/version fields. There are 132 Arabic dataset descriptions without a matching source-ledger record, plus 371 blank reference cells in the ledger. Some authored origins legitimately have no external URL. See focused_checks.json, feature_provenance.json and semantic_diagnostics.json.</p>
+<p><strong>Root cause:</strong> Experiment tracking and source records evolved separately from the original artifacts.</p>
+<p><strong>Trigger:</strong> Moving to a clean machine, revisiting old results, claiming specific origin/permission, or reconstructing specialist datasets.</p>
+<p><strong>Impact:</strong> Reproduction currently works in this environment but historical lineage and author/event independence cannot be fully established.</p>
+<p><strong>Correction and reasoning:</strong> Record model and input digests, ordered labels, preprocessing version, solver parameters, seeds, fold manifests and dependency versions in each artifact bundle. Complete opaque source/family records for authored examples without inventing external provenance.</p>
+<p><strong>Verification after correction:</strong> A clean-process load must verify bundle hashes and reproduce declared metrics; every training/evaluation record should resolve to its actual provenance type and group policy.</p>
+<p><a id="a22"></a></p>
+<h3>A22 Input and resource budgets differ and are not established at scale</h3>
+<p><strong>Medium · Potential risk</strong></p>
+<p><strong>Location:</strong> <code>app/api.py:13–20; app/comparison.py:32; app/violet_v3.py:19–21,69–80; src/unified_review.py:39–68</code></p>
+<p><strong>Problem:</strong> The basic API has no description or body cap. Violet caps JSON and CSV bytes but not CSV rows, columns or per-cell description length. Parsing and output building materialize complete tables. One inference semaphore queues all Violet jobs.</p>
+<p><strong>Evidence:</strong> A 1,001-character description was accepted by the basic API but rejected by Violet/comparison. CSV field length is implicitly limited by Python csv (131,072 characters), not the same 1,000-character contract. Small and malformed probes were handled; worst-case byte-limit files and queue load were not benchmarked.</p>
+<p><strong>Root cause:</strong> Byte caps, parser defaults and model-mode limits are implemented separately; no declared memory, queue or latency budget exists.</p>
+<p><strong>Trigger:</strong> Large batches, many tiny CSV rows/columns, long basic-API notes, simultaneous all-model requests or several app workers.</p>
+<p><strong>Impact:</strong> High memory usage, request monopolization, unbounded waiting or inconsistent acceptance across clients. This audit does not claim a measured outage.</p>
+<p><strong>Correction and reasoning:</strong> Define body, row, column, per-description and queue limits; reject before expensive work, use bounded streaming/batch jobs where appropriate and add request timeouts. Profile complete app memory and cold/warm latency on target hardware. Keep local-demo versus production exposure explicit.</p>
+<p><strong>Verification after correction:</strong> Test boundaries just below/above each cap, mixed request concurrency and cancellation. Measure peak RSS and p50/p95 under a declared hardware/workload budget before scaling.</p>
+<p><a id="a23"></a></p>
+<h3>A23 Training defaults overwrite active artifacts and publishing is not one transaction</h3>
+<p><strong>Medium · Potential risk</strong></p>
+<p><strong>Location:</strong> <code>experiments/train_unified.py:58–59,101–106; experiments/train_language_models.py:47; experiments/build_comparison_notebook.py:138–141; experiments/verify_scaled_comparison.py:95–101</code></p>
+<p><strong>Problem:</strong> Several normal training commands write directly to deployed filenames. Notebook 04 updates the active comparison bundle. Publishing notebook 05 replaces model and reports individually, so interruption can mix generations.</p>
+<p><strong>Evidence:</strong> The audit used explicit new output paths and did not run these destructive defaults. Existing atomic replacement protects each comparison file, but the group of artifacts and cached serving processes is not atomically versioned.</p>
+<p><strong>Root cause:</strong> Experiment outputs, deployment promotion, reports and process caches share mutable paths.</p>
+<p><strong>Trigger:</strong> Routine retraining, an interrupted promotion, repeated publication, or concurrent notebook/app activity.</p>
+<p><strong>Impact:</strong> Loss of a previous artifact, stale serving weights, or metadata describing a different model.</p>
+<p><strong>Correction and reasoning:</strong> Write immutable run directories by default, fail if outputs exist unless explicit overwrite is authorized, verify a candidate bundle, then promote one version pointer and reload workers. Retain previous versions with distinct IDs.</p>
+<p><strong>Verification after correction:</strong> Run training with isolated outputs and confirm active hashes stay fixed. Simulate an interrupted promotion using fixtures and verify clients see one complete version or the previous complete version.</p>
+<p><a id="a24"></a></p>
+<h3>A24 Android release still uses development signing</h3>
+<p><strong>Low · Recommended improvement</strong></p>
+<p><strong>Location:</strong> <code>mobile/android/app/build.gradle:54–58</code></p>
+<p><strong>Problem:</strong> The release build uses signingConfigs.debug and the template application ID.</p>
+<p><strong>Evidence:</strong> Confirmed by Gradle configuration; the README identifies the APK as a local-installation demo. No store release or production-signing test was performed.</p>
+<p><strong>Root cause:</strong> The mobile application remains a local demonstration build.</p>
+<p><strong>Trigger:</strong> Public distribution, controlled upgrades or app-store submission.</p>
+<p><strong>Impact:</strong> Current packaging is not a production release process; this does not affect the observed model mathematics.</p>
+<p><strong>Correction and reasoning:</strong> Before public release, configure a controlled release identity and signing workflow, secure key handling outside the repository, and verify target-platform requirements using current official documentation.</p>
+<p><strong>Verification after correction:</strong> Inspect a candidate release signature and installation/update behavior on the intended Android devices without changing the existing demo APK.</p>
+<p><a id="a25"></a></p>
+<h3>A25 Recognized character features do not establish a valid expense</h3>
+<p><strong>Medium · Potential risk</strong></p>
+<p><strong>Location:</strong> <code>src/language_predict.py:21–28; src/model_comparison.py:60–64; src/unified_review.py:17–25; src/text_processing.py:5–10</code></p>
+<p><strong>Problem:</strong> The unknown-input guard rejects only zero vectors. Arbitrary strings can share character n-grams with training words, and aggressive cleaning removes digits, punctuation and symbols that may carry meaning.</p>
+<p><strong>Evidence:</strong> qxzvqzxv returned Food at 25.70% in Unified and Other with 100% vote share in hard voting; the vote share was correctly labeled. A CSV cell =SUM(1,2) was Food at 74.38% and Accepted by Unified. These are diagnostic non-expense inputs, not authentic test examples. See behavior.json.</p>
+<p><strong>Root cause:</strong> A closed seven-class discriminative model always assigns a class to nonzero features. Confidence thresholds and zero-feature checks are not a semantic in-domain detector.</p>
+<p><strong>Trigger:</strong> Non-expense prose, accidental pasted spreadsheet formulas, refunds/cancellations, unfamiliar scripts/merchants or notes whose purpose depends on stripped detail.</p>
+<p><strong>Impact:</strong> Unrelated inputs may receive accepted labels; unknown purpose and out-of-domain inputs can be confused with legitimate Other expenses.</p>
+<p><strong>Correction and reasoning:</strong> Define an input-domain/rejection policy and evaluate a separately labeled set of non-expenses, negations, refunds and ambiguous notes. Add a review/reject outcome where justified. Assess preprocessing changes on validation and retrain before changing the learned representation.</p>
+<p><strong>Verification after correction:</strong> Measure false acceptance on a frozen negative/OOD set and classification on paired meaningful versus context-only inputs. Do not choose rejection thresholds from the final test set.</p>
+<p><a id="a26"></a></p>
+<h3>A26 CSV downloads preserve spreadsheet formula cells</h3>
+<p><strong>Low · Potential risk</strong></p>
+<p><strong>Location:</strong> <code>src/unified_review.py:63–67 classify_csv</code></p>
+<p><strong>Problem:</strong> Original CSV cells are preserved verbatim, including values that a spreadsheet application may interpret as formulas.</p>
+<p><strong>Evidence:</strong> The diagnostic =SUM(1,2) cell remained formula-shaped in the downloaded CSV. It was not opened in Excel, and no formula execution was attempted. Exact data preservation is a documented feature, so changing originals silently would be inappropriate.</p>
+<p><strong>Root cause:</strong> Raw CSV fidelity and safe spreadsheet display have different requirements.</p>
+<p><strong>Trigger:</strong> Opening classified files from untrusted contributors in a formula-evaluating spreadsheet.</p>
+<p><strong>Impact:</strong> Potential spreadsheet formula injection or unintended calculations outside the classifier.</p>
+<p><strong>Correction and reasoning:</strong> Offer an explicit spreadsheet-safe export alongside the lossless raw CSV, with text-typed cells in XLSX or a documented escaping policy. Preserve the original file and make the chosen export mode clear.</p>
+<p><strong>Verification after correction:</strong> Check that strings beginning with =, +, -, @ and control whitespace remain literal text in the safe export, while raw export preserves exact originals.</p>
+<p><a id="a27"></a></p>
+<h3>A27 English notebook metrics do not describe the full served blend</h3>
+<p><strong>Medium · Recommended improvement</strong></p>
+<p><strong>Location:</strong> <code>notebooks/02_final_project.ipynb.ipynb:661 cell 13; src/predict.py:31–36 _scores; experiments/semantic_comparison.py:47–58</code></p>
+<p><strong>Problem:</strong> The main English notebook evaluates the calibrated lexical model, while ordinary English notes at inference blend it equally with a frozen semantic encoder head. Bank-prefixed notes use the lexical model alone.</p>
+<p><strong>Evidence:</strong> On the current 35 English validation notes, the base model got 31 correct and the served blend got 33 correct, with two changed labels and maximum probability difference 0.40762. Head and base class orders match. See focused_checks.json. This is not evidence the blend is worse; it shows the evaluated object differs.</p>
+<p><strong>Root cause:</strong> The final serving route adds an encoder, head and routing rule after the main notebook evaluation.</p>
+<p><strong>Trigger:</strong> Attributing notebook metrics or lexical-only explanations to the complete English serving system.</p>
+<p><strong>Impact:</strong> Users can associate a checkpoint score with a different deployed predictor; encoder/head/routing changes lack a single combined version record.</p>
+<p><strong>Correction and reasoning:</strong> Evaluate and version the complete serving graph, including lexical model, encoder/tokenizer, semantic head, class order, routing rule and blend weight. Retain lexical-only metrics as a separately named baseline.</p>
+<p><strong>Verification after correction:</strong> Compare public predict outputs with the full frozen evaluation path for both bank and ordinary notes. Test encoder absence, class-order mismatch and fresh-process restoration without modifying current artifacts.</p>
+<p><a id="a28"></a></p>
+<h3>A28 Basic API does not handle missing serving artifacts</h3>
+<p><strong>Medium · Confirmed bug</strong></p>
+<p><strong>Location:</strong> <code>app/api.py:19–23 predict</code></p>
+<p><strong>Problem:</strong> The basic API handles unrecognized descriptions but does not translate unavailable model files or local prediction dependencies into an actionable service-unavailable response.</p>
+<p><strong>Evidence:</strong> In a read-only fault injection, FileNotFoundError at the inference call returned HTTP 500 with generic text in the basic API. The same injected condition returned structured HTTP 503 responses in Violet and comparison. See fault_injection.json. No real model was removed.</p>
+<p><strong>Root cause:</strong> The exception contract differs across application handlers and there is no shared readiness check.</p>
+<p><strong>Trigger:</strong> Fresh checkout without a checkpoint, incomplete artifact restoration, missing runtime dependency or an interrupted model promotion.</p>
+<p><strong>Impact:</strong> Clients cannot distinguish invalid input from unavailable prerequisites through the declared JSON error schema, and deployment readiness is harder to diagnose.</p>
+<p><strong>Correction and reasoning:</strong> Add explicit prerequisite checks at startup/readiness and a structured 503 path for FileNotFoundError/ImportError. Preserve a separate generic 500 for unexpected internal failures.</p>
+<p><strong>Verification after correction:</strong> Inject missing-file and missing-import errors in a temporary TestClient context; require structured 503 responses, then verify normal inference recovers after the fixture is removed.</p>
+<p>Proposed code sketch (not installed):</p>
+<pre><code class="language-python">except (FileNotFoundError, ImportError):
+    return JSONResponse(
+        {&quot;error&quot;: &quot;The trained model or local runtime is unavailable.&quot;},
+        status_code=503,
+    )
+</code></pre>
+<h2>Step by step remediation plan</h2>
+<ol>
+<li><strong>Freeze the current reproducible baseline.</strong> Keep its artifact/input hashes, source-specific metrics and this audit. Treat exposed test cohorts as regression data. Use new run directories and explicit output paths.</li>
+<li><strong>Correct the confirmed gates and serving defects.</strong> Add partition/fold validation (A03), fix stale UI testing (A05), define reload behavior (A06), verify policy identity/finite values (A08), and close lineage verification (A11). Test only copied fixtures before changing production artifacts.</li>
+<li><strong>Bind the complete experiment.</strong> Add fitted-feature/class/fold/code/environment fingerprints to checkpoints and immutable promotion (A07, A21, A23). Make packaging verify current content (A12). Keep English blend and standalone/comparison versions explicit (A27).</li>
+<li><strong>Resolve the task and label contracts.</strong> Define what one purchase means, repeated same-category events, unspecified purpose and non-expense input. Align written rules, import schema and generator (A18–A20, A25).</li>
+<li><strong>Develop extraction on development data.</strong> Train/validate boundaries and labels independently, then the ordered integrated result (A02). Include short, shared-verb, repeated-category, misleading-location and multilingual cases. Do not promote based only on segmentation count.</li>
+<li><strong>Repair evaluation design.</strong> Refit text preprocessing inside calibration folds (A10). Add source/class metrics, probability reliability, accepted-error/coverage, group weighting and cluster-aware uncertainty (A13–A17). Choose preprocessing and thresholds only on development data.</li>
+<li><strong>Collect the independent benchmark.</strong> Start with a consented pilot, adjudicate labels/boundaries, review semantic overlap in both languages, and freeze a larger final set appropriate to the agreed error/coverage targets (A01). No numerical business target is assumed by this audit.</li>
+<li><strong>Reconcile deployed clients.</strong> Correct Unicode parity, add Unified-targeted mobile regressions, align or explicitly distinguish review contracts, and verify full served English behavior (A04, A09, A27).</li>
+<li><strong>Pilot scale and release.</strong> Establish memory/latency/queue budgets, profile larger bounded shards, verify clean-environment restoration and target-device behavior, and complete release signing if public deployment is intended (A22–A24). Promote only the frozen candidate that meets agreed gates.</li>
+</ol>
+<h2>Checklist before training</h2>
+<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Define single-expense versus extraction objective, event unit and seven-label taxonomy.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Keep immutable copies of the dataset, current model, reports and split/group manifests.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Validate required columns, types, nonempty text, legal labels, source/split values and all seven training classes.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Validate each scored partition/source cohort and each calibration fold; state how missing evaluation classes are handled.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Verify exact normalized/group separation and inspect high-similarity/translated examples; keep author/event/time groups when available.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Keep multi-event rows out of the single-label export and retain null single-label targets for extraction.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Fit vocabulary/IDF/feature selection only on the relevant training rows, including inner folds.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Bind checkpoints to feature state, class order, folds, code, seed and dependencies.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Write new candidate paths and reject accidental overwrite of deployed artifacts.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Pass the seven existing tests plus regression cases for A03–A08 and A11.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Run a bounded tiny-overfit/forward/update/checkpoint diagnostic and inspect convergence and per-class behavior.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Set a measurable RAM/runtime budget before a large run; do not infer full-scale capacity from a smoke fit.</li>
+</ul>
+<h2>Checklist before final testing</h2>
+<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Freeze the selection rule, model/encoder/head, preprocessing, class map, threshold and complete artifact hashes.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Distinguish old exposed regression sets from a newly independent final holdout.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Confirm provenance/permission, independent reviewers, adjudication, contributor/event separation and bilingual overlap review.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Select hyperparameters/calibration/thresholds using development data only.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Run evaluation without fitting or updating vocabulary/classifiers and include every intended row.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Verify nonzero/unknown input handling, finite probabilities, normalization, class order and winner conversion.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Report row counts, class/source/language support, macro/weighted metrics, confusion matrices and a simple baseline.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Report reliability and accepted-risk/coverage; distinguish probabilities from vote share.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Add paired cluster-aware intervals; do not treat generated variants as independent events.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>For multiple purchases, report count, ordered categories, category-set metrics and span/event F1 separately.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Verify public API/batch/full English serving parity and Python/Dart/TFLite parity on the frozen candidate.</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox" disabled/>Record test results once after freezing; move later diagnostic discoveries into development for the next version.</li>
+</ul>
+<h2>Trust assessment of previous results</h2>
+<p><strong>Trustworthy as reproducible development measurements:</strong> current comparison validation ranking and selected test results; current Unified fixed-cohort scores; the current export scoring graph on the tested feature vectors. Every reproduced score used current saved weights and its declared cohort. No evidence was found of outer validation/test fitting in those main paths, of a seven-class mapping error, of dropped evaluation batches, or of fabricated comparison numbers.</p>
+<p><strong>Require qualification:</strong> bank-heavy overall accuracy, small authored language cohorts, point estimates without cluster uncertainty, confidence percentages, legacy exposed tests, and lexical English notebook results used to describe the served blend. The inner SVM calibration preprocessing is not strictly fold-isolated. Current exact metric reproduction verifies arithmetic and artifact consistency, not scientific independence or universally correct labels.</p>
+<p><strong>Unsupported:</strong> authentic real-expense accuracy, production false-acceptance guarantees, broad Arabic dialect coverage, reliable OOD rejection, production multi-purchase extraction, full-scale training resource guarantees, physical-phone latency and repeatability after fresh cross-platform installation. None is inferred from the existing high scores.</p>
+<h2>Final readiness verdict</h2>
+<table>
+<thead>
+<tr>
+  <th>Activity</th>
+  <th>Verdict</th>
+  <th>Requirement to advance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Controlled single-label experiments</td>
+  <td>Conditional go</td>
+  <td>Isolated outputs, stronger preflight and artifact identity; retain current baselines</td>
+</tr>
+<tr>
+  <td>Expensive full-scale retraining</td>
+  <td>Hold pending gates</td>
+  <td>Repair validation/checkpoint reuse, settle objective and establish resource budget</td>
+</tr>
+<tr>
+  <td>Multiple-purchase training/evaluation</td>
+  <td>Not ready for acceptance claims</td>
+  <td>Extraction-specific supervision and ordered/span metrics with repeated-category cases</td>
+</tr>
+<tr>
+  <td>Current synthetic/development evaluation</td>
+  <td>Reproducible</td>
+  <td>Keep documented scope and fixed cohorts; include the calibration/uncertainty caveats</td>
+</tr>
+<tr>
+  <td>New final generalization testing</td>
+  <td>Not ready</td>
+  <td>Independently collected frozen holdout and adjudicated provenance</td>
+</tr>
+<tr>
+  <td>Local demo</td>
+  <td>Usable with limitations</td>
+  <td>Review errors, preserve source/version distinctions and regression-test changes</td>
+</tr>
+<tr>
+  <td>Unattended deployment/public Android release</td>
+  <td>Not ready</td>
+  <td>Independent risk/coverage evidence, cross-client parity, bounded serving and release process</td>
+</tr>
+</tbody>
+</table>
+<h2>Evidence files and audit coverage</h2>
+<p>All new evidence is in this directory. Core files: original_snapshot.json, preservation.json, static_inventory.json, environment.json, existing_checks.json, integrity_csv.json, integrity_canonical.json, behavior.json, semantic_diagnostics.json, smoke_training.json, cli_probe.json, score_reproduction.json, feature_provenance.json, mobile_parity.json, focused_checks.json, fault_injection.json and lineage_probe.json. The diagnostic scripts preserve exact sampling seeds and commands; all new fitted objects are marked diagnostic by path/name. Original-model hashes were rechecked after diagnostics.</p>
+<p>Source/function inventory below records the static review surface. Data/model claims above rely on the separately executed checks, not simply parsing a function. Binary weights were loaded and probed rather than read as source. HTML/CSS/SVG were inspected as presentation assets; JavaScript handlers were read and parsed, with no fresh full browser interaction run. The legacy AppTest was executed. Mobile Kotlin/manifests/Gradle were inspected as platform scaffolding; no Android build or device test is claimed.</p>
+<ul>
+<li><code>src\dataset.py</code> — bank_labels:14, everyday_labels:22, remove_bank_conflicts:37, group_split:42, model_splits:48.</li>
+<li><code>src\language_predict.py</code> — load_language:9, explain_language:13.</li>
+<li><code>src\model_comparison.py</code> — _read_bundle:18, load_bundle:23, category_scores:27, compare_expense:42.</li>
+<li><code>src\predict.py</code> — UnrecognizedDescription:16, _notes_model:21, _bank_statement:27, _scores:31, predict:39, explain:64.</li>
+<li><code>src\scenario_generation.py</code> — digest:179, load_catalog:183, perturb:211, build_plans:229, render:259.</li>
+<li><code>src\semantic_encoder.py</code> — Encoder:7, <strong>init</strong>:8, encode:18.</li>
+<li><code>src\text_processing.py</code> — clean_text:5.</li>
+<li><code>src\unified_review.py</code> — decisions:12, review:29, serving_threshold:35, read_csv:39, classify_csv:52.</li>
+<li><code>src\violet_v3_models.py</code> — checkpoint_path:26, read_checkpoint:32, checkpoint:36, metadata:40, empty_result:60, comparison_result:65, all_candidates:71, check_english_encoder:91, standalone_result:102, purchase_boundary:132, purchase_segments:144, analyze:156.</li>
+<li><code>src\__init__.py</code> — module initialization only.</li>
+<li><code>app\api.py</code> — predict:11.</li>
+<li><code>app\comparison.py</code> — home:18, models:22, compare:30.</li>
+<li><code>app\main.py</code> — reset_page:25, clear_result:69, choose_example:72.</li>
+<li><code>app\violet_v3.py</code> — error:24, limited_body:28, home:37, model_list:41, classify_note:48, process_batch:69, batch:83.</li>
+<li><code>experiments\arabic_features.py</code> — evaluate:16, main:27.</li>
+<li><code>experiments\authentic_benchmark.py</code> — development:19, screen:32, main:54.</li>
+<li><code>experiments\benchmark_android.py</code> — run:23, main:29, adb:31, network_state:35.</li>
+<li><code>experiments\build_comparison_notebook.py</code> — md:8, code:9.</li>
+<li><code>experiments\build_scaled_comparison_notebook.py</code> — module initialization only.</li>
+<li><code>experiments\build_scaled_dataset.py</code> — write_json:26, file_hash:30, dataset_card:38, main:153.</li>
+<li><code>experiments\compare_expansion_baseline.py</code> — module initialization only.</li>
+<li><code>experiments\expense_audit.py</code> — score:23, rates:28, analyze:41.</li>
+<li><code>experiments\package_scaled_dataset.py</code> — main:11.</li>
+<li><code>experiments\run_scaled_comparison.py</code> — save_cell:14.</li>
+<li><code>experiments\semantic_comparison.py</code> — compare:24.</li>
+<li><code>experiments\serve_scaled_comparison.py</code> — main:12.</li>
+<li><code>experiments\train_language_models.py</code> — train_language:20.</li>
+<li><code>experiments\train_unified.py</code> — read_dataset:24, evaluate:40, main:55.</li>
+<li><code>experiments\validate_scaled_dataset.py</code> — sha256_file:28, signature:36, audit:50, main:297, check:58, quantiles:241.</li>
+<li><code>experiments\verify_authentic_benchmark.py</code> — main:13, write:35, run:41.</li>
+<li><code>experiments\verify_comparison.py</code> — request:15.</li>
+<li><code>experiments\verify_scaled_comparison.py</code> — main:20.</li>
+<li><code>tests\audit_classifier.py</code> — fit:59, score:65, check_demo:72, main:99.</li>
+<li><code>tests\test_scenario_audit.py</code> — AuditTamperingTests:15, test_offset_leakage_and_multi_label_corruption_are_detected:16.</li>
+<li><code>tests\test_scenario_generation.py</code> — ScenarioTests:12, setUpClass:14, test_purchase_meaning_overrides_location:18, test_all_cardinalities_and_languages_keep_catalog_splits:30, test_family_ids_survive_the_existing_training_cleaner:55, test_deterministic_rebuild_and_seed_variation:63, test_invalid_size_is_rejected:69.</li>
+<li><code>tests\test_text_processing.py</code> — ExpenseCleaningTests:6, test_expense_descriptions:7.</li>
+<li><code>mobile\export_arabic.py</code> — scoring_graph:18, main:80, tensor:30, op:41.</li>
+<li><code>mobile\verify_dart.py</code> — module initialization only.</li>
+<li><code>notebooks\02_final_project.ipynb.ipynb</code> — 16 code cells parsed; saved outputs/errors inspected; expensive training cells not rerun.</li>
+<li><code>notebooks\03_model_recovery.ipynb</code> — 3 code cells parsed; saved outputs/errors inspected; expensive training cells not rerun.</li>
+<li><code>notebooks\04_unified_model_comparison.ipynb</code> — 6 code cells parsed; saved outputs/errors inspected; expensive training cells not rerun.</li>
+<li><code>notebooks\05_scaled_unified_model_comparison.ipynb</code> — 6 code cells parsed; saved outputs/errors inspected; expensive training cells not rerun.</li>
+<li><code>model_health\check_gates.py</code> — main:6, read:7, verdict:12.</li>
+<li><code>model_health\check_live.py</code> — post:18.</li>
+<li><code>model_health\check_provenance.py</code> — module initialization only.</li>
+<li><code>model_health\check_stress.py</code> — subset:15, post:35.</li>
+<li><code>model_health\check_training_cli.py</code> — module initialization only.</li>
+<li><code>model_health\preflight.py</code> — dump:38, digest:40, score:42, gpu:44, sample:61, cross:79, subset:123, fit:133, objective:158, summarize:186, post:203.</li>
+<li><code>01_data_inspection.ipynb</code> — 32 code cells parsed; saved outputs/errors inspected; expensive training cells not rerun.</li>
+</ul>
+<h2>Technical references</h2>
+<p>The project evidence is local and cited at each finding. Two external primary references were checked for the fold-preprocessing and reliability recommendations:</p>
+<ul>
+<li><a href="https://scikit-learn.org/stable/common_pitfalls.html">scikit-learn common pitfalls</a>: keep learned preprocessing isolated to the applicable training subset and use pipelines to preserve that isolation.</li>
+<li><a href="https://scikit-learn.org/stable/modules/calibration.html">scikit-learn probability calibration</a>: evaluate reliability separately from discrimination and use unbiased held-out predictions for calibration.</li>
+</ul>
+<p>These references support the method recommendations; the project's observed results come from the saved local diagnostic evidence.</p>
+</main></body></html>

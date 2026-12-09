@@ -1,0 +1,12 @@
+{
+  "default_page": "Unified",
+  "actual_examples": [
+    "paid the electricity bill",
+    "دفعت فاتورة الإنترنت",
+    "طلبت pizza للبيت"
+  ],
+  "legacy_test_expected_count": 20,
+  "warnings": [
+    "Needs review · Blank description"
+  ]
+}

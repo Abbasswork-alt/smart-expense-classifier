@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Expense scenario v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "record_id", "parallel_id", "family", "description", "language", "source", "split", "categories", "target_category", "task", "events", "event_count", "word_count", "register", "style", "noise_tags", "mix_patterns", "context_id", "frame_ids", "origin", "annotation_method", "review_status", "reference_ids"],
+  "$defs": {
+    "category": {"enum": ["Bills", "Entertainment", "Food", "Health", "Other", "Shopping", "Transport"]},
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["category", "subcategory", "concept_id", "text", "canonical_text", "start", "end"],
+      "properties": {
+        "category": {"$ref": "#/$defs/category"},
+        "subcategory": {"type": "string", "minLength": 1},
+        "concept_id": {"type": "string", "minLength": 1},
+        "text": {"type": "string", "minLength": 1},
+        "canonical_text": {"type": "string", "minLength": 1},
+        "start": {"type": "integer", "minimum": 0},
+        "end": {"type": "integer", "minimum": 1}
+      }
+    }
+  },
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "record_id": {"type": "string", "pattern": "^scv1-[a-f0-9]{24}$"},
+    "parallel_id": {"type": "string", "pattern": "^scv1-p[0-9]{6,}$"},
+    "family": {"type": "string", "pattern": "^scvfamily:[a-p]{24}$"},
+    "description": {"type": "string", "minLength": 6},
+    "language": {"enum": ["arabic", "english", "mixed"]},
+    "source": {"enum": ["arabic", "everyday", "mixed"]},
+    "split": {"enum": ["train", "validation", "test"]},
+    "categories": {"type": "array", "items": {"$ref": "#/$defs/category"}, "minItems": 1, "maxItems": 4, "uniqueItems": true},
+    "target_category": {"anyOf": [{"$ref": "#/$defs/category"}, {"type": "null"}]},
+    "task": {"enum": ["single_category", "multi_category_extraction"]},
+    "events": {"type": "array", "items": {"$ref": "#/$defs/event"}, "minItems": 1, "maxItems": 4},
+    "event_count": {"type": "integer", "minimum": 1, "maximum": 4},
+    "word_count": {"type": "integer", "minimum": 6},
+    "register": {"enum": ["everyday_english", "informal_levantine_arabic"]},
+    "style": {"enum": ["narrative", "casual", "hasty_note"]},
+    "noise_tags": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "mix_patterns": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "context_id": {"type": "string", "pattern": "^context:[0-9]+$"},
+    "frame_ids": {"type": "array", "items": {"type": "string"}, "minItems": 1, "maxItems": 4},
+    "origin": {"const": "synthetic"},
+    "annotation_method": {"const": "catalog_and_rendered_spans"},
+    "review_status": {"const": "automatically_validated_not_individually_human_reviewed"},
+    "reference_ids": {"type": "array", "items": {"enum": ["un_coicop2018", "bls_ce_diary", "arzen2020", "arabizi2022"]}, "minItems": 2, "uniqueItems": true}
+  },
+  "allOf": [
+    {"if": {"properties": {"event_count": {"const": 1}}},
+     "then": {"properties": {"target_category": {"$ref": "#/$defs/category"}, "task": {"const": "single_category"}, "categories": {"maxItems": 1}}},
+     "else": {"properties": {"target_category": {"type": "null"}, "task": {"const": "multi_category_extraction"}}}}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "exit_code": 0,
+  "seconds": 4.653482000000167,
+  "train": 819,
+  "validation": 151,
+  "diagnostic_only_test": 157,
+  "selected_C": 2,
+  "recorded": 0.5987261146496815,
+  "independent": 0.5987261146496815,
+  "match": true,
+  "hash_matches": true
+}

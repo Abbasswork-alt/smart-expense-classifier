@@ -1,0 +1,13 @@
+{
+  "build": {
+    "exit_code": 0,
+    "seconds": 9.377498900001228,
+    "log": "lineage_fixture_build.log"
+  },
+  "fixture_generated_records": 1500,
+  "original_declared_legacy_hash": "af53840d8b41134e568b375f4f06b6f8248e1e2145a3aacb7e5890fef2e33e70",
+  "tampered_legacy_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "passed_after_false_lineage": true,
+  "issues": {},
+  "scope": "Only a new diagnostic release was modified; original data and manifests are unchanged."
+}

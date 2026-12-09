@@ -1,0 +1,96 @@
+{
+  "dataset": "C:\\Users\\MOH\\OneDrive\\Desktop\\Abbass Work\\InterShip Ai\\reports\\technical_audit_20261207\\cli_fixture.csv",
+  "dataset_sha256": "bbdb64041be1e474ff5097a81f4b9493b6f0ec6695ef03835068f65298ddabc6",
+  "max_word_features": null,
+  "max_char_features": null,
+  "train_rows": 504,
+  "selected_C": 8,
+  "validation_mean_source_macro_f1": {
+    "2": 0.6598808929166071,
+    "8": 0.6680081822938966
+  },
+  "validation": {
+    "overall": {
+      "rows": 110,
+      "correct": 77,
+      "accuracy": 0.7,
+      "macro_precision": 0.7045968387354942,
+      "macro_recall": 0.7046326222796812,
+      "macro_f1": 0.7000788807240419
+    },
+    "arabic": {
+      "rows": 29,
+      "correct": 18,
+      "accuracy": 0.6206896551724138,
+      "macro_precision": 0.5258503401360545,
+      "macro_recall": 0.5666666666666667,
+      "macro_f1": 0.5312465312465312
+    },
+    "bank": {
+      "rows": 52,
+      "correct": 37,
+      "accuracy": 0.7115384615384616,
+      "macro_precision": 0.7220263863121007,
+      "macro_recall": 0.7054988662131519,
+      "macro_f1": 0.7064324564324564
+    },
+    "everyday": {
+      "rows": 19,
+      "correct": 16,
+      "accuracy": 0.8421052631578947,
+      "macro_precision": 0.895238095238095,
+      "macro_recall": 0.8452380952380951,
+      "macro_f1": 0.8391156462585034
+    },
+    "mixed": {
+      "rows": 10,
+      "correct": 6,
+      "accuracy": 0.6,
+      "macro_precision": 0.6428571428571429,
+      "macro_recall": 0.6428571428571429,
+      "macro_f1": 0.5952380952380951
+    }
+  },
+  "test": {
+    "overall": {
+      "rows": 107,
+      "correct": 65,
+      "accuracy": 0.6074766355140186,
+      "macro_precision": 0.6478052759565365,
+      "macro_recall": 0.6127551020408164,
+      "macro_f1": 0.6142346938775509
+    },
+    "arabic": {
+      "rows": 27,
+      "correct": 17,
+      "accuracy": 0.6296296296296297,
+      "macro_precision": 0.6369047619047619,
+      "macro_recall": 0.6469387755102041,
+      "macro_f1": 0.6051282051282051
+    },
+    "bank": {
+      "rows": 53,
+      "correct": 28,
+      "accuracy": 0.5283018867924528,
+      "macro_precision": 0.6023809523809524,
+      "macro_recall": 0.5340136054421769,
+      "macro_f1": 0.5425750719868367
+    },
+    "everyday": {
+      "rows": 16,
+      "correct": 13,
+      "accuracy": 0.8125,
+      "macro_precision": 0.8571428571428571,
+      "macro_recall": 0.8095238095238094,
+      "macro_f1": 0.7877551020408162
+    },
+    "mixed": {
+      "rows": 11,
+      "correct": 7,
+      "accuracy": 0.6363636363636364,
+      "macro_precision": 0.5595238095238095,
+      "macro_recall": 0.5714285714285714,
+      "macro_f1": 0.5047619047619047
+    }
+  }
+}

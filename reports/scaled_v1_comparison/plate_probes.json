@@ -1,0 +1,102 @@
+[
+  {
+    "description": "I was in the supermarket and bought a ceramic plate for my kitchen",
+    "results": [
+      {
+        "model": "Linear SVM",
+        "category": "Food",
+        "confidence": 0.5174477849099509,
+        "score_type": "Estimated probability",
+        "words": [
+          "kitchen",
+          "supermarket",
+          "in"
+        ],
+        "scores": {
+          "Bills": 0.0016248723612125417,
+          "Entertainment": 4.1661505146801445e-06,
+          "Food": 0.5174477849099509,
+          "Health": 3.01502337187475e-06,
+          "Other": 3.291205772569221e-05,
+          "Shopping": 0.4808826999711178,
+          "Transport": 4.54952610648158e-06
+        }
+      }
+    ]
+  },
+  {
+    "description": "I bought a plate of pasta at the restaurant for lunch",
+    "results": [
+      {
+        "model": "Linear SVM",
+        "category": "Food",
+        "confidence": 0.7780829308842946,
+        "score_type": "Estimated probability",
+        "words": [
+          "lunch",
+          "restaurant",
+          "at"
+        ],
+        "scores": {
+          "Bills": 0.0027435007773332584,
+          "Entertainment": 0.00027299463680758473,
+          "Food": 0.7780829308842946,
+          "Health": 4.0845826690490473e-07,
+          "Other": 0.0016108592908064935,
+          "Shopping": 0.19116998082202918,
+          "Transport": 0.0261193251304621
+        }
+      }
+    ]
+  },
+  {
+    "description": "كنت بالمحل واشتريت صحن سيراميك بدل اللي انكسر بالبيت",
+    "results": [
+      {
+        "model": "Linear SVM",
+        "category": "Shopping",
+        "confidence": 0.6489096249209193,
+        "score_type": "Estimated probability",
+        "words": [
+          "انكسر",
+          "واشتريت",
+          "اللي"
+        ],
+        "scores": {
+          "Bills": 0.03300350348779061,
+          "Entertainment": 0.0002514278263717766,
+          "Food": 0.3032954607153369,
+          "Health": 5.1456724727835425e-05,
+          "Other": 0.014448141436812773,
+          "Shopping": 0.6489096249209193,
+          "Transport": 4.038488804065413e-05
+        }
+      }
+    ]
+  },
+  {
+    "description": "اشتريت a ceramic plate من السوبرماركت للمطبخ",
+    "results": [
+      {
+        "model": "Linear SVM",
+        "category": "Shopping",
+        "confidence": 0.7774834025159225,
+        "score_type": "Estimated probability",
+        "words": [
+          "ceramic",
+          "للمطبخ",
+          "plate"
+        ],
+        "scores": {
+          "Bills": 0.0018225363126144472,
+          "Entertainment": 6.812564138360121e-05,
+          "Food": 0.2185558129543034,
+          "Health": 2.1339377282950725e-06,
+          "Other": 0.001985633598022247,
+          "Shopping": 0.7774834025159225,
+          "Transport": 8.235504002542176e-05
+        }
+      }
+    ]
+  }
+]

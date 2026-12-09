@@ -1,0 +1,17 @@
+[
+  {
+    "service": "basic",
+    "status": 500,
+    "body": "Internal Server Error"
+  },
+  {
+    "service": "violet",
+    "status": 503,
+    "body": "{\"error\":\"The selected model or its local dependencies are unavailable. Try another model mode.\"}"
+  },
+  {
+    "service": "comparison",
+    "status": 503,
+    "body": "{\"error\":\"Run the model comparison notebook to generate the three trained models.\"}"
+  }
+]

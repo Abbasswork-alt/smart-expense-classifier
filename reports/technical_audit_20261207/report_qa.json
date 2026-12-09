@@ -1,0 +1,15 @@
+{
+  "findings_count": 28,
+  "unique_ids": true,
+  "all_required_fields": true,
+  "all_findings_have_html_anchors": true,
+  "readiness_present": true,
+  "remediation_present": true,
+  "training_checklist_present": true,
+  "testing_checklist_present": true,
+  "preservation": {
+    "checked_files": 313,
+    "changed_original_files": []
+  },
+  "report_bytes": 97307
+}

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "fixture": "Synthetic workflow checks only; no authentic accuracy measured",
+  "checks": [
+    "three-language synthetic import and overlap retrieval",
+    "unreviewed snapshot digest rejected",
+    "reviewed snapshot evaluation produces all expected artifacts",
+    "normalized development duplicate rejected"
+  ],
+  "temporary_fixture_and_evaluation_outputs_removed": true
+}

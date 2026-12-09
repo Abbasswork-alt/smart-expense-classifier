@@ -1,0 +1,12 @@
+{
+  "pip_check": {
+    "exit_code": 0,
+    "seconds": 3.309261599999445,
+    "log": "pip_check.log"
+  },
+  "unit_tests": {
+    "exit_code": 0,
+    "seconds": 14.775858999997581,
+    "log": "unit_tests.log"
+  }
+}

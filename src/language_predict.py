@@ -5,7 +5,7 @@ import joblib
 from src.predict import MODEL_PATH, UnrecognizedDescription, explain
 
 
-@lru_cache(maxsize=2)
+@lru_cache(maxsize=3)
 def load_language(language):
     return joblib.load(MODEL_PATH.parent / f"{language}.joblib")
 
@@ -13,13 +13,15 @@ def load_language(language):
 def explain_language(text, language):
     if language == "english":
         return explain(text)
-    if language not in {"arabic", "mixed"}:
+    if language not in {"arabic", "mixed", "unified"}:
         raise ValueError("Unknown language page")
     model = load_language(language)
-    pipeline = model if language == "mixed" else model.calibrated_classifiers_[0].estimator
+    pipeline = model.calibrated_classifiers_[0].estimator if language == "arabic" else model
     features = pipeline.named_steps["features"]
     row = features.transform([text])
     if not row.nnz:
+        if language == "unified":
+            raise UnrecognizedDescription("Add more detail about what you bought or paid for.")
         raise UnrecognizedDescription("أضف وصفاً لما اشتريته أو دفعت ثمنه.")
     probs = model.predict_proba([text])[0]
     index = probs.argmax()

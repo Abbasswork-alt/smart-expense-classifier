@@ -1,0 +1,52 @@
+{
+  "exit_code": 0,
+  "seconds": 3.9807729000021936,
+  "log": "cli_smoke.log",
+  "train_rows": 504,
+  "validation_rows": 110,
+  "disposable_evaluation_rows": 107,
+  "independent_evaluation": {
+    "overall": {
+      "rows": 107,
+      "correct": 65,
+      "accuracy": 0.6074766355140186,
+      "macro_precision": 0.6478052759565365,
+      "macro_recall": 0.6127551020408164,
+      "macro_f1": 0.6142346938775509
+    },
+    "arabic": {
+      "rows": 27,
+      "correct": 17,
+      "accuracy": 0.6296296296296297,
+      "macro_precision": 0.6369047619047619,
+      "macro_recall": 0.6469387755102041,
+      "macro_f1": 0.6051282051282051
+    },
+    "bank": {
+      "rows": 53,
+      "correct": 28,
+      "accuracy": 0.5283018867924528,
+      "macro_precision": 0.6023809523809524,
+      "macro_recall": 0.5340136054421769,
+      "macro_f1": 0.5425750719868367
+    },
+    "everyday": {
+      "rows": 16,
+      "correct": 13,
+      "accuracy": 0.8125,
+      "macro_precision": 0.8571428571428571,
+      "macro_recall": 0.8095238095238094,
+      "macro_f1": 0.7877551020408162
+    },
+    "mixed": {
+      "rows": 11,
+      "correct": 7,
+      "accuracy": 0.6363636363636364,
+      "macro_precision": 0.5595238095238095,
+      "macro_recall": 0.5714285714285714,
+      "macro_f1": 0.5047619047619047
+    }
+  },
+  "dataset_hash_matches": true,
+  "metrics_equal": true
+}

@@ -1,0 +1,70 @@
+{
+  "arabic": {
+    "dart_vectors": {
+      "exit_code": 0,
+      "stderr": "",
+      "rows": 97,
+      "expected_rows": 97,
+      "index_mismatches": [],
+      "max_absolute_difference": 2.9618969388245375e-08
+    },
+    "tflite": {
+      "input_shape": [
+        1,
+        15488
+      ],
+      "output_shape": [
+        1,
+        7
+      ],
+      "rows": 97,
+      "max_probability_delta": 3.483620872879456e-07,
+      "label_mismatches": [],
+      "with_dart_vector_delta": 3.483620872879456e-07,
+      "dart_label_mismatches": [],
+      "elapsed_seconds": 0.026291300000593765
+    }
+  },
+  "unified": {
+    "dart_vectors": {
+      "exit_code": 0,
+      "stderr": "",
+      "rows": 97,
+      "expected_rows": 97,
+      "index_mismatches": [
+        {
+          "index": 89,
+          "text": "İSTANBUL coffee",
+          "expected_nonzero": 24,
+          "actual_nonzero": 25
+        }
+      ],
+      "max_absolute_difference": 0.29060783982276917
+    },
+    "tflite": {
+      "input_shape": [
+        1,
+        80915
+      ],
+      "output_shape": [
+        1,
+        7
+      ],
+      "rows": 97,
+      "max_probability_delta": 3.5762786865234375e-07,
+      "label_mismatches": [],
+      "with_dart_vector_delta": 0.017101705074310303,
+      "dart_label_mismatches": [],
+      "elapsed_seconds": 0.05843610000010813
+    }
+  },
+  "apk": {
+    "bytes": 78898144,
+    "sha256": "e34955f8af953efe25e43b96d3b5c5bc60048e7f5cca37582c3b39704fcbd399",
+    "asset_parity": {
+      "unified.tflite": true,
+      "unified_features.json": true
+    }
+  },
+  "scope": "CPU Dart feature encoding and Python LiteRT runtime; no Android device run or rebuild in this audit."
+}

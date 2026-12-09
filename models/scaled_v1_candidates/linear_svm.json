@@ -1,0 +1,23 @@
+{
+  "dataset_sha256": "20dc81d3c8016b74b48b43afda74aad0f098ca66de7bb0caf0af0a5611787595",
+  "feature_count": 128173,
+  "parameters": {
+    "cv": "[(array([     0,      1,      2, ..., 217149, 217150, 217151],\n      shape=(143862,)), array([     3,      5,     12, ..., 217140, 217145, 217146],\n      shape=(73290,))), (array([     0,      2,      3, ..., 217146, 217148, 217149],\n      shape=(145022,)), array([     1,      4,      6, ..., 217147, 217150, 217151],\n      shape=(72130,))), (array([     1,      3,      4, ..., 217147, 217150, 217151],\n      shape=(145420,)), array([     0,      2,      7, ..., 217143, 217148, 217149],\n      shape=(71732,)))]",
+    "ensemble": "'auto'",
+    "estimator__C": "2",
+    "estimator__class_weight": "None",
+    "estimator__dual": "'auto'",
+    "estimator__fit_intercept": "True",
+    "estimator__intercept_scaling": "1",
+    "estimator__loss": "'squared_hinge'",
+    "estimator__max_iter": "1000",
+    "estimator__multi_class": "'ovr'",
+    "estimator__penalty": "'l2'",
+    "estimator__random_state": "42",
+    "estimator__tol": "0.0001",
+    "estimator__verbose": "0",
+    "estimator": "LinearSVC(C=2, random_state=42)",
+    "method": "'sigmoid'",
+    "n_jobs": "1"
+  }
+}

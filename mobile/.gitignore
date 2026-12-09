@@ -2,4 +2,5 @@
 .android-local/
 .flutter-plugins*
 build/
+.cxx/
 *.iml

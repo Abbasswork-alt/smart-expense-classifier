@@ -1,0 +1,12 @@
+{
+  "words": {
+    "vocabulary_equal": true,
+    "features": 27547,
+    "max_idf_delta": 0.0
+  },
+  "chars": {
+    "vocabulary_equal": true,
+    "features": 53368,
+    "max_idf_delta": 0.0
+  }
+}

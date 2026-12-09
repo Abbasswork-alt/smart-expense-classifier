@@ -1,0 +1,632 @@
+{
+  "data/raw/transactions-synthetic.csv": {
+    "rows": 68000,
+    "columns": [
+      "description",
+      "category"
+    ],
+    "exact_duplicate_rows": 22298,
+    "blanks": {},
+    "empty_normalized": 0,
+    "unique_normalized": 28021,
+    "repeated_normalized_rows": 39979,
+    "char_lengths": {
+      "count": 68000.0,
+      "mean": 35.91086764705882,
+      "std": 14.193623375508615,
+      "min": 10.0,
+      "1%": 14.0,
+      "50%": 32.0,
+      "95%": 61.0,
+      "99%": 68.0,
+      "max": 105.0
+    }
+  },
+  "data/raw/processed/expenses_labeled_v1.csv": {
+    "rows": 38314,
+    "columns": [
+      "description",
+      "category",
+      "target_category"
+    ],
+    "exact_duplicate_rows": 0,
+    "blanks": {},
+    "empty_normalized": 0,
+    "unique_normalized": 23473,
+    "repeated_normalized_rows": 14841,
+    "char_lengths": {
+      "count": 38314.0,
+      "mean": 37.97395208017957,
+      "std": 14.062541384459955,
+      "min": 10.0,
+      "1%": 15.0,
+      "50%": 34.0,
+      "95%": 61.0,
+      "99%": 67.0,
+      "max": 81.0
+    },
+    "labels": {
+      "Food": 7061,
+      "Transport": 3853,
+      "Shopping": 3704,
+      "Other": 3624,
+      "Housing": 3406,
+      "Bills": 3125,
+      "Insurance": 3017,
+      "Personal Care": 2487,
+      "Entertainment": 2477,
+      "Health": 2391,
+      "Education": 1934,
+      "Fees": 1235
+    },
+    "normalized_label_conflicts": 14
+  },
+  "data/everyday_expenses.csv": {
+    "rows": 343,
+    "columns": [
+      "split",
+      "target_category",
+      "description"
+    ],
+    "exact_duplicate_rows": 0,
+    "blanks": {},
+    "empty_normalized": 0,
+    "unique_normalized": 343,
+    "repeated_normalized_rows": 0,
+    "char_lengths": {
+      "count": 343.0,
+      "mean": 28.52186588921283,
+      "std": 4.967610297097896,
+      "min": 16.0,
+      "1%": 18.0,
+      "50%": 28.0,
+      "95%": 37.0,
+      "99%": 40.0,
+      "max": 45.0
+    },
+    "labels": {
+      "Food": 49,
+      "Transport": 49,
+      "Bills": 49,
+      "Shopping": 49,
+      "Health": 49,
+      "Entertainment": 49,
+      "Other": 49
+    },
+    "normalized_label_conflicts": 0,
+    "splits": {
+      "train": 252,
+      "test": 56,
+      "validation": 35
+    },
+    "normalized_split_crossings": 0,
+    "split_classes": {
+      "Bills": {
+        "test": 8,
+        "train": 36,
+        "validation": 5
+      },
+      "Entertainment": {
+        "test": 8,
+        "train": 36,
+        "validation": 5
+      },
+      "Food": {
+        "test": 8,
+        "train": 36,
+        "validation": 5
+      },
+      "Health": {
+        "test": 8,
+        "train": 36,
+        "validation": 5
+      },
+      "Other": {
+        "test": 8,
+        "train": 36,
+        "validation": 5
+      },
+      "Shopping": {
+        "test": 8,
+        "train": 36,
+        "validation": 5
+      },
+      "Transport": {
+        "test": 8,
+        "train": 36,
+        "validation": 5
+      }
+    }
+  },
+  "data/arabic_expenses.csv": {
+    "rows": 2128,
+    "columns": [
+      "split",
+      "target_category",
+      "description"
+    ],
+    "exact_duplicate_rows": 0,
+    "blanks": {},
+    "empty_normalized": 0,
+    "unique_normalized": 2128,
+    "repeated_normalized_rows": 0,
+    "char_lengths": {
+      "count": 2128.0,
+      "mean": 30.43656015037594,
+      "std": 11.706636527908787,
+      "min": 7.0,
+      "1%": 9.0,
+      "50%": 29.0,
+      "95%": 51.0,
+      "99%": 62.0,
+      "max": 76.0
+    },
+    "labels": {
+      "Food": 304,
+      "Transport": 304,
+      "Bills": 304,
+      "Shopping": 304,
+      "Health": 304,
+      "Entertainment": 304,
+      "Other": 304
+    },
+    "normalized_label_conflicts": 0,
+    "splits": {
+      "train": 2016,
+      "validation": 56,
+      "test": 56
+    },
+    "normalized_split_crossings": 0,
+    "split_classes": {
+      "Bills": {
+        "test": 8,
+        "train": 288,
+        "validation": 8
+      },
+      "Entertainment": {
+        "test": 8,
+        "train": 288,
+        "validation": 8
+      },
+      "Food": {
+        "test": 8,
+        "train": 288,
+        "validation": 8
+      },
+      "Health": {
+        "test": 8,
+        "train": 288,
+        "validation": 8
+      },
+      "Other": {
+        "test": 8,
+        "train": 288,
+        "validation": 8
+      },
+      "Shopping": {
+        "test": 8,
+        "train": 288,
+        "validation": 8
+      },
+      "Transport": {
+        "test": 8,
+        "train": 288,
+        "validation": 8
+      }
+    }
+  },
+  "data/arabic_expense_sources.csv": {
+    "rows": 1996,
+    "columns": [
+      "description",
+      "origin",
+      "reference"
+    ],
+    "exact_duplicate_rows": 0,
+    "blanks": {
+      "reference": 371
+    },
+    "empty_normalized": 0,
+    "unique_normalized": 1996,
+    "repeated_normalized_rows": 0,
+    "char_lengths": {
+      "count": 1996.0,
+      "mean": 30.77755511022044,
+      "std": 11.920060269417066,
+      "min": 7.0,
+      "1%": 8.0,
+      "50%": 30.0,
+      "95%": 52.0,
+      "99%": 63.0,
+      "max": 76.0
+    }
+  },
+  "data/mixed_expenses.csv": {
+    "rows": 126,
+    "columns": [
+      "split",
+      "target_category",
+      "description"
+    ],
+    "exact_duplicate_rows": 0,
+    "blanks": {},
+    "empty_normalized": 0,
+    "unique_normalized": 126,
+    "repeated_normalized_rows": 0,
+    "char_lengths": {
+      "count": 126.0,
+      "mean": 19.53174603174603,
+      "std": 3.9185436232080053,
+      "min": 13.0,
+      "1%": 13.25,
+      "50%": 19.0,
+      "95%": 26.0,
+      "99%": 30.5,
+      "max": 43.0
+    },
+    "labels": {
+      "Food": 18,
+      "Transport": 18,
+      "Bills": 18,
+      "Shopping": 18,
+      "Health": 18,
+      "Entertainment": 18,
+      "Other": 18
+    },
+    "normalized_label_conflicts": 0,
+    "splits": {
+      "train": 84,
+      "validation": 21,
+      "test": 21
+    },
+    "normalized_split_crossings": 0,
+    "split_classes": {
+      "Bills": {
+        "test": 3,
+        "train": 12,
+        "validation": 3
+      },
+      "Entertainment": {
+        "test": 3,
+        "train": 12,
+        "validation": 3
+      },
+      "Food": {
+        "test": 3,
+        "train": 12,
+        "validation": 3
+      },
+      "Health": {
+        "test": 3,
+        "train": 12,
+        "validation": 3
+      },
+      "Other": {
+        "test": 3,
+        "train": 12,
+        "validation": 3
+      },
+      "Shopping": {
+        "test": 3,
+        "train": 12,
+        "validation": 3
+      },
+      "Transport": {
+        "test": 3,
+        "train": 12,
+        "validation": 3
+      }
+    }
+  },
+  "data/unified_expenses.csv": {
+    "rows": 40924,
+    "columns": [
+      "description",
+      "target_category",
+      "source",
+      "split",
+      "family"
+    ],
+    "exact_duplicate_rows": 0,
+    "blanks": {},
+    "empty_normalized": 0,
+    "unique_normalized": 26168,
+    "repeated_normalized_rows": 14756,
+    "char_lengths": {
+      "count": 40924.0,
+      "mean": 37.45191085915355,
+      "std": 14.024740986496289,
+      "min": 7.0,
+      "1%": 14.0,
+      "50%": 34.0,
+      "95%": 61.0,
+      "99%": 67.0,
+      "max": 81.0
+    },
+    "labels": {
+      "Other": 16074,
+      "Food": 7448,
+      "Transport": 4240,
+      "Shopping": 4054,
+      "Bills": 3512,
+      "Entertainment": 2864,
+      "Health": 2732
+    },
+    "normalized_label_conflicts": 0,
+    "splits": {
+      "train": 25152,
+      "validation": 8044,
+      "test": 7728
+    },
+    "normalized_split_crossings": 0,
+    "split_classes": {
+      "Bills": {
+        "test": 612,
+        "train": 2212,
+        "validation": 688
+      },
+      "Entertainment": {
+        "test": 495,
+        "train": 1848,
+        "validation": 521
+      },
+      "Food": {
+        "test": 1359,
+        "train": 4701,
+        "validation": 1388
+      },
+      "Health": {
+        "test": 508,
+        "train": 1730,
+        "validation": 494
+      },
+      "Other": {
+        "test": 3290,
+        "train": 9517,
+        "validation": 3267
+      },
+      "Shopping": {
+        "test": 656,
+        "train": 2417,
+        "validation": 981
+      },
+      "Transport": {
+        "test": 808,
+        "train": 2727,
+        "validation": 705
+      }
+    },
+    "family_split_crossings": 0,
+    "family_counts": {
+      "test": 4811,
+      "train": 14892,
+      "validation": 4790
+    },
+    "split_source": {
+      "arabic": {
+        "test": 56,
+        "train": 2072,
+        "validation": 56
+      },
+      "bank": {
+        "test": 7595,
+        "train": 22688,
+        "validation": 7932
+      },
+      "everyday": {
+        "test": 56,
+        "train": 308,
+        "validation": 35
+      },
+      "mixed": {
+        "test": 21,
+        "train": 84,
+        "validation": 21
+      }
+    },
+    "source_classes": {
+      "Bills": {
+        "arabic": 312,
+        "bank": 3125,
+        "everyday": 57,
+        "mixed": 18
+      },
+      "Entertainment": {
+        "arabic": 312,
+        "bank": 2477,
+        "everyday": 57,
+        "mixed": 18
+      },
+      "Food": {
+        "arabic": 312,
+        "bank": 7061,
+        "everyday": 57,
+        "mixed": 18
+      },
+      "Health": {
+        "arabic": 312,
+        "bank": 2345,
+        "everyday": 57,
+        "mixed": 18
+      },
+      "Other": {
+        "arabic": 312,
+        "bank": 15687,
+        "everyday": 57,
+        "mixed": 18
+      },
+      "Shopping": {
+        "arabic": 312,
+        "bank": 3667,
+        "everyday": 57,
+        "mixed": 18
+      },
+      "Transport": {
+        "arabic": 312,
+        "bank": 3853,
+        "everyday": 57,
+        "mixed": 18
+      }
+    },
+    "training_reader": {
+      "valid": true,
+      "rows": 40924
+    }
+  },
+  "data/scaled/v1/training_unified.csv": {
+    "rows": 280924,
+    "columns": [
+      "description",
+      "target_category",
+      "source",
+      "split",
+      "family",
+      "record_id"
+    ],
+    "exact_duplicate_rows": 0,
+    "blanks": {},
+    "empty_normalized": 0,
+    "unique_normalized": 266168,
+    "repeated_normalized_rows": 14756,
+    "char_lengths": {
+      "count": 280924.0,
+      "mean": 138.9742635018724,
+      "std": 50.53169125460803,
+      "min": 7.0,
+      "1%": 20.0,
+      "50%": 146.0,
+      "95%": 206.0,
+      "99%": 224.0,
+      "max": 275.0
+    },
+    "labels": {
+      "Other": 50361,
+      "Food": 41735,
+      "Transport": 38518,
+      "Shopping": 38341,
+      "Bills": 37799,
+      "Entertainment": 37151,
+      "Health": 37019
+    },
+    "normalized_label_conflicts": 0,
+    "splits": {
+      "train": 217152,
+      "validation": 32044,
+      "test": 31728
+    },
+    "normalized_split_crossings": 0,
+    "split_classes": {
+      "Bills": {
+        "test": 4041,
+        "train": 29641,
+        "validation": 4117
+      },
+      "Entertainment": {
+        "test": 3924,
+        "train": 29277,
+        "validation": 3950
+      },
+      "Food": {
+        "test": 4788,
+        "train": 32130,
+        "validation": 4817
+      },
+      "Health": {
+        "test": 3937,
+        "train": 29159,
+        "validation": 3923
+      },
+      "Other": {
+        "test": 6719,
+        "train": 36946,
+        "validation": 6696
+      },
+      "Shopping": {
+        "test": 4085,
+        "train": 29846,
+        "validation": 4410
+      },
+      "Transport": {
+        "test": 4234,
+        "train": 30153,
+        "validation": 4131
+      }
+    },
+    "family_split_crossings": 0,
+    "family_counts": {
+      "test": 4839,
+      "train": 15004,
+      "validation": 4818
+    },
+    "split_source": {
+      "arabic": {
+        "test": 8056,
+        "train": 66072,
+        "validation": 8056
+      },
+      "bank": {
+        "test": 7595,
+        "train": 22688,
+        "validation": 7932
+      },
+      "everyday": {
+        "test": 8056,
+        "train": 64308,
+        "validation": 8035
+      },
+      "mixed": {
+        "test": 8021,
+        "train": 64084,
+        "validation": 8021
+      }
+    },
+    "source_classes": {
+      "Bills": {
+        "arabic": 11741,
+        "bank": 3125,
+        "everyday": 11486,
+        "mixed": 11447
+      },
+      "Entertainment": {
+        "arabic": 11741,
+        "bank": 2477,
+        "everyday": 11486,
+        "mixed": 11447
+      },
+      "Food": {
+        "arabic": 11741,
+        "bank": 7061,
+        "everyday": 11486,
+        "mixed": 11447
+      },
+      "Health": {
+        "arabic": 11741,
+        "bank": 2345,
+        "everyday": 11486,
+        "mixed": 11447
+      },
+      "Other": {
+        "arabic": 11741,
+        "bank": 15687,
+        "everyday": 11486,
+        "mixed": 11447
+      },
+      "Shopping": {
+        "arabic": 11741,
+        "bank": 3667,
+        "everyday": 11486,
+        "mixed": 11447
+      },
+      "Transport": {
+        "arabic": 11738,
+        "bank": 3853,
+        "everyday": 11483,
+        "mixed": 11444
+      }
+    },
+    "training_reader": {
+      "valid": true,
+      "rows": 280924
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "dataset_sha256": "20dc81d3c8016b74b48b43afda74aad0f098ca66de7bb0caf0af0a5611787595",
+  "feature_count": 128173,
+  "parameters": {
+    "alpha": "0.5",
+    "class_prior": "None",
+    "fit_prior": "True",
+    "force_alpha": "True"
+  }
+}

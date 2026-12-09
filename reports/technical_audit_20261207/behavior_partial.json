@@ -1,0 +1,1293 @@
+{
+  "policy": {
+    "threshold": 0.6,
+    "model_hash_matches": true
+  },
+  "training_reader_malformed_partitions": {
+    "complete": {
+      "ok": true,
+      "value": 84,
+      "seconds": 0.021650700000463985
+    },
+    "missing_Bills_from_train": {
+      "ok": true,
+      "value": 80,
+      "seconds": 0.02026049999767565
+    },
+    "only_one_training_class": {
+      "ok": true,
+      "value": 60,
+      "seconds": 0.018394300001091324
+    },
+    "missing_Arabic_validation": {
+      "ok": true,
+      "value": 77,
+      "seconds": 0.019436800001130905
+    },
+    "empty_validation_Bills": {
+      "ok": true,
+      "value": 80,
+      "seconds": 0.022575400002097012
+    }
+  },
+  "standalone_cache_reload": {
+    "first": {
+      "version": "one"
+    },
+    "disk": {
+      "version": "two"
+    },
+    "next_read": {
+      "version": "one"
+    }
+  },
+  "http": [
+    {
+      "service": "api",
+      "input": null,
+      "status": 422,
+      "body": {
+        "error": "Provide a nonempty description string."
+      },
+      "seconds": 0.039339700000709854
+    },
+    {
+      "service": "api",
+      "input": "",
+      "status": 422,
+      "body": {
+        "error": "Provide a nonempty description string."
+      },
+      "seconds": 0.005440299999463605
+    },
+    {
+      "service": "api",
+      "input": "  ",
+      "status": 422,
+      "body": {
+        "error": "Provide a nonempty description string."
+      },
+      "seconds": 0.0048590999977022875
+    },
+    {
+      "service": "api",
+      "input": 4,
+      "status": 422,
+      "body": {
+        "error": "Provide a nonempty description string."
+      },
+      "seconds": 0.004558099997666432
+    },
+    {
+      "service": "api",
+      "input": [],
+      "status": 422,
+      "body": {
+        "error": "Provide a nonempty description string."
+      },
+      "seconds": 0.00464540000029956
+    },
+    {
+      "service": "api",
+      "input": "!!!",
+      "status": 422,
+      "body": {
+        "error": "Add more detail about what you bought or paid for."
+      },
+      "seconds": 0.2381472000015492
+    },
+    {
+      "service": "api",
+      "input": "12345",
+      "status": 422,
+      "body": {
+        "error": "Add more detail about what you bought or paid for."
+      },
+      "seconds": 0.007040399999823421
+    },
+    {
+      "service": "api",
+      "input": "qxzvqzxv",
+      "status": 200,
+      "body": {
+        "category": "Food",
+        "confidence": 0.2570270001888275
+      },
+      "seconds": 0.02928099999917322
+    },
+    {
+      "service": "api",
+      "input": "paid the electricity bill",
+      "status": 200,
+      "body": {
+        "category": "Bills",
+        "confidence": 0.867309033870697
+      },
+      "seconds": 0.023256799999217037
+    },
+    {
+      "service": "api",
+      "input": "دفعت فاتورة الإنترنت",
+      "status": 200,
+      "body": {
+        "category": "Bills",
+        "confidence": 0.9991949200630188
+      },
+      "seconds": 0.0262975000005099
+    },
+    {
+      "service": "api",
+      "input": "طلبت pizza للبيت",
+      "status": 200,
+      "body": {
+        "category": "Food",
+        "confidence": 0.8819549083709717
+      },
+      "seconds": 0.02747819999785861
+    },
+    {
+      "service": "api",
+      "input": "bought a ceramic plate from the supermarket",
+      "status": 200,
+      "body": {
+        "category": "Shopping",
+        "confidence": 0.4550606608390808
+      },
+      "seconds": 0.0285645999974804
+    },
+    {
+      "service": "api",
+      "input": "دفعت اشتراك نتفلكس",
+      "status": 200,
+      "body": {
+        "category": "Bills",
+        "confidence": 0.8412750363349915
+      },
+      "seconds": 0.029095100002450636
+    },
+    {
+      "service": "api",
+      "input": "coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee ",
+      "status": 200,
+      "body": {
+        "category": "Food",
+        "confidence": 0.9525414705276489
+      },
+      "seconds": 0.026428900000610156
+    },
+    {
+      "service": "api",
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "status": 200,
+      "body": {
+        "category": "Other",
+        "confidence": 0.4642298221588135
+      },
+      "seconds": 0.030818499999440974
+    },
+    {
+      "service": "api",
+      "raw": "b'{'",
+      "status": 400,
+      "body": "{\"error\":\"Expected a JSON body.\"}"
+    },
+    {
+      "service": "api",
+      "raw": "b'[]'",
+      "status": 422,
+      "body": "{\"error\":\"Provide a nonempty description string.\"}"
+    },
+    {
+      "service": "api",
+      "raw": "b'null'",
+      "status": 422,
+      "body": "{\"error\":\"Provide a nonempty description string.\"}"
+    },
+    {
+      "service": "api",
+      "raw": "b'\"string\"'",
+      "status": 422,
+      "body": "{\"error\":\"Provide a nonempty description string.\"}"
+    },
+    {
+      "service": "api",
+      "raw": "b'\\xff'",
+      "status": 400,
+      "body": "{\"error\":\"Expected a JSON body.\"}"
+    },
+    {
+      "service": "comparison",
+      "input": null,
+      "status": 422,
+      "body": {
+        "error": "Enter an expense description."
+      },
+      "seconds": 0.0049259000006713904
+    },
+    {
+      "service": "comparison",
+      "input": "",
+      "status": 422,
+      "body": {
+        "error": "Enter an expense description."
+      },
+      "seconds": 0.00518259999807924
+    },
+    {
+      "service": "comparison",
+      "input": "  ",
+      "status": 422,
+      "body": {
+        "error": "Enter an expense description."
+      },
+      "seconds": 0.006316100003459724
+    },
+    {
+      "service": "comparison",
+      "input": 4,
+      "status": 422,
+      "body": {
+        "error": "Enter an expense description."
+      },
+      "seconds": 0.006603300000278978
+    },
+    {
+      "service": "comparison",
+      "input": [],
+      "status": 422,
+      "body": {
+        "error": "Enter an expense description."
+      },
+      "seconds": 0.005262599999696249
+    },
+    {
+      "service": "comparison",
+      "input": "!!!",
+      "status": 422,
+      "body": {
+        "error": "Describe what you bought or paid for using words."
+      },
+      "seconds": 0.006487599999672966
+    },
+    {
+      "service": "comparison",
+      "input": "12345",
+      "status": 422,
+      "body": {
+        "error": "Describe what you bought or paid for using words."
+      },
+      "seconds": 0.0054086999989522155
+    },
+    {
+      "service": "comparison",
+      "input": "qxzvqzxv",
+      "status": 200,
+      "body": {
+        "results": [
+          {
+            "model": "Linear SVM",
+            "category": "Other",
+            "confidence": 0.5090123358418469,
+            "score_type": "Estimated probability",
+            "words": [],
+            "scores": {
+              "Bills": 0.03588108116892053,
+              "Entertainment": 0.006405756904140694,
+              "Food": 0.3034471534670688,
+              "Health": 0.002953296661087348,
+              "Other": 0.5090123358418469,
+              "Shopping": 0.14088283076838704,
+              "Transport": 0.0014175451885486648
+            }
+          },
+          {
+            "model": "Logistic Regression",
+            "category": "Other",
+            "confidence": 0.2466105818748474,
+            "score_type": "Estimated probability",
+            "words": [],
+            "scores": {
+              "Bills": 0.05066664144396782,
+              "Entertainment": 0.08664921671152115,
+              "Food": 0.24490691721439362,
+              "Health": 0.11645319312810898,
+              "Other": 0.2466105818748474,
+              "Shopping": 0.1934092491865158,
+              "Transport": 0.06130422279238701
+            }
+          },
+          {
+            "model": "Voting (Hard)",
+            "category": "Other",
+            "confidence": 1.0,
+            "score_type": "Vote share",
+            "words": [],
+            "scores": {
+              "Bills": 0.0,
+              "Entertainment": 0.0,
+              "Food": 0.0,
+              "Health": 0.0,
+              "Other": 1.0,
+              "Shopping": 0.0,
+              "Transport": 0.0
+            }
+          }
+        ]
+      },
+      "seconds": 1.2980962000001455
+    },
+    {
+      "service": "comparison",
+      "input": "paid the electricity bill",
+      "status": 200,
+      "body": {
+        "results": [
+          {
+            "model": "Linear SVM",
+            "category": "Bills",
+            "confidence": 0.9667147715949813,
+            "score_type": "Estimated probability",
+            "words": [
+              "electricity",
+              "bill",
+              "the"
+            ],
+            "scores": {
+              "Bills": 0.9667147715949813,
+              "Entertainment": 2.4046580532387695e-05,
+              "Food": 5.42110070258789e-05,
+              "Health": 5.126815024677656e-07,
+              "Other": 0.017536291964030667,
+              "Shopping": 0.0003383054620808658,
+              "Transport": 0.015331860709846573
+            }
+          },
+          {
+            "model": "Logistic Regression",
+            "category": "Bills",
+            "confidence": 0.9984442591667175,
+            "score_type": "Estimated probability",
+            "words": [
+              "electricity",
+              "bill"
+            ],
+            "scores": {
+              "Bills": 0.9984442591667175,
+              "Entertainment": 5.226757639320567e-05,
+              "Food": 6.987647793721408e-05,
+              "Health": 0.0001348424848401919,
+              "Other": 0.0004717353149317205,
+              "Shopping": 0.00022789035574533045,
+              "Transport": 0.0005991921643726528
+            }
+          },
+          {
+            "model": "Voting (Hard)",
+            "category": "Bills",
+            "confidence": 1.0,
+            "score_type": "Vote share",
+            "words": [
+              "electricity"
+            ],
+            "scores": {
+              "Bills": 1.0,
+              "Entertainment": 0.0,
+              "Food": 0.0,
+              "Health": 0.0,
+              "Other": 0.0,
+              "Shopping": 0.0,
+              "Transport": 0.0
+            }
+          }
+        ]
+      },
+      "seconds": 0.020999700001993915
+    },
+    {
+      "service": "comparison",
+      "input": "دفعت فاتورة الإنترنت",
+      "status": 200,
+      "body": {
+        "results": [
+          {
+            "model": "Linear SVM",
+            "category": "Bills",
+            "confidence": 0.999346356555197,
+            "score_type": "Estimated probability",
+            "words": [
+              "فاتورة",
+              "الإنترنت",
+              "دفعت"
+            ],
+            "scores": {
+              "Bills": 0.999346356555197,
+              "Entertainment": 1.688252347808095e-05,
+              "Food": 0.0001822164752770053,
+              "Health": 5.46496103189146e-07,
+              "Other": 0.0001497998171412714,
+              "Shopping": 0.0002955869040863939,
+              "Transport": 8.6112287170669e-06
+            }
+          },
+          {
+            "model": "Logistic Regression",
+            "category": "Bills",
+            "confidence": 0.9997840523719788,
+            "score_type": "Estimated probability",
+            "words": [
+              "الإنترنت",
+              "فاتورة"
+            ],
+            "scores": {
+              "Bills": 0.9997840523719788,
+              "Entertainment": 2.7002854039892554e-05,
+              "Food": 2.9970671675982885e-05,
+              "Health": 5.6165594287449494e-05,
+              "Other": 3.7013778637629e-05,
+              "Shopping": 2.580818545538932e-05,
+              "Transport": 3.987894888268784e-05
+            }
+          },
+          {
+            "model": "Voting (Hard)",
+            "category": "Bills",
+            "confidence": 1.0,
+            "score_type": "Vote share",
+            "words": [],
+            "scores": {
+              "Bills": 1.0,
+              "Entertainment": 0.0,
+              "Food": 0.0,
+              "Health": 0.0,
+              "Other": 0.0,
+              "Shopping": 0.0,
+              "Transport": 0.0
+            }
+          }
+        ]
+      },
+      "seconds": 0.02069140000094194
+    },
+    {
+      "service": "comparison",
+      "input": "طلبت pizza للبيت",
+      "status": 200,
+      "body": {
+        "results": [
+          {
+            "model": "Linear SVM",
+            "category": "Food",
+            "confidence": 0.8238139196288076,
+            "score_type": "Estimated probability",
+            "words": [
+              "pizza"
+            ],
+            "scores": {
+              "Bills": 0.01215401614041668,
+              "Entertainment": 0.00024464424013181024,
+              "Food": 0.8238139196288076,
+              "Health": 3.015918960746272e-06,
+              "Other": 0.0016010753747710135,
+              "Shopping": 0.16215832294064328,
+              "Transport": 2.5005756268914892e-05
+            }
+          },
+          {
+            "model": "Logistic Regression",
+            "category": "Food",
+            "confidence": 0.8923640847206116,
+            "score_type": "Estimated probability",
+            "words": [
+              "pizza"
+            ],
+            "scores": {
+              "Bills": 0.015648575499653816,
+              "Entertainment": 0.008990333415567875,
+              "Food": 0.8923640847206116,
+              "Health": 0.010485523380339146,
+              "Other": 0.00894678384065628,
+              "Shopping": 0.0577877014875412,
+              "Transport": 0.005777075421065092
+            }
+          },
+          {
+            "model": "Voting (Hard)",
+            "category": "Food",
+            "confidence": 1.0,
+            "score_type": "Vote share",
+            "words": [
+              "pizza"
+            ],
+            "scores": {
+              "Bills": 0.0,
+              "Entertainment": 0.0,
+              "Food": 1.0,
+              "Health": 0.0,
+              "Other": 0.0,
+              "Shopping": 0.0,
+              "Transport": 0.0
+            }
+          }
+        ]
+      },
+      "seconds": 0.019502899998769863
+    },
+    {
+      "service": "comparison",
+      "input": "bought a ceramic plate from the supermarket",
+      "status": 200,
+      "body": {
+        "results": [
+          {
+            "model": "Linear SVM",
+            "category": "Shopping",
+            "confidence": 0.8205554679107415,
+            "score_type": "Estimated probability",
+            "words": [
+              "ceramic",
+              "bought",
+              "plate"
+            ],
+            "scores": {
+              "Bills": 0.0020287381310246286,
+              "Entertainment": 9.990092044555207e-05,
+              "Food": 0.17640891215089308,
+              "Health": 1.2577256784871488e-05,
+              "Other": 0.0007193211170536275,
+              "Shopping": 0.8205554679107415,
+              "Transport": 0.00017508251305658334
+            }
+          },
+          {
+            "model": "Logistic Regression",
+            "category": "Shopping",
+            "confidence": 0.9700432419776917,
+            "score_type": "Estimated probability",
+            "words": [
+              "bought",
+              "plate",
+              "ceramic"
+            ],
+            "scores": {
+              "Bills": 0.0005833145114593208,
+              "Entertainment": 0.0016772139351814985,
+              "Food": 0.023931121453642845,
+              "Health": 0.0016946805408224463,
+              "Other": 0.0006095609860494733,
+              "Shopping": 0.9700432419776917,
+              "Transport": 0.0014608592027798295
+            }
+          },
+          {
+            "model": "Voting (Hard)",
+            "category": "Shopping",
+            "confidence": 1.0,
+            "score_type": "Vote share",
+            "words": [],
+            "scores": {
+              "Bills": 0.0,
+              "Entertainment": 0.0,
+              "Food": 0.0,
+              "Health": 0.0,
+              "Other": 0.0,
+              "Shopping": 1.0,
+              "Transport": 0.0
+            }
+          }
+        ]
+      },
+      "seconds": 0.022019199997885153
+    },
+    {
+      "service": "comparison",
+      "input": "دفعت اشتراك نتفلكس",
+      "status": 200,
+      "body": {
+        "results": [
+          {
+            "model": "Linear SVM",
+            "category": "Bills",
+            "confidence": 0.7502129082331103,
+            "score_type": "Estimated probability",
+            "words": [
+              "اشتراك",
+              "نتفلكس"
+            ],
+            "scores": {
+              "Bills": 0.7502129082331103,
+              "Entertainment": 0.07850210834332742,
+              "Food": 0.0002386399036048531,
+              "Health": 6.50096089317672e-07,
+              "Other": 0.03964403418769977,
+              "Shopping": 0.00019320672744158358,
+              "Transport": 0.13120845250872692
+            }
+          },
+          {
+            "model": "Logistic Regression",
+            "category": "Bills",
+            "confidence": 0.8213436007499695,
+            "score_type": "Estimated probability",
+            "words": [
+              "اشتراك"
+            ],
+            "scores": {
+              "Bills": 0.8213436007499695,
+              "Entertainment": 0.05088994279503822,
+              "Food": 0.003695596707984805,
+              "Health": 0.003850457491353154,
+              "Other": 0.01767132803797722,
+              "Shopping": 0.002114304807037115,
+              "Transport": 0.1004348173737526
+            }
+          },
+          {
+            "model": "Voting (Hard)",
+            "category": "Bills",
+            "confidence": 1.0,
+            "score_type": "Vote share",
+            "words": [
+              "اشتراك"
+            ],
+            "scores": {
+              "Bills": 1.0,
+              "Entertainment": 0.0,
+              "Food": 0.0,
+              "Health": 0.0,
+              "Other": 0.0,
+              "Shopping": 0.0,
+              "Transport": 0.0
+            }
+          }
+        ]
+      },
+      "seconds": 0.023081299998011673
+    },
+    {
+      "service": "comparison",
+      "input": "coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee ",
+      "status": 422,
+      "body": {
+        "error": "Use at most 1000 characters per expense."
+      },
+      "seconds": 0.005144099999597529
+    },
+    {
+      "service": "comparison",
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "status": 422,
+      "body": {
+        "error": "Use at most 1000 characters per expense."
+      },
+      "seconds": 0.006074600001738872
+    },
+    {
+      "service": "comparison",
+      "raw": "b'{'",
+      "status": 400,
+      "body": "{\"error\":\"Provide a JSON object with a description.\"}"
+    },
+    {
+      "service": "comparison",
+      "raw": "b'[]'",
+      "status": 422,
+      "body": "{\"error\":\"Enter an expense description.\"}"
+    },
+    {
+      "service": "comparison",
+      "raw": "b'null'",
+      "status": 422,
+      "body": "{\"error\":\"Enter an expense description.\"}"
+    },
+    {
+      "service": "comparison",
+      "raw": "b'\"string\"'",
+      "status": 422,
+      "body": "{\"error\":\"Enter an expense description.\"}"
+    },
+    {
+      "service": "comparison",
+      "raw": "b'\\xff'",
+      "status": 400,
+      "body": "{\"error\":\"Provide a JSON object with a description.\"}"
+    },
+    {
+      "service": "violet",
+      "input": null,
+      "status": 422,
+      "body": {
+        "error": "Enter an expense description up to 1000 characters long."
+      },
+      "seconds": 0.005078199999843491
+    },
+    {
+      "service": "violet",
+      "input": "",
+      "status": 200,
+      "body": {
+        "mode": "unified",
+        "results": [
+          {
+            "name": "Unified",
+            "category": null,
+            "score": null,
+            "score_kind": null,
+            "scores": {},
+            "words": [],
+            "review": {
+              "status": "Needs review",
+              "reason": "Blank description"
+            },
+            "error": null
+          }
+        ]
+      },
+      "seconds": 0.004932200001348974
+    },
+    {
+      "service": "violet",
+      "input": "  ",
+      "status": 200,
+      "body": {
+        "mode": "unified",
+        "results": [
+          {
+            "name": "Unified",
+            "category": null,
+            "score": null,
+            "score_kind": null,
+            "scores": {},
+            "words": [],
+            "review": {
+              "status": "Needs review",
+              "reason": "Blank description"
+            },
+            "error": null
+          }
+        ]
+      },
+      "seconds": 0.005409099998360034
+    },
+    {
+      "service": "violet",
+      "input": 4,
+      "status": 422,
+      "body": {
+        "error": "Enter an expense description up to 1000 characters long."
+      },
+      "seconds": 0.005474900000990601
+    },
+    {
+      "service": "violet",
+      "input": [],
+      "status": 422,
+      "body": {
+        "error": "Enter an expense description up to 1000 characters long."
+      },
+      "seconds": 0.005354000000806991
+    },
+    {
+      "service": "violet",
+      "input": "!!!",
+      "status": 200,
+      "body": {
+        "mode": "unified",
+        "results": [
+          {
+            "name": "Unified",
+            "category": null,
+            "score": null,
+            "score_kind": null,
+            "scores": {},
+            "words": [],
+            "review": {
+              "status": "Needs review",
+              "reason": "No recognized words"
+            },
+            "error": null
+          }
+        ]
+      },
+      "seconds": 0.007257799999933923
+    },
+    {
+      "service": "violet",
+      "input": "12345",
+      "status": 200,
+      "body": {
+        "mode": "unified",
+        "results": [
+          {
+            "name": "Unified",
+            "category": null,
+            "score": null,
+            "score_kind": null,
+            "scores": {},
+            "words": [],
+            "review": {
+              "status": "Needs review",
+              "reason": "No recognized words"
+            },
+            "error": null
+          }
+        ]
+      },
+      "seconds": 0.0072208999990834855
+    },
+    {
+      "service": "violet",
+      "input": "qxzvqzxv",
+      "status": 200,
+      "body": {
+        "mode": "unified",
+        "results": [
+          {
+            "name": "Unified",
+            "category": "Food",
+            "score": 0.2570270001888275,
+            "score_kind": "Estimated probability",
+            "words": [],
+            "scores": {
+              "Bills": 0.048881400376558304,
+              "Entertainment": 0.08333790302276611,
+              "Food": 0.2570270001888275,
+              "Health": 0.09490727633237839,
+              "Other": 0.2534143924713135,
+              "Shopping": 0.18579639494419098,
+              "Transport": 0.07663562148809433
+            },
+            "review": {
+              "status": "Needs review",
+              "reason": "Confidence below 60%"
+            },
+            "error": null
+          }
+        ]
+      },
+      "seconds": 0.03045140000176616
+    },
+    {
+      "service": "violet",
+      "input": "paid the electricity bill",
+      "status": 200,
+      "body": {
+        "mode": "unified",
+        "results": [
+          {
+            "name": "Unified",
+            "category": "Bills",
+            "score": 0.867309033870697,
+            "score_kind": "Estimated probability",
+            "words": [
+              "electricity",
+              "paid the",
+              "bill"
+            ],
+            "scores": {
+              "Bills": 0.867309033870697,
+              "Entertainment": 0.004245429299771786,
+              "Food": 0.006831435486674309,
+              "Health": 0.004777358844876289,
+              "Other": 0.03827701136469841,
+              "Shopping": 0.0025893556885421276,
+              "Transport": 0.07597029954195023
+            },
+            "review": {
+              "status": "Accepted",
+              "reason": ""
+            },
+            "error": null
+          }
+        ]
+      },
+      "seconds": 0.03389029999743798
+    },
+    {
+      "service": "violet",
+      "input": "دفعت فاتورة الإنترنت",
+      "status": 200,
+      "body": {
+        "mode": "unified",
+        "results": [
+          {
+            "name": "Unified",
+            "category": "Bills",
+            "score": 0.9991949200630188,
+            "score_kind": "Estimated probability",
+            "words": [
+              "فاتورة",
+              "الإنترنت",
+              "دفعت"
+            ],
+            "scores": {
+              "Bills": 0.9991949200630188,
+              "Entertainment": 0.00011213494144612923,
+              "Food": 6.786089215893298e-05,
+              "Health": 0.00018668893608264625,
+              "Other": 0.00020745994697790593,
+              "Shopping": 5.2058396249776706e-05,
+              "Transport": 0.00017895185737870634
+            },
+            "review": {
+              "status": "Accepted",
+              "reason": ""
+            },
+            "error": null
+          }
+        ]
+      },
+      "seconds": 0.03493010000238428
+    },
+    {
+      "service": "violet",
+      "input": "طلبت pizza للبيت",
+      "status": 200,
+      "body": {
+        "mode": "unified",
+        "results": [
+          {
+            "name": "Unified",
+            "category": "Food",
+            "score": 0.8819549083709717,
+            "score_kind": "Estimated probability",
+            "words": [
+              "pizza",
+              "pizza للبيت",
+              "طلبت pizza"
+            ],
+            "scores": {
+              "Bills": 0.014731558971107006,
+              "Entertainment": 0.0074842749163508415,
+              "Food": 0.8819549083709717,
+              "Health": 0.010333624668419361,
+              "Other": 0.010056115686893463,
+              "Shopping": 0.07027948647737503,
+              "Transport": 0.005160007160156965
+            },
+            "review": {
+              "status": "Accepted",
+              "reason": ""
+            },
+            "error": null
+          }
+        ]
+      },
+      "seconds": 0.031105900001421105
+    },
+    {
+      "service": "violet",
+      "input": "bought a ceramic plate from the supermarket",
+      "status": 200,
+      "body": {
+        "mode": "unified",
+        "results": [
+          {
+            "name": "Unified",
+            "category": "Shopping",
+            "score": 0.4550606608390808,
+            "score_kind": "Estimated probability",
+            "words": [
+              "bought",
+              "bought ceramic",
+              "ceramic"
+            ],
+            "scores": {
+              "Bills": 0.016593966633081436,
+              "Entertainment": 0.03536755591630936,
+              "Food": 0.29643985629081726,
+              "Health": 0.07048741728067398,
+              "Other": 0.062237903475761414,
+              "Shopping": 0.4550606608390808,
+              "Transport": 0.06381263583898544
+            },
+            "review": {
+              "status": "Needs review",
+              "reason": "Confidence below 60%"
+            },
+            "error": null
+          }
+        ]
+      },
+      "seconds": 0.031104000001505483
+    },
+    {
+      "service": "violet",
+      "input": "دفعت اشتراك نتفلكس",
+      "status": 200,
+      "body": {
+        "mode": "unified",
+        "results": [
+          {
+            "name": "Unified",
+            "category": "Bills",
+            "score": 0.8412750363349915,
+            "score_kind": "Estimated probability",
+            "words": [
+              "اشتراك",
+              "دفعت",
+              "دفعت اشتراك"
+            ],
+            "scores": {
+              "Bills": 0.8412750363349915,
+              "Entertainment": 0.03161744773387909,
+              "Food": 0.0011901573743671179,
+              "Health": 0.0031234805937856436,
+              "Other": 0.032123077660799026,
+              "Shopping": 0.0008953195065259933,
+              "Transport": 0.08977553993463516
+            },
+            "review": {
+              "status": "Accepted",
+              "reason": ""
+            },
+            "error": null
+          }
+        ]
+      },
+      "seconds": 0.0357280999996874
+    },
+    {
+      "service": "violet",
+      "input": "coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee coffee ",
+      "status": 422,
+      "body": {
+        "error": "Enter an expense description up to 1000 characters long."
+      },
+      "seconds": 0.0047766999996383674
+    },
+    {
+      "service": "violet",
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "status": 422,
+      "body": {
+        "error": "Enter an expense description up to 1000 characters long."
+      },
+      "seconds": 0.005100900001707487
+    },
+    {
+      "service": "violet",
+      "raw": "b'{'",
+      "status": 400,
+      "body": "{\"error\":\"Send a JSON object with a description and mode.\"}"
+    },
+    {
+      "service": "violet",
+      "raw": "b'[]'",
+      "status": 400,
+      "body": "{\"error\":\"Send a JSON object with a description and mode.\"}"
+    },
+    {
+      "service": "violet",
+      "raw": "b'null'",
+      "status": 400,
+      "body": "{\"error\":\"Send a JSON object with a description and mode.\"}"
+    },
+    {
+      "service": "violet",
+      "raw": "b'\"string\"'",
+      "status": 400,
+      "body": "{\"error\":\"Send a JSON object with a description and mode.\"}"
+    },
+    {
+      "service": "violet",
+      "raw": "b'\\xff'",
+      "status": 400,
+      "body": "{\"error\":\"Send a JSON object with a description and mode.\"}"
+    }
+  ],
+  "csv": [
+    {
+      "case": "empty",
+      "bytes": 0,
+      "status": 422,
+      "body": {
+        "error": "CSV needs a header row."
+      }
+    },
+    {
+      "case": "header_only",
+      "bytes": 12,
+      "status": 200,
+      "body": {
+        "header": [
+          "description",
+          "predicted_category",
+          "confidence",
+          "review_status",
+          "review_reason"
+        ],
+        "rows": [],
+        "row_count": 0,
+        "csv_prefix": "﻿description,predicted_category,confidence,review_status,review_reason\r\n"
+      }
+    },
+    {
+      "case": "more_cells",
+      "bytes": 24,
+      "status": 422,
+      "body": {
+        "error": "More values than columns on line 2."
+      }
+    },
+    {
+      "case": "ragged",
+      "bytes": 25,
+      "status": 200,
+      "body": {
+        "header": [
+          "description",
+          "amount",
+          "predicted_category",
+          "confidence",
+          "review_status",
+          "review_reason"
+        ],
+        "rows": [
+          [
+            "pizza",
+            "",
+            "Food",
+            0.9771507978439331,
+            "Accepted",
+            ""
+          ]
+        ],
+        "row_count": 1,
+        "csv_prefix": "﻿description,amount,predicted_category,confidence,review_status,review_reason\r\npizza,,Food,0.9771507978439331,Accepted,\r\n"
+      }
+    },
+    {
+      "case": "duplicate_header",
+      "bytes": 35,
+      "status": 200,
+      "body": {
+        "header": [
+          "description",
+          "description",
+          "predicted_category",
+          "confidence",
+          "review_status",
+          "review_reason"
+        ],
+        "rows": [
+          [
+            "pizza",
+            "taxi",
+            "Food",
+            0.9771507978439331,
+            "Accepted",
+            ""
+          ]
+        ],
+        "row_count": 1,
+        "csv_prefix": "﻿description,description,predicted_category,confidence,review_status,review_reason\r\npizza,taxi,Food,0.9771507978439331,Accepted,\r\n"
+      }
+    },
+    {
+      "case": "quoted_newline",
+      "bytes": 27,
+      "status": 200,
+      "body": {
+        "header": [
+          "description",
+          "predicted_category",
+          "confidence",
+          "review_status",
+          "review_reason"
+        ],
+        "rows": [
+          [
+            "pizza\ncoffee",
+            "Food",
+            0.99576735496521,
+            "Accepted",
+            ""
+          ]
+        ],
+        "row_count": 1,
+        "csv_prefix": "﻿description,predicted_category,confidence,review_status,review_reason\r\n\"pizza\ncoffee\",Food,0.99576735496521,Accepted,\r\n"
+      }
+    },
+    {
+      "case": "blank_line",
+      "bytes": 19,
+      "status": 200,
+      "body": {
+        "header": [
+          "description",
+          "predicted_category",
+          "confidence",
+          "review_status",
+          "review_reason"
+        ],
+        "rows": [
+          [
+            "",
+            "",
+            null,
+            "Needs review",
+            "Blank description"
+          ],
+          [
+            "pizza",
+            "Food",
+            0.9771507978439331,
+            "Accepted",
+            ""
+          ]
+        ],
+        "row_count": 2,
+        "csv_prefix": "﻿description,predicted_category,confidence,review_status,review_reason\r\n,,,Needs review,Blank description\r\npizza,Food,0.9771507978439331,Accepted,\r\n"
+      }
+    },
+    {
+      "case": "formula",
+      "bytes": 24,
+      "status": 200,
+      "body": {
+        "header": [
+          "description",
+          "predicted_category",
+          "confidence",
+          "review_status",
+          "review_reason"
+        ],
+        "rows": [
+          [
+            "=SUM(1,2)",
+            "Food",
+            0.7437877058982849,
+            "Accepted",
+            ""
+          ]
+        ],
+        "row_count": 1,
+        "csv_prefix": "﻿description,predicted_category,confidence,review_status,review_reason\r\n\"=SUM(1,2)\",Food,0.7437877058982849,Accepted,\r\n"
+      }
+    },
+    {
+      "case": "bad_quote",
+      "bytes": 26,
+      "status": 422,
+      "body": {
+        "error": "unexpected end of data"
+      }
+    },
+    {
+      "case": "long_field",
+      "bytes": 150013,
+      "status": 422,
+      "body": {
+        "error": "field larger than field limit (131072)"
+      }
+    },
+    {
+      "case": "non_utf8",
+      "bytes": 14,
+      "status": 422,
+      "body": {
+        "error": "Save the CSV as UTF-8 and upload it again."
+      }
+    }
+  ]
+}

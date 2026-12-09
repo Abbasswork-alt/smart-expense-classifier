@@ -1,0 +1,19 @@
+{
+  "deployed": true,
+  "model_file": "models/comparison_top3.joblib",
+  "winners": [
+    "Linear SVM",
+    "Logistic Regression",
+    "Voting (Hard)"
+  ],
+  "dataset_sha256": "20dc81d3c8016b74b48b43afda74aad0f098ca66de7bb0caf0af0a5611787595",
+  "previous_best_on_expanded_validation": 0.8327386611190348,
+  "new_best_on_expanded_validation": 0.9287815349998814,
+  "standalone_unified_replaced": false,
+  "android_assets_replaced": false,
+  "known_limitations": [
+    "Synthetic evaluation; no independent authentic benchmark.",
+    "English ceramic plate probe misclassified by SVM.",
+    "SVM loses two correct classifications on the original 56 English test notes."
+  ]
+}

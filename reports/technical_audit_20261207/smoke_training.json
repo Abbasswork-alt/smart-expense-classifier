@@ -1,0 +1,273 @@
+{
+  "training_rows": 1960,
+  "validation_rows": 840,
+  "sampling": "70 train and 30 validation per source/class, capped at availability; random_state 20261207",
+  "shape": [
+    1960,
+    32917
+  ],
+  "validation_shape": [
+    840,
+    32917
+  ],
+  "dtype": "float32",
+  "nnz": 479527,
+  "zero_val": 0,
+  "feature_seconds": 0.7856001000000106,
+  "fit_seconds": 1.028055899998435,
+  "params": {
+    "C": 8,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": 0.0,
+    "max_iter": 500,
+    "n_jobs": null,
+    "penalty": "deprecated",
+    "random_state": 42,
+    "solver": "saga",
+    "tol": 0.001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "n_iter": [
+    42
+  ],
+  "warnings": [],
+  "metrics": {
+    "rows": 840,
+    "correct": 674,
+    "accuracy": 0.8023809523809524,
+    "macro_f1": 0.7936890888948362
+  },
+  "majority": {
+    "rows": 840,
+    "correct": 120,
+    "accuracy": 0.14285714285714285,
+    "macro_f1": 0.03571428571428571
+  },
+  "naive_bayes": {
+    "rows": 840,
+    "correct": 647,
+    "accuracy": 0.7702380952380953,
+    "macro_f1": 0.7594112175230076
+  },
+  "deployed": {
+    "rows": 840,
+    "correct": 678,
+    "accuracy": 0.8071428571428572,
+    "macro_f1": 0.7939300019716022
+  },
+  "by_source": {
+    "arabic": {
+      "rows": 210,
+      "correct": 166,
+      "accuracy": 0.7904761904761904,
+      "macro_f1": 0.7690726793260586
+    },
+    "bank": {
+      "rows": 210,
+      "correct": 149,
+      "accuracy": 0.7095238095238096,
+      "macro_f1": 0.7080491091485123
+    },
+    "everyday": {
+      "rows": 210,
+      "correct": 185,
+      "accuracy": 0.8809523809523809,
+      "macro_f1": 0.8803002774943918
+    },
+    "mixed": {
+      "rows": 210,
+      "correct": 174,
+      "accuracy": 0.8285714285714286,
+      "macro_f1": 0.8100325665584063
+    }
+  },
+  "per_class": {
+    "Bills": {
+      "precision": 0.9140625,
+      "recall": 0.975,
+      "f1-score": 0.9435483870967742,
+      "support": 120.0
+    },
+    "Entertainment": {
+      "precision": 0.9067796610169492,
+      "recall": 0.8916666666666667,
+      "f1-score": 0.8991596638655462,
+      "support": 120.0
+    },
+    "Food": {
+      "precision": 0.6585365853658537,
+      "recall": 0.9,
+      "f1-score": 0.7605633802816901,
+      "support": 120.0
+    },
+    "Health": {
+      "precision": 0.9421487603305785,
+      "recall": 0.95,
+      "f1-score": 0.946058091286307,
+      "support": 120.0
+    },
+    "Other": {
+      "precision": 0.85,
+      "recall": 0.5666666666666667,
+      "f1-score": 0.68,
+      "support": 120.0
+    },
+    "Shopping": {
+      "precision": 0.8153846153846154,
+      "recall": 0.44166666666666665,
+      "f1-score": 0.572972972972973,
+      "support": 120.0
+    },
+    "Transport": {
+      "precision": 0.6524390243902439,
+      "recall": 0.8916666666666667,
+      "f1-score": 0.7535211267605634,
+      "support": 120.0
+    },
+    "accuracy": 0.8023809523809524,
+    "macro avg": {
+      "precision": 0.8199073066411772,
+      "recall": 0.8023809523809523,
+      "f1-score": 0.7936890888948362,
+      "support": 840.0
+    },
+    "weighted avg": {
+      "precision": 0.8199073066411772,
+      "recall": 0.8023809523809524,
+      "f1-score": 0.7936890888948362,
+      "support": 840.0
+    }
+  },
+  "tiny": {
+    "rows": 42,
+    "correct": 42,
+    "accuracy": 1.0,
+    "macro_f1": 1.0
+  },
+  "forward_backward_equivalent": {
+    "one_epoch_loss": 1.0928127744429783,
+    "uniform_loss": 1.9459101490553132,
+    "weight_norm": 8.048117929185638,
+    "analytic_gradient": -0.018966319951771976,
+    "finite_difference": -0.01896631995901288,
+    "absolute_error": 7.2409023221808866e-12,
+    "probability_forward_delta": 0.0,
+    "row_sum_error": 2.384185791015625e-07,
+    "all_finite": true,
+    "expected_one_epoch_warnings": [
+      "The max_iter was reached which means the coef_ did not converge"
+    ]
+  },
+  "seeds": [
+    {
+      "seed": 17,
+      "rows": 840,
+      "correct": 673,
+      "accuracy": 0.8011904761904762,
+      "macro_f1": 0.7920398128061474,
+      "coefficient_delta": 0.07208490371704102,
+      "warnings": []
+    },
+    {
+      "seed": 42,
+      "rows": 840,
+      "correct": 674,
+      "accuracy": 0.8023809523809524,
+      "macro_f1": 0.7936890888948362,
+      "coefficient_delta": 0.0,
+      "warnings": []
+    },
+    {
+      "seed": 91,
+      "rows": 840,
+      "correct": 674,
+      "accuracy": 0.8023809523809524,
+      "macro_f1": 0.7932066031938455,
+      "coefficient_delta": 0.09345731139183044,
+      "warnings": []
+    }
+  ],
+  "shuffled": [
+    {
+      "seed": 17,
+      "rows": 840,
+      "correct": 112,
+      "accuracy": 0.13333333333333333,
+      "macro_f1": 0.12997038200612637
+    },
+    {
+      "seed": 42,
+      "rows": 840,
+      "correct": 107,
+      "accuracy": 0.12738095238095237,
+      "macro_f1": 0.12845120759120326
+    },
+    {
+      "seed": 91,
+      "rows": 840,
+      "correct": 119,
+      "accuracy": 0.14166666666666666,
+      "macro_f1": 0.1397464848761719
+    }
+  ],
+  "round_trip": {
+    "labels_equal": true,
+    "probability_delta": 0.0
+  },
+  "iteration_curve": [
+    {
+      "cap": 1,
+      "seconds": 0.02974279999762075,
+      "train_loss": 0.3039819002151489,
+      "validation_loss": 1.0813226699829102,
+      "rows": 840,
+      "correct": 574,
+      "accuracy": 0.6833333333333333,
+      "macro_f1": 0.657243355245748,
+      "warnings": [
+        "The max_iter was reached which means the coef_ did not converge"
+      ]
+    },
+    {
+      "cap": 4,
+      "seconds": 0.10115010000299662,
+      "train_loss": 0.0937880352139473,
+      "validation_loss": 0.8177988529205322,
+      "rows": 840,
+      "correct": 660,
+      "accuracy": 0.7857142857142857,
+      "macro_f1": 0.7762911801960886,
+      "warnings": [
+        "The max_iter was reached which means the coef_ did not converge"
+      ]
+    },
+    {
+      "cap": 16,
+      "seconds": 0.43755139999848325,
+      "train_loss": 0.0739932581782341,
+      "validation_loss": 0.8189941644668579,
+      "rows": 840,
+      "correct": 674,
+      "accuracy": 0.8023809523809524,
+      "macro_f1": 0.7944822600269015,
+      "warnings": [
+        "The max_iter was reached which means the coef_ did not converge"
+      ]
+    },
+    {
+      "cap": 64,
+      "seconds": 1.124260399999912,
+      "train_loss": 0.07379186153411865,
+      "validation_loss": 0.8194164633750916,
+      "rows": 840,
+      "correct": 674,
+      "accuracy": 0.8023809523809524,
+      "macro_f1": 0.7936890888948362,
+      "warnings": []
+    }
+  ]
+}

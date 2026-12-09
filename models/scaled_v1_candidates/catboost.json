@@ -1,0 +1,22 @@
+{
+  "dataset_sha256": "20dc81d3c8016b74b48b43afda74aad0f098ca66de7bb0caf0af0a5611787595",
+  "feature_count": 128173,
+  "parameters": {
+    "memory": "None",
+    "steps": "[('selection', SelectKBest(k=1500, score_func=<function chi2 at 0x000001CECC8345E0>)), ('classifier', CatBoostClassifier(allow_writing_files=False, depth=5, iterations=180, learning_rate=0.15, loss_function='MultiClass', random_seed=42, thread_count=4, verbose=False))]",
+    "transform_input": "None",
+    "verbose": "False",
+    "selection": "SelectKBest(k=1500, score_func=<function chi2 at 0x000001CECC8345E0>)",
+    "classifier": "CatBoostClassifier(allow_writing_files=False, depth=5, iterations=180, learning_rate=0.15, loss_function='MultiClass', random_seed=42, thread_count=4, verbose=False)",
+    "selection__k": "1500",
+    "selection__score_func": "<function chi2 at 0x000001CECC8345E0>",
+    "classifier__iterations": "180",
+    "classifier__learning_rate": "0.15",
+    "classifier__depth": "5",
+    "classifier__loss_function": "'MultiClass'",
+    "classifier__thread_count": "4",
+    "classifier__random_seed": "42",
+    "classifier__verbose": "False",
+    "classifier__allow_writing_files": "False"
+  }
+}

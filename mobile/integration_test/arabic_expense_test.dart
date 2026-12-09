@@ -1,4 +1,4 @@
-import 'package:expense_mobile/arabic_classifier.dart';
+import 'package:expense_mobile/expense_classifier.dart';
 import 'package:expense_mobile/main.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -10,11 +10,11 @@ void main() {
 
   testWidgets('Arabic assets predict the Python reference on device',
       (tester) async {
-    final classifier = await ArabicClassifier.load();
+    final classifier = await ExpenseClassifier.load();
     addTearDown(classifier.close);
     final result = classifier.classify(bill)!;
     expect(result.category, 'Bills');
-    expect(result.probability, closeTo(0.9920125927253274, 1e-5));
+    expect(result.probability, closeTo(0.9991949200630188, 1e-5));
     debugPrint('Android TFLite: ${result.category} ${result.probability}');
   });
 
@@ -34,8 +34,13 @@ void main() {
     for (final text in [bill, 'دَفَعْتُ فَاتُورَةَ الإِنْتَرْنِتِ']) {
       await submit(text);
       expect(find.text('فواتير'), findsOneWidget);
-      expect(find.text('ثقة النموذج: 99.2%'), findsOneWidget);
+      expect(find.text('ثقة النموذج: 99.9%'), findsOneWidget);
     }
+    await submit('paid the electricity bill');
+    expect(find.text('ثقة النموذج: 86.7%'), findsOneWidget);
+    await submit('طلبت pizza للبيت');
+    expect(find.text('طعام'), findsOneWidget);
+    expect(find.text('ثقة النموذج: 88.2%'), findsOneWidget);
     await submit('اشتريت دواء من الصيدلية');
     expect(find.text('صحة'), findsOneWidget);
     for (final text in ['   ', '!!!']) {
@@ -45,6 +50,6 @@ void main() {
     }
     await submit(bill);
     expect(find.text('فواتير'), findsOneWidget);
-    expect(find.text('ثقة النموذج: 99.2%'), findsOneWidget);
+    expect(find.text('ثقة النموذج: 99.9%'), findsOneWidget);
   });
 }

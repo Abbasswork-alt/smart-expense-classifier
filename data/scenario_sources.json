@@ -1,0 +1,43 @@
+{
+  "accessed_date": "2026-12-01",
+  "record_origin": "All generated descriptions are synthetic. No observed social-media posts, survey responses, or private transactions were ingested.",
+  "references": [
+    {
+      "id": "un_coicop2018",
+      "title": "United Nations Statistics Division: economic classifications / COICOP 2018",
+      "url": "https://unstats.un.org/unsd/classifications/Econ/",
+      "role": "Background for coverage of household expenditure purposes. The project's seven labels are its own taxonomy, not official COICOP codes.",
+      "ingested_rows": 0,
+      "reuse_status": "Reference only; no source text redistributed as records."
+    },
+    {
+      "id": "bls_ce_diary",
+      "title": "BLS Consumer Expenditure Surveys: Public Use Microdata Getting Started Guide",
+      "url": "https://www.bls.gov/cex/pumd-getting-started-guide.htm",
+      "role": "Background for diary-style recording of frequent purchases and recurring expenditure. No diary microdata were used to invent personal narratives.",
+      "ingested_rows": 0,
+      "reuse_status": "Reference only; survey data not included."
+    },
+    {
+      "id": "arzen2020",
+      "title": "Hamed, Vu and Abdennadher (2020): ArzEn: A Speech Corpus for Code-switched Egyptian Arabic-English",
+      "url": "https://aclanthology.org/2020.lrec-1.523/",
+      "role": "Research reference for mixed-language utterances. This speech corpus is not an expense dataset; generated examples do not claim to reproduce its distribution or dialect.",
+      "ingested_rows": 0,
+      "reuse_status": "Paper referenced only; corpus licensing and redistribution not assumed."
+    },
+    {
+      "id": "arabizi2022",
+      "title": "Shehadi and Wintner (2022): Identifying Code-switching in Arabizi",
+      "url": "https://aclanthology.org/2022.wanlp-1.18/",
+      "role": "Research reference for informal multilingual social-media language. This release uses Arabic script plus English, not an Arabizi benchmark or scraped social-media corpus.",
+      "ingested_rows": 0,
+      "reuse_status": "Paper referenced only; no social posts downloaded or redistributed."
+    }
+  ],
+  "future_real_data": {
+    "required_fields": ["source_url", "source_record_id", "retrieved_at", "license_or_consent", "author_group_hash", "annotation_review_status"],
+    "procedure": "Import only material with documented permission or reusable terms. Remove personal identifiers, group by author and thread before splitting, annotate actual expense events with two reviewers, and adjudicate disagreements. Keep authentic held-out records separate from synthetic examples.",
+    "training_use": "Prefer permissioned real expense notes for evaluation and fine tuning. A publicly readable post does not by itself establish permission to redistribute it."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "dataset_sha256": "20dc81d3c8016b74b48b43afda74aad0f098ca66de7bb0caf0af0a5611787595",
+  "feature_count": 128173,
+  "parameters": {
+    "memory": "None",
+    "steps": "[('selection', SelectKBest(k=1500, score_func=<function chi2 at 0x000001CECC8345E0>)), ('classifier', AdaBoostClassifier(estimator=DecisionTreeClassifier(max_depth=2,\n                                                    random_state=42),\n                   learning_rate=0.5, n_estimators=100, random_state=42))]",
+    "transform_input": "None",
+    "verbose": "False",
+    "selection": "SelectKBest(k=1500, score_func=<function chi2 at 0x000001CECC8345E0>)",
+    "classifier": "AdaBoostClassifier(estimator=DecisionTreeClassifier(max_depth=2,\n                                                    random_state=42),\n                   learning_rate=0.5, n_estimators=100, random_state=42)",
+    "selection__k": "1500",
+    "selection__score_func": "<function chi2 at 0x000001CECC8345E0>",
+    "classifier__estimator__ccp_alpha": "0.0",
+    "classifier__estimator__class_weight": "None",
+    "classifier__estimator__criterion": "'gini'",
+    "classifier__estimator__max_depth": "2",
+    "classifier__estimator__max_features": "None",
+    "classifier__estimator__max_leaf_nodes": "None",
+    "classifier__estimator__min_impurity_decrease": "0.0",
+    "classifier__estimator__min_samples_leaf": "1",
+    "classifier__estimator__min_samples_split": "2",
+    "classifier__estimator__min_weight_fraction_leaf": "0.0",
+    "classifier__estimator__monotonic_cst": "None",
+    "classifier__estimator__random_state": "42",
+    "classifier__estimator__splitter": "'best'",
+    "classifier__estimator": "DecisionTreeClassifier(max_depth=2, random_state=42)",
+    "classifier__learning_rate": "0.5",
+    "classifier__n_estimators": "100",
+    "classifier__random_state": "42"
+  }
+}

@@ -1,0 +1,970 @@
+{
+  "validation": {
+    "Linear SVM": {
+      "metrics": {
+        "overall": {
+          "rows": 32044,
+          "correct": 29780,
+          "accuracy": 0.929347147671951,
+          "macro_precision": 0.935499509963373,
+          "macro_recall": 0.9311401456752081,
+          "macro_f1": 0.9311890024584846
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 7612,
+          "accuracy": 0.9448857994041708,
+          "macro_precision": 0.9501704422490681,
+          "macro_recall": 0.9448925320137498,
+          "macro_f1": 0.9450611757849036
+        },
+        "bank": {
+          "rows": 7932,
+          "correct": 7722,
+          "accuracy": 0.9735249621785174,
+          "macro_precision": 0.9798632369992187,
+          "macro_recall": 0.9740411485491132,
+          "macro_f1": 0.975316096978806
+        },
+        "everyday": {
+          "rows": 8035,
+          "correct": 7004,
+          "accuracy": 0.8716863721219664,
+          "macro_precision": 0.8755310455322265,
+          "macro_recall": 0.8716661032329236,
+          "macro_f1": 0.8680941147264365
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 7442,
+          "accuracy": 0.9278144869716993,
+          "macro_precision": 0.930356328849719,
+          "macro_recall": 0.9278179329986642,
+          "macro_f1": 0.9266547525093793
+        }
+      },
+      "exact_report_match": true,
+      "probability_diagnostics": {
+        "kind": "Estimated probability",
+        "log_loss": 0.27850547147712545,
+        "multiclass_brier": 0.1300220622008424,
+        "roc_auc_macro_ovr": 0.9916039387813518,
+        "average_precision_macro_ovr": 0.9753137772190298,
+        "bins": [
+          {
+            "lower": 0.2,
+            "upper": 0.30000000000000004,
+            "n": 7,
+            "accuracy": 0.0,
+            "confidence": 0.291259423356903
+          },
+          {
+            "lower": 0.30000000000000004,
+            "upper": 0.4,
+            "n": 166,
+            "accuracy": 0.43373493975903615,
+            "confidence": 0.36962539595605765
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 1042,
+            "accuracy": 0.5585412667946257,
+            "confidence": 0.4667159600646522
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6000000000000001,
+            "n": 3062,
+            "accuracy": 0.7122795558458523,
+            "confidence": 0.5457265098237345
+          },
+          {
+            "lower": 0.6000000000000001,
+            "upper": 0.7000000000000001,
+            "n": 2615,
+            "accuracy": 0.8730401529636711,
+            "confidence": 0.6502799718477454
+          },
+          {
+            "lower": 0.7000000000000001,
+            "upper": 0.8,
+            "n": 3109,
+            "accuracy": 0.9414602766162753,
+            "confidence": 0.7533442133968298
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 5282,
+            "accuracy": 0.9738735327527451,
+            "confidence": 0.8535024843879732
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 16761,
+            "accuracy": 0.9898574070759502,
+            "confidence": 0.9692564517126513
+          }
+        ],
+        "ece": 0.0863441393471954
+      }
+    },
+    "Logistic Regression": {
+      "metrics": {
+        "overall": {
+          "rows": 32044,
+          "correct": 29783,
+          "accuracy": 0.9294407689427038,
+          "macro_precision": 0.933299386972964,
+          "macro_recall": 0.9353654623252623,
+          "macro_f1": 0.9315344634287062
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 7469,
+          "accuracy": 0.9271350546176763,
+          "macro_precision": 0.9296758744670163,
+          "macro_recall": 0.9271439903729407,
+          "macro_f1": 0.9249957328253539
+        },
+        "bank": {
+          "rows": 7932,
+          "correct": 7761,
+          "accuracy": 0.9784417549167927,
+          "macro_precision": 0.9836539472287347,
+          "macro_recall": 0.9750182524238662,
+          "macro_f1": 0.9780027039077986
+        },
+        "everyday": {
+          "rows": 8035,
+          "correct": 7258,
+          "accuracy": 0.9032980709396391,
+          "macro_precision": 0.9064584897237171,
+          "macro_recall": 0.9033005572569471,
+          "macro_f1": 0.9006305151215148
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 7295,
+          "accuracy": 0.9094875950629597,
+          "macro_precision": 0.9130971237249377,
+          "macro_recall": 0.9094978982470696,
+          "macro_f1": 0.9064690811981481
+        }
+      },
+      "exact_report_match": true,
+      "probability_diagnostics": {
+        "kind": "Estimated probability",
+        "log_loss": 0.267619696545929,
+        "multiclass_brier": 0.12092430136843775,
+        "roc_auc_macro_ovr": 0.9942263345648766,
+        "average_precision_macro_ovr": 0.9750667618221965,
+        "bins": [
+          {
+            "lower": 0.2,
+            "upper": 0.30000000000000004,
+            "n": 147,
+            "accuracy": 0.4013605442176871,
+            "confidence": 0.27782457559917884
+          },
+          {
+            "lower": 0.30000000000000004,
+            "upper": 0.4,
+            "n": 1093,
+            "accuracy": 0.4876486733760293,
+            "confidence": 0.3571643309706929
+          },
+          {
+            "lower": 0.4,
+            "upper": 0.5,
+            "n": 1648,
+            "accuracy": 0.6504854368932039,
+            "confidence": 0.45433245949999823
+          },
+          {
+            "lower": 0.5,
+            "upper": 0.6000000000000001,
+            "n": 1730,
+            "accuracy": 0.7606936416184971,
+            "confidence": 0.549231150616521
+          },
+          {
+            "lower": 0.6000000000000001,
+            "upper": 0.7000000000000001,
+            "n": 1799,
+            "accuracy": 0.8832684824902723,
+            "confidence": 0.6518676427248021
+          },
+          {
+            "lower": 0.7000000000000001,
+            "upper": 0.8,
+            "n": 2186,
+            "accuracy": 0.9318389752973467,
+            "confidence": 0.7530861348203964
+          },
+          {
+            "lower": 0.8,
+            "upper": 0.9,
+            "n": 3485,
+            "accuracy": 0.9721664275466284,
+            "confidence": 0.8550077574858407
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 19956,
+            "accuracy": 0.9916315894968931,
+            "confidence": 0.9764593939369024
+          }
+        ],
+        "ece": 0.0738979999248249
+      }
+    },
+    "Voting (Hard)": {
+      "metrics": {
+        "overall": {
+          "rows": 32044,
+          "correct": 29762,
+          "accuracy": 0.9287854200474348,
+          "macro_precision": 0.9334038059679938,
+          "macro_recall": 0.9351775103210854,
+          "macro_f1": 0.9311168180541098
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 7512,
+          "accuracy": 0.9324726911618669,
+          "macro_precision": 0.9363579760814161,
+          "macro_recall": 0.9324809644327642,
+          "macro_f1": 0.930801332728849
+        },
+        "bank": {
+          "rows": 7932,
+          "correct": 7710,
+          "accuracy": 0.9720121028744326,
+          "macro_precision": 0.9792616593694873,
+          "macro_recall": 0.972568991808047,
+          "macro_f1": 0.97432206587244
+        },
+        "everyday": {
+          "rows": 8035,
+          "correct": 7231,
+          "accuracy": 0.8999377722464219,
+          "macro_precision": 0.9029737957241115,
+          "macro_recall": 0.8999403512441616,
+          "macro_f1": 0.8966476863918714
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 7309,
+          "accuracy": 0.9112330133399825,
+          "macro_precision": 0.9152198235300233,
+          "macro_recall": 0.9112429900742391,
+          "macro_f1": 0.9080099692058556
+        }
+      },
+      "exact_report_match": true,
+      "probability_diagnostics": {
+        "kind": "Vote share",
+        "log_loss": 1.2917402197338181,
+        "multiclass_brier": 0.1294816849054772,
+        "roc_auc_macro_ovr": 0.9800904124093979,
+        "average_precision_macro_ovr": 0.9331835435336576,
+        "bins": [
+          {
+            "lower": 0.30000000000000004,
+            "upper": 0.4,
+            "n": 182,
+            "accuracy": 0.4010989010989011,
+            "confidence": 0.3333333333333333
+          },
+          {
+            "lower": 0.6000000000000001,
+            "upper": 0.7000000000000001,
+            "n": 5954,
+            "accuracy": 0.7739334900906953,
+            "confidence": 0.6666666666666667
+          },
+          {
+            "lower": 0.9,
+            "upper": 1.0,
+            "n": 25908,
+            "accuracy": 0.9680793577273429,
+            "confidence": 1.0
+          }
+        ],
+        "ece": 0.046124079390837604
+      }
+    },
+    "Voting (Soft)": {
+      "metrics": {
+        "overall": {
+          "rows": 32044,
+          "correct": 28531,
+          "accuracy": 0.8903694919485707,
+          "macro_precision": 0.8952526715360626,
+          "macro_recall": 0.9019357703301709,
+          "macro_f1": 0.894421653609031
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 6963,
+          "accuracy": 0.8643247269116187,
+          "macro_precision": 0.8638565436658465,
+          "macro_recall": 0.8643409187797809,
+          "macro_f1": 0.8581697347554547
+        },
+        "bank": {
+          "rows": 7932,
+          "correct": 7717,
+          "accuracy": 0.9728946041351487,
+          "macro_precision": 0.9816527529833322,
+          "macro_recall": 0.9663416012984516,
+          "macro_f1": 0.9724051462720481
+        },
+        "everyday": {
+          "rows": 8035,
+          "correct": 6912,
+          "accuracy": 0.8602364654635968,
+          "macro_precision": 0.8632283947206452,
+          "macro_recall": 0.8602481075786683,
+          "macro_f1": 0.8528910594648199
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 6939,
+          "accuracy": 0.865104101732951,
+          "macro_precision": 0.8675687108188622,
+          "macro_recall": 0.8651195021550997,
+          "macro_f1": 0.8578365011226047
+        }
+      },
+      "exact_report_match": true
+    },
+    "Naive Bayes": {
+      "metrics": {
+        "overall": {
+          "rows": 32044,
+          "correct": 26194,
+          "accuracy": 0.8174385220322057,
+          "macro_precision": 0.8273789117018967,
+          "macro_recall": 0.8330031046356439,
+          "macro_f1": 0.823351195052827
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 6429,
+          "accuracy": 0.798038728897716,
+          "macro_precision": 0.7883139990839804,
+          "macro_recall": 0.7980607735104769,
+          "macro_f1": 0.7779174369692757
+        },
+        "bank": {
+          "rows": 7932,
+          "correct": 6902,
+          "accuracy": 0.8701462430660615,
+          "macro_precision": 0.9201668660844609,
+          "macro_recall": 0.8205107073533204,
+          "macro_f1": 0.8592457607020191
+        },
+        "everyday": {
+          "rows": 8035,
+          "correct": 6352,
+          "accuracy": 0.7905413814561294,
+          "macro_precision": 0.790873623200442,
+          "macro_recall": 0.7905633238048658,
+          "macro_f1": 0.7809954388082395
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 6511,
+          "accuracy": 0.811744171549682,
+          "macro_precision": 0.8080134727212303,
+          "macro_recall": 0.8117639373818071,
+          "macro_f1": 0.7971450817543547
+        }
+      },
+      "exact_report_match": true
+    },
+    "Random Forest": {
+      "metrics": {
+        "overall": {
+          "rows": 32044,
+          "correct": 22231,
+          "accuracy": 0.6937648233678692,
+          "macro_precision": 0.7344608929665648,
+          "macro_recall": 0.693881435356445,
+          "macro_f1": 0.7042785011014875
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 5579,
+          "accuracy": 0.6925273088381331,
+          "macro_precision": 0.7399888445001146,
+          "macro_recall": 0.6925493899444718,
+          "macro_f1": 0.7010371535120162
+        },
+        "bank": {
+          "rows": 7932,
+          "correct": 4821,
+          "accuracy": 0.6077912254160364,
+          "macro_precision": 0.7298581203681528,
+          "macro_recall": 0.4965601251956486,
+          "macro_f1": 0.5540337864117741
+        },
+        "everyday": {
+          "rows": 8035,
+          "correct": 6182,
+          "accuracy": 0.7693839452395769,
+          "macro_precision": 0.7707368449781858,
+          "macro_recall": 0.7693793361434139,
+          "macro_f1": 0.755022541949149
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 5649,
+          "accuracy": 0.7042762747787059,
+          "macro_precision": 0.7308990660411266,
+          "macro_recall": 0.7042888606550327,
+          "macro_f1": 0.7085845438207318
+        }
+      },
+      "exact_report_match": true
+    },
+    "LightGBM": {
+      "metrics": {
+        "overall": {
+          "rows": 32044,
+          "correct": 22400,
+          "accuracy": 0.6990388216202721,
+          "macro_precision": 0.7378872819013073,
+          "macro_recall": 0.7009387746644827,
+          "macro_f1": 0.7067063275712551
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 5450,
+          "accuracy": 0.6765143992055611,
+          "macro_precision": 0.7221682590188757,
+          "macro_recall": 0.6765447275121284,
+          "macro_f1": 0.6766034439656142
+        },
+        "bank": {
+          "rows": 7932,
+          "correct": 4926,
+          "accuracy": 0.6210287443267776,
+          "macro_precision": 0.7809505764891832,
+          "macro_recall": 0.49640815332062,
+          "macro_f1": 0.5647968796217202
+        },
+        "everyday": {
+          "rows": 8035,
+          "correct": 6222,
+          "accuracy": 0.7743621655258245,
+          "macro_precision": 0.791513154806382,
+          "macro_recall": 0.7743605171670812,
+          "macro_f1": 0.7557051130431621
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 5802,
+          "accuracy": 0.7233512030918838,
+          "macro_precision": 0.7446095603664034,
+          "macro_recall": 0.723378939357814,
+          "macro_f1": 0.7206243290897977
+        }
+      },
+      "exact_report_match": true
+    },
+    "XGBoost": {
+      "metrics": {
+        "overall": {
+          "rows": 32044,
+          "correct": 21891,
+          "accuracy": 0.6831544126825615,
+          "macro_precision": 0.7473087519447974,
+          "macro_recall": 0.6778447923358554,
+          "macro_f1": 0.6968015030137457
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 5072,
+          "accuracy": 0.6295928500496525,
+          "macro_precision": 0.6928778054792303,
+          "macro_recall": 0.6296272752292092,
+          "macro_f1": 0.6311398156186636
+        },
+        "bank": {
+          "rows": 7932,
+          "correct": 4660,
+          "accuracy": 0.5874936964195663,
+          "macro_precision": 0.8372237184820988,
+          "macro_recall": 0.44223215894084644,
+          "macro_f1": 0.5165223225845289
+        },
+        "everyday": {
+          "rows": 8035,
+          "correct": 6455,
+          "accuracy": 0.8033602986932171,
+          "macro_precision": 0.8458390214763766,
+          "macro_recall": 0.8033567776739632,
+          "macro_f1": 0.7951376882973398
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 5704,
+          "accuracy": 0.7111332751527241,
+          "macro_precision": 0.7381372880575511,
+          "macro_recall": 0.7111493610910609,
+          "macro_f1": 0.7153845900560958
+        }
+      },
+      "exact_report_match": true
+    },
+    "CatBoost": {
+      "metrics": {
+        "overall": {
+          "rows": 32044,
+          "correct": 18282,
+          "accuracy": 0.5705280239670453,
+          "macro_precision": 0.7346215086198852,
+          "macro_recall": 0.5513271043209029,
+          "macro_f1": 0.5897079758922558
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 4009,
+          "accuracy": 0.49764150943396224,
+          "macro_precision": 0.6399034711736299,
+          "macro_recall": 0.4976596100609246,
+          "macro_f1": 0.51027645561058
+        },
+        "bank": {
+          "rows": 7932,
+          "correct": 4089,
+          "accuracy": 0.5155068078668684,
+          "macro_precision": 0.7214462184674543,
+          "macro_recall": 0.32364386830145664,
+          "macro_f1": 0.36105431274075217
+        },
+        "everyday": {
+          "rows": 8035,
+          "correct": 5409,
+          "accuracy": 0.6731798382078407,
+          "macro_precision": 0.7961418994134494,
+          "macro_recall": 0.6731918658972722,
+          "macro_f1": 0.6952033507395179
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 4775,
+          "accuracy": 0.595312305198853,
+          "macro_precision": 0.6958245966365182,
+          "macro_recall": 0.5953341193813084,
+          "macro_f1": 0.6049273128510639
+        }
+      },
+      "exact_report_match": true
+    },
+    "Gradient Boosting": {
+      "metrics": {
+        "overall": {
+          "rows": 32044,
+          "correct": 17798,
+          "accuracy": 0.5554237922856073,
+          "macro_precision": 0.6758100438252657,
+          "macro_recall": 0.5439773382879088,
+          "macro_f1": 0.5585021783005052
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 4268,
+          "accuracy": 0.5297914597815293,
+          "macro_precision": 0.6289304406785441,
+          "macro_recall": 0.5298493883255716,
+          "macro_f1": 0.5217206521028162
+        },
+        "bank": {
+          "rows": 7932,
+          "correct": 3566,
+          "accuracy": 0.44957135653050934,
+          "macro_precision": 0.6831429278771803,
+          "macro_recall": 0.2397571487069487,
+          "macro_f1": 0.2422632823158121
+        },
+        "everyday": {
+          "rows": 8035,
+          "correct": 5208,
+          "accuracy": 0.6481642812694461,
+          "macro_precision": 0.6694688844706336,
+          "macro_recall": 0.6481873417919276,
+          "macro_f1": 0.6206162333118996
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 4756,
+          "accuracy": 0.5929435232514649,
+          "macro_precision": 0.6946933999435185,
+          "macro_recall": 0.5929808746471222,
+          "macro_f1": 0.6042900696815902
+        }
+      },
+      "exact_report_match": true
+    },
+    "Bagging": {
+      "metrics": {
+        "overall": {
+          "rows": 32044,
+          "correct": 15346,
+          "accuracy": 0.4789040069903882,
+          "macro_precision": 0.5463745567585769,
+          "macro_recall": 0.44957646684445807,
+          "macro_f1": 0.46154729214280926
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 4017,
+          "accuracy": 0.49863455809334656,
+          "macro_precision": 0.5465881253347297,
+          "macro_recall": 0.4986652708150082,
+          "macro_f1": 0.4558407504440991
+        },
+        "bank": {
+          "rows": 7932,
+          "correct": 3669,
+          "accuracy": 0.4625567322239032,
+          "macro_precision": 0.8537474722569465,
+          "macro_recall": 0.24091623169680762,
+          "macro_f1": 0.24847358545497164
+        },
+        "everyday": {
+          "rows": 8035,
+          "correct": 3807,
+          "accuracy": 0.47380211574362163,
+          "macro_precision": 0.4893684884577239,
+          "macro_recall": 0.4738191000133228,
+          "macro_f1": 0.4566339197196193
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 3853,
+          "accuracy": 0.48036404438349334,
+          "macro_precision": 0.5315763257323757,
+          "macro_recall": 0.4803729699657818,
+          "macro_f1": 0.47395338909892903
+        }
+      },
+      "exact_report_match": true
+    },
+    "AdaBoost": {
+      "metrics": {
+        "overall": {
+          "rows": 32044,
+          "correct": 13473,
+          "accuracy": 0.4204531269504431,
+          "macro_precision": 0.7444395263582028,
+          "macro_recall": 0.38658473657041054,
+          "macro_f1": 0.41892690070899113
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 3789,
+          "accuracy": 0.47033267130089373,
+          "macro_precision": 0.7238384452218264,
+          "macro_recall": 0.47034585102881105,
+          "macro_f1": 0.4551542583698162
+        },
+        "bank": {
+          "rows": 7932,
+          "correct": 3037,
+          "accuracy": 0.38287947554210794,
+          "macro_precision": 0.4938989531388471,
+          "macro_recall": 0.14015843671959322,
+          "macro_f1": 0.09596530678327612
+        },
+        "everyday": {
+          "rows": 8035,
+          "correct": 2585,
+          "accuracy": 0.32171748599875544,
+          "macro_precision": 0.7379327358450289,
+          "macro_recall": 0.3216891685757596,
+          "macro_f1": 0.3211387168539494
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 4062,
+          "accuracy": 0.5064206458047625,
+          "macro_precision": 0.7437420883371166,
+          "macro_recall": 0.5064110813167718,
+          "macro_f1": 0.5230165702049898
+        }
+      },
+      "exact_report_match": true
+    }
+  },
+  "test": {
+    "Linear SVM": {
+      "metrics": {
+        "overall": {
+          "rows": 31728,
+          "correct": 29806,
+          "accuracy": 0.9394225920322743,
+          "macro_precision": 0.9469485738633115,
+          "macro_recall": 0.9343243448850608,
+          "macro_f1": 0.9372396234862495
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 7369,
+          "accuracy": 0.9147219463753724,
+          "macro_precision": 0.9177851103110611,
+          "macro_recall": 0.9147251917047559,
+          "macro_f1": 0.9124056553400582
+        },
+        "bank": {
+          "rows": 7595,
+          "correct": 7565,
+          "accuracy": 0.9960500329163924,
+          "macro_precision": 0.9959037187297323,
+          "macro_recall": 0.9944159413064109,
+          "macro_f1": 0.9951219345882498
+        },
+        "everyday": {
+          "rows": 8056,
+          "correct": 7558,
+          "accuracy": 0.9381827209533267,
+          "macro_precision": 0.9461047609858569,
+          "macro_recall": 0.9381865080864061,
+          "macro_f1": 0.9356179390855097
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 7314,
+          "accuracy": 0.9118563770103478,
+          "macro_precision": 0.918565427339667,
+          "macro_recall": 0.9118572397522534,
+          "macro_f1": 0.9084590127730517
+        }
+      },
+      "exact_report_match": true,
+      "unique_normalized_metrics": {
+        "overall": {
+          "rows": 28825,
+          "correct": 26908,
+          "accuracy": 0.9334952298352125,
+          "macro_precision": 0.9406002380313926,
+          "macro_recall": 0.9301992608898431,
+          "macro_f1": 0.9313667413529523
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 7369,
+          "accuracy": 0.9147219463753724,
+          "macro_precision": 0.9177851103110611,
+          "macro_recall": 0.9147251917047559,
+          "macro_f1": 0.9124056553400582
+        },
+        "bank": {
+          "rows": 4692,
+          "correct": 4667,
+          "accuracy": 0.9946717817561808,
+          "macro_precision": 0.9946730556908747,
+          "macro_recall": 0.9923998168596108,
+          "macro_f1": 0.9934642878748907
+        },
+        "everyday": {
+          "rows": 8056,
+          "correct": 7558,
+          "accuracy": 0.9381827209533267,
+          "macro_precision": 0.9461047609858569,
+          "macro_recall": 0.9381865080864061,
+          "macro_f1": 0.9356179390855097
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 7314,
+          "accuracy": 0.9118563770103478,
+          "macro_precision": 0.918565427339667,
+          "macro_recall": 0.9118572397522534,
+          "macro_f1": 0.9084590127730517
+        }
+      }
+    },
+    "Logistic Regression": {
+      "metrics": {
+        "overall": {
+          "rows": 31728,
+          "correct": 29723,
+          "accuracy": 0.9368066061522945,
+          "macro_precision": 0.9439370941305931,
+          "macro_recall": 0.9314236745627827,
+          "macro_f1": 0.9333825533686663
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 7389,
+          "accuracy": 0.9172045680238332,
+          "macro_precision": 0.9205036643778802,
+          "macro_recall": 0.9172084765610243,
+          "macro_f1": 0.9146324453618817
+        },
+        "bank": {
+          "rows": 7595,
+          "correct": 7564,
+          "accuracy": 0.9959183673469387,
+          "macro_precision": 0.9965998998085718,
+          "macro_recall": 0.9938952742463512,
+          "macro_f1": 0.9952085332206078
+        },
+        "everyday": {
+          "rows": 8056,
+          "correct": 7515,
+          "accuracy": 0.932845084409136,
+          "macro_precision": 0.9400908472504976,
+          "macro_recall": 0.9328522321934478,
+          "macro_f1": 0.9281540591523533
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 7255,
+          "accuracy": 0.9045006857000374,
+          "macro_precision": 0.9103798331484085,
+          "macro_recall": 0.9045043161872536,
+          "macro_f1": 0.8992189731588673
+        }
+      },
+      "exact_report_match": true,
+      "unique_normalized_metrics": {
+        "overall": {
+          "rows": 28825,
+          "correct": 26826,
+          "accuracy": 0.9306504770164787,
+          "macro_precision": 0.9374795376758952,
+          "macro_recall": 0.9270360162059624,
+          "macro_f1": 0.92723408070807
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 7389,
+          "accuracy": 0.9172045680238332,
+          "macro_precision": 0.9205036643778802,
+          "macro_recall": 0.9172084765610243,
+          "macro_f1": 0.9146324453618817
+        },
+        "bank": {
+          "rows": 4692,
+          "correct": 4667,
+          "accuracy": 0.9946717817561808,
+          "macro_precision": 0.9953523766053618,
+          "macro_recall": 0.9920309754815503,
+          "macro_f1": 0.9936094735520743
+        },
+        "everyday": {
+          "rows": 8056,
+          "correct": 7515,
+          "accuracy": 0.932845084409136,
+          "macro_precision": 0.9400908472504976,
+          "macro_recall": 0.9328522321934478,
+          "macro_f1": 0.9281540591523533
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 7255,
+          "accuracy": 0.9045006857000374,
+          "macro_precision": 0.9103798331484085,
+          "macro_recall": 0.9045043161872536,
+          "macro_f1": 0.8992189731588673
+        }
+      }
+    },
+    "Voting (Hard)": {
+      "metrics": {
+        "overall": {
+          "rows": 31728,
+          "correct": 29792,
+          "accuracy": 0.9389813414019162,
+          "macro_precision": 0.9469037659580665,
+          "macro_recall": 0.9335760508419492,
+          "macro_f1": 0.9353149055623897
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 7409,
+          "accuracy": 0.9196871896722939,
+          "macro_precision": 0.9235761563246895,
+          "macro_recall": 0.91969122178392,
+          "macro_f1": 0.9168607185284124
+        },
+        "bank": {
+          "rows": 7595,
+          "correct": 7561,
+          "accuracy": 0.995523370638578,
+          "macro_precision": 0.9964074783728314,
+          "macro_recall": 0.993146623137556,
+          "macro_f1": 0.9947299750972601
+        },
+        "everyday": {
+          "rows": 8056,
+          "correct": 7549,
+          "accuracy": 0.9370655412115194,
+          "macro_precision": 0.9463830953156434,
+          "macro_recall": 0.9370727048043558,
+          "macro_f1": 0.9319455107299989
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 7273,
+          "accuracy": 0.9067447949133525,
+          "macro_precision": 0.9129709043713865,
+          "macro_recall": 0.9067484722689461,
+          "macro_f1": 0.9009074847283003
+        }
+      },
+      "exact_report_match": true,
+      "unique_normalized_metrics": {
+        "overall": {
+          "rows": 28825,
+          "correct": 26895,
+          "accuracy": 0.9330442324371205,
+          "macro_precision": 0.9407337416256729,
+          "macro_recall": 0.9293761778904945,
+          "macro_f1": 0.9293060802573443
+        },
+        "arabic": {
+          "rows": 8056,
+          "correct": 7409,
+          "accuracy": 0.9196871896722939,
+          "macro_precision": 0.9235761563246895,
+          "macro_recall": 0.91969122178392,
+          "macro_f1": 0.9168607185284124
+        },
+        "bank": {
+          "rows": 4692,
+          "correct": 4664,
+          "accuracy": 0.9940323955669225,
+          "macro_precision": 0.9950309895792931,
+          "macro_recall": 0.9908868204912414,
+          "macro_f1": 0.9928576554727296
+        },
+        "everyday": {
+          "rows": 8056,
+          "correct": 7549,
+          "accuracy": 0.9370655412115194,
+          "macro_precision": 0.9463830953156434,
+          "macro_recall": 0.9370727048043558,
+          "macro_f1": 0.9319455107299989
+        },
+        "mixed": {
+          "rows": 8021,
+          "correct": 7273,
+          "accuracy": 0.9067447949133525,
+          "macro_precision": 0.9129709043713865,
+          "macro_recall": 0.9067484722689461,
+          "macro_f1": 0.9009074847283003
+        }
+      }
+    }
+  }
+}

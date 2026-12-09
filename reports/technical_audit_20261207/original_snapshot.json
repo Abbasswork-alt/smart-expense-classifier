@@ -1,0 +1,1254 @@
+{
+  "src/dataset.py": {
+    "bytes": 2413,
+    "sha256": "86ea1cbc6611cb52af75e5443e4b603c6442d3bb79d8e260e2cbad2588ee5756"
+  },
+  "src/language_predict.py": {
+    "bytes": 1511,
+    "sha256": "b5fea894fe0861bb2200aa880329214365c35fd45d823d4c1a2fc9ec47c0b8ff"
+  },
+  "src/model_comparison.py": {
+    "bytes": 3317,
+    "sha256": "279628ba2a1956c3d86f7359c66893f04de1a7d076d2946d2ce3cc9474be9079"
+  },
+  "src/predict.py": {
+    "bytes": 3287,
+    "sha256": "be95b689fd996e6a81c2724f13bad4509e2ceeaa85a4f1e181e1dc83f632c68a"
+  },
+  "src/scenario_generation.py": {
+    "bytes": 19415,
+    "sha256": "ce90a484bea39f24c88fb7b18d425707983a240e73990ca3ac9621c69174f0c8"
+  },
+  "src/semantic_encoder.py": {
+    "bytes": 1735,
+    "sha256": "2748063825a4df00d8d586ff58110f76001482cd8515b61830de7fc78f5eb529"
+  },
+  "src/text_processing.py": {
+    "bytes": 365,
+    "sha256": "7f5f9943640545a08915a711cd52e678e9aa2d54a3e55fb4f7020165e76a35da"
+  },
+  "src/unified_review.py": {
+    "bytes": 2502,
+    "sha256": "224e2b112d8a1f24817ba736006f621658a430a4ccba0f14dad5ecbfa72eba72"
+  },
+  "src/violet_v3_models.py": {
+    "bytes": 8460,
+    "sha256": "a354a6b69f0d0b75ad74ae4cd7cf97c70a3305829e33499be55b914437759750"
+  },
+  "src/__init__.py": {
+    "bytes": 40,
+    "sha256": "ba1683b883ad7f49c3c554771edf025b59e92b18d35776fca046cd58df7fe25e"
+  },
+  "app/api.py": {
+    "bytes": 1143,
+    "sha256": "69573b393462089b58c53b1da89e0800eafd392418baa1d320246f76bf8a7f86"
+  },
+  "app/comparison.py": {
+    "bytes": 1858,
+    "sha256": "30a2744cdee00fd6b33c7bb356cf59e29bb851b86892420add328e9bcc908f11"
+  },
+  "app/main.py": {
+    "bytes": 8420,
+    "sha256": "34929f8c8d906e473fa9f4da8cafd6e1c3c5b6281419d0fe6e684af3023cee08"
+  },
+  "app/violet_v3.py": {
+    "bytes": 3942,
+    "sha256": "f25bd18c23b2f24aab3bf4feb8b99f60e4fdeca2a7ae35dd4f585eb0f15b8c7f"
+  },
+  "app/comparison_web/comparison.css": {
+    "bytes": 5727,
+    "sha256": "25c7beb9516fa387ddc4344b453454c3ffb59ae30f6291878857ba91a02b1485"
+  },
+  "app/comparison_web/comparison.js": {
+    "bytes": 5298,
+    "sha256": "c55544b688acbc3aee88223aa5cdeb1cc7f3d02df58e4945d4fcc409894921f6"
+  },
+  "app/comparison_web/index.html": {
+    "bytes": 2526,
+    "sha256": "84a1b56e33a4c29dd2320a4fd142d32c41a6594b731df22601d1caec6e6e36d7"
+  },
+  "app/violet_v3_web/index.html": {
+    "bytes": 12784,
+    "sha256": "576fb2af4b723ac23b6ce1d3e172f586cd3832efca6b9087d836b3aa5b245221"
+  },
+  "app/violet_v3_web/mark.svg": {
+    "bytes": 342,
+    "sha256": "ff204c9533baf439b07c9e5346432085a05fe72c75cacee0878cfe85f0ecc7f3"
+  },
+  "app/violet_v3_web/shell.js": {
+    "bytes": 2735,
+    "sha256": "c75c888acd4d74d6fa29b3a96e278a2533e0d7e5fad5bf5c7634deeb3519536b"
+  },
+  "app/violet_v3_web/workspace.css": {
+    "bytes": 19978,
+    "sha256": "783f500978d70cfc0167b76794233467713c56a8455bf0fb64520f33e30d6ed3"
+  },
+  "app/violet_v3_web/workspace.js": {
+    "bytes": 20379,
+    "sha256": "df02f81cd64edc13df7fbe7aeb10a1ea088d3bd4e3f707512551fd107854d244"
+  },
+  "experiments/arabic_features.py": {
+    "bytes": 2240,
+    "sha256": "21e9ab2b3054bcf1aadbfeb750f945deb4bbb4dfd4b4ca7d9d163d5c3eb393e5"
+  },
+  "experiments/authentic_benchmark.py": {
+    "bytes": 5290,
+    "sha256": "3bb1d1b3d028b031814c59f1552ad16b660d124645aa882a780c2f3259a64cc0"
+  },
+  "experiments/benchmark_android.py": {
+    "bytes": 5904,
+    "sha256": "4c2f440401dd322d4883356499495d314efd4f2715e7ef523c508682e8e7b834"
+  },
+  "experiments/build_comparison_notebook.py": {
+    "bytes": 10768,
+    "sha256": "8656ca49c32792cc38b95228f56d2f231dd124635a7faef885a19347c46a62ae"
+  },
+  "experiments/build_scaled_comparison_notebook.py": {
+    "bytes": 7349,
+    "sha256": "a2abc67b47dcbb44cff4ce40ad686bbb3fc9a6b4dc2634e11a6ab526272306c7"
+  },
+  "experiments/build_scaled_dataset.py": {
+    "bytes": 15030,
+    "sha256": "40cb42fd43e4168eae177480037933a1ca4fbe1593a310c601615aebfb3c406f"
+  },
+  "experiments/compare_expansion_baseline.py": {
+    "bytes": 1431,
+    "sha256": "55375ab89c8c7715efcd16207f3284ec55738a23ce285a263c4c26b2cdcd7d9e"
+  },
+  "experiments/expense_audit.py": {
+    "bytes": 6490,
+    "sha256": "c8e5ec516fc3c38e4b168b3cf109b9897fd5a0c859dca5f2bb01e55c79bacbd0"
+  },
+  "experiments/package_scaled_dataset.py": {
+    "bytes": 3825,
+    "sha256": "6de12dd30878bb99e82708226f4f2abb26a98005fef6cdbd68612c5d57844d09"
+  },
+  "experiments/run_scaled_comparison.py": {
+    "bytes": 871,
+    "sha256": "79e0a781df2bd8e8b2d2e9553144c27cc48bd3c3df20e804aedfc8faa77a6fc0"
+  },
+  "experiments/semantic_comparison.py": {
+    "bytes": 2829,
+    "sha256": "8ef3975ae2dfbffebee0c42f154be955a546dab74bedb010a6bd1750eccf0eff"
+  },
+  "experiments/serve_scaled_comparison.py": {
+    "bytes": 829,
+    "sha256": "6816896c3f65d0372df87af4e5b1b090557ebbcbf8eda46f2fe047b2e8e909a0"
+  },
+  "experiments/training_supplement.csv": {
+    "bytes": 5312,
+    "sha256": "e5e671d4795dfd4ada5869dc8de2821d6dcadbb5fc5fb21f1c9933865c1b94bd"
+  },
+  "experiments/train_language_models.py": {
+    "bytes": 2507,
+    "sha256": "affc9479f0abbf686abc1286fda84ab27bec511969a3c7c2cdacc2328424b709"
+  },
+  "experiments/train_unified.py": {
+    "bytes": 5536,
+    "sha256": "666584880f2fc55707388b3710dc3bb04d72db46b6981cf33739f70c3f0c2dcc"
+  },
+  "experiments/validate_scaled_dataset.py": {
+    "bytes": 17181,
+    "sha256": "e9693014725fbc9aecb8ee35c5e47a6c1c9edbffe2f1210db388d1ccf9f53a41"
+  },
+  "experiments/verify_authentic_benchmark.py": {
+    "bytes": 4461,
+    "sha256": "105b6be708e25ab63e6b5cd15ab43b946c843286264ee30306edcc822cb98acc"
+  },
+  "experiments/verify_comparison.py": {
+    "bytes": 3054,
+    "sha256": "17d4fc171159d5afeed1c11539acfac92ac58a1fc5fd78d8ec139ae0a11dd4b0"
+  },
+  "experiments/verify_scaled_comparison.py": {
+    "bytes": 6109,
+    "sha256": "dbf49d66a060eed824a09c935661f04ef065d2b027c744604cbe3eacede32069"
+  },
+  "experiments/verify_streamlit_batch.cjs": {
+    "bytes": 2700,
+    "sha256": "f4a1307a1a3ddb0b1904dbcdd17d13c69e396cb241aeceb50a888a7ddeaeb249"
+  },
+  "experiments/verify_violet_v3.cjs": {
+    "bytes": 4642,
+    "sha256": "8abbb33a4c4ad4ac103314bcd24b30570b0f04ad8a5c03fb3f62f1344892771b"
+  },
+  "tests/audit_classifier.py": {
+    "bytes": 9930,
+    "sha256": "f4583b2eb2a91d1cca062cda620019d7459c365b767b76128c247b86823a2d27"
+  },
+  "tests/test_scenario_audit.py": {
+    "bytes": 2305,
+    "sha256": "44fa7757760afaaf4f94544da0480cc0c36ba3091d7e9a4e5b246e08c359046d"
+  },
+  "tests/test_scenario_generation.py": {
+    "bytes": 3884,
+    "sha256": "6a36f7afcd4cbb6e601b20071f8adb956332f4f806aac7a8b343b94c07c070ae"
+  },
+  "tests/test_text_processing.py": {
+    "bytes": 695,
+    "sha256": "8dac76d4663990b71c2b9c270439524ecdce805381bd58a02530fb19330ecd68"
+  },
+  "mobile/.flutter-plugins": {
+    "bytes": 244,
+    "sha256": "c3a7317cbbb71273bdd1ae62d53d321c5acfa25183c636755bda38fcb99a9236"
+  },
+  "mobile/.flutter-plugins-dependencies": {
+    "bytes": 1722,
+    "sha256": "5e98a8f1dd352d4414190d5469458fd144dbf8f795c7e35593396eb6af1cdb4d"
+  },
+  "mobile/.gitignore": {
+    "bytes": 71,
+    "sha256": "be4a962b30dd0c93cf7694699f2bbfc343b25fb8dcbf8a7badae51a66d46052f"
+  },
+  "mobile/export_arabic.py": {
+    "bytes": 5643,
+    "sha256": "dd9cb3999eb011cf646ea61f1b8a4dd6997bf583159596f2ff002042ce7e4704"
+  },
+  "mobile/pubspec.lock": {
+    "bytes": 8644,
+    "sha256": "85c92c3a0a40eeeeaf12dabc2c8fc1b584d52556c5e87f5a888890f3f23bfde7"
+  },
+  "mobile/pubspec.yaml": {
+    "bytes": 443,
+    "sha256": "944bcc77f313ea79058000f3a48d8ad24267d32b5ed043613a160ab12c88c680"
+  },
+  "mobile/verify_dart.py": {
+    "bytes": 1799,
+    "sha256": "1ff93294956432702651a3dfc9237853e808903bc8d776a76aefc96bc7418beb"
+  },
+  "mobile/android/.gitignore": {
+    "bytes": 298,
+    "sha256": "9689053e8616d047c0a025d748cd6bcfab6951d18d2ca0ce305b2fce7a085622"
+  },
+  "mobile/android/build.gradle": {
+    "bytes": 340,
+    "sha256": "27d634502815f2d90c3e52307447db15a6a18107b1b43db0515dcd048ae4e439"
+  },
+  "mobile/android/gradle.properties": {
+    "bytes": 82,
+    "sha256": "2cc5d27c0aa2bc528b34a531c94e4b32c902b4b4bb34a0d47e10c3fe52e8617a"
+  },
+  "mobile/android/gradlew": {
+    "bytes": 4971,
+    "sha256": "ec56c02543666d92d9ac5ae7fcc48f88ce4de0deb8b7f9b39928ca46f68c1b2b"
+  },
+  "mobile/android/gradlew.bat": {
+    "bytes": 2404,
+    "sha256": "c13c6e91b9a517783976de213d46398c661ea9e17651376d7301e839eaedcc62"
+  },
+  "mobile/android/local.properties": {
+    "bytes": 162,
+    "sha256": "c8e2744edfa0214f93d54b9fc2d2ce1e7a8182db657c6e022d5f7dd96f9de0a8"
+  },
+  "mobile/android/settings.gradle": {
+    "bytes": 817,
+    "sha256": "ffda0ddf2e5ad84a1e270c2cd8861fa859e6cd9e8596cd43d28f1d60b2871a49"
+  },
+  "mobile/assets/arabic.tflite": {
+    "bytes": 434652,
+    "sha256": "92db5e3efb43b66335913ec4bda0bd4ca17687d9942648a83e5aeef98d47ffa8"
+  },
+  "mobile/assets/arabic_features.json": {
+    "bytes": 522006,
+    "sha256": "085f01c009b22e920e6e501a83c0fcd94e4f268b40c8dd985d3e5250a0f98851"
+  },
+  "mobile/assets/unified.tflite": {
+    "bytes": 2266276,
+    "sha256": "38b7445549db525adefeb8cfb2e54a3c8df5b0dec116e5126a6aeb059f77d2a2"
+  },
+  "mobile/assets/unified_features.json": {
+    "bytes": 2433482,
+    "sha256": "0ac93a47c9f3130b05dc326e45fe3e963d1df4690ba6d6f7667bdd30ea18f79d"
+  },
+  "mobile/benchmark/AndroidManifest.xml": {
+    "bytes": 419,
+    "sha256": "05c88e61b9be73c4b18d77762d768e08b4c7d75ed57de38633247fd4e7c61598"
+  },
+  "mobile/benchmark/Paste.java": {
+    "bytes": 482,
+    "sha256": "6b03c67fbb7fe670f3be8c53312b18d8a3cf49297883a4d63a9f5cc656c8bd81"
+  },
+  "mobile/benchmark/Probe.java": {
+    "bytes": 4596,
+    "sha256": "71a63edc18c3a220a761805dc43ee743cacbf51499975c6859151e11f037ab05"
+  },
+  "mobile/integration_test/arabic_expense_test.dart": {
+    "bytes": 2360,
+    "sha256": "67f541e10e400e184f31f2ad46aca7833ac4ea21e74d145ba6b57b3d488b7b1a"
+  },
+  "mobile/lib/arabic_features.dart": {
+    "bytes": 3079,
+    "sha256": "0d10e7257ded0bfd20095b4905f964848ad7c176a30a3bb85a6d98bb016ba4a8"
+  },
+  "mobile/lib/expense_classifier.dart": {
+    "bytes": 1867,
+    "sha256": "c9edb0f4fa7472b6d01dc0622c9332edb4b6718bc722fefb814337841278b4fa"
+  },
+  "mobile/lib/main.dart": {
+    "bytes": 3917,
+    "sha256": "cecb3cfb74a5e0d7e81dedb07438772a4ebf964d706c5f2965e75acdf5f33ce0"
+  },
+  "mobile/tool/check_vectors.dart": {
+    "bytes": 523,
+    "sha256": "505aabd353a259ce80633cd83e179b37b43200de40fdf7b58b530314417765fd"
+  },
+  "mobile/android/app/build.gradle": {
+    "bytes": 2117,
+    "sha256": "38db54bcd3b63a81682997cddff322bdbe4ca8252421e67666e15ac9bac9d2ce"
+  },
+  "mobile/android/gradle/wrapper/gradle-wrapper.jar": {
+    "bytes": 53636,
+    "sha256": "16caeaf66d57a0d1d2087fef6a97efa62de8da69afa5b908f40db35afc4342da"
+  },
+  "mobile/android/gradle/wrapper/gradle-wrapper.properties": {
+    "bytes": 206,
+    "sha256": "3880227e35a57325195b7e823cc002b31aa314134cc5623cb2d43b2cdde0c1ec"
+  },
+  "mobile/android/app/src/debug/AndroidManifest.xml": {
+    "bytes": 385,
+    "sha256": "b01a4541a8144c15bc617bab7eb267c99fa1476368fbbda5a12cdbf4e316a34c"
+  },
+  "mobile/android/app/src/main/AndroidManifest.xml": {
+    "bytes": 2231,
+    "sha256": "fdc32e2399121472323558051bfebda6a767be3f8447883791768eb87a5cf265"
+  },
+  "mobile/android/app/src/profile/AndroidManifest.xml": {
+    "bytes": 385,
+    "sha256": "b01a4541a8144c15bc617bab7eb267c99fa1476368fbbda5a12cdbf4e316a34c"
+  },
+  "mobile/android/app/src/main/res/drawable/launch_background.xml": {
+    "bytes": 446,
+    "sha256": "2df60e2cfbee873ce2858088cf003e6b93498f2f568476da437610467ea1a9d7"
+  },
+  "mobile/android/app/src/main/res/drawable-v21/launch_background.xml": {
+    "bytes": 450,
+    "sha256": "dca312ec77de83e43ef70a825c299b51451247286c29167d62f19165750b8793"
+  },
+  "mobile/android/app/src/main/res/values/styles.xml": {
+    "bytes": 1014,
+    "sha256": "cca15a99b59380a548bf6a890f7ca5380ee509b1f9bbb2f5f9ec3589fa25c2f7"
+  },
+  "mobile/android/app/src/main/res/values-night/styles.xml": {
+    "bytes": 1013,
+    "sha256": "ea763597dc1a84c8034251caee98d7753e0fbf57340ffc94677427de4b537516"
+  },
+  "mobile/android/app/src/main/kotlin/com/example/expense_mobile/MainActivity.kt": {
+    "bytes": 132,
+    "sha256": "485cd8ce8c531cc68a39a45f2b3eb83bc0238acebedb344de37a9e5dbcf15ac6"
+  },
+  "mobile/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java": {
+    "bytes": 790,
+    "sha256": "d7f6fca2e77f91bc202be83d7797f434e489c3cb552a73a1e27e44e93dcb20e4"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/hash_key.txt": {
+    "bytes": 1261,
+    "sha256": "5eef55fc4e7388ab72ba54dd12eb2a0bfe47aae990eca4fb429e5d31f0b5240a"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/additional_project_files.txt": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/android_gradle_build.json": {
+    "bytes": 1138,
+    "sha256": "4194851cc5c6b75e8fe2e46acb225f42b90e46061170e0bc4009c327f3f9df49"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/android_gradle_build_mini.json": {
+    "bytes": 721,
+    "sha256": "8cf54601416508b6cdb7f83e4070a65e36b3aab123053ee926478e5fae4c9915"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/build.ninja": {
+    "bytes": 26927,
+    "sha256": "7a90362a94cd4e5cb2faf9d00b4a8186c7bdd7c0be56bc405814da20bef5099e"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/build_file_index.txt": {
+    "bytes": 83,
+    "sha256": "ca648b32ccd8f1d8e43af503da49c866e52a612c3c3d4513b79c748a1ae29ea7"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeCache.txt": {
+    "bytes": 17404,
+    "sha256": "c334e61abbae8eabd5b5b67d76a673ea369b2fd4f86c082798cd82db50748697"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/cmake_install.cmake": {
+    "bytes": 1920,
+    "sha256": "4e176022f7f3ddc4daa5b08a657e45834fa28d12da6c109dd622f34e38bfebba"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/configure_fingerprint.bin": {
+    "bytes": 1925,
+    "sha256": "6dc407b7566abb64557dea7501871158f624c86871170a2a6ac5e82fd41662bb"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/metadata_generation_command.txt": {
+    "bytes": 1178,
+    "sha256": "687e67bfda08db15c674f6e9a6148197ebcff3097248315b818f35bc86cc563b"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/prefab_config.json": {
+    "bytes": 40,
+    "sha256": "49d9b46541d1200043f62d4db4020feed6336d9c0778630f5e33a0c260206a5e"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/symbol_folder_index.txt": {
+    "bytes": 118,
+    "sha256": "d71f5fa79c202b40996ae0849582e5af68a2e53f7ccaba5512084a4a30c8dee3"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/additional_project_files.txt": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/android_gradle_build.json": {
+    "bytes": 1142,
+    "sha256": "f9f940affce27b1b8ea6904e46ce76a0d3758d48b3fcca327b662b8ba4e30de0"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/android_gradle_build_mini.json": {
+    "bytes": 725,
+    "sha256": "afeec465da538192aec03a12baeced0963d375eb00a8f43be9546d4e6d14ec72"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/build.ninja": {
+    "bytes": 26937,
+    "sha256": "9380da070e4e29f7ab478d1ccab79654c6cd5455c0c0c200ef1352f9f96d0981"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/build_file_index.txt": {
+    "bytes": 83,
+    "sha256": "ca648b32ccd8f1d8e43af503da49c866e52a612c3c3d4513b79c748a1ae29ea7"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeCache.txt": {
+    "bytes": 17418,
+    "sha256": "3f68d1effc9399d6097996dedd08c1593495da6c4a2eb9e203870801bfa02bfe"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/cmake_install.cmake": {
+    "bytes": 1922,
+    "sha256": "59856f9edf52243e80105c84390ce104fb4fde8342dd860183f58c40a7ae790c"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/configure_fingerprint.bin": {
+    "bytes": 1951,
+    "sha256": "9e2a4f81ee1bafd45ad3cd99bef30710002de0678877c681fbdcedb6e988235a"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/metadata_generation_command.txt": {
+    "bytes": 1188,
+    "sha256": "93691a7b4d0e14a086f9aebfb05df535f3d0d111e017da3994420331e07d34d6"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/prefab_config.json": {
+    "bytes": 40,
+    "sha256": "49d9b46541d1200043f62d4db4020feed6336d9c0778630f5e33a0c260206a5e"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/symbol_folder_index.txt": {
+    "bytes": 120,
+    "sha256": "84313873b209fc7fbe385e142157a819333e781af5cf541ca61abac60e63fb82"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/additional_project_files.txt": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/android_gradle_build.json": {
+    "bytes": 1126,
+    "sha256": "81ae34f6ff1a3f567bbd9545a74ea29e0020258ac570ba27b30e76e9adc19a0b"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/android_gradle_build_mini.json": {
+    "bytes": 709,
+    "sha256": "3e85f91f255d77d42701ce4445e2c910804db5f9dbf65590e3080b5d74546f6f"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/build.ninja": {
+    "bytes": 26897,
+    "sha256": "1724d213db41cfd976719343cbe475cab16098a047c1b193a9779b88710f0ad9"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/build_file_index.txt": {
+    "bytes": 83,
+    "sha256": "ca648b32ccd8f1d8e43af503da49c866e52a612c3c3d4513b79c748a1ae29ea7"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeCache.txt": {
+    "bytes": 17362,
+    "sha256": "4597c62893caf9e887210936323088b70139fd6f7c757e44813c58ccfbd09673"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/cmake_install.cmake": {
+    "bytes": 1914,
+    "sha256": "f42c5e5f5e2d2794ac7cce5ad18bb1823ecf60b23dbca86a2f96e088a60cc086"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/configure_fingerprint.bin": {
+    "bytes": 1848,
+    "sha256": "2ceb0b76587873509e1a2b6311d9ed0cb871336cc740ac01ad11816f71c0a4b4"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/metadata_generation_command.txt": {
+    "bytes": 1148,
+    "sha256": "9a75ca49713a5e0b6405aab01b320b6f2762287f578f4a392c2df1acd5de8af2"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/prefab_config.json": {
+    "bytes": 40,
+    "sha256": "49d9b46541d1200043f62d4db4020feed6336d9c0778630f5e33a0c260206a5e"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/symbol_folder_index.txt": {
+    "bytes": 112,
+    "sha256": "776a826db39664e623c446f479cf5e6f2c0a9a56be0a503c816e939450001a01"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/additional_project_files.txt": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/android_gradle_build.json": {
+    "bytes": 1132,
+    "sha256": "16f145c7a959d2d675db4ec61e55f4a7626a780cbb24f57509c9adfd0d6fc896"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/android_gradle_build_mini.json": {
+    "bytes": 715,
+    "sha256": "5b9f581d58583a4d09abccb963de1bd960ccbbd1b5f6905065daa987fd955f85"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/build.ninja": {
+    "bytes": 26912,
+    "sha256": "dad159a5e4e7d4c9bf7f8a9a8956a93606282be6767fd25f1e8476a2bd13d716"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/build_file_index.txt": {
+    "bytes": 83,
+    "sha256": "ca648b32ccd8f1d8e43af503da49c866e52a612c3c3d4513b79c748a1ae29ea7"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeCache.txt": {
+    "bytes": 17383,
+    "sha256": "1fbc26f475734d571abd1eba7034333b13442293314a2db49a0e965b4185fe36"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/cmake_install.cmake": {
+    "bytes": 1917,
+    "sha256": "76456932b81e04bdac91e07c04faafe68a410bc861e2ae15be49933d990a85fa"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/configure_fingerprint.bin": {
+    "bytes": 1887,
+    "sha256": "1c8fd5d5db898c0eaa89f5ceb4cd63699b5985e961700de06937768ae4072299"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/metadata_generation_command.txt": {
+    "bytes": 1163,
+    "sha256": "896f56af013a23d3301423e2786edd941bae2b3d3238b87c47968731af530a93"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/prefab_config.json": {
+    "bytes": 40,
+    "sha256": "49d9b46541d1200043f62d4db4020feed6336d9c0778630f5e33a0c260206a5e"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/symbol_folder_index.txt": {
+    "bytes": 115,
+    "sha256": "5578016b0b5ef3ea24c1d5bdc4acf8e567708174ecf978fdfacd3670cba8f05e"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeFiles/cmake.check_cache": {
+    "bytes": 86,
+    "sha256": "95079b44bcef481d601432c2fd3c654d7fe85b9c8386c355f2874502b47441d7"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeFiles/CMakeOutput.log": {
+    "bytes": 43859,
+    "sha256": "a5a86e2ace71b5d7cadb551d00cac7b3a820802156bb275345669e27ebe88c13"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeFiles/rules.ninja": {
+    "bytes": 1627,
+    "sha256": "95f08eb59eaceea989b10ed05614872fabf9de37c56e04d355e9b0d6dca05eba"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeFiles/TargetDirectories.txt": {
+    "bytes": 259,
+    "sha256": "dc00abaaf45bfea26e83fb82a1282ab4959da03902b14ef2ed9f6395249936e6"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeFiles/3.22.1-g37088a8-dirty/CMakeCCompiler.cmake": {
+    "bytes": 3776,
+    "sha256": "78df05b00b5611933e1331a6688790974a99213998a72214090e2a93be4feec8"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeFiles/3.22.1-g37088a8-dirty/CMakeCXXCompiler.cmake": {
+    "bytes": 6821,
+    "sha256": "007a41ff9ed752239038fd444e8d6df58bf625d48891552e6aca33f508efb48b"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeFiles/3.22.1-g37088a8-dirty/CMakeDetermineCompilerABI_C.bin": {
+    "bytes": 7184,
+    "sha256": "1722dd04ab0e21e8de86680a695b51689ada6d7d5a68771624b7db380e3641be"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeFiles/3.22.1-g37088a8-dirty/CMakeDetermineCompilerABI_CXX.bin": {
+    "bytes": 7344,
+    "sha256": "0dca1fedaf2fd689b5c01f827cc7376524d8910ec99328af1bb37b381359a2b6"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeFiles/3.22.1-g37088a8-dirty/CMakeSystem.cmake": {
+    "bytes": 480,
+    "sha256": "c0bc49101096f691c0da3f489bc5bf38b6ad42f447db715a60a9ebf7f97542fe"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdC/CMakeCCompilerId.c": {
+    "bytes": 25656,
+    "sha256": "a5bc5d659352bb93e28ce0ec49b3b97490ecc65afce5456f43d04795d0ad627f"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdC/CMakeCCompilerId.o": {
+    "bytes": 5400,
+    "sha256": "ed0b6706aecf455de9776d970942a49867b0414a8ca96c19a93f9f5597ba2972"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdCXX/CMakeCXXCompilerId.cpp": {
+    "bytes": 25388,
+    "sha256": "6ee4286c9b42405ee114ccf00a8ae3093b7c2ff079cae1a946af11d96a5898ab"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdCXX/CMakeCXXCompilerId.o": {
+    "bytes": 5448,
+    "sha256": "e6d4112fc63bce875d8e9159d44693989e47aa3980947f11ea28e80b5716afdf"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/.cmake/api/v1/reply/cache-v2-cc332e64cea3a5bf6db9.json": {
+    "bytes": 28886,
+    "sha256": "b169cf027ad054aad4de0b41c236f47472f4db55d476c5a006f2a6bdd162bd06"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/.cmake/api/v1/reply/cmakeFiles-v1-1557ff80729cc0378c21.json": {
+    "bytes": 29682,
+    "sha256": "e273510021a18ea5817895e728447daeb58a07527c3eb4729f0e704885e84f74"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/.cmake/api/v1/reply/codemodel-v2-1a0232f1bfe3f699ae2d.json": {
+    "bytes": 770,
+    "sha256": "d81d0a64562531b9d96a8c3c2831ebd2a9c63758a9a1df231b61c1e7e596d0fd"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/.cmake/api/v1/reply/directory-.-Debug-d0094a50bb2071803777.json": {
+    "bytes": 168,
+    "sha256": "7934b0ebd3c2643b221b784bf8c5ad209d92cde7491e640a65ffe2138a34e8f2"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/.cmake/api/v1/reply/index-2026-11-26T11-06-05-0146.json": {
+    "bytes": 1739,
+    "sha256": "14c12360b42ab8dc0b70eb53f9a8270c1becf1cdb221c01074871610be3320f5"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/.cmake/api/v1/query/client-agp/cache-v2": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/.cmake/api/v1/query/client-agp/cmakeFiles-v1": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86_64/.cmake/api/v1/query/client-agp/codemodel-v2": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeFiles/cmake.check_cache": {
+    "bytes": 86,
+    "sha256": "95079b44bcef481d601432c2fd3c654d7fe85b9c8386c355f2874502b47441d7"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeFiles/CMakeOutput.log": {
+    "bytes": 43371,
+    "sha256": "640d912682bf86da5cb59b15fd676d1e844ba4432083b310c51758d1c4df61c6"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeFiles/rules.ninja": {
+    "bytes": 1624,
+    "sha256": "110c791ddd069c99dfa07e55e8aadee9ff6e033ea940f06cac5634b8ed782f73"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeFiles/TargetDirectories.txt": {
+    "bytes": 253,
+    "sha256": "07f1db859966c9bc9668fbd1aacc0e346997f496968df8391b6e9108931f4253"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeFiles/3.22.1-g37088a8-dirty/CMakeCCompiler.cmake": {
+    "bytes": 3768,
+    "sha256": "a22485bff9a9f4f481ec0561d5f699b1bf2d2592d764208b74503a8dcead8c6f"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeFiles/3.22.1-g37088a8-dirty/CMakeCXXCompiler.cmake": {
+    "bytes": 6813,
+    "sha256": "ed75414d789eff86b2358b6adb34159ef3477832e6f2c7f7797b629c95e3c04e"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeFiles/3.22.1-g37088a8-dirty/CMakeDetermineCompilerABI_C.bin": {
+    "bytes": 6000,
+    "sha256": "7f928271ed9856ef3534e6eecdc21ca64e6bff794a7abc49004f6c4b06d1ad0c"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeFiles/3.22.1-g37088a8-dirty/CMakeDetermineCompilerABI_CXX.bin": {
+    "bytes": 6156,
+    "sha256": "d472c006736be6c7591cc12cc6220e5978deda1a50d4ec0deeb03abc4d35da92"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeFiles/3.22.1-g37088a8-dirty/CMakeSystem.cmake": {
+    "bytes": 478,
+    "sha256": "b393b1db78aa7f6f26bba67c2391dc9bf095606c5994d34db27b14d0274671d4"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdC/CMakeCCompilerId.c": {
+    "bytes": 25656,
+    "sha256": "a5bc5d659352bb93e28ce0ec49b3b97490ecc65afce5456f43d04795d0ad627f"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdC/CMakeCCompilerId.o": {
+    "bytes": 3896,
+    "sha256": "ce0e56aca8f9c9160dd9791885639420506302952fcec6e06304de175d5f3d2d"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdCXX/CMakeCXXCompilerId.cpp": {
+    "bytes": 25388,
+    "sha256": "6ee4286c9b42405ee114ccf00a8ae3093b7c2ff079cae1a946af11d96a5898ab"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdCXX/CMakeCXXCompilerId.o": {
+    "bytes": 3932,
+    "sha256": "8a10c65abeb46b6c334ebddd282fa52bfcbd62219358f8d8699ab08ec412fcac"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/.cmake/api/v1/reply/cache-v2-a6ca8a57d6080e202b48.json": {
+    "bytes": 28868,
+    "sha256": "9a66eeb842e91f127cac3f4b7645cf5a30fb04109af22bf4278c955323f6c0bb"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/.cmake/api/v1/reply/cmakeFiles-v1-7bc772203cc81b6af728.json": {
+    "bytes": 29664,
+    "sha256": "c639394931d0c2b372532843c147e77e270f4d683414dd23dfead617e5ae4b74"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/.cmake/api/v1/reply/codemodel-v2-6a5f9924d791efc2a735.json": {
+    "bytes": 767,
+    "sha256": "662a49c9cf30f3223df412780c49fcaf7605561914f89dd998549cc601dfae63"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/.cmake/api/v1/reply/directory-.-Debug-d0094a50bb2071803777.json": {
+    "bytes": 168,
+    "sha256": "7934b0ebd3c2643b221b784bf8c5ad209d92cde7491e640a65ffe2138a34e8f2"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/.cmake/api/v1/reply/index-2026-11-26T11-05-55-0801.json": {
+    "bytes": 1739,
+    "sha256": "517ba1fb7a03a13615d541328c647f49625ff41321b6d2a76505e3b7822c8955"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/.cmake/api/v1/query/client-agp/cache-v2": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/.cmake/api/v1/query/client-agp/cmakeFiles-v1": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/x86/.cmake/api/v1/query/client-agp/codemodel-v2": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeFiles/cmake.check_cache": {
+    "bytes": 86,
+    "sha256": "95079b44bcef481d601432c2fd3c654d7fe85b9c8386c355f2874502b47441d7"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeFiles/CMakeOutput.log": {
+    "bytes": 47978,
+    "sha256": "816e880d693126f7efd2d7d62d9f48b593d6c5c1dcef24d6df598005859bd1d2"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeFiles/rules.ninja": {
+    "bytes": 1632,
+    "sha256": "a1088eebb5be17eac24ade03dd940b78b5d0845820cf49ebeca2e92c80ec3076"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeFiles/TargetDirectories.txt": {
+    "bytes": 269,
+    "sha256": "b400c6e2054cdc1b55d38fa58951b93ec8ae91bc443f62aacffa0ca66a2308ef"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeFiles/3.22.1-g37088a8-dirty/CMakeCCompiler.cmake": {
+    "bytes": 3776,
+    "sha256": "c9477a87f7da5c233fe2667dad2eab5a14a65c1fdc22a515fd753fc52e857f36"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeFiles/3.22.1-g37088a8-dirty/CMakeCXXCompiler.cmake": {
+    "bytes": 6821,
+    "sha256": "b08371dbd4eebf8a71ae0a4cb34d9c053132c97c99376006d4c0b6340f81393a"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeFiles/3.22.1-g37088a8-dirty/CMakeDetermineCompilerABI_C.bin": {
+    "bytes": 6068,
+    "sha256": "cfaa77efdd497b0579fb69359fc0439c62c16cf09af5316aee488a87908b8ada"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeFiles/3.22.1-g37088a8-dirty/CMakeDetermineCompilerABI_CXX.bin": {
+    "bytes": 6208,
+    "sha256": "99d85f1a3b334bcbca9b23186c56ca7cef6fb209bfa9253fd6ecafacf4e54b40"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeFiles/3.22.1-g37088a8-dirty/CMakeSystem.cmake": {
+    "bytes": 481,
+    "sha256": "0d61a09d1dc6cb602fe494cb09d097f5ea8b685770966a20a1d587751bf39e69"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdC/CMakeCCompilerId.c": {
+    "bytes": 25656,
+    "sha256": "a5bc5d659352bb93e28ce0ec49b3b97490ecc65afce5456f43d04795d0ad627f"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdC/CMakeCCompilerId.o": {
+    "bytes": 4120,
+    "sha256": "58173ca5a029d801e9ddadcc4ee8b43a98eee1d94847b10accff6e154b6279a4"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdCXX/CMakeCXXCompilerId.cpp": {
+    "bytes": 25388,
+    "sha256": "6ee4286c9b42405ee114ccf00a8ae3093b7c2ff079cae1a946af11d96a5898ab"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdCXX/CMakeCXXCompilerId.o": {
+    "bytes": 4156,
+    "sha256": "db2d0e3a1294b944ca00145695d960f96ce744491444bf2ab4f62ae1198dd66a"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/.cmake/api/v1/reply/cache-v2-879c6c279b315d97e710.json": {
+    "bytes": 28916,
+    "sha256": "09c27ccc319ea647a5233518615810e84a9af061026dc0054dac4b5d58100d22"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/.cmake/api/v1/reply/cmakeFiles-v1-e96546b101d79ea96905.json": {
+    "bytes": 29712,
+    "sha256": "0cbf62bfea5560e21d192f2ffe7bfa161813c9d1cb770f5431490db3af7704dd"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/.cmake/api/v1/reply/codemodel-v2-9230265302c32bada0a6.json": {
+    "bytes": 775,
+    "sha256": "903386ad8a3e344b0ec910d7fbc59d622959eed08e2a577dd5f3f9e55abba951"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/.cmake/api/v1/reply/directory-.-Debug-d0094a50bb2071803777.json": {
+    "bytes": 168,
+    "sha256": "7934b0ebd3c2643b221b784bf8c5ad209d92cde7491e640a65ffe2138a34e8f2"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/.cmake/api/v1/reply/index-2026-11-26T11-05-45-0471.json": {
+    "bytes": 1739,
+    "sha256": "339dc68bd7a03acfea456c04aae97dfdafa877ffe4dd5b194c98c15259c7129a"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/.cmake/api/v1/query/client-agp/cache-v2": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/.cmake/api/v1/query/client-agp/cmakeFiles-v1": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/armeabi-v7a/.cmake/api/v1/query/client-agp/codemodel-v2": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeFiles/cmake.check_cache": {
+    "bytes": 86,
+    "sha256": "95079b44bcef481d601432c2fd3c654d7fe85b9c8386c355f2874502b47441d7"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeFiles/CMakeOutput.log": {
+    "bytes": 44738,
+    "sha256": "9cc005de0dabee556d8e2615752102b7b4b0029481688ccc620ed96568a8290c"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeFiles/rules.ninja": {
+    "bytes": 1630,
+    "sha256": "264c420bf550ccf83436af3cd20713051dad453d007068f6bfcccc04c3f32296"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeFiles/TargetDirectories.txt": {
+    "bytes": 265,
+    "sha256": "c47c0da9b4690cfc7730e302555126c91d95ab7413c4af1cde7e6e21e5bacb6e"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeFiles/3.22.1-g37088a8-dirty/CMakeCCompiler.cmake": {
+    "bytes": 3780,
+    "sha256": "09d54e301a1ad9d18bc6503a58dcae919ada5d8c3730960cdf6837e9094837bd"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeFiles/3.22.1-g37088a8-dirty/CMakeCXXCompiler.cmake": {
+    "bytes": 6825,
+    "sha256": "c5df83a2aa97ff728de58c414e1451ee9107a5f83fe02e096328ba843474f478"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeFiles/3.22.1-g37088a8-dirty/CMakeDetermineCompilerABI_C.bin": {
+    "bytes": 8160,
+    "sha256": "36bd0b5634bcb32858ed374ef5b46dd627df699a339c9904466e9bb859f4434f"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeFiles/3.22.1-g37088a8-dirty/CMakeDetermineCompilerABI_CXX.bin": {
+    "bytes": 8312,
+    "sha256": "6bf854fcac37820c8a4e8ea9f844ddebeb0f24971911a00909949dc76e6a3f8e"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeFiles/3.22.1-g37088a8-dirty/CMakeSystem.cmake": {
+    "bytes": 481,
+    "sha256": "8bad94f5f3cc9c25d85a005f8dfad2594f56d6f8efb4a24cf7e71c306272f32e"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdC/CMakeCCompilerId.c": {
+    "bytes": 25656,
+    "sha256": "a5bc5d659352bb93e28ce0ec49b3b97490ecc65afce5456f43d04795d0ad627f"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdC/CMakeCCompilerId.o": {
+    "bytes": 6024,
+    "sha256": "c071e59fed3df12e2dd727dbe50f5f12a8437dbc44b64bce9ca45e7e6317567e"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdCXX/CMakeCXXCompilerId.cpp": {
+    "bytes": 25388,
+    "sha256": "6ee4286c9b42405ee114ccf00a8ae3093b7c2ff079cae1a946af11d96a5898ab"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/CMakeFiles/3.22.1-g37088a8-dirty/CompilerIdCXX/CMakeCXXCompilerId.o": {
+    "bytes": 6040,
+    "sha256": "9ae6850973945ed341d822581c6cc6e3e2debaad54969b612d98f6b435bf770c"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/.cmake/api/v1/reply/cache-v2-834b7de319957c509309.json": {
+    "bytes": 28904,
+    "sha256": "929ab702e49288dd5a554fc61b5373c79fca9210e8807d92604de26154d3a09f"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/.cmake/api/v1/reply/cmakeFiles-v1-3205bd8e37140ef06943.json": {
+    "bytes": 29700,
+    "sha256": "433919493c4e236a73bbf94dc7e3743326afc90ca0b91ce31a60f62c763eb295"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/.cmake/api/v1/reply/codemodel-v2-ffe93fe9754fd945edf7.json": {
+    "bytes": 773,
+    "sha256": "52c5e76f2472b8193f406770a375875f3412b0b900f2927685eb833624a81c30"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/.cmake/api/v1/reply/directory-.-Debug-d0094a50bb2071803777.json": {
+    "bytes": 168,
+    "sha256": "7934b0ebd3c2643b221b784bf8c5ad209d92cde7491e640a65ffe2138a34e8f2"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/.cmake/api/v1/reply/index-2026-11-26T11-05-32-0459.json": {
+    "bytes": 1739,
+    "sha256": "7bacea22d9ae65d1b5743879f5bec5ae3cd0a9a364531bd65cad6bf31bc2ec8e"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/.cmake/api/v1/query/client-agp/cache-v2": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/.cmake/api/v1/query/client-agp/cmakeFiles-v1": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "mobile/android/app/.cxx/Debug/o5j1e3z1/arm64-v8a/.cmake/api/v1/query/client-agp/codemodel-v2": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "models/arabic.joblib": {
+    "bytes": 586351,
+    "sha256": "14340e1793b05eee65a7a1bc61f6574f67b776363f7e4254dd9d2eb63960bb1b"
+  },
+  "models/comparison_top3.joblib": {
+    "bytes": 36481962,
+    "sha256": "283cf47a06933760c66e3e567fa54f8f085a17e694a260c921d296918971c498"
+  },
+  "models/comparison_top3_scaled_v1.joblib": {
+    "bytes": 36481962,
+    "sha256": "283cf47a06933760c66e3e567fa54f8f085a17e694a260c921d296918971c498"
+  },
+  "models/expense_classifier.joblib": {
+    "bytes": 1204508,
+    "sha256": "f53003d221ac26399fcbbde1dfa7ff894c686c03c15fb7aafea372ff3aebfb98"
+  },
+  "models/expense_classifier_final.joblib": {
+    "bytes": 5623651,
+    "sha256": "ebebbee0fecc93de7cdc9540a4b4422a53312458dbfae3d3db42b865e823f4c4"
+  },
+  "models/mixed.joblib": {
+    "bytes": 50800,
+    "sha256": "a58172f83fe419d1ceac10bce3211f63b38e74e0b9c68222dd153009b78853d9"
+  },
+  "models/unified.joblib": {
+    "bytes": 2033503,
+    "sha256": "b483ffe1ce49fcc3354e51971e8566d74a27e5a9c839c3d4238a8cbc1a1e9f4d"
+  },
+  "models/scaled_v1_candidates/adaboost.joblib": {
+    "bytes": 1487498,
+    "sha256": "dc0bea4f7b9de3e5e21478808ad1a4de7e2c5d7d174ec8abdd595a5c6971835c"
+  },
+  "models/scaled_v1_candidates/adaboost.json": {
+    "bytes": 1870,
+    "sha256": "dc85c5605b500137f22ed26776043ff5b60ea8c436348ba300f5626805ce4faa"
+  },
+  "models/scaled_v1_candidates/bagging.joblib": {
+    "bytes": 2293023,
+    "sha256": "4962e72de6e505e7b235543d104026edbac08e5e0fb38541d8788b911fbfc586"
+  },
+  "models/scaled_v1_candidates/bagging.json": {
+    "bytes": 2149,
+    "sha256": "5a55817d940254026b0871d19e8c748dbc53bfebd769681f6ff5ae376471a8e1"
+  },
+  "models/scaled_v1_candidates/catboost.joblib": {
+    "bytes": 1579706,
+    "sha256": "5519c32ae4d193e365e3a7da96f9abe8112ae59b29779832c72755c39e766b0b"
+  },
+  "models/scaled_v1_candidates/catboost.json": {
+    "bytes": 1213,
+    "sha256": "698b2f06cf6b125960c47cfd53531ec0a64e7cf0694a8d825f59d1d4dbf0d917"
+  },
+  "models/scaled_v1_candidates/features.joblib": {
+    "bytes": 1201505,
+    "sha256": "95b4dd6bd0a0a2168e3ed5d857ee6e8cab9667ebb6428049ebaa5de116af6a54"
+  },
+  "models/scaled_v1_candidates/gradient_boosting.joblib": {
+    "bytes": 1530951,
+    "sha256": "008858b9615262e1117d633d19a1fd6bb44998c080a9497d64dcad655a8ba1a2"
+  },
+  "models/scaled_v1_candidates/gradient_boosting.json": {
+    "bytes": 1639,
+    "sha256": "46df0fbba5f5c3daa0c36ba0142e3e3a1f1e08d2260a15db9f2ab098c1aac43c"
+  },
+  "models/scaled_v1_candidates/lightgbm.joblib": {
+    "bytes": 3369051,
+    "sha256": "7923e81c4462c65144faba2cf26bf5485f7a8742edd045ada90fc2a46ce342d2"
+  },
+  "models/scaled_v1_candidates/lightgbm.json": {
+    "bytes": 1712,
+    "sha256": "21399c0608332091e75a491e28023fa6bfed539c74ad89f806648527a9a74933"
+  },
+  "models/scaled_v1_candidates/linear_svm.joblib": {
+    "bytes": 13396504,
+    "sha256": "9ee3d768965f0060f02fad1e4713051d7bc35d3102dc0202623a14a69d3f34fa"
+  },
+  "models/scaled_v1_candidates/linear_svm.json": {
+    "bytes": 1246,
+    "sha256": "96986913d10a00f714f786a0be49701f9f0a4ac76905c94cb6a4945eb4c25003"
+  },
+  "models/scaled_v1_candidates/logistic_regression.joblib": {
+    "bytes": 2537397,
+    "sha256": "11857f0b2e8b377a808bb834350a1e5363bddcd1d5422d46884bf8982772410d"
+  },
+  "models/scaled_v1_candidates/logistic_regression.json": {
+    "bytes": 496,
+    "sha256": "520ea3d13e12571e142c7417517bca356843c91843a966304be54b20e42e849e"
+  },
+  "models/scaled_v1_candidates/naive_bayes.joblib": {
+    "bytes": 2418736,
+    "sha256": "bd28b0eb2b3788869b6b2d9bca0b3742495a93e25cc4096f6859b0aab0abf2a0"
+  },
+  "models/scaled_v1_candidates/naive_bayes.json": {
+    "bytes": 247,
+    "sha256": "c9b52e51193307d04388318ceaf520c50413811cd063470f0965e63b8997b049"
+  },
+  "models/scaled_v1_candidates/random_forest.joblib": {
+    "bytes": 26275174,
+    "sha256": "147f233a4f899db48173fc3bc356c3b1c1bec72be5890f4308d7efaa5c4983ff"
+  },
+  "models/scaled_v1_candidates/random_forest.json": {
+    "bytes": 1465,
+    "sha256": "2a45ec708f9730170378b717c3f7e6171f6747f12ab781e8c9df026dac7e0540"
+  },
+  "models/scaled_v1_candidates/voting_hard.joblib": {
+    "bytes": 19345316,
+    "sha256": "6e1b3b9099721620a261c60e56accf995aa415f5fb6bc79d370f2451b22911a3"
+  },
+  "models/scaled_v1_candidates/voting_hard.json": {
+    "bytes": 4512,
+    "sha256": "11ea72813c9f63adffb5cfeaec27de2ebb69911b4b3ada1aed5f21b928e430a4"
+  },
+  "models/scaled_v1_candidates/voting_soft.joblib": {
+    "bytes": 19345316,
+    "sha256": "8e4d87dc63622d777225c69f88239dcb0ca0a334e6dd984c2a95d981e0afeb25"
+  },
+  "models/scaled_v1_candidates/voting_soft.json": {
+    "bytes": 4512,
+    "sha256": "9acbba9e2ee8fdd564c3419d35f8e0d98c0f16c3fd5bcbe1a30cb2fe6b456edb"
+  },
+  "models/scaled_v1_candidates/xgboost.joblib": {
+    "bytes": 2031954,
+    "sha256": "ae2184df0739ed1a5590c2f885173ae47e280b992346b785f6e750df3e02beed"
+  },
+  "models/scaled_v1_candidates/xgboost.json": {
+    "bytes": 3804,
+    "sha256": "bfdcc679d385dc5062804f49772dda6fd3e0ea4e2646c5980308bd2f328b4bf4"
+  },
+  "models/semantic_encoder/english_notes_head.joblib": {
+    "bytes": 11843,
+    "sha256": "eab961d459cc24d9708c4df811552a209c6a35e7ffd8a9d910501f9deaf22b0a"
+  },
+  "models/semantic_encoder/model_quantized.onnx": {
+    "bytes": 118308126,
+    "sha256": "66fc00f5f29afcaff34092e1bdd20008ca3918265a82fb9695a551e510cc4ebc"
+  },
+  "models/semantic_encoder/restore.ps1": {
+    "bytes": 997,
+    "sha256": "0f80faff29351c8def8c1df477701d3de570d0f331dfe5b0eb07fe2bdde9ff2d"
+  },
+  "models/semantic_encoder/tokenizer.json": {
+    "bytes": 17082913,
+    "sha256": "b60b6b43406a48bf3638526314f3d232d97058bc93472ff2de930d43686fa441"
+  },
+  "models/archive/pre_scaled_v1/comparison_leaderboard.csv": {
+    "bytes": 941,
+    "sha256": "343bfe891383434d8138e476599a20adb73fae3d1b7d409aa9490fc39f546d84"
+  },
+  "models/archive/pre_scaled_v1/comparison_metrics.json": {
+    "bytes": 47802,
+    "sha256": "829810a898cda3940f162d6e4594230dc6b23a75735513f20000e100c10a2fc6"
+  },
+  "models/archive/pre_scaled_v1/comparison_top3.joblib": {
+    "bytes": 21986642,
+    "sha256": "80ad76a12fb53ae16b7cb4c579a8aa950e71a70682bb22620675618c237a9144"
+  },
+  "models/archive/pre_scaled_v1/unified.joblib": {
+    "bytes": 2033503,
+    "sha256": "b483ffe1ce49fcc3354e51971e8566d74a27e5a9c839c3d4238a8cbc1a1e9f4d"
+  },
+  "data/arabic_expenses.csv": {
+    "bytes": 154950,
+    "sha256": "4888402f2cdefedc9b621853c5cc23ca1b1247f92f276a2e7bde882631eb8060"
+  },
+  "data/arabic_expense_sources.csv": {
+    "bytes": 201993,
+    "sha256": "0baa1c6e7dcdc65b8cfaf9ea5225ce40bb32f3fb5021be85257e1c69041b2204"
+  },
+  "data/everyday_expenses.csv": {
+    "bytes": 15474,
+    "sha256": "fc1a8bee2a116575a18bdd7719f6b33f7f0f7a944b721eb3409af4779b5fa4bc"
+  },
+  "data/mixed_expenses.csv": {
+    "bytes": 5800,
+    "sha256": "364490bb6140716a9ddaaaac061df6758b14b4fcc92e731bab5ee7b2ba19b34e"
+  },
+  "data/multiple_unified_connectors.json": {
+    "bytes": 407,
+    "sha256": "25d43238aa6adf177ffeb8523621525f1e85c6bb812dd19f74ef04a102ae226c"
+  },
+  "data/scenario_catalog.tsv": {
+    "bytes": 61429,
+    "sha256": "7de7147c2904064b49926cba79b2889c67994aeeba601c507ce96c978ceaff32"
+  },
+  "data/scenario_schema.json": {
+    "bytes": 3391,
+    "sha256": "309497404617e852c6a9e817c78936ade936b02909ea097e1297765f18bfb294"
+  },
+  "data/scenario_sources.json": {
+    "bytes": 2804,
+    "sha256": "c592b64ed3e9d5d22e83586d6787c4e5bf04e904b98ce49ef248aeae98ef56cc"
+  },
+  "data/unified_expenses.csv": {
+    "bytes": 3732437,
+    "sha256": "af53840d8b41134e568b375f4f06b6f8248e1e2145a3aacb7e5890fef2e33e70"
+  },
+  "data/benchmark/import_template.csv": {
+    "bytes": 200,
+    "sha256": "b1597a7f3eb1b283933c9b6317f826111ca1b137efba92792c1d4f71e32def51"
+  },
+  "data/benchmark/README.md": {
+    "bytes": 4832,
+    "sha256": "ebf0cb15ed03bf07794da66010d10259e3ae86546e20e81dc6d3646e8ee59d08"
+  },
+  "data/raw/transactions-synthetic.csv": {
+    "bytes": 3461960,
+    "sha256": "0424aed6e76f74a5b3b1ff61ccec43bc321622e6806da353b910b3b2c8108f6e"
+  },
+  "data/scaled/v1/arabic.csv": {
+    "bytes": 52934672,
+    "sha256": "fac7a733965c469e533405619162ea81438802d13e9142b852052c3f72c681e7"
+  },
+  "data/scaled/v1/catalog_snapshot.json": {
+    "bytes": 113626,
+    "sha256": "8a7b59f5509b8cbbe048bd541e6c360ff0d3b3c0e992d6beddd5c34c8fbf4709"
+  },
+  "data/scaled/v1/english.csv": {
+    "bytes": 46637799,
+    "sha256": "a7a06ded40f7faa550f1081dc8690168d46eedd2693acfe21798c13ea44db168"
+  },
+  "data/scaled/v1/expenses.jsonl": {
+    "bytes": 454352477,
+    "sha256": "ef0c56b6885efa4e6f5d4c556a0d442e17c2a96382bf60eb635b16183d10082e"
+  },
+  "data/scaled/v1/manifest.json": {
+    "bytes": 3577,
+    "sha256": "b457a5fa66e1279fc0877ce6502410b3a977f71c214c4db8f6cdf54c5a0daf98"
+  },
+  "data/scaled/v1/mixed.csv": {
+    "bytes": 52923202,
+    "sha256": "33862793d783d3e4514065c1ca725b49f8fba8c02afdc4196bb5f7aa105af9b0"
+  },
+  "data/scaled/v1/preview.jsonl": {
+    "bytes": 326830,
+    "sha256": "38c3d17375f11ac62fda5df9c4c9b929770101542092aabd75f829a9e1e28485"
+  },
+  "data/scaled/v1/quality_report.json": {
+    "bytes": 9757,
+    "sha256": "374ef6c12f8a9775332853cf388d38dc92355654f45d4c7626237f9895e24c49"
+  },
+  "data/scaled/v1/README.md": {
+    "bytes": 7575,
+    "sha256": "34efc0c80601e4fe689d9c9a868082817675dd6bce81341cd8f783e4eb3ef31c"
+  },
+  "data/scaled/v1/schema.json": {
+    "bytes": 3391,
+    "sha256": "309497404617e852c6a9e817c78936ade936b02909ea097e1297765f18bfb294"
+  },
+  "data/scaled/v1/single_category.csv": {
+    "bytes": 72888978,
+    "sha256": "305c3a76ffae6461ee8727a4f547d8915a48080aefc2a707021e8a8ec1c33649"
+  },
+  "data/scaled/v1/sources.json": {
+    "bytes": 2804,
+    "sha256": "c592b64ed3e9d5d22e83586d6787c4e5bf04e904b98ce49ef248aeae98ef56cc"
+  },
+  "data/scaled/v1/training_unified.csv": {
+    "bytes": 77142268,
+    "sha256": "20dc81d3c8016b74b48b43afda74aad0f098ca66de7bb0caf0af0a5611787595"
+  },
+  "data/raw/processed/expenses_labeled_v1.csv": {
+    "bytes": 2254396,
+    "sha256": "65b79a1d1e0b2f87feb2b91acb6f60bc6658723a07ac9c8c2e8425a2d9cac75a"
+  },
+  "notebooks/02_final_project.ipynb.ipynb": {
+    "bytes": 130616,
+    "sha256": "6afd6c31b64fa30f090584aa1904f621469274465adfa2997ca58f3adb46ebc8"
+  },
+  "notebooks/03_model_recovery.ipynb": {
+    "bytes": 1946,
+    "sha256": "5b25dd84c014e5c99de5e5a9b1a8715b4c4933aabe7f37a38eef795164c4a2b6"
+  },
+  "notebooks/04_unified_model_comparison.ipynb": {
+    "bytes": 76249,
+    "sha256": "47fcd28c26148009b8d20816f2d42358fefdebd263a82de393749e177f15d1d2"
+  },
+  "notebooks/05_scaled_unified_model_comparison.ipynb": {
+    "bytes": 81702,
+    "sha256": "6978358a0d9438884f70de7066fcfc4f83bd436ea8ce98bfe63141ba12f3b1d2"
+  },
+  "model_health/check_gates.py": {
+    "bytes": 2729,
+    "sha256": "20fe9e80ffb49eb9f9cb247a671b5d7f32b6692fdbaa749b1661948c1b3a96bf"
+  },
+  "model_health/check_live.py": {
+    "bytes": 3260,
+    "sha256": "b9784ea41d02f4a71a7418f9519b13466037b6612f235f23e7d0620776637be9"
+  },
+  "model_health/check_provenance.py": {
+    "bytes": 1974,
+    "sha256": "ac65ceac7c3dfd7cbd0db8108b58a4bfa6b584f7c0dd3afc21f6845be62d9b4c"
+  },
+  "model_health/check_stress.py": {
+    "bytes": 3074,
+    "sha256": "b274d829bfdb65fc36eac03b9561b6722049a1384709bce71753c1965f024bed"
+  },
+  "model_health/check_training_cli.py": {
+    "bytes": 2354,
+    "sha256": "2875dea7abd3daad7863b8f9b5f57bd48cb4ad600f24d566fa34706a08c2e388"
+  },
+  "model_health/preflight.py": {
+    "bytes": 14714,
+    "sha256": "356ea7e74b480b0369ac6c7077e9d6e630893131def4044672bee7ab86eb8ca0"
+  },
+  "model_health/run-20261207T131419867806Z/classes.csv": {
+    "bytes": 694,
+    "sha256": "fe32b943e3e7b2d95bb1bd627d4278c010391f477bdce970f5f0784338460b4d"
+  },
+  "model_health/run-20261207T131419867806Z/confusion.csv": {
+    "bytes": 240,
+    "sha256": "f3b1a2870c23d6e397a2304bc559384b8d345afe5d2f1ddfa224148ee56a966d"
+  },
+  "model_health/run-20261207T131419867806Z/curve.csv": {
+    "bytes": 457,
+    "sha256": "97f805830bb8b9f93e3e03bb3fa27bd87e8b51d150a9bb08d4eb429af0db7d0c"
+  },
+  "model_health/run-20261207T131419867806Z/external_checks.json": {
+    "bytes": 9988,
+    "sha256": "b1f3424874c7ac5c00daec21a0d39da3ee609d87e1abd802daac938f0e6bed17"
+  },
+  "model_health/run-20261207T131419867806Z/inference.json": {
+    "bytes": 8760,
+    "sha256": "b3935fda54c95823e18c6e936c5bce026886905363f20754282c76741bd96d79"
+  },
+  "model_health/run-20261207T131419867806Z/integrity.json": {
+    "bytes": 2491,
+    "sha256": "07cb0f6c129b5d39fb322f10cd2d507843b2e6bfbcb6b7653ab2cf0e3d1cea50"
+  },
+  "model_health/run-20261207T131419867806Z/profile.json": {
+    "bytes": 826,
+    "sha256": "72940585faa9034120c2ce0d63b2fd51bf343898f0a762326e54e86bcf64145c"
+  },
+  "model_health/run-20261207T131419867806Z/provenance.json": {
+    "bytes": 497,
+    "sha256": "45f09fee0b9532719391b96edcb9d7f7bb94bd7f40a88b13267cc0c83f1bebd9"
+  },
+  "model_health/run-20261207T131419867806Z/REPORT.md": {
+    "bytes": 22403,
+    "sha256": "d98478028b21eff1a78a43212806ed095311a36fb96bfa3fe02061127de420e5"
+  },
+  "model_health/run-20261207T131419867806Z/smoke.joblib": {
+    "bytes": 888823,
+    "sha256": "e84a13c471b44215c7b2f7833610bfc9b42014cf8efd304775434aea5198ce8b"
+  },
+  "model_health/run-20261207T131419867806Z/stress.json": {
+    "bytes": 2917,
+    "sha256": "1563fab471dae6372d57a44f8665ecd15462a699708097dd241c510058e3e0d8"
+  },
+  "model_health/run-20261207T131419867806Z/training.json": {
+    "bytes": 5558,
+    "sha256": "e655e57c8ad430c80052d8f7f8e1eafd08ca8479307f63c7c3590bfffd98276b"
+  },
+  "model_health/run-20261207T131419867806Z/cli/check.json": {
+    "bytes": 262,
+    "sha256": "6fe50fd47ada8312336438968529acf1ab768943b388602d6b17f8d748244c12"
+  },
+  "model_health/run-20261207T131419867806Z/cli/cli_metrics.json": {
+    "bytes": 2780,
+    "sha256": "aba785036babe24ee15f1f076947f6c52354a93d1b595d55dcd2840cd01fd266"
+  },
+  "model_health/run-20261207T131419867806Z/cli/diagnostic_only.csv": {
+    "bytes": 104876,
+    "sha256": "d770b86eed6c89dbc0ffdc6a206dc1c69bc96cdb33da6a0b911c09a5474d9bc6"
+  },
+  "model_health/run-20261207T131419867806Z/cli/log.txt": {
+    "bytes": 2780,
+    "sha256": "aba785036babe24ee15f1f076947f6c52354a93d1b595d55dcd2840cd01fd266"
+  },
+  "model_health/run-20261207T131419867806Z/cli/pipeline.joblib": {
+    "bytes": 334809,
+    "sha256": "edbcea726119a5f0004ac7d27c07661ef52d9cd6d50412c09d9be33f840f87aa"
+  },
+  "01_data_inspection.ipynb": {
+    "bytes": 54094,
+    "sha256": "ebd192d62d73e80728cd6501589b44f3d99d4573e19b73e13e0742d7c418cc68"
+  },
+  "requirements.txt": {
+    "bytes": 2318,
+    "sha256": "75739defcf5e46c58471aec2e0345502676839f646cd54273ec849c3b5bbf9e6"
+  },
+  "requirements-dataset.txt": {
+    "bytes": 167,
+    "sha256": "7fb68458e2b0708f928898aa5af9e1b78a54822d5a84bbd6ff2ea4f646b6f04b"
+  },
+  "requirements-comparison.txt": {
+    "bytes": 68,
+    "sha256": "f1a82bba796ebbc9b052138a6ceb50d36e8174f05225cad2c12c0b12b55484dd"
+  },
+  "README.md": {
+    "bytes": 19829,
+    "sha256": "0ce8ff112d21a0d79950fa7f359624446022f10d6d8e356681aaafc5317fe6e0"
+  },
+  "labeling_rules.md": {
+    "bytes": 2275,
+    "sha256": "fe5041de8f620224ac0914fb76a25a5de4cdaa3f4f0e7cb8e0922bffbddeb533"
+  }
+}

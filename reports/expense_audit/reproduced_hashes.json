@@ -1,0 +1,38 @@
+[
+  {
+    "artifact": "confusions.csv",
+    "Hash": "BF20F5DC656BFB579C9E765FAD29B73688DDC295E8BB6C21480D9D6324A44557"
+  },
+  {
+    "artifact": "generated_everyday.png",
+    "Hash": "1F56972A3E2B24B3233661108D1457CE9F736230F0EC75C60FF33C57844B2913"
+  },
+  {
+    "artifact": "legacy_bank.png",
+    "Hash": "D32BA2992F846C27474D34C5B996F3B865ADC6727C64AB605953ECE53C4E7D6E"
+  },
+  {
+    "artifact": "legacy_everyday.png",
+    "Hash": "08A5B39E1EDA74FA022CEF0AF384D74DDEDA4212DF56CBC48A9543EECA464C25"
+  },
+  {
+    "artifact": "per_category.csv",
+    "Hash": "EF89644C93A04ED0A11C1C3910B9B2A179474E4E619F2D8556015CDE29EEA952"
+  },
+  {
+    "artifact": "review_generated_test.csv",
+    "Hash": "2DB41673D85BACB8FCB79C0B51E7BC60F19B1EBB59E20AC5F17BB8915D0B4BE7"
+  },
+  {
+    "artifact": "review_policy.json",
+    "Hash": "4B8DC69935ADBC3F84C6F7C94226467AB309ECECB3E57F730237431D6894FB2B"
+  },
+  {
+    "artifact": "review_test.csv",
+    "Hash": "0F717FA1CF7949BC055787D43A22B99F968B01D895A7B2165F53DBE4F9328CB5"
+  },
+  {
+    "artifact": "review_validation.csv",
+    "Hash": "796F423197BAD12D1F2267EE2F2AE32772DE5DC0575C605545344B3290FE3A47"
+  }
+]

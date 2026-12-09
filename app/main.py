@@ -1,12 +1,15 @@
 import sys
 from pathlib import Path
 import streamlit as st
+import csv
+import pandas as pd
 
 PROJECT_PATH = Path(__file__).resolve().parents[1]
 if str(PROJECT_PATH) not in sys.path:
     sys.path.insert(0, str(PROJECT_PATH))
 from src.predict import UnrecognizedDescription
 from src.language_predict import explain_language
+from src.unified_review import read_csv, classify_csv, review, serving_threshold
 
 st.set_page_config(page_title='Violet | Expense Classifier', page_icon='🟣', layout='wide')
 EXAMPLES = [
@@ -24,10 +27,12 @@ def reset_page():
         st.session_state.pop(key, None)
 
 
-pages = {"English": "english", "العربية": "arabic", "Arabic + English": "mixed"}
+pages = {"Unified": "unified", "English": "english", "العربية": "arabic", "Arabic + English": "mixed"}
 page = st.sidebar.radio("Classifier page", list(pages), on_change=reset_page)
 language = pages[page]
-if language == "arabic":
+if language == "unified":
+    EXAMPLES = ["paid the electricity bill", "دفعت فاتورة الإنترنت", "طلبت pizza للبيت"]
+elif language == "arabic":
     EXAMPLES = ["دفعت فاتورة الإنترنت", "أجرة سيارة للمطار", "زيارة طبيب الأسنان"]
 elif language == "mixed":
     EXAMPLES = ["دفعت internet للبيت", "taxi من المطار", "طلبت pizza للبيت"]
@@ -75,19 +80,19 @@ with left:
     st.selectbox(f'Try one of {len(EXAMPLES)} examples', [''] + EXAMPLES,
         format_func=lambda value: value or 'Choose an example…',
         key='example_choice', on_change=choose_example)
-    description = st.text_input('Expense description', placeholder=EXAMPLES[0],
+    description = st.text_input('Expense description', placeholder=('English, العربية, or a mix of both' if language == 'unified' else EXAMPLES[0]),
         key='description', on_change=clear_result)
     if st.button('Classify expense', type='primary', use_container_width=True):
         if not description.strip():
             clear_result()
-            st.warning('Enter a description first.')
+            st.warning('Needs review · Blank description' if language == 'unified' else 'Enter a description first.')
         else:
             try:
                 with st.spinner('Reading your expense…'):
                     st.session_state.last_result = explain_language(description, language)
             except UnrecognizedDescription as error:
                 clear_result()
-                st.warning(str(error))
+                st.warning('Needs review · No recognized words' if language == 'unified' else str(error))
             except FileNotFoundError:
                 st.error('The saved model is missing. Restore it in the models folder to continue.')
 with right:
@@ -99,6 +104,9 @@ with right:
             st.subheader(result['category'])
             st.metric('Estimated confidence', f"{result['confidence']:.1%}")
             st.progress(float(result['confidence']))
+            if language == 'unified':
+                status, reason = review(result['confidence'], serving_threshold())
+                st.write(status + (' · ' + reason if reason else ''))
             st.caption('Confidence is an estimate, not a guarantee.')
             if "features" in result:
                 st.markdown("**Why this category?**")
@@ -114,6 +122,29 @@ with right:
         else:
             st.info('Your result will appear here. Choose an example or enter your own expense.')
 st.divider()
+if language == 'unified':
+    st.subheader("Classify a CSV")
+    upload = st.file_uploader("Upload a UTF-8 CSV", type=["csv"])
+    if upload is not None:
+        try:
+            header, rows = read_csv(upload.getvalue())
+            column = st.selectbox("Description column", range(len(header)),
+                                  format_func=lambda i: f"{i + 1}. {header[i]}")
+            batch_key = (upload.file_id, column)
+            if st.button("Classify CSV"):
+                st.session_state.batch_result = (batch_key, classify_csv(header, rows, column))
+            saved = st.session_state.get("batch_result")
+            if saved and saved[0] == batch_key:
+                payload, names, preview = saved[1]
+                st.caption(f"{len(rows):,} rows classified · previewing the first {len(preview)}")
+                # Display positional headers so duplicate input names also work.
+                st.dataframe(pd.DataFrame(preview, columns=[f"{i+1}. {n}" for i,n in enumerate(names)]))
+                st.download_button("Download classified CSV", payload, "classified.csv", "text/csv")
+        except (UnicodeError, csv.Error, ValueError) as error:
+            st.error(f"Could not read CSV: {error}")
 with st.expander('About this demo & its limitations'):
-    st.write('English expense notes combine a multilingual sentence encoder with the bank classifier. Arabic uses word and character features. Mixed descriptions use logistic regression.')
+    if language == "unified":
+        st.write("One model uses word and character patterns to classify English, Arabic, and mixed descriptions.")
+    else:
+        st.write('English expense notes combine a multilingual sentence encoder with the bank classifier. Arabic uses word and character features. Mixed descriptions use logistic regression.')
     st.write('Unfamiliar merchants, real descriptions, and combined purchases may be misclassified, even at high confidence. Other includes expenses outside the six specific categories.')

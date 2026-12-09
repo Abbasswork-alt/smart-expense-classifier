@@ -1,0 +1,33 @@
+{
+  "dataset_sha256": "20dc81d3c8016b74b48b43afda74aad0f098ca66de7bb0caf0af0a5611787595",
+  "feature_count": 128173,
+  "parameters": {
+    "memory": "None",
+    "steps": "[('selection', SelectKBest(k=1500, score_func=<function chi2 at 0x000001CECC8345E0>)), ('classifier', RandomForestClassifier(n_estimators=160, n_jobs=4, random_state=42))]",
+    "transform_input": "None",
+    "verbose": "False",
+    "selection": "SelectKBest(k=1500, score_func=<function chi2 at 0x000001CECC8345E0>)",
+    "classifier": "RandomForestClassifier(n_estimators=160, n_jobs=4, random_state=42)",
+    "selection__k": "1500",
+    "selection__score_func": "<function chi2 at 0x000001CECC8345E0>",
+    "classifier__bootstrap": "True",
+    "classifier__ccp_alpha": "0.0",
+    "classifier__class_weight": "None",
+    "classifier__criterion": "'gini'",
+    "classifier__max_depth": "None",
+    "classifier__max_features": "'sqrt'",
+    "classifier__max_leaf_nodes": "None",
+    "classifier__max_samples": "None",
+    "classifier__min_impurity_decrease": "0.0",
+    "classifier__min_samples_leaf": "1",
+    "classifier__min_samples_split": "2",
+    "classifier__min_weight_fraction_leaf": "0.0",
+    "classifier__monotonic_cst": "None",
+    "classifier__n_estimators": "160",
+    "classifier__n_jobs": "4",
+    "classifier__oob_score": "False",
+    "classifier__random_state": "42",
+    "classifier__verbose": "0",
+    "classifier__warm_start": "False"
+  }
+}

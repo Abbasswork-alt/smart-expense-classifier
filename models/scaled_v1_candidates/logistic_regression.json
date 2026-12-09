@@ -1,0 +1,20 @@
+{
+  "dataset_sha256": "20dc81d3c8016b74b48b43afda74aad0f098ca66de7bb0caf0af0a5611787595",
+  "feature_count": 128173,
+  "parameters": {
+    "C": "8",
+    "class_weight": "None",
+    "dual": "False",
+    "fit_intercept": "True",
+    "intercept_scaling": "1",
+    "l1_ratio": "0.0",
+    "max_iter": "500",
+    "n_jobs": "None",
+    "penalty": "'deprecated'",
+    "random_state": "42",
+    "solver": "'saga'",
+    "tol": "0.001",
+    "verbose": "0",
+    "warm_start": "False"
+  }
+}

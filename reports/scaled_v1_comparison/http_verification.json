@@ -1,0 +1,562 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:8520",
+  "models": [
+    "Linear SVM",
+    "Logistic Regression",
+    "Voting (Hard)"
+  ],
+  "samples": [
+    {
+      "description": "I bought a ceramic plate to replace the broken dish in my kitchen",
+      "results": [
+        {
+          "model": "Linear SVM",
+          "category": "Shopping",
+          "confidence": 0.845055480918916,
+          "score_type": "Estimated probability",
+          "words": [
+            "ceramic",
+            "replace",
+            "plate"
+          ],
+          "scores": {
+            "Bills": 0.0011102725330821982,
+            "Entertainment": 2.5726246431421175e-05,
+            "Food": 0.15256633408498935,
+            "Health": 4.5888541810562175e-06,
+            "Other": 0.0011902693367519584,
+            "Shopping": 0.845055480918916,
+            "Transport": 4.7328025647963454e-05
+          }
+        },
+        {
+          "model": "Logistic Regression",
+          "category": "Shopping",
+          "confidence": 0.9967284202575684,
+          "score_type": "Estimated probability",
+          "words": [
+            "replace",
+            "plate",
+            "bought"
+          ],
+          "scores": {
+            "Bills": 0.00011094395449617878,
+            "Entertainment": 0.0005713822320103645,
+            "Food": 0.0014878937508910894,
+            "Health": 0.0004594811762217432,
+            "Other": 0.0004064086824655533,
+            "Shopping": 0.9967284202575684,
+            "Transport": 0.0002354559110244736
+          }
+        },
+        {
+          "model": "Voting (Hard)",
+          "category": "Shopping",
+          "confidence": 1.0,
+          "score_type": "Vote share",
+          "words": [],
+          "scores": {
+            "Bills": 0.0,
+            "Entertainment": 0.0,
+            "Food": 0.0,
+            "Health": 0.0,
+            "Other": 0.0,
+            "Shopping": 1.0,
+            "Transport": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "description": "I paid the electricity bill for our apartment this month",
+      "results": [
+        {
+          "model": "Linear SVM",
+          "category": "Bills",
+          "confidence": 0.896030189636253,
+          "score_type": "Estimated probability",
+          "words": [
+            "electricity",
+            "our",
+            "for"
+          ],
+          "scores": {
+            "Bills": 0.896030189636253,
+            "Entertainment": 4.097736396668236e-05,
+            "Food": 5.773293625525083e-05,
+            "Health": 1.555443153864567e-07,
+            "Other": 0.10301826335559879,
+            "Shopping": 0.0007675273152451698,
+            "Transport": 8.515384836555969e-05
+          }
+        },
+        {
+          "model": "Logistic Regression",
+          "category": "Bills",
+          "confidence": 0.9983843564987183,
+          "score_type": "Estimated probability",
+          "words": [
+            "electricity",
+            "our",
+            "this"
+          ],
+          "scores": {
+            "Bills": 0.9983843564987183,
+            "Entertainment": 3.4364427847322077e-05,
+            "Food": 3.445049878791906e-05,
+            "Health": 7.473880395991728e-05,
+            "Other": 0.0012019320856779814,
+            "Shopping": 0.0001408424141118303,
+            "Transport": 0.0001293874520342797
+          }
+        },
+        {
+          "model": "Voting (Hard)",
+          "category": "Bills",
+          "confidence": 1.0,
+          "score_type": "Vote share",
+          "words": [],
+          "scores": {
+            "Bills": 1.0,
+            "Entertainment": 0.0,
+            "Food": 0.0,
+            "Health": 0.0,
+            "Other": 0.0,
+            "Shopping": 0.0,
+            "Transport": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "description": "I took a taxi home after visiting my friend at the hospital",
+      "results": [
+        {
+          "model": "Linear SVM",
+          "category": "Health",
+          "confidence": 0.4996932586952804,
+          "score_type": "Estimated probability",
+          "words": [
+            "hospital",
+            "took",
+            "at"
+          ],
+          "scores": {
+            "Bills": 0.0055857984767325635,
+            "Entertainment": 0.006496629857332737,
+            "Food": 0.0061954496968988,
+            "Health": 0.4996932586952804,
+            "Other": 0.0031890758100603643,
+            "Shopping": 0.000402391452747079,
+            "Transport": 0.4784373960109481
+          }
+        },
+        {
+          "model": "Logistic Regression",
+          "category": "Transport",
+          "confidence": 0.7680079340934753,
+          "score_type": "Estimated probability",
+          "words": [
+            "taxi",
+            "after",
+            "hospital"
+          ],
+          "scores": {
+            "Bills": 0.005517203360795975,
+            "Entertainment": 0.03258046880364418,
+            "Food": 0.021158182993531227,
+            "Health": 0.15873858332633972,
+            "Other": 0.00691669387742877,
+            "Shopping": 0.007080971263349056,
+            "Transport": 0.7680079340934753
+          }
+        },
+        {
+          "model": "Voting (Hard)",
+          "category": "Transport",
+          "confidence": 0.6666666666666666,
+          "score_type": "Vote share",
+          "words": [],
+          "scores": {
+            "Bills": 0.0,
+            "Entertainment": 0.0,
+            "Food": 0.0,
+            "Health": 0.3333333333333333,
+            "Other": 0.0,
+            "Shopping": 0.0,
+            "Transport": 0.6666666666666666
+          }
+        }
+      ]
+    },
+    {
+      "description": "اشتريت رز وعدس من الدكان حتى حضر غدا للعيلة",
+      "results": [
+        {
+          "model": "Linear SVM",
+          "category": "Food",
+          "confidence": 0.9158210118753368,
+          "score_type": "Estimated probability",
+          "words": [
+            "اشتريت",
+            "الدكان",
+            "حضر"
+          ],
+          "scores": {
+            "Bills": 0.0052992702195757595,
+            "Entertainment": 8.601151207704959e-05,
+            "Food": 0.9158210118753368,
+            "Health": 7.650139005800861e-07,
+            "Other": 0.020583773903873212,
+            "Shopping": 0.05816222199201557,
+            "Transport": 4.694548322097011e-05
+          }
+        },
+        {
+          "model": "Logistic Regression",
+          "category": "Food",
+          "confidence": 0.992511510848999,
+          "score_type": "Estimated probability",
+          "words": [
+            "حضر",
+            "غدا",
+            "حتى"
+          ],
+          "scores": {
+            "Bills": 0.000381757301511243,
+            "Entertainment": 0.0013525859685614705,
+            "Food": 0.992511510848999,
+            "Health": 0.0005854167393408716,
+            "Other": 0.0004896375467069447,
+            "Shopping": 0.004284681752324104,
+            "Transport": 0.00039447666495107114
+          }
+        },
+        {
+          "model": "Voting (Hard)",
+          "category": "Food",
+          "confidence": 1.0,
+          "score_type": "Vote share",
+          "words": [],
+          "scores": {
+            "Bills": 0.0,
+            "Entertainment": 0.0,
+            "Food": 1.0,
+            "Health": 0.0,
+            "Other": 0.0,
+            "Shopping": 0.0,
+            "Transport": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "description": "دفعت حق معاينة طبيب الأسنان بالعيادة اليوم",
+      "results": [
+        {
+          "model": "Linear SVM",
+          "category": "Health",
+          "confidence": 0.9931105897569789,
+          "score_type": "Estimated probability",
+          "words": [
+            "معاينة",
+            "بالعيادة",
+            "طبيب"
+          ],
+          "scores": {
+            "Bills": 0.005978077725495616,
+            "Entertainment": 4.252148634093404e-05,
+            "Food": 0.00017714648016385395,
+            "Health": 0.9931105897569789,
+            "Other": 0.00016416466055644703,
+            "Shopping": 0.00047208530624786134,
+            "Transport": 5.541458421631925e-05
+          }
+        },
+        {
+          "model": "Logistic Regression",
+          "category": "Health",
+          "confidence": 0.9998036026954651,
+          "score_type": "Estimated probability",
+          "words": [
+            "بالعيادة",
+            "طبيب",
+            "معاينة"
+          ],
+          "scores": {
+            "Bills": 2.7832174964714795e-05,
+            "Entertainment": 3.9790262235328555e-05,
+            "Food": 4.2581908928696066e-05,
+            "Health": 0.9998036026954651,
+            "Other": 2.5562485461705364e-05,
+            "Shopping": 2.6226320187561214e-05,
+            "Transport": 3.4502791095292196e-05
+          }
+        },
+        {
+          "model": "Voting (Hard)",
+          "category": "Health",
+          "confidence": 1.0,
+          "score_type": "Vote share",
+          "words": [],
+          "scores": {
+            "Bills": 0.0,
+            "Entertainment": 0.0,
+            "Food": 0.0,
+            "Health": 1.0,
+            "Other": 0.0,
+            "Shopping": 0.0,
+            "Transport": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "description": "جددت اشتراك مشاهدة الأفلام حتى احضر مسلسلات بالبيت",
+      "results": [
+        {
+          "model": "Linear SVM",
+          "category": "Entertainment",
+          "confidence": 0.7517726059004862,
+          "score_type": "Estimated probability",
+          "words": [
+            "مشاهدة",
+            "الأفلام",
+            "احضر"
+          ],
+          "scores": {
+            "Bills": 0.239642797619005,
+            "Entertainment": 0.7517726059004862,
+            "Food": 0.0010874090949375222,
+            "Health": 3.896988058904602e-08,
+            "Other": 0.00677173103593301,
+            "Shopping": 0.0006986969312624291,
+            "Transport": 2.672044849520548e-05
+          }
+        },
+        {
+          "model": "Logistic Regression",
+          "category": "Entertainment",
+          "confidence": 0.9624360203742981,
+          "score_type": "Estimated probability",
+          "words": [
+            "احضر",
+            "مشاهدة",
+            "حتى"
+          ],
+          "scores": {
+            "Bills": 0.026269420981407166,
+            "Entertainment": 0.9624360203742981,
+            "Food": 0.00528864236548543,
+            "Health": 0.0008477800292894244,
+            "Other": 0.0022957823239266872,
+            "Shopping": 0.0015110545791685581,
+            "Transport": 0.0013513349695131183
+          }
+        },
+        {
+          "model": "Voting (Hard)",
+          "category": "Entertainment",
+          "confidence": 1.0,
+          "score_type": "Vote share",
+          "words": [],
+          "scores": {
+            "Bills": 0.0,
+            "Entertainment": 1.0,
+            "Food": 0.0,
+            "Health": 0.0,
+            "Other": 0.0,
+            "Shopping": 0.0,
+            "Transport": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "description": "اشتريت a ceramic plate من السوبرماركت بدل الصحن المكسور بالبيت",
+      "results": [
+        {
+          "model": "Linear SVM",
+          "category": "Shopping",
+          "confidence": 0.6502574363378784,
+          "score_type": "Estimated probability",
+          "words": [
+            "اشتريت",
+            "ceramic",
+            "الصحن"
+          ],
+          "scores": {
+            "Bills": 0.01048110050078222,
+            "Entertainment": 0.00011364765667039924,
+            "Food": 0.3049779245935052,
+            "Health": 0.02516397245713599,
+            "Other": 0.008927943387123456,
+            "Shopping": 0.6502574363378784,
+            "Transport": 7.797506690453418e-05
+          }
+        },
+        {
+          "model": "Logistic Regression",
+          "category": "Shopping",
+          "confidence": 0.9273332357406616,
+          "score_type": "Estimated probability",
+          "words": [
+            "الصحن",
+            "بدل",
+            "plate"
+          ],
+          "scores": {
+            "Bills": 0.0017002049135044217,
+            "Entertainment": 0.0025999031495302916,
+            "Food": 0.06240389868617058,
+            "Health": 0.003840763121843338,
+            "Other": 0.0008772585424594581,
+            "Shopping": 0.9273332357406616,
+            "Transport": 0.00124479946680367
+          }
+        },
+        {
+          "model": "Voting (Hard)",
+          "category": "Shopping",
+          "confidence": 1.0,
+          "score_type": "Vote share",
+          "words": [],
+          "scores": {
+            "Bills": 0.0,
+            "Entertainment": 0.0,
+            "Food": 0.0,
+            "Health": 0.0,
+            "Other": 0.0,
+            "Shopping": 1.0,
+            "Transport": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "description": "I paid فاتورة الإنترنت حتى يضل اتصال البيت شغال",
+      "results": [
+        {
+          "model": "Linear SVM",
+          "category": "Bills",
+          "confidence": 0.9984530069665453,
+          "score_type": "Estimated probability",
+          "words": [
+            "فاتورة",
+            "الإنترنت",
+            "اتصال"
+          ],
+          "scores": {
+            "Bills": 0.9984530069665453,
+            "Entertainment": 7.288054295098412e-06,
+            "Food": 0.00033771044766672315,
+            "Health": 1.760638940953324e-07,
+            "Other": 0.0003484184993508713,
+            "Shopping": 0.0008510879081862708,
+            "Transport": 2.3120600617192205e-06
+          }
+        },
+        {
+          "model": "Logistic Regression",
+          "category": "Bills",
+          "confidence": 0.9999661445617676,
+          "score_type": "Estimated probability",
+          "words": [
+            "الإنترنت",
+            "فاتورة",
+            "اتصال"
+          ],
+          "scores": {
+            "Bills": 0.9999661445617676,
+            "Entertainment": 3.1740476060804212e-06,
+            "Food": 1.0218326679023448e-05,
+            "Health": 4.570515557134058e-06,
+            "Other": 3.946946435462451e-06,
+            "Shopping": 9.29337511479389e-06,
+            "Transport": 2.5659107905084966e-06
+          }
+        },
+        {
+          "model": "Voting (Hard)",
+          "category": "Bills",
+          "confidence": 1.0,
+          "score_type": "Vote share",
+          "words": [],
+          "scores": {
+            "Bills": 1.0,
+            "Entertainment": 0.0,
+            "Food": 0.0,
+            "Health": 0.0,
+            "Other": 0.0,
+            "Shopping": 0.0,
+            "Transport": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "description": "دفعت rent للشقة اللي ساكن فيها هالشهر",
+      "results": [
+        {
+          "model": "Linear SVM",
+          "category": "Other",
+          "confidence": 0.9513248530981858,
+          "score_type": "Estimated probability",
+          "words": [
+            "rent",
+            "دفعت",
+            "ساكن"
+          ],
+          "scores": {
+            "Bills": 0.009170801459081867,
+            "Entertainment": 0.00029610119709771397,
+            "Food": 0.0006796946931425662,
+            "Health": 4.497370922183333e-06,
+            "Other": 0.9513248530981858,
+            "Shopping": 0.03837791571293762,
+            "Transport": 0.00014613646863210212
+          }
+        },
+        {
+          "model": "Logistic Regression",
+          "category": "Other",
+          "confidence": 0.9403041005134583,
+          "score_type": "Estimated probability",
+          "words": [
+            "rent",
+            "ساكن",
+            "دفعت"
+          ],
+          "scores": {
+            "Bills": 0.00943912286311388,
+            "Entertainment": 0.005010652355849743,
+            "Food": 0.0038351581897586584,
+            "Health": 0.007333393674343824,
+            "Other": 0.9403041005134583,
+            "Shopping": 0.02852645516395569,
+            "Transport": 0.005551155190914869
+          }
+        },
+        {
+          "model": "Voting (Hard)",
+          "category": "Other",
+          "confidence": 1.0,
+          "score_type": "Vote share",
+          "words": [],
+          "scores": {
+            "Bills": 0.0,
+            "Entertainment": 0.0,
+            "Food": 0.0,
+            "Health": 0.0,
+            "Other": 1.0,
+            "Shopping": 0.0,
+            "Transport": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "invalid_input_recovery": true,
+  "standalone_unified_unchanged": true
+}

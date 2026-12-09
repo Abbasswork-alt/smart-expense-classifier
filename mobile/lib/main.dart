@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
-import 'arabic_classifier.dart';
+import 'expense_classifier.dart';
 
 void main() => runApp(const ExpenseApp());
 
@@ -38,7 +38,7 @@ class _ExpenseScreen extends StatefulWidget {
 
 class _ExpenseScreenState extends State<_ExpenseScreen> {
   final _description = TextEditingController();
-  ArabicClassifier? _classifier;
+  ExpenseClassifier? _classifier;
   Prediction? _result;
   String? _message;
 
@@ -50,7 +50,7 @@ class _ExpenseScreenState extends State<_ExpenseScreen> {
 
   Future<void> _load() async {
     try {
-      final classifier = await ArabicClassifier.load();
+      final classifier = await ExpenseClassifier.load();
       if (!mounted) {
         classifier.close();
         return;
@@ -58,7 +58,7 @@ class _ExpenseScreenState extends State<_ExpenseScreen> {
       setState(() => _classifier = classifier);
     } catch (error, stack) {
       debugPrintStack(
-          label: 'Arabic model loading failed: $error', stackTrace: stack);
+          label: 'Expense model loading failed: $error', stackTrace: stack);
       if (mounted) setState(() => _message = 'تعذّر تحميل نموذج التصنيف.');
     }
   }
@@ -92,7 +92,7 @@ class _ExpenseScreenState extends State<_ExpenseScreen> {
               enabled: _classifier != null,
               decoration: const InputDecoration(
                 labelText: 'وصف المصروف',
-                hintText: 'مثلاً: دفعت فاتورة الإنترنت',
+                hintText: 'بالعربية أو الإنجليزية أو كليهما',
                 border: OutlineInputBorder(),
               ),
               onChanged: (_) {

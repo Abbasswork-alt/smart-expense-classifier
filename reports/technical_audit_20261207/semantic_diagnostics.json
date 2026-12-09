@@ -1,0 +1,666 @@
+{
+  "validation_multi_population": {
+    "arabic": 2000,
+    "english": 2000,
+    "mixed": 2000
+  },
+  "connector_inventory_reproduces": true,
+  "multiple_validation": {
+    "arabic": {
+      "messages": 60,
+      "correct_purchase_count": 60,
+      "ordered_categories_correct": 44,
+      "exact_event_text_and_labels": 0,
+      "gold_event_count": 154,
+      "gold_event_labels_correct": 145
+    },
+    "english": {
+      "messages": 60,
+      "correct_purchase_count": 55,
+      "ordered_categories_correct": 30,
+      "exact_event_text_and_labels": 0,
+      "gold_event_count": 161,
+      "gold_event_labels_correct": 136
+    },
+    "mixed": {
+      "messages": 60,
+      "correct_purchase_count": 59,
+      "ordered_categories_correct": 38,
+      "exact_event_text_and_labels": 0,
+      "gold_event_count": 152,
+      "gold_event_labels_correct": 130
+    }
+  },
+  "multiple_errors": [
+    {
+      "id": "scv1-21bb65e9b0a0fd42473897c6",
+      "language": "arabic",
+      "description": "قبل ما ارجع لروتيني المعتاد، اللي رجعت دفعت حقه هو قرطاسية لتدوين الملاحظات من المكتبة، حتي دون ملاحظاتي اليومية؛ وبعدين كتبت قديش صرفت علي رصيد ماكينات تسلية بصالة العاب مركز التسوق، حتي اقضي وقت باللعب مع اخي. دونتها قبل ما انسى التفاصيل.",
+      "expected": [
+        "Shopping",
+        "Entertainment"
+      ],
+      "segments": [
+        "قبل ما ارجع لروتيني المعتاد، اللي رجعت دفعت حقه هو قرطاسية لتدوين الملاحظات من المكتبة، حتي دون ملاحظاتي اليومية",
+        "كتبت قديش صرفت علي رصيد ماكينات تسلية بصالة العاب مركز التسوق، حتي اقضي وقت باللعب مع اخي. دونتها قبل ما انسى التفاصيل"
+      ],
+      "predicted": [
+        "Transport",
+        "Entertainment"
+      ]
+    },
+    {
+      "id": "scv1-d6d9b33e54ad72462f0458b1",
+      "language": "arabic",
+      "description": "لما لقيت فرصة بين باقي أشغالي، عملت الدفعة المطلوبة بدل غلاية كهربائية من متجر الأجهزة المنزلية، لأن الجهاز القديم بطل يسخن. وبشكل منفصل، وصل الدفع متعلق بموضوع توصيلة محجوزة بالتطبيق من منطقة التجمع عند السينما، حتى ارجع عالبيت بعد السهرة. دونتها قبل ما انسى التفاصيل.",
+      "expected": [
+        "Shopping",
+        "Transport"
+      ],
+      "segments": [
+        "لما لقيت فرصة بين باقي أشغالي، عملت الدفعة المطلوبة بدل غلاية كهربائية من متجر الأجهزة المنزلية، لأن الجهاز القديم بطل يسخن",
+        "وصل الدفع متعلق بموضوع توصيلة محجوزة بالتطبيق من منطقة التجمع عند السينما، حتى ارجع عالبيت بعد السهرة. دونتها قبل ما انسى التفاصيل"
+      ],
+      "predicted": [
+        "Bills",
+        "Transport"
+      ]
+    },
+    {
+      "id": "scv1-c62394bb098e9071ccc55b96",
+      "language": "arabic",
+      "description": "بعد ما تذكرت مشوار كنت مأجله، المصروف الموجود بملاحظاتي هو صناديق تخزين فوق بعضها من متجر العدد وأغراض البيت، حتى رتب الأغراض بخزانتنا. وبشكل منفصل، عملت الدفعة المطلوبة بدل مبيت ليلة بفندق بفندق قريب من المطار، حتى يكون عندي محل نام فيه قبل السفر. وعندي كمان هالدفعة: المصروف الموجود بملاحظاتي هو دخول سهرة كوميديا مباشرة بمكان العرض، حتى انبسط بسهرة ضحك مع الرفقات. وبشكل منفصل، المصروف الموجود بملاحظاتي هو شاش ولاصق طبي من قسم المستلزمات الطبية، للعناية بالجرح حسب تعليمات الممرض. حفظت ملاحظة عنها عالموبايل.",
+      "expected": [
+        "Shopping",
+        "Other",
+        "Entertainment",
+        "Health"
+      ],
+      "segments": [
+        "بعد ما تذكرت مشوار كنت مأجله، المصروف الموجود بملاحظاتي هو صناديق تخزين فوق بعضها من متجر العدد وأغراض البيت، حتى رتب الأغراض بخزانتنا",
+        "عملت الدفعة المطلوبة بدل مبيت ليلة بفندق بفندق قريب من المطار، حتى يكون عندي محل نام فيه قبل السفر",
+        "المصروف الموجود بملاحظاتي هو دخول سهرة كوميديا مباشرة بمكان العرض، حتى انبسط بسهرة ضحك مع الرفقات",
+        "المصروف الموجود بملاحظاتي هو شاش ولاصق طبي من قسم المستلزمات الطبية، للعناية بالجرح حسب تعليمات الممرض. حفظت ملاحظة عنها عالموبايل"
+      ],
+      "predicted": [
+        "Transport",
+        "Other",
+        "Entertainment",
+        "Health"
+      ]
+    },
+    {
+      "id": "scv1-ac7565687527d8e03d96180e",
+      "language": "arabic",
+      "description": "بعد ما راجعت لستة الشغلات اللي لازم خلصها، كان عندي مبلغ مدفوع مقابل قرطاسية لتدوين الملاحظات من المكتبة، حتى دون ملاحظاتي اليومية. وبشكل منفصل، اللي رجعت دفعت حقه هو سلة فواكه طازجة من بائع الفاكهة، للتسالي خلال الأسبوع الجايي؛ وبعدين عملت الدفعة المطلوبة بدل حجز غرفة ضيوف لمبيت بفندق قريب من المطار، حتى يكون عندي محل نام فيه قبل السفر. كتبتها بدفتر مصاريفي الشخصي.",
+      "expected": [
+        "Shopping",
+        "Food",
+        "Other"
+      ],
+      "segments": [
+        "بعد ما راجعت لستة الشغلات اللي لازم خلصها، كان عندي مبلغ مدفوع مقابل قرطاسية لتدوين الملاحظات من المكتبة، حتى دون ملاحظاتي اليومية",
+        "اللي رجعت دفعت حقه هو سلة فواكه طازجة من بائع الفاكهة، للتسالي خلال الأسبوع الجايي",
+        "عملت الدفعة المطلوبة بدل حجز غرفة ضيوف لمبيت بفندق قريب من المطار، حتى يكون عندي محل نام فيه قبل السفر. كتبتها بدفتر مصاريفي الشخصي"
+      ],
+      "predicted": [
+        "Health",
+        "Food",
+        "Other"
+      ]
+    },
+    {
+      "id": "scv1-8b24b478ce62bfdbcb503261",
+      "language": "arabic",
+      "description": "بيوم كنت عم حاول لحق مشاويري، حطيت بحساب مصاريفي تكلفة موعد عند أخصائي جلد بعيادة الأخصائي، حتى افحص مشكلة جلدية مستمرة. وبشكل منفصل، كتبت قديش صرفت على رحلة محجوزة مع سائق من منطقة التجمع عند السينما، حتى ارجع عالبيت بعد السهرة. دفعتها من ميزانيتي الشخصية.",
+      "expected": [
+        "Health",
+        "Transport"
+      ],
+      "segments": [
+        "بيوم كنت عم حاول لحق مشاويري، حطيت بحساب مصاريفي تكلفة موعد عند أخصائي جلد بعيادة الأخصائي، حتى افحص مشكلة جلدية مستمرة",
+        "كتبت قديش صرفت على رحلة محجوزة مع سائق من منطقة التجمع عند السينما، حتى ارجع عالبيت بعد السهرة. دفعتها من ميزانيتي الشخصية"
+      ],
+      "predicted": [
+        "Other",
+        "Transport"
+      ]
+    },
+    {
+      "id": "scv1-13649529d8296940906eb9a4",
+      "language": "arabic",
+      "description": "وأنا عم امشي بوسط المدينة، اللي رجعت دفعت حقه هو سلة فواكه طازجة من بائع الفاكهة، للتسالي خلال الأسبوع الجايي؛ وبعدين وصل الدفع متعلق بموضوع تذكرة ستاند أب كوميدي بمكان العرض، حتى انبسط بسهرة ضحك مع الرفقات؛ وكمان هالجزء من المصروف راح على قرطاسية لتدوين الملاحظات من المكتبة، حتى دون ملاحظاتي اليومية. ضفتها على مصاريف اليوم.",
+      "expected": [
+        "Food",
+        "Entertainment",
+        "Shopping"
+      ],
+      "segments": [
+        "وأنا عم امشي بوسط المدينة، اللي رجعت دفعت حقه هو سلة فواكه طازجة من بائع الفاكهة، للتسالي خلال الأسبوع الجايي",
+        "وصل الدفع متعلق بموضوع تذكرة ستاند أب كوميدي بمكان العرض، حتى انبسط بسهرة ضحك مع الرفقات",
+        "هالجزء من المصروف راح على قرطاسية لتدوين الملاحظات من المكتبة، حتى دون ملاحظاتي اليومية. ضفتها على مصاريف اليوم"
+      ],
+      "predicted": [
+        "Food",
+        "Entertainment",
+        "Other"
+      ]
+    },
+    {
+      "id": "scv1-7c92f9a6955a914dc79995c7",
+      "language": "arabic",
+      "description": "بعد ما راجعت لستة الشغلات اللي لازم خلصها، عملت الدفعة المطلوبة بدل طنجرة ستانلس من بسطة أدوات المطبخ، بدل أدوات الطبخ التالفة بمطبخنا؛ وبعدين كان عندي مبلغ مدفوع مقابل سلة فواكه طازجة من بائع الفاكهة، للتسالي خلال الأسبوع الجايي. وبشكل منفصل، المصروف الموجود بملاحظاتي هو تعبئة خزان بنزين من محطة الوقود عالطريق، لأن خزان السيارة كان شبه فاضي.",
+      "expected": [
+        "Shopping",
+        "Food",
+        "Transport"
+      ],
+      "segments": [
+        "بعد ما راجعت لستة الشغلات اللي لازم خلصها، عملت الدفعة المطلوبة بدل طنجرة ستانلس من بسطة أدوات المطبخ، بدل أدوات الطبخ التالفة بمطبخنا",
+        "كان عندي مبلغ مدفوع مقابل سلة فواكه طازجة من بائع الفاكهة، للتسالي خلال الأسبوع الجايي",
+        "المصروف الموجود بملاحظاتي هو تعبئة خزان بنزين من محطة الوقود عالطريق، لأن خزان السيارة كان شبه فاضي"
+      ],
+      "predicted": [
+        "Bills",
+        "Food",
+        "Transport"
+      ]
+    },
+    {
+      "id": "scv1-4ab9ebda1a522f7db496395d",
+      "language": "arabic",
+      "description": "بعد ما تذكرت مشوار كنت مأجله حطيت بحساب مصاريفي تكلفة حجز غرفة ضيوف لمبيت بفندق قريب من المطار حتى يكون عندي محل نام فيه قبل السفر وكمان هالجزء من المصروف راح على مقلاة طبخ من بسطة أدوات المطبخ بدل أدوات الطبخ التالفة بمطبخنا وبشكل منفصل وصل الدفع متعلق بموضوع وقود لسيارة العيلة من محطة الوقود عالطريق لأن خزان السيارة كان شبه فاضي حفظت ملاحظة عنها عالموبايل",
+      "expected": [
+        "Other",
+        "Shopping",
+        "Transport"
+      ],
+      "segments": [
+        "بعد ما تذكرت مشوار كنت مأجله حطيت بحساب مصاريفي تكلفة حجز غرفة ضيوف لمبيت بفندق قريب من المطار حتى يكون عندي محل نام فيه قبل السفر",
+        "هالجزء من المصروف راح على مقلاة طبخ من بسطة أدوات المطبخ بدل أدوات الطبخ التالفة بمطبخنا",
+        "وصل الدفع متعلق بموضوع وقود لسيارة العيلة من محطة الوقود عالطريق لأن خزان السيارة كان شبه فاضي حفظت ملاحظة عنها عالموبايل"
+      ],
+      "predicted": [
+        "Transport",
+        "Food",
+        "Transport"
+      ]
+    },
+    {
+      "id": "scv1-31996d65c4423931550d0aaa",
+      "language": "arabic",
+      "description": "بآخر أسبوع كان كتير مشغول اللي رجعت دفعت حقه هو بيتزا جبنة من مطعم التوصيل حتى نتقاسمها كلنا بالبيت وبشكل منفصل حطيت بحساب مصاريفي تكلفة قدر ما بيلزق من بسطة أدوات المطبخ بدل أدوات الطبخ التالفة بمطبخنا وبعدين اللي رجعت دفعت حقه هو بطاقة عبور بعبارة المرفأ من مكتب تذاكر المرفأ حتى اقطع الخليج كراكب دفعت ببطاقة الخصم",
+      "expected": [
+        "Food",
+        "Shopping",
+        "Transport"
+      ],
+      "segments": [
+        "بآخر أسبوع كان كتير مشغول اللي رجعت دفعت حقه هو بيتزا جبنة من مطعم التوصيل حتى نتقاسمها كلنا بالبيت",
+        "حطيت بحساب مصاريفي تكلفة قدر ما بيلزق من بسطة أدوات المطبخ بدل أدوات الطبخ التالفة بمطبخنا",
+        "اللي رجعت دفعت حقه هو بطاقة عبور بعبارة المرفأ من مكتب تذاكر المرفأ حتى اقطع الخليج كراكب دفعت ببطاقة الخصم"
+      ],
+      "predicted": [
+        "Food",
+        "Other",
+        "Transport"
+      ]
+    },
+    {
+      "id": "scv1-d1b5716f9d6c7d3cf9723ba6",
+      "language": "arabic",
+      "description": "لما صار عندي وقت قبل موعدي التاني، اللي رجعت دفعت حقه هو فاتورة غاز التدفئة المنزلي بحساب شركة الغاز الإلكتروني، بدل الغاز المستعمل لتدفئة البيت. وعندي كمان هالدفعة: عملت الدفعة المطلوبة بدل موعد عند أخصائي جلد بعيادة الأخصائي، حتى افحص مشكلة جلدية مستمرة. وعندي كمان هالدفعة: وصل الدفع متعلق بموضوع طقم أوعية للبيت من متجر العدد وأغراض البيت، حتى رتب الأغراض بخزانتنا. حفظت ملاحظة عنها عالموبايل.",
+      "expected": [
+        "Bills",
+        "Health",
+        "Shopping"
+      ],
+      "segments": [
+        "لما صار عندي وقت قبل موعدي التاني، اللي رجعت دفعت حقه هو فاتورة غاز التدفئة المنزلي بحساب شركة الغاز الإلكتروني، بدل الغاز المستعمل لتدفئة البيت",
+        "عملت الدفعة المطلوبة بدل موعد عند أخصائي جلد بعيادة الأخصائي، حتى افحص مشكلة جلدية مستمرة",
+        "وصل الدفع متعلق بموضوع طقم أوعية للبيت من متجر العدد وأغراض البيت، حتى رتب الأغراض بخزانتنا. حفظت ملاحظة عنها عالموبايل"
+      ],
+      "predicted": [
+        "Bills",
+        "Other",
+        "Shopping"
+      ]
+    },
+    {
+      "id": "scv1-2dea71042861249208920736",
+      "language": "arabic",
+      "description": "قبل ما ارجع لروتيني المعتاد، اللي رجعت دفعت حقه هو صناديق تخزين فوق بعضها من متجر العدد وأغراض البيت، حتى رتب الأغراض بخزانتنا؛ وبعدين المصروف الموجود بملاحظاتي هو خبز تنور ساخن من فرن الحي، لفطور العيلة بالبيت. الدفعة تمت على بطاقتي.",
+      "expected": [
+        "Shopping",
+        "Food"
+      ],
+      "segments": [
+        "قبل ما ارجع لروتيني المعتاد، اللي رجعت دفعت حقه هو صناديق تخزين فوق بعضها من متجر العدد وأغراض البيت، حتى رتب الأغراض بخزانتنا",
+        "المصروف الموجود بملاحظاتي هو خبز تنور ساخن من فرن الحي، لفطور العيلة بالبيت. الدفعة تمت على بطاقتي"
+      ],
+      "predicted": [
+        "Transport",
+        "Food"
+      ]
+    },
+    {
+      "id": "scv1-e680aa8bf06868533524bc94",
+      "language": "arabic",
+      "description": "لما صار عندي وقت قبل موعدي التاني، المصروف الموجود بملاحظاتي هو خطة شهرية لبث الأفلام عبر موقع خدمة مشاهدة الأفلام، حتى احضر مسلسلات وأفلام بوقت فراغي. وعندي كمان هالدفعة: هالجزء من المصروف راح على موعد عند أخصائي جلد بعيادة الأخصائي، حتى افحص مشكلة جلدية مستمرة؛ وكمان كان عندي مبلغ مدفوع مقابل قدر ما بيلزق من بسطة أدوات المطبخ، بدل أدوات الطبخ التالفة بمطبخنا. احتفظت بالوصل حتى راجعه بعدين.",
+      "expected": [
+        "Entertainment",
+        "Health",
+        "Shopping"
+      ],
+      "segments": [
+        "لما صار عندي وقت قبل موعدي التاني، المصروف الموجود بملاحظاتي هو خطة شهرية لبث الأفلام عبر موقع خدمة مشاهدة الأفلام، حتى احضر مسلسلات وأفلام بوقت فراغي",
+        "هالجزء من المصروف راح على موعد عند أخصائي جلد بعيادة الأخصائي، حتى افحص مشكلة جلدية مستمرة",
+        "كان عندي مبلغ مدفوع مقابل قدر ما بيلزق من بسطة أدوات المطبخ، بدل أدوات الطبخ التالفة بمطبخنا. احتفظت بالوصل حتى راجعه بعدين"
+      ],
+      "predicted": [
+        "Entertainment",
+        "Health",
+        "Transport"
+      ]
+    },
+    {
+      "id": "scv1-5e2f559e1e08753cdaa030fd",
+      "language": "arabic",
+      "description": "بيوم كنت عم حاول لحق مشاويري، حطيت بحساب مصاريفي تكلفة فحص جلدي طبي بعيادة الأخصائي، حتى افحص مشكلة جلدية مستمرة؛ وبعدين كان عندي مبلغ مدفوع مقابل برتقال وإجاص من بائع الفاكهة، للتسالي خلال الأسبوع الجايي. هلق الدفعة صارت بسجل مصروفي.",
+      "expected": [
+        "Health",
+        "Food"
+      ],
+      "segments": [
+        "بيوم كنت عم حاول لحق مشاويري، حطيت بحساب مصاريفي تكلفة فحص جلدي طبي بعيادة الأخصائي، حتى افحص مشكلة جلدية مستمرة",
+        "كان عندي مبلغ مدفوع مقابل برتقال وإجاص من بائع الفاكهة، للتسالي خلال الأسبوع الجايي. هلق الدفعة صارت بسجل مصروفي"
+      ],
+      "predicted": [
+        "Health",
+        "Other"
+      ]
+    },
+    {
+      "id": "scv1-a12d564a0de99f1053213bd7",
+      "language": "arabic",
+      "description": "بعد ما راجعت لستة الشغلات اللي لازم خلصها، حطيت بحساب مصاريفي تكلفة مساهمتي بحساب برودباند الشقة لرفيق السكن المسؤول عن حساب الانترنت، بدل خدمة الانترنت الشهرية لبيتنا؛ وبعدين كان عندي مبلغ مدفوع مقابل تفاح وموز من بائع الفاكهة، للتسالي خلال الاسبوع الجايي؛ وكمان حطيت بحساب مصاريفي تكلفة صناديق تخزين فوق بعضها من متجر العدد واغراض البيت، حتي رتب الاغراض بخزانتنا. دفعت ببطاقة الخصم.",
+      "expected": [
+        "Bills",
+        "Food",
+        "Shopping"
+      ],
+      "segments": [
+        "بعد ما راجعت لستة الشغلات اللي لازم خلصها، حطيت بحساب مصاريفي تكلفة مساهمتي بحساب برودباند الشقة لرفيق السكن المسؤول عن حساب الانترنت، بدل خدمة الانترنت الشهرية لبيتنا",
+        "كان عندي مبلغ مدفوع مقابل تفاح وموز من بائع الفاكهة، للتسالي خلال الاسبوع الجايي",
+        "حطيت بحساب مصاريفي تكلفة صناديق تخزين فوق بعضها من متجر العدد واغراض البيت، حتي رتب الاغراض بخزانتنا. دفعت ببطاقة الخصم"
+      ],
+      "predicted": [
+        "Bills",
+        "Food",
+        "Other"
+      ]
+    },
+    {
+      "id": "scv1-bdf4e55af09d571fa8fd3e66",
+      "language": "arabic",
+      "description": "بعد ما خلصت شغل الصبح، عملت الدفعة المطلوبة بدل توصيلة محجوزة بالتطبيق من منطقة التجمع عند السينما، حتى ارجع عالبيت بعد السهرة؛ وكمان كتبت قديش صرفت على طقم أوعية للبيت من متجر العدد وأغراض البيت، حتى رتب الأغراض بخزانتنا؛ وكمان كان عندي مبلغ مدفوع مقابل سلة فواكه طازجة من بائع الفاكهة، للتسالي خلال الأسبوع الجايي. كتبتها بدفتر مصاريفي الشخصي.",
+      "expected": [
+        "Transport",
+        "Shopping",
+        "Food"
+      ],
+      "segments": [
+        "بعد ما خلصت شغل الصبح، عملت الدفعة المطلوبة بدل توصيلة محجوزة بالتطبيق من منطقة التجمع عند السينما، حتى ارجع عالبيت بعد السهرة",
+        "كتبت قديش صرفت على طقم أوعية للبيت من متجر العدد وأغراض البيت، حتى رتب الأغراض بخزانتنا",
+        "كان عندي مبلغ مدفوع مقابل سلة فواكه طازجة من بائع الفاكهة، للتسالي خلال الأسبوع الجايي. كتبتها بدفتر مصاريفي الشخصي"
+      ],
+      "predicted": [
+        "Transport",
+        "Shopping",
+        "Other"
+      ]
+    },
+    {
+      "id": "scv1-a4da4473fc592e95c9b65d09",
+      "language": "arabic",
+      "description": "بعد ما نطرت تخف العجقة، عملت الدفعة المطلوبة بدل غلاية مطبخ بديلة من متجر الاجهزة المنزلية، لان الجهاز القديم بطل يسخن؛ وبعدين كان عندي مبلغ مدفوع مقابل رسم تصديق مستند بمكتب كاتب العدل، حتي صدق الاوراق المطلوبة. الدفعة تمت على بطاقتي.",
+      "expected": [
+        "Shopping",
+        "Other"
+      ],
+      "segments": [
+        "بعد ما نطرت تخف العجقة، عملت الدفعة المطلوبة بدل غلاية مطبخ بديلة من متجر الاجهزة المنزلية، لان الجهاز القديم بطل يسخن",
+        "كان عندي مبلغ مدفوع مقابل رسم تصديق مستند بمكتب كاتب العدل، حتي صدق الاوراق المطلوبة. الدفعة تمت على بطاقتي"
+      ],
+      "predicted": [
+        "Bills",
+        "Other"
+      ]
+    },
+    {
+      "id": "scv1-48051661e9d46b98bb535d30",
+      "language": "english",
+      "description": "before returning to my usual routine what i ended up paying for was admission to a live comedy show at the performance venue to enjoy a comedy evening with friends also the expense in my notes is sterile wound bandages from the medical supplies counter for the wound care specified by the nurse the payment went through on my card",
+      "expected": [
+        "Entertainment",
+        "Health"
+      ],
+      "segments": [
+        "before returning to my usual routine what i ended up paying for was admission to a live comedy show at the performance venue to enjoy a comedy evening with friends also the expense in my notes is sterile wound bandages from the medical supplies counter for the wound care specified by the nurse the payment went through on my card"
+      ],
+      "predicted": [
+        "Entertainment"
+      ]
+    },
+    {
+      "id": "scv1-dbaedf98d46036ab1741aef9",
+      "language": "english",
+      "description": "After I remembered an errand I had postponed, The expense in my notes is an overdue internet service bill at the provider's collection desk, to restore the suspended home connection. Separately, I noted what I spent on station car park charges using the parking payment machine, while my car stayed there during the journey; also I made the necessary payment for medical dressings from the medical supplies counter, for the wound care specified by the nurse. I also recorded this: I made the necessary payment for a prepaid arcade play card at the shopping center arcade, to spend time playing with my brother. I saved the receipt to check later.",
+      "expected": [
+        "Bills",
+        "Transport",
+        "Health",
+        "Entertainment"
+      ],
+      "segments": [
+        "After I remembered an errand I had postponed, The expense in my notes is an overdue internet service bill at the provider's collection desk, to restore the suspended home connection",
+        "I noted what I spent on station car park charges using the parking payment machine, while my car stayed there during the journey",
+        "I made the necessary payment for medical dressings from the medical supplies counter, for the wound care specified by the nurse",
+        "I made the necessary payment for a prepaid arcade play card at the shopping center arcade, to spend time playing with my brother. I saved the receipt to check later"
+      ],
+      "predicted": [
+        "Bills",
+        "Transport",
+        "Health",
+        "Transport"
+      ]
+    },
+    {
+      "id": "scv1-d7c0d131044c08029529cfc0",
+      "language": "english",
+      "description": "Before returning to my usual routine, I made the necessary payment for pertol for my car at the roadside fuel station, because the tank was nearly empty. I also recorded this: The expense in my notes is an electric kettle at the home appliance store, because the old appliance had stpoped heating. I saved the receipt to check later.",
+      "expected": [
+        "Transport",
+        "Shopping"
+      ],
+      "segments": [
+        "Before returning to my usual routine, I made the necessary payment for pertol for my car at the roadside fuel station, because the tank was nearly empty",
+        "The expense in my notes is an electric kettle at the home appliance store, because the old appliance had stpoped heating. I saved the receipt to check later"
+      ],
+      "predicted": [
+        "Transport",
+        "Other"
+      ]
+    },
+    {
+      "id": "scv1-7f01e3dac731b99492154aba",
+      "language": "english",
+      "description": "Before returning to my usual routine, What I ended up paying for was our metered heating gas charge in the gas supplier's online account, for gas used to heat the home; also I put down the cost of olive oil for cooking from the village food cooperative, because our cooking oil was almost finished. I also recorded this: I put down the cost of an electric kettle at the home appliance store, because the old appliance had stopped heating. I noted it before forgetting the details.",
+      "expected": [
+        "Bills",
+        "Food",
+        "Shopping"
+      ],
+      "segments": [
+        "Before returning to my usual routine, What I ended up paying for was our metered heating gas charge in the gas supplier's online account, for gas used to heat the home",
+        "I put down the cost of olive oil for cooking from the village food cooperative, because our cooking oil was almost finished",
+        "I put down the cost of an electric kettle at the home appliance store, because the old appliance had stopped heating. I noted it before forgetting the details"
+      ],
+      "predicted": [
+        "Bills",
+        "Transport",
+        "Other"
+      ]
+    },
+    {
+      "id": "scv1-61b1272d5e7aeac8f8de960b",
+      "language": "english",
+      "description": "After I remembered an errand I had postponed, The expense in my notes is a renewal of my video entertainment subscription through the streaming srevice website, to watch series and films in my free time; then I put down the cost of a ticket for the harbor ferry at the harbor tciket office, to cross the bay as a passenger. Separately, I put down the cost of statoinery for taking notes from the stationery store, to write down my daily notes. I also recorded this: I put down the cost of a childcare session to the childcare service, for supervsiion while I was unavailable. I added it to today's expenses.",
+      "expected": [
+        "Entertainment",
+        "Transport",
+        "Shopping",
+        "Other"
+      ],
+      "segments": [
+        "After I remembered an errand I had postponed, The expense in my notes is a renewal of my video entertainment subscription through the streaming srevice website, to watch series and films in my free time",
+        "I put down the cost of a ticket for the harbor ferry at the harbor tciket office, to cross the bay as a passenger",
+        "I put down the cost of statoinery for taking notes from the stationery store, to write down my daily notes",
+        "I put down the cost of a childcare session to the childcare service, for supervsiion while I was unavailable. I added it to today's expenses"
+      ],
+      "predicted": [
+        "Entertainment",
+        "Transport",
+        "Transport",
+        "Other"
+      ]
+    },
+    {
+      "id": "scv1-c07047428605165605d13cd9",
+      "language": "english",
+      "description": "during my first trip out of the house today the expense in my notes is an overdue internet service bill at the provider's collection desk to restore the suspended home connection also i made the necessary payment for a medical x ray at the hospital imaging department to complete the imaging my doctor requested",
+      "expected": [
+        "Bills",
+        "Health"
+      ],
+      "segments": [
+        "during my first trip out of the house today the expense in my notes is an overdue internet service bill at the provider's collection desk to restore the suspended home connection also i made the necessary payment for a medical x ray at the hospital imaging department to complete the imaging my doctor requested"
+      ],
+      "predicted": [
+        "Transport"
+      ]
+    },
+    {
+      "id": "scv1-c3a8d49bd1009d95bae67738",
+      "language": "english",
+      "description": "while i was walking through the city center i put down the cost of fees for authenticating a document at the notary's office to have the required paperwork authenticated separately there was a payment on my side for oranges and pears from the fruit seller for snacks during the coming week i used cash for the payment",
+      "expected": [
+        "Other",
+        "Food"
+      ],
+      "segments": [
+        "while i was walking through the city center i put down the cost of fees for authenticating a document at the notary's office to have the required paperwork authenticated",
+        "there was a payment on my side for oranges and pears from the fruit seller for snacks during the coming week i used cash for the payment"
+      ],
+      "predicted": [
+        "Transport",
+        "Transport"
+      ]
+    },
+    {
+      "id": "scv1-ebf75f8946c1b2a05ca2a2eb",
+      "language": "english",
+      "description": "once i had finished my morning tasks, what i ended up paying for was the district heating bill through the haeting company's portal, for the heat supplied to our apartment; then i noted what i spent on a nonstick saucepan at the kitchenware stall, to replace damaged cookware in our kithcen; also the expense in my notes is a family size pizza from the delivery restaurant, to share with eevryone at home.",
+      "expected": [
+        "Bills",
+        "Shopping",
+        "Food"
+      ],
+      "segments": [
+        "once i had finished my morning tasks, what i ended up paying for was the district heating bill through the haeting company's portal, for the heat supplied to our apartment",
+        "i noted what i spent on a nonstick saucepan at the kitchenware stall, to replace damaged cookware in our kithcen",
+        "the expense in my notes is a family size pizza from the delivery restaurant, to share with eevryone at home"
+      ],
+      "predicted": [
+        "Bills",
+        "Food",
+        "Food"
+      ]
+    },
+    {
+      "id": "scv1-499787a7dcade1dccd50fe7e",
+      "language": "english",
+      "description": "After I remembered an errand I had postponed, What I ended up paying for was petrol for my car at the roadside fuel station, because the tank was nearly empty. I also recorded this: There was a payment on my side for an afternoon of babysitting to the childcare service, for supervision while I was unavailable. I also recorded this: I made the necessary payment for fresh pita bread at the neighborhood bakery, for the family breakfast at home. I also recorded this: This part of my spending went toward a late home internet invoice at the provider's collection desk, to restore the suspended home connection. I saved the receipt to check later.",
+      "expected": [
+        "Transport",
+        "Other",
+        "Food",
+        "Bills"
+      ],
+      "segments": [
+        "After I remembered an errand I had postponed, What I ended up paying for was petrol for my car at the roadside fuel station, because the tank was nearly empty",
+        "There was a payment on my side for an afternoon of babysitting to the childcare service, for supervision while I was unavailable",
+        "I made the necessary payment for fresh pita bread at the neighborhood bakery, for the family breakfast at home",
+        "This part of my spending went toward a late home internet invoice at the provider's collection desk, to restore the suspended home connection. I saved the receipt to check later"
+      ],
+      "predicted": [
+        "Transport",
+        "Transport",
+        "Food",
+        "Bills"
+      ]
+    }
+  ],
+  "synthetic_item_ablation": {
+    "results": {
+      "Standalone Unified": {
+        "description": {
+          "rows": 105,
+          "correct": 78
+        },
+        "item": {
+          "rows": 105,
+          "correct": 78
+        },
+        "item_erased": {
+          "rows": 105,
+          "correct": 58
+        }
+      },
+      "Linear SVM": {
+        "description": {
+          "rows": 105,
+          "correct": 96
+        },
+        "item": {
+          "rows": 105,
+          "correct": 87
+        },
+        "item_erased": {
+          "rows": 105,
+          "correct": 88
+        }
+      },
+      "Logistic Regression": {
+        "description": {
+          "rows": 105,
+          "correct": 100
+        },
+        "item": {
+          "rows": 105,
+          "correct": 90
+        },
+        "item_erased": {
+          "rows": 105,
+          "correct": 92
+        }
+      },
+      "Voting (Hard)": {
+        "description": {
+          "rows": 105,
+          "correct": 99
+        },
+        "item": {
+          "rows": 105,
+          "correct": 90
+        },
+        "item_erased": {
+          "rows": 105,
+          "correct": 91
+        }
+      }
+    },
+    "scope": "105 non-noisy validation examples, 5 per language/category; deleting the known item leaves concept-specific place/reason context. This is a diagnostic, not causal proof of every error.",
+    "examples": [
+      {
+        "id": "scv1-3ab79e9c3dd602dc9cdfd097",
+        "language": "arabic",
+        "label": "Entertainment",
+        "description": "وأنا عم امشي بوسط المدينة، عملت الدفعة المطلوبة بدل تذكرة ستاند أب كوميدي بمكان العرض، حتى انبسط بسهرة ضحك مع الرفقات. دفعت المبلغ كاش.",
+        "item": "تذكرة ستاند أب كوميدي",
+        "item_erased": "وأنا عم امشي بوسط المدينة، عملت الدفعة المطلوبة بدل  بمكان العرض، حتى انبسط بسهرة ضحك مع الرفقات. دفعت المبلغ كاش."
+      },
+      {
+        "id": "scv1-12c31407bc0db11749119e43",
+        "language": "arabic",
+        "label": "Entertainment",
+        "description": "وأنا عم جهز للأيام الجاية، كان عندي مبلغ مدفوع مقابل تذكرة ستاند أب كوميدي بمكان العرض، حتى انبسط بسهرة ضحك مع الرفقات. هلق الدفعة صارت بسجل مصروفي.",
+        "item": "تذكرة ستاند أب كوميدي",
+        "item_erased": "وأنا عم جهز للأيام الجاية، كان عندي مبلغ مدفوع مقابل  بمكان العرض، حتى انبسط بسهرة ضحك مع الرفقات. هلق الدفعة صارت بسجل مصروفي."
+      },
+      {
+        "id": "scv1-b4d92f24c65fcb3fdc1de46c",
+        "language": "arabic",
+        "label": "Entertainment",
+        "description": "بعد ما نطرت تخف العجقة، حطيت بحساب مصاريفي تكلفة قطع لعب أركيد بصالة ألعاب مركز التسوق، حتى اقضي وقت باللعب مع أخي.",
+        "item": "قطع لعب أركيد",
+        "item_erased": "بعد ما نطرت تخف العجقة، حطيت بحساب مصاريفي تكلفة  بصالة ألعاب مركز التسوق، حتى اقضي وقت باللعب مع أخي."
+      },
+      {
+        "id": "scv1-ba68e16a57fb672772c7c178",
+        "language": "arabic",
+        "label": "Entertainment",
+        "description": "قبل ما ارجع لروتيني المعتاد، عملت الدفعة المطلوبة بدل مقعد بعرض فكاهي بمكان العرض، حتى انبسط بسهرة ضحك مع الرفقات.",
+        "item": "مقعد بعرض فكاهي",
+        "item_erased": "قبل ما ارجع لروتيني المعتاد، عملت الدفعة المطلوبة بدل  بمكان العرض، حتى انبسط بسهرة ضحك مع الرفقات."
+      },
+      {
+        "id": "scv1-8979f7e72daf116db9c6fc6e",
+        "language": "arabic",
+        "label": "Entertainment",
+        "description": "وأنا عم جهز للأيام الجاية، عملت الدفعة المطلوبة بدل تجديد اشتراك الفيديو الترفيهي عبر موقع خدمة مشاهدة الأفلام، حتى احضر مسلسلات وأفلام بوقت فراغي. دفعتها من ميزانيتي الشخصية.",
+        "item": "تجديد اشتراك الفيديو الترفيهي",
+        "item_erased": "وأنا عم جهز للأيام الجاية، عملت الدفعة المطلوبة بدل  عبر موقع خدمة مشاهدة الأفلام، حتى احضر مسلسلات وأفلام بوقت فراغي. دفعتها من ميزانيتي الشخصية."
+      }
+    ]
+  },
+  "arabic_provenance": {
+    "rows": 2128,
+    "missing_source_records": 132,
+    "parent_group_split_crossings": 0,
+    "source_origins": {
+      "arabic-paraphrase": 1589,
+      "authored-scenario": 315,
+      "authored-holdout": 56,
+      "english-adaptation": 30,
+      "source-informed": 6
+    }
+  },
+  "within_calibration_preprocessing": {
+    "fit_rows": 143862,
+    "calibration_rows": 73290,
+    "shared_family_count": 0,
+    "globally_fitted_terms_exclusive_to_calibration_examples": [
+      {
+        "term": "pmt guaranteed",
+        "calibration_row": 3,
+        "description": "[debit] MTG PMT GUARANTEED RATE",
+        "family": "debit mtg pmt guaranteed rate"
+      },
+      {
+        "term": "bet sportsbook",
+        "calibration_row": 5,
+        "description": "[debit] HARD ROCK BET SPORTSBOOK",
+        "family": "debit hard rock bet sportsbook"
+      },
+      {
+        "term": "vnke",
+        "calibration_row": 12,
+        "description": "[debit] INVITATION HOMES RENT PMT 28909425 WEB ID: VNKE0NYQ",
+        "family": "debit invitation homes rent pmt web id vnke nyq"
+      },
+      {
+        "term": "payment basecamp",
+        "calibration_row": 15,
+        "description": "[debit] Subscription Payment: BASECAMP",
+        "family": "debit subscription payment basecamp"
+      },
+      {
+        "term": "house market",
+        "calibration_row": 17,
+        "description": "[debit] Tofu House 1570 Market Ln Boston02101 Ma Usa",
+        "family": "debit tofu house market ln boston ma usa"
+      }
+    ]
+  }
+}

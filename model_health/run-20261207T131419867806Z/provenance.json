@@ -1,0 +1,25 @@
+{
+  "vocabulary": {
+    "words": {
+      "exact_indices": true,
+      "features": 27547,
+      "max_idf_delta": 0.0
+    },
+    "chars": {
+      "exact_indices": true,
+      "features": 53368,
+      "max_idf_delta": 0.0
+    }
+  },
+  "normalized_duplicates_by_source": {
+    "arabic": 0,
+    "bank": 14756,
+    "everyday": 0,
+    "mixed": 0
+  },
+  "connector_train_only_reconstruction": true,
+  "length_check": {
+    "multi_validation": 6000,
+    "too_long_for_http": 0
+  }
+}

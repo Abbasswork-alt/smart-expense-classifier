@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#251e33">
+  <title>Violet v3 · Expense studio</title>
+  <link rel="icon" href="/static/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/workspace.css?v=purchases3">
+  <script src="/static/shell.js" defer></script><script src="/static/workspace.js?v=purchases3" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to workspace</a>
+<div class="layout">
+<aside id="rail" aria-label="Workspace navigation">
+  <div class="brand"><span class="bloom" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Violet</span><span class="version">v3</span><button type="button" class="rail-close icon-btn" aria-label="Close navigation"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <button type="button" class="new-chat" data-new-chat><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>New chat</button>
+  <div class="rail-label">Workspace</div>
+  <nav class="nav-list" aria-label="Tools">
+    <button type="button" data-view="chat" aria-current="page"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14a2 2 0 012 2v10a2 2 0 01-2 2H9l-5 3v-3a2 2 0 01-2-2V7a3 3 0 013-3z M7 9h10M7 13h6"/></svg>Expense chat</button>
+    <button type="button" data-view="batch"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h16v18H4z M4 9h16M4 15h16M10 9v12"/></svg>Batch CSV</button>
+  </nav>
+  <div class="rail-rule"></div>
+  <div class="rail-label">Recent chats</div>
+  <div id="history"></div><p id="history-empty">Your chats appear here.</p>
+  <div class="rail-footer"><span class="local-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3z M9 21h6M12 17v4"/></svg></span><div><strong>Local workspace</strong><small>This browser session</small></div></div>
+</aside>
+<button id="scrim" aria-label="Close navigation" hidden></button>
+<main id="main" tabindex="-1">
+  <header class="topbar">
+    <button type="button" class="menu-btn icon-btn" aria-expanded="false" aria-controls="rail" aria-label="Open navigation"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+    <div class="crumb"><span>Workspace</span><i>/</i><strong id="page-label">Expense chat</strong></div>
+    <button type="button" class="guide-link" data-guide><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1z M12 6v14"/></svg>Model guide</button>
+  </header>
+  <div class="canvas">
+    <section id="chat-view" aria-label="Expense chat">
+      <div id="welcome" class="hero">
+        <div class="hero-copy"><h1>Where does this<br><em>expense belong?</em></h1>
+        <p>Describe a purchase in English, Arabic, or both.<br class="desktop-br"> See how Violet’s models categorize it.</p></div>
+        <div class="paper-scene" aria-hidden="true">
+          <span class="orbit o1"></span><span class="orbit o2"></span>
+          <span class="spark sp1">✦</span><span class="spark sp2">✦</span>
+          <div class="receipt back-receipt"><div class="back-lines"></div></div>
+          <div class="receipt front-receipt"><div class="receipt-brand"><span class="bloom" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b>Violet café</b></div><div class="ticket-dash"></div><div class="ticket-item"><span>Espresso</span><b>× 1</b></div><div class="ticket-ink"></div><div class="ticket-dash"></div><div class="barcode"></div></div>
+        </div>
+      </div>
+      <h1 id="thread-title" class="thread-title" hidden>Expense chat</h1>
+      <div id="thread" role="log" aria-label="Conversation" aria-live="polite" aria-relevant="additions"></div>
+      <div class="desk">
+      <button id="clear-chat" class="chat-delete" type="button" disabled>Clear current chat</button>
+        <fieldset class="mode-group"><legend>Model mode</legend>
+          <div class="mode-grid">
+            <button type="button" data-mode="unified" aria-pressed="false"><span class="mode-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><span class="mode-copy"><strong>Single model</strong><small>One prediction</small></span><i class="radio"></i></button>
+            <button type="button" data-mode="multiple" aria-pressed="true"><span class="mode-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><span class="mode-copy"><strong>Multiple Unified</strong><small>Split purchases</small></span><i class="radio"></i></button>
+            <button type="button" data-mode="top3" aria-pressed="false"><span class="mode-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z M3 12l9 5 9-5M3 16l9 5 9-5"/></svg></span><span class="mode-copy"><strong>Top 3</strong><small>Compare the winners</small></span><i class="radio"></i></button>
+            <button type="button" data-mode="all" aria-pressed="false"><span class="mode-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg></span><span class="mode-copy"><strong>All 12 models</strong><small>Full comparison</small></span><i class="radio"></i></button>
+          </div>
+        </fieldset>
+        <form id="composer" class="composer">
+          <label for="description">Expense description</label>
+          <textarea id="description" dir="auto" rows="2" maxlength="1000" placeholder="What did you buy or pay for?" required></textarea>
+          <div class="composer-bottom"><div id="language-wrap" class="language-wrap"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z M3 12h18M12 3c-5 5-5 13 0 18 5-5 5-13 0-18z"/></svg><label for="language" class="sr-only">Single model</label><select id="language"><option value="unified">Unified · multilingual</option><option value="english">English specialist</option><option value="arabic">Arabic specialist</option><option value="mixed">Mixed specialist</option></select></div>
+          <button id="send" type="submit" class="action">Analyze <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4l18 8-18 8 3-8z M6 12h14"/></svg></button></div>
+        </form>
+        <p id="status" role="status"></p>
+        <div id="examples" class="examples">
+          <h2>Try an example</h2>
+          <div class="example-list">
+            <button type="button" data-prompt="Coffee before work"><span class="sample-icon warm"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h13v5a6 6 0 01-6 6H9a6 6 0 01-6-6z M16 9h2a3 3 0 010 6h-3M2 21h17M6 3v2M10 2v3"/></svg></span><span><small>English</small><strong>Coffee before work</strong></span></button>
+            <button type="button" data-prompt="دفعت فاتورة الإنترنت"><span class="sample-icon mint"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8a16 16 0 0120 0M5 12a11 11 0 0114 0M8 16a6 6 0 018 0M12 20h.01"/></svg></span><span><small>العربية</small><strong lang="ar" dir="rtl">دفعت فاتورة الإنترنت</strong></span></button>
+            <button type="button" data-prompt="طلبت pizza للبيت"><span class="sample-icon lilac"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21l5-18a23 23 0 0112 12z M8 7a19 19 0 019 9M10 12h.01M8 16h.01M13 15h.01"/></svg></span><span><small>Mixed</small><strong dir="rtl">طلبت pizza للبيت</strong></span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="batch-view" aria-labelledby="batch-heading" hidden>
+      <div class="batch-intro"><div class="page-symbol"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h16v18H4z M4 9h16M4 15h16M10 9v12"/></svg></div><h1 id="batch-heading">Batch <em>CSV</em></h1><p>Classify a file of expenses with the Unified model. Choose the column that contains one purchase per row.</p></div>
+      <div class="batch-card"><h2>Upload your expenses</h2>
+        <label id="csv-drop" for="csv-file"><span class="upload-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V3m-5 5 5-5 5 5M3 15v5h18v-5"/></svg></span><strong>Choose a CSV file</strong><span>or drop it here · UTF-8 with a header row</span><input id="csv-file" type="file" accept=".csv,text/csv"></label>
+        <div class="batch-controls"><label for="csv-column">Description column<select id="csv-column" disabled><option>Choose a file first</option></select></label><button id="csv-run" type="button" class="action" disabled>Classify rows</button></div>
+        <p id="csv-status" role="status"></p><div id="csv-preview"></div><a id="csv-download" class="action" download="violet-classified.csv" hidden>Download classified CSV</a>
+      </div>
+    </section>
+  </div>
+</main>
+</div>
+<dialog id="guide" aria-labelledby="guide-heading">
+  <div class="guide-header"><div class="page-symbol"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1z M12 6v14"/></svg></div><button type="button" id="guide-close" class="icon-btn" aria-label="Close model guide"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <h2 id="guide-heading">Model guide</h2><p class="intro">Choose the view that fits your question.</p>
+  <div class="guide-row"><b>Single model</b><p>Unified handles English, Arabic, and mixed notes. It flags confidence below 60% for review. You can also choose a language specialist.</p></div>
+  <div class="guide-row"><b>Multiple Unified</b><p>Separate purchases with a semicolon, a new line, or a new purchase verb. Each purchase gets its own Unified prediction.</p></div>
+  <div class="guide-row"><b>Top 3</b><p>Compare the deployed Linear SVM, Logistic Regression, and Hard Voting models on the same expense.</p></div>
+  <div class="guide-row"><b>All 12 models</b><p>Inspect all trained candidates in validation rank order. Expand a prediction to see available evidence.</p></div>
+  <details class="guide-models"><summary>View the model ranking</summary><div id="ranking"></div></details>
+  <p class="guide-foot">Scores describe each model’s own output. Hard Voting reports the share of votes for a category.</p>
+</dialog>
+</body></html>

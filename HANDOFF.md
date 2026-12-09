@@ -1,38 +1,39 @@
-# Smart Expense Classifier handoff — 24 November 2026
+# Smart Expense Classifier handoff — 26 November 2026
 
 ## Resume here
 
-The next agreed milestone is **offline Arabic prediction in Flutter**. The Arabic scoring model already runs in TensorFlow Lite on the computer, and the Dart text processor already matches Python. Connect those two pieces in Flutter and verify the result on a phone or emulator. The user wants to learn by doing one stage at a time. Explain what each step does, why it is needed, and how it was checked. Work on Arabic mobile first. The user explicitly deferred improvements to the mixed model.
+The main model for future data and training work is `models/unified.joblib`. It takes a description directly and predicts one of the seven categories for English, Arabic, or mixed text. Android 1.1.0 bundles the unified classifier for offline use. Streamlit opens on the Unified page and also offers the previous language-specific models. Restart Streamlit after replacing the saved model.
 
-Use the existing Windows checkout at `C:\Users\user\New folder\smart-expense-classifier`. At handoff, branch `main` contains modified and untracked project files. The original pre-repair project is available at commit `ad34a55`. A new clone of that commit or the earlier `expense-classifier-updates.zip` will omit the later bonuses. Preserve the working tree.
+Edit `data/unified_expenses.csv` to add examples. Its starting rows come from the cleaned, labeled bank data, English everyday notes, Arabic notes, mixed notes, and both languages of the 56-pair training supplement. The original fixed splits and normalized bank groups are preserved. Known translations and paraphrases share a family. Bank transactions can repeat within a split.
 
-## Mobile starting point
+For a new training note, append its description, category, source (`bank`, `everyday` for English notes, `arabic`, or `mixed`), and split (`train`). Leave `family` empty for a standalone note. For a translation or paraphrase, copy its parent's family and split. Reserve independently collected notes for future evaluation. From the root run `.venv/Scripts/python.exe experiments/train_unified.py` to refit and save the model and `reports/unified_metrics.json`. The script rejects normalized descriptions and known families crossing partitions or labels. It chooses the regularization setting using the mean of the four sources' validation macro-F1 scores and then evaluates the selected model on the test partition.
 
-| Existing piece | Role and evidence |
-|---|---|
-| `models/arabic.joblib` | Reference Python classifier. Use the current model when comparing outputs. |
-| `mobile/export_arabic.py` | Exports the fitted linear classifier, folds in its sigmoid calibration parameters, normalizes the seven scores and checks them with the LiteRT interpreter. Requires `ai-edge-litert==2.4.0` in addition to project dependencies. |
-| `mobile/assets/arabic.tflite` | 434,652 bytes. Input is a float32 feature vector shaped **[1, 15488]**. Output is **[1, 7]** normalized class probabilities. |
-| `mobile/assets/arabic_features.json` | Vocabulary order, IDF values, feature block weights, and class order. Ship this and the TFLite file from the same export. |
-| `mobile/lib/arabic_features.dart` | `ArabicFeatures.fromJson(assetText)` and `encode(description)`. NFC normalization, cleanup, word unigrams/bigrams, character fragments, per-block L2 normalization, and block weights. |
-| `mobile/verify_dart.py`, `mobile/tool/check_vectors.dart` | Compares Dart’s nonzero feature indices and values with the fitted Python pipeline. The Dart package uses `unorm_dart`. |
+## Unified mobile release
 
-**Last verified:** LiteRT chose the same categories as Python on 2,129 inputs with maximum absolute probability difference 0.000000348. Dart matched all feature positions on 2,138 inputs with maximum absolute value difference about 0.000000015. These are conversion checks, not accuracy estimates. Neither check exercised Flutter’s native runtime on a device.
+After retraining, run the export command below from the repository root. It writes the matching `mobile/assets/unified.tflite` and `mobile/assets/unified_features.json`. The exporter requires `ai-edge-litert==2.4.0`. Rebuild and install the APK to deliver new weights and vocabulary to the device.
 
-**Next implementation and acceptance check**
+The exported scorer matched Python on all 7,728 held-out descriptions and one extra bill example (maximum absolute probability difference 0.000000775). The Pixel 7 Android 16 emulator ran the Flutter integration tests offline. The form and Streamlit both returned Bills at 86.7% for “paid the electricity bill”, Bills at 99.9% for “دفعت فاتورة الإنترنت”, and Food at 88.2% for “طلبت pizza للبيت”. The release APK was installed and cold-launched separately.
 
-1. Inspect the installed Flutter SDK and available devices. The last session found Flutter at `C:\src\flutter` with bundled Dart 3.3.4. Choose a compatible Flutter interpreter package and preserve the existing files when adding app scaffolding.
-2. Register the two assets in the Flutter pubspec. Load the vocabulary and interpreter once. Build a small Arabic input screen with a classify button and a result.
-3. Encode the sentence, reject blank or all-zero vectors as the Python demo does, and pass a single float32 row to the interpreter. Display the category at the largest output index and its probability. Read label order from the JSON.
-4. Test **دفعت فاتورة الإنترنت**. The current Python/mobile scoring reference is **Bills, about 99.2%**. An earlier Arabic model produced 98.6%. Also test diacritics, punctuation-only input, repeated classifications, and an offline run on a device or emulator. Record the target, build command and observed results. An APK, installed app and device-level parity are still pending.
+From the mobile directory, run:
+
+```powershell
+flutter pub get
+flutter analyze --no-pub
+flutter test --no-pub --timeout 30m integration_test/arabic_expense_test.dart -d emulator-5554 --reporter expanded
+flutter build apk --release --no-pub
+```
+
+Use the device ID from `flutter devices`. The installable APK is `mobile/build/app/outputs/flutter-apk/app-release.apk`. The release APK was installed separately and cold-launched offline. The Arabic input field and classify button were enabled. Minimum Android version is 8.0 (API 26). This APK uses the project's development signing key for local installation.
+
+On the build machine the clean mobile build ran under `D:\ExpenseMobileBuild-20261126\mobile` for disk space. For this Flutter installation, set `ANDROID_HOME` and `ANDROID_SDK_ROOT` to `D:\ExpenseMobileBuild-20261126\android-sdk` to select the working Android 35 build tools. The NDK installed for this build is stored on D: and linked from its original SDK path. Flutter reported an NDK 27 preference from the plugin. The build and device checks above used NDK 26.3.11579264.
 
 From the project root in PowerShell:
 
 ```powershell
-# Recheck Dart features. Run dart pub get inside mobile first on a fresh checkout.
-& '.venv/Scripts/python.exe' -X utf8 mobile/verify_dart.py --dart 'C:/src/flutter/bin/cache/dart-sdk/bin/dart.exe'
-# Rebuild and verify the two mobile assets if the Arabic model changes.
-& '.venv/Scripts/python.exe' -X utf8 mobile/export_arabic.py
+# Recheck the historical Arabic model’s Dart features. Run flutter pub get inside mobile first on a fresh checkout.
+& '.venv/Scripts/python.exe' -X utf8 mobile/verify_dart.py --dart 'C:/Flutter/src/flutter/bin/cache/dart-sdk/bin/dart.exe'
+# Rebuild and verify the unified mobile assets after retraining.
+& '.venv/Scripts/python.exe' -X utf8 mobile/export_arabic.py --model unified
 # Run the desktop/web demo.
 & '.venv/Scripts/python.exe' -m streamlit run app/main.py --server.address=127.0.0.1 --server.port=8517
 ```

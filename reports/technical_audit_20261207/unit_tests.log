@@ -1,0 +1,12 @@
+test_offset_leakage_and_multi_label_corruption_are_detected (test_scenario_audit.AuditTamperingTests.test_offset_leakage_and_multi_label_corruption_are_detected) ... ok
+test_all_cardinalities_and_languages_keep_catalog_splits (test_scenario_generation.ScenarioTests.test_all_cardinalities_and_languages_keep_catalog_splits) ... ok
+test_deterministic_rebuild_and_seed_variation (test_scenario_generation.ScenarioTests.test_deterministic_rebuild_and_seed_variation) ... ok
+test_family_ids_survive_the_existing_training_cleaner (test_scenario_generation.ScenarioTests.test_family_ids_survive_the_existing_training_cleaner) ... ok
+test_invalid_size_is_rejected (test_scenario_generation.ScenarioTests.test_invalid_size_is_rejected) ... ok
+test_purchase_meaning_overrides_location (test_scenario_generation.ScenarioTests.test_purchase_meaning_overrides_location) ... ok
+test_expense_descriptions (test_text_processing.ExpenseCleaningTests.test_expense_descriptions) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 14.336s
+
+OK

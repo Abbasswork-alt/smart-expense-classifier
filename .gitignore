@@ -16,3 +16,18 @@ __pycache__/
 .idea/
 models/semantic_encoder/model_quantized.onnx
 models/semantic_encoder/tokenizer.json
+
+# Rebuildable large scenario data; keep catalog, manifest, schema and audit in Git.
+data/scaled/**/expenses.jsonl
+data/scaled/**/*.csv
+data/scaled/**/*.zip
+data/scaled/.building-*/
+data/scaled/smoke_v1/
+# Saved comparison candidates are required by Violet's All 12 models mode.
+models/archive/
+reports/scaled_v1_comparison/progress.json
+
+# Local transfer packages, build logs, and unrelated personal document outputs.
+transfer/
+tmp/
+output/

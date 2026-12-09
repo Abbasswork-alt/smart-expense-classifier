@@ -1,0 +1,3362 @@
+[
+  {
+    "category": "Food",
+    "subcategory": "bakery",
+    "en_items": [
+      "warm flatbread",
+      "fresh pita bread",
+      "a loaf of brown bread"
+    ],
+    "ar_items": [
+      "خبز طازج",
+      "ربطة خبز أسمر",
+      "خبز تنور ساخن"
+    ],
+    "en_place": "at the neighborhood bakery",
+    "ar_place": "من فرن الحي",
+    "en_reason": "for the family breakfast at home",
+    "ar_reason": "لفطور العيلة بالبيت",
+    "concept_id": "food:bakery",
+    "split": "validation"
+  },
+  {
+    "category": "Food",
+    "subcategory": "produce",
+    "en_items": [
+      "fresh tomatoes and cucumbers",
+      "seasonal vegetables",
+      "a bag of salad greens"
+    ],
+    "ar_items": [
+      "بندورة وخيار طازج",
+      "خضار الموسم",
+      "كيس خضرة للسلطة"
+    ],
+    "en_place": "at the outdoor produce market",
+    "ar_place": "من سوق الخضرة",
+    "en_reason": "to prepare salad for dinner",
+    "ar_reason": "حتى حضر سلطة للعشا",
+    "concept_id": "food:produce",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "staples",
+    "en_items": [
+      "a bag of rice and lentils",
+      "dry beans and rice",
+      "bulgur and dried chickpeas"
+    ],
+    "ar_items": [
+      "كيس رز وعدس",
+      "فاصوليا ورز",
+      "برغل وحمص يابس"
+    ],
+    "en_place": "at the grocery shop",
+    "ar_place": "من دكان المواد الغذائية",
+    "en_reason": "to restock the kitchen cupboard",
+    "ar_reason": "حتى عبي خزانة المونة",
+    "concept_id": "food:staples",
+    "split": "test"
+  },
+  {
+    "category": "Food",
+    "subcategory": "dairy",
+    "en_items": [
+      "milk and plain yogurt",
+      "a carton of milk and cheese",
+      "labneh and fresh dairy products"
+    ],
+    "ar_items": [
+      "حليب ولبن",
+      "علبة حليب وجبنة",
+      "لبنة ومشتقات حليب طازجة"
+    ],
+    "en_place": "from the supermarket fridge",
+    "ar_place": "من براد السوبرماركت",
+    "en_reason": "because we had run out at home",
+    "ar_reason": "لأن الموجود بالبيت خلص",
+    "concept_id": "food:dairy",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "coffee",
+    "en_items": [
+      "a takeaway coffee",
+      "an espresso to go",
+      "a cup of brewed coffee"
+    ],
+    "ar_items": [
+      "قهوة سفري",
+      "فنجان إسبريسو",
+      "كوب قهوة فلتر"
+    ],
+    "en_place": "at the cafe beside the clinic",
+    "ar_place": "من المقهى حد العيادة",
+    "en_reason": "to drink while waiting for my friend",
+    "ar_reason": "حتى اشرب وأنا ناطر رفيقي",
+    "concept_id": "food:coffee",
+    "split": "test"
+  },
+  {
+    "category": "Food",
+    "subcategory": "sandwich",
+    "en_items": [
+      "a chicken sandwich",
+      "a shawarma wrap",
+      "a falafel sandwich"
+    ],
+    "ar_items": [
+      "سندويشة دجاج",
+      "ساندويش شاورما",
+      "سندويشة فلافل"
+    ],
+    "en_place": "at the kiosk near the bus stop",
+    "ar_place": "من الكشك قرب موقف الباص",
+    "en_reason": "for a quick lunch during my break",
+    "ar_reason": "لغدا سريع خلال الاستراحة",
+    "concept_id": "food:sandwich",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "pizza",
+    "en_items": [
+      "a vegetable pizza",
+      "a cheese pizza",
+      "a family size pizza"
+    ],
+    "ar_items": [
+      "بيتزا خضرة",
+      "بيتزا جبنة",
+      "بيتزا عائلية"
+    ],
+    "en_place": "from the delivery restaurant",
+    "ar_place": "من مطعم التوصيل",
+    "en_reason": "to share with everyone at home",
+    "ar_reason": "حتى نتقاسمها كلنا بالبيت",
+    "concept_id": "food:pizza",
+    "split": "validation"
+  },
+  {
+    "category": "Food",
+    "subcategory": "water",
+    "en_items": [
+      "bottled drinking water",
+      "a pack of mineral water",
+      "a refill of filtered drinking water"
+    ],
+    "ar_items": [
+      "قناني مي للشرب",
+      "عبوة مياه معدنية",
+      "تعبئة مياه مفلترة للشرب"
+    ],
+    "en_place": "at the corner grocery",
+    "ar_place": "من البقالة عالزاوية",
+    "en_reason": "to keep drinking water in the house",
+    "ar_reason": "حتى يكون في مي للشرب بالبيت",
+    "concept_id": "food:water",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "fruit",
+    "en_items": [
+      "apples and bananas",
+      "a basket of fresh fruit",
+      "oranges and pears"
+    ],
+    "ar_items": [
+      "تفاح وموز",
+      "سلة فواكه طازجة",
+      "برتقال وإجاص"
+    ],
+    "en_place": "from the fruit seller",
+    "ar_place": "من بائع الفاكهة",
+    "en_reason": "for snacks during the coming week",
+    "ar_reason": "للتسالي خلال الأسبوع الجايي",
+    "concept_id": "food:fruit",
+    "split": "validation"
+  },
+  {
+    "category": "Food",
+    "subcategory": "fish",
+    "en_items": [
+      "fresh fish fillets",
+      "cleaned fish for grilling",
+      "a portion of fresh seafood"
+    ],
+    "ar_items": [
+      "فيليه سمك طازج",
+      "سمك منظف للشوي",
+      "حصة مأكولات بحرية طازجة"
+    ],
+    "en_place": "at the fish counter",
+    "ar_place": "من محل السمك",
+    "en_reason": "to cook dinner for my parents",
+    "ar_reason": "حتى اطبخ عشا لأهلي",
+    "concept_id": "food:fish",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "meat",
+    "en_items": [
+      "fresh chicken pieces",
+      "a portion of minced meat",
+      "beef for a stew"
+    ],
+    "ar_items": [
+      "قطع دجاج طازجة",
+      "كمية لحمة مفرومة",
+      "لحم بقر للطبخ"
+    ],
+    "en_place": "from the local butcher",
+    "ar_place": "من اللحام القريب",
+    "en_reason": "to prepare tomorrow's meal",
+    "ar_reason": "حتى حضر طبخة بكرا",
+    "concept_id": "food:meat",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "sweets",
+    "en_items": [
+      "a small birthday cake",
+      "a box of baklava",
+      "a tray of sweet pastries"
+    ],
+    "ar_items": [
+      "قالب كاتو صغير",
+      "علبة بقلاوة",
+      "صينية حلويات"
+    ],
+    "en_place": "at the pastry shop",
+    "ar_place": "من محل الحلويات",
+    "en_reason": "to serve when the family visits",
+    "ar_reason": "حتى قدمها وقت تزورنا العيلة",
+    "concept_id": "food:sweets",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "breakfast",
+    "en_items": [
+      "a breakfast of eggs and toast",
+      "a cooked breakfast plate",
+      "a bowl of porridge with fruit"
+    ],
+    "ar_items": [
+      "فطور بيض وتوست",
+      "صحن فطور جاهز",
+      "شوفان مطبوخ مع فواكه"
+    ],
+    "en_place": "at the small breakfast cafe",
+    "ar_place": "من مقهى الفطور الصغير",
+    "en_reason": "because I had left home without eating",
+    "ar_reason": "لأني طلعت من البيت بلا فطور",
+    "concept_id": "food:breakfast",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "juice",
+    "en_items": [
+      "a freshly squeezed juice",
+      "a mango smoothie",
+      "a cup of fresh orange juice"
+    ],
+    "ar_items": [
+      "عصير معصور طازج",
+      "سموذي مانغا",
+      "كاسة عصير برتقال"
+    ],
+    "en_place": "at the drinks stall",
+    "ar_place": "من بسطة العصير",
+    "en_reason": "to have something cold to drink",
+    "ar_reason": "حتى اشرب شي بارد",
+    "concept_id": "food:juice",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "spices",
+    "en_items": [
+      "ground cumin and cinnamon",
+      "a selection of cooking spices",
+      "dried mint and black pepper"
+    ],
+    "ar_items": [
+      "كمون وقرفة مطحونين",
+      "تشكيلة بهارات للطبخ",
+      "نعنع يابس وفلفل أسود"
+    ],
+    "en_place": "from the spice merchant",
+    "ar_place": "من محل البهارات",
+    "en_reason": "to season the meals we cook at home",
+    "ar_reason": "حتى نطيب الأكل اللي منطبخه بالبيت",
+    "concept_id": "food:spices",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "frozen",
+    "en_items": [
+      "frozen peas and spinach",
+      "a packet of frozen vegetables",
+      "frozen mixed vegetables"
+    ],
+    "ar_items": [
+      "بازيلا وسبانخ مجمدة",
+      "كيس خضار مثلجة",
+      "خضرة مشكلة مجمدة"
+    ],
+    "en_place": "at the supermarket freezer section",
+    "ar_place": "من قسم المثلجات بالسوبرماركت",
+    "en_reason": "to keep ingredients ready for cooking",
+    "ar_reason": "حتى ضل مجهز أغراض للطبخ",
+    "concept_id": "food:frozen",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "nuts",
+    "en_items": [
+      "roasted almonds",
+      "a bag of mixed nuts",
+      "roasted pistachios and cashews"
+    ],
+    "ar_items": [
+      "لوز محمص",
+      "كيس مكسرات مشكلة",
+      "فستق وكاجو محمص"
+    ],
+    "en_place": "from the nut roaster",
+    "ar_place": "من المحمصة",
+    "en_reason": "to share as a snack with visitors",
+    "ar_reason": "حتى قدم تسالي للضيوف",
+    "concept_id": "food:nuts",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "dining",
+    "en_items": [
+      "a sit down restaurant meal",
+      "a cooked dinner at a restaurant",
+      "a lunch served at the restaurant"
+    ],
+    "ar_items": [
+      "وجبة بالمطعم",
+      "عشا مطبوخ بالمطعم",
+      "غدا مقدم بالمطعم"
+    ],
+    "en_place": "inside the shopping center",
+    "ar_place": "جوا مركز التسوق",
+    "en_reason": "to eat with my cousins after meeting them",
+    "ar_reason": "حتى اتغدى مع ولاد عمي بعد اللقاء",
+    "concept_id": "food:dining",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "airport_meal",
+    "en_items": [
+      "a bowl of hot soup",
+      "a prepared salad and bread",
+      "a serving of pasta"
+    ],
+    "ar_items": [
+      "صحن شوربة ساخنة",
+      "سلطة جاهزة وخبز",
+      "وجبة معكرونة"
+    ],
+    "en_place": "at the airport food counter",
+    "ar_place": "من ركن الأكل بالمطار",
+    "en_reason": "to eat while waiting for boarding",
+    "ar_reason": "حتى آكل وأنا ناطر موعد الطيارة",
+    "concept_id": "food:airport_meal",
+    "split": "test"
+  },
+  {
+    "category": "Food",
+    "subcategory": "tea",
+    "en_items": [
+      "loose leaf tea",
+      "a box of herbal tea",
+      "a packet of black tea"
+    ],
+    "ar_items": [
+      "شاي فرط",
+      "علبة شاي أعشاب",
+      "كيس شاي أسود"
+    ],
+    "en_place": "from the food aisle in the department store",
+    "ar_place": "من ممر المواد الغذائية بالمتجر",
+    "en_reason": "to make hot drinks at home",
+    "ar_reason": "حتى حضر مشروبات سخنة بالبيت",
+    "concept_id": "food:tea",
+    "split": "test"
+  },
+  {
+    "category": "Food",
+    "subcategory": "pantry_oil",
+    "en_items": [
+      "olive oil for cooking",
+      "a bottle of cooking oil",
+      "a tin of olive oil"
+    ],
+    "ar_items": [
+      "زيت زيتون للطبخ",
+      "قنينة زيت نباتي",
+      "تنكة زيت زيتون"
+    ],
+    "en_place": "from the village food cooperative",
+    "ar_place": "من تعاونية المواد الغذائية",
+    "en_reason": "because our cooking oil was almost finished",
+    "ar_reason": "لأن زيت الطبخ قرب يخلص",
+    "concept_id": "food:pantry_oil",
+    "split": "validation"
+  },
+  {
+    "category": "Food",
+    "subcategory": "work_lunch",
+    "en_items": [
+      "a delivered lunch box",
+      "a takeaway rice meal",
+      "a prepared lunch portion"
+    ],
+    "ar_items": [
+      "علبة غدا دليفري",
+      "وجبة رز سفري",
+      "حصة غدا جاهزة"
+    ],
+    "en_place": "from the workplace canteen",
+    "ar_place": "من مطبخ مكان الشغل",
+    "en_reason": "to eat at my desk during a busy shift",
+    "ar_reason": "حتى آكل على مكتبي خلال الدوام المزدحم",
+    "concept_id": "food:work_lunch",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "ice_cream",
+    "en_items": [
+      "an ice cream cone",
+      "a small tub of ice cream",
+      "a frozen yogurt dessert"
+    ],
+    "ar_items": [
+      "بوظة ببسكوت",
+      "علبة مثلجات صغيرة",
+      "حلو لبن مثلج"
+    ],
+    "en_place": "at the park refreshment stall",
+    "ar_place": "من كشك المرطبات بالحديقة",
+    "en_reason": "for a snack while walking with my sister",
+    "ar_reason": "لآكل حلو وأنا ماشي مع أختي",
+    "concept_id": "food:ice_cream",
+    "split": "train"
+  },
+  {
+    "category": "Food",
+    "subcategory": "grocery_delivery",
+    "en_items": [
+      "a delivery of weekly groceries",
+      "a bag of assorted food supplies",
+      "a grocery order of bread and vegetables"
+    ],
+    "ar_items": [
+      "طلبية مونة الأسبوع",
+      "كيس مواد غذائية مشكلة",
+      "طلبية خبز وخضار"
+    ],
+    "en_place": "from the online grocery service",
+    "ar_place": "من خدمة البقالة الإلكترونية",
+    "en_reason": "to have enough food for the coming days",
+    "ar_reason": "حتى يكون عنا أكل للأيام الجاية",
+    "concept_id": "food:grocery_delivery",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "taxi",
+    "en_items": [
+      "a taxi ride home",
+      "a cab journey back home",
+      "a ride home in a hired taxi"
+    ],
+    "ar_items": [
+      "مشوار تاكسي للبيت",
+      "توصيلة بسيارة أجرة للمنزل",
+      "رحلة تكسي عالبيت"
+    ],
+    "en_place": "from the hospital entrance",
+    "ar_place": "من مدخل المستشفى",
+    "en_reason": "because I needed a ride after visiting someone",
+    "ar_reason": "لأني احتجت توصيلة بعد ما زرت حدا",
+    "concept_id": "transport:taxi",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "bus",
+    "en_items": [
+      "a bus ticket",
+      "a public bus fare",
+      "a ticket for the city bus"
+    ],
+    "ar_items": [
+      "تذكرة باص",
+      "أجرة حافلة عامة",
+      "بطاقة ركوب باص المدينة"
+    ],
+    "en_place": "at the station ticket booth",
+    "ar_place": "من شباك تذاكر المحطة",
+    "en_reason": "to travel to work across town",
+    "ar_reason": "حتى روح عالشغل بآخر المدينة",
+    "concept_id": "transport:bus",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "metro",
+    "en_items": [
+      "a metro journey",
+      "a subway ticket",
+      "an underground train fare"
+    ],
+    "ar_items": [
+      "مشوار مترو",
+      "تذكرة قطار أنفاق",
+      "أجرة ركوب المترو"
+    ],
+    "en_place": "using the station ticket machine",
+    "ar_place": "من ماكينة تذاكر المحطة",
+    "en_reason": "to reach the other side of the city",
+    "ar_reason": "حتى اوصل للطرف التاني من المدينة",
+    "concept_id": "transport:metro",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "fuel",
+    "en_items": [
+      "petrol for my car",
+      "a tank refill of gasoline",
+      "fuel for the family car"
+    ],
+    "ar_items": [
+      "بنزين لسيارتي",
+      "تعبئة خزان بنزين",
+      "وقود لسيارة العيلة"
+    ],
+    "en_place": "at the roadside fuel station",
+    "ar_place": "من محطة الوقود عالطريق",
+    "en_reason": "because the tank was nearly empty",
+    "ar_reason": "لأن خزان السيارة كان شبه فاضي",
+    "concept_id": "transport:fuel",
+    "split": "validation"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "parking",
+    "en_items": [
+      "an hour of car parking",
+      "a parking space for my car",
+      "the hourly parking charge"
+    ],
+    "ar_items": [
+      "ساعة ركن للسيارة",
+      "موقف لسيارتي",
+      "رسم اصطفاف بالساعة"
+    ],
+    "en_place": "at the airport garage",
+    "ar_place": "بمرآب المطار",
+    "en_reason": "while I waited to collect a relative",
+    "ar_reason": "وأنا ناطر استقبل حدا من القرايب",
+    "concept_id": "transport:parking",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "toll",
+    "en_items": [
+      "a road toll",
+      "the highway toll charge",
+      "a bridge crossing fee"
+    ],
+    "ar_items": [
+      "رسم مرور الطريق",
+      "بدل عبور الأوتوستراد",
+      "رسم اجتياز الجسر"
+    ],
+    "en_place": "at the toll barrier",
+    "ar_place": "عند حاجز الرسوم",
+    "en_reason": "to continue driving along the route",
+    "ar_reason": "حتى كمل السواقة على نفس الطريق",
+    "concept_id": "transport:toll",
+    "split": "test"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "train",
+    "en_items": [
+      "a return train ticket",
+      "a round trip rail fare",
+      "a ticket for an intercity train"
+    ],
+    "ar_items": [
+      "تذكرة قطار رايح جايي",
+      "أجرة سكة حديد ذهاب وإياب",
+      "بطاقة قطار بين المدن"
+    ],
+    "en_place": "at the railway booking counter",
+    "ar_place": "من شباك حجوزات القطار",
+    "en_reason": "to visit my family in another city",
+    "ar_reason": "حتى زور أهلي بمدينة تانية",
+    "concept_id": "transport:train",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "shuttle",
+    "en_items": [
+      "an airport shuttle seat",
+      "a shuttle transfer to the terminal",
+      "a shared airport minibus fare"
+    ],
+    "ar_items": [
+      "مقعد بباص المطار",
+      "توصيلة نقل لصالة السفر",
+      "أجرة ميني باص مشترك للمطار"
+    ],
+    "en_place": "from the hotel pickup point",
+    "ar_place": "من نقطة التجمع عند الفندق",
+    "en_reason": "to arrive at the terminal with my luggage",
+    "ar_reason": "حتى اوصل عالصالة مع شنطتي",
+    "concept_id": "transport:shuttle",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "shared_taxi",
+    "en_items": [
+      "a shared taxi fare",
+      "a seat in a shared cab",
+      "a service taxi ride"
+    ],
+    "ar_items": [
+      "أجرة سرفيس",
+      "مقعد بتاكسي مشترك",
+      "مشوار بسيارة السرفيس"
+    ],
+    "en_place": "from the neighborhood taxi rank",
+    "ar_place": "من موقف السرفيس بالحي",
+    "en_reason": "to get to university for my morning class",
+    "ar_reason": "حتى اوصل عالجامعة لمحاضرة الصبح",
+    "concept_id": "transport:shared_taxi",
+    "split": "test"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "bike_hire",
+    "en_items": [
+      "a bicycle rental",
+      "an hour on a hired bike",
+      "a city bicycle hire charge"
+    ],
+    "ar_items": [
+      "إيجار دراجة هوائية",
+      "ساعة بدراجة مستأجرة",
+      "رسم استئجار بسكليت"
+    ],
+    "en_place": "at the public bicycle dock",
+    "ar_place": "من محطة الدراجات العامة",
+    "en_reason": "to cycle between two nearby districts",
+    "ar_reason": "حتى تنقل بين منطقتين قريبتين",
+    "concept_id": "transport:bike_hire",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "ferry",
+    "en_items": [
+      "a ferry ticket",
+      "a passenger boat fare",
+      "a ticket for the harbor ferry"
+    ],
+    "ar_items": [
+      "تذكرة عبارة",
+      "أجرة مركب ركاب",
+      "بطاقة عبور بعبارة المرفأ"
+    ],
+    "en_place": "at the harbor ticket office",
+    "ar_place": "من مكتب تذاكر المرفأ",
+    "en_reason": "to cross the bay as a passenger",
+    "ar_reason": "حتى اقطع الخليج كراكب",
+    "concept_id": "transport:ferry",
+    "split": "validation"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "motorbike_fuel",
+    "en_items": [
+      "fuel for my motorbike",
+      "petrol for the scooter",
+      "a motorcycle tank refill"
+    ],
+    "ar_items": [
+      "بنزين للموتوسيكل",
+      "وقود للسكوتر",
+      "تعبئة خزان الدراجة النارية"
+    ],
+    "en_place": "at the small petrol station",
+    "ar_place": "من محطة البنزين الصغيرة",
+    "en_reason": "before riding to the next neighborhood",
+    "ar_reason": "قبل ما سوق عالحي التاني",
+    "concept_id": "transport:motorbike_fuel",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "monthly_pass",
+    "en_items": [
+      "a monthly bus pass",
+      "a month of public transport travel",
+      "a monthly transit card renewal"
+    ],
+    "ar_items": [
+      "اشتراك باص شهري",
+      "بطاقة نقل عام لشهر",
+      "تجديد كرت المواصلات الشهري"
+    ],
+    "en_place": "at the public transit office",
+    "ar_place": "من مكتب النقل العام",
+    "en_reason": "for my regular journeys to work",
+    "ar_reason": "لمشاويري المعتادة عالشغل",
+    "concept_id": "transport:monthly_pass",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "ride_app",
+    "en_items": [
+      "a ride booked through an app",
+      "an app based car ride",
+      "a booked ride with a driver"
+    ],
+    "ar_items": [
+      "توصيلة محجوزة بالتطبيق",
+      "مشوار سيارة عن طريق تطبيق",
+      "رحلة محجوزة مع سائق"
+    ],
+    "en_place": "from the cinema pickup area",
+    "ar_place": "من منطقة التجمع عند السينما",
+    "en_reason": "to get back home after the evening outing",
+    "ar_reason": "حتى ارجع عالبيت بعد السهرة",
+    "concept_id": "transport:ride_app",
+    "split": "validation"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "minibus",
+    "en_items": [
+      "a minibus fare",
+      "a ticket for the shared van",
+      "a seat on the local minibus"
+    ],
+    "ar_items": [
+      "أجرة ميني باص",
+      "تذكرة فان مشترك",
+      "مقعد بحافلة صغيرة محلية"
+    ],
+    "en_place": "at the local departure point",
+    "ar_place": "من نقطة الانطلاق القريبة",
+    "en_reason": "to travel to the neighboring village",
+    "ar_reason": "حتى سافر عالضيعة المجاورة",
+    "concept_id": "transport:minibus",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "day_pass",
+    "en_items": [
+      "a day ticket for public transport",
+      "an all day transit pass",
+      "a daily bus and rail travel pass"
+    ],
+    "ar_items": [
+      "بطاقة نقل ليوم كامل",
+      "تذكرة مواصلات يومية",
+      "اشتراك باص وقطار نهاري"
+    ],
+    "en_place": "at the station service desk",
+    "ar_place": "من مكتب خدمات المحطة",
+    "en_reason": "to make several journeys during the day",
+    "ar_reason": "حتى اعمل كذا مشوار خلال النهار",
+    "concept_id": "transport:day_pass",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "scooter_hire",
+    "en_items": [
+      "a short electric scooter rental",
+      "a hired electric scooter ride",
+      "the charge for a rental scooter trip"
+    ],
+    "ar_items": [
+      "إيجار سكوتر كهربائي قصير",
+      "مشوار سكوتر كهربائي مستأجر",
+      "أجرة رحلة بسكوتر للتأجير"
+    ],
+    "en_place": "at the street rental stand",
+    "ar_place": "من نقطة التأجير بالشارع",
+    "en_reason": "to cover the final distance to my destination",
+    "ar_reason": "حتى اقطع آخر مسافة لوصل لوجهتي",
+    "concept_id": "transport:scooter_hire",
+    "split": "test"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "coach",
+    "en_items": [
+      "a coach ticket to another city",
+      "an intercity bus ticket",
+      "a seat on the long distance bus"
+    ],
+    "ar_items": [
+      "تذكرة حافلة لمدينة تانية",
+      "بطاقة باص بين المدن",
+      "مقعد بباص سفر طويل"
+    ],
+    "en_place": "from the central bus terminal",
+    "ar_place": "من محطة الباصات الرئيسية",
+    "en_reason": "to visit relatives over the weekend",
+    "ar_reason": "حتى زور القرايب بنهاية الأسبوع",
+    "concept_id": "transport:coach",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "station_parking",
+    "en_items": [
+      "station car park charges",
+      "parking beside the railway station",
+      "a paid parking bay at the station"
+    ],
+    "ar_items": [
+      "رسوم موقف محطة القطار",
+      "ركنة حد محطة السكة",
+      "موقف مدفوع عند المحطة"
+    ],
+    "en_place": "using the parking payment machine",
+    "ar_place": "من جهاز دفع رسوم الموقف",
+    "en_reason": "while my car stayed there during the journey",
+    "ar_reason": "بينما السيارة بقيت هونيك خلال الرحلة",
+    "concept_id": "transport:station_parking",
+    "split": "validation"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "tram",
+    "en_items": [
+      "a tram ticket",
+      "a streetcar fare",
+      "a ticket for the local tram"
+    ],
+    "ar_items": [
+      "تذكرة ترام",
+      "أجرة ترام المدينة",
+      "بطاقة ركوب الترام المحلي"
+    ],
+    "en_place": "at the tram stop",
+    "ar_place": "من موقف الترام",
+    "en_reason": "to reach the old town without driving",
+    "ar_reason": "حتى اوصل عالبلدة القديمة بلا سواقة",
+    "concept_id": "transport:tram",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "transport_card",
+    "en_items": [
+      "a top up for my transport card",
+      "credit for the transit smartcard",
+      "a prepaid bus card refill"
+    ],
+    "ar_items": [
+      "شحن بطاقة المواصلات",
+      "رصيد لكرت النقل الذكي",
+      "تعبئة بطاقة الباص المسبقة الدفع"
+    ],
+    "en_place": "at the transit recharge kiosk",
+    "ar_place": "من كشك شحن بطاقات النقل",
+    "en_reason": "to use on my next public transport journeys",
+    "ar_reason": "حتى استعمله بمشاوير النقل العام الجاية",
+    "concept_id": "transport:transport_card",
+    "split": "test"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "car_hire",
+    "en_items": [
+      "a one day car rental",
+      "a hired car for the day",
+      "a daily vehicle hire charge"
+    ],
+    "ar_items": [
+      "إيجار سيارة ليوم",
+      "سيارة مستأجرة لنهار واحد",
+      "أجرة مركبة باليوم"
+    ],
+    "en_place": "from the car rental office",
+    "ar_place": "من مكتب تأجير السيارات",
+    "en_reason": "to drive to places the buses do not reach",
+    "ar_reason": "حتى سوق لأماكن ما بيوصلها الباص",
+    "concept_id": "transport:car_hire",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "night_bus",
+    "en_items": [
+      "a night bus ticket",
+      "an overnight city bus fare",
+      "a late night public bus ride"
+    ],
+    "ar_items": [
+      "تذكرة باص ليلي",
+      "أجرة حافلة ليلية بالمدينة",
+      "مشوار باص عام بآخر الليل"
+    ],
+    "en_place": "from the late service bus stop",
+    "ar_place": "من موقف الباص الليلي",
+    "en_reason": "to get home after my shift ended",
+    "ar_reason": "حتى ارجع عالبيت بعد انتهاء دوامي",
+    "concept_id": "transport:night_bus",
+    "split": "train"
+  },
+  {
+    "category": "Transport",
+    "subcategory": "water_taxi",
+    "en_items": [
+      "a water taxi fare",
+      "a passenger launch ride",
+      "a boat taxi ticket"
+    ],
+    "ar_items": [
+      "أجرة تاكسي مائي",
+      "رحلة بقارب ركاب صغير",
+      "تذكرة قارب أجرة"
+    ],
+    "en_place": "at the waterfront pier",
+    "ar_place": "من رصيف الواجهة البحرية",
+    "en_reason": "to travel to the next waterfront district",
+    "ar_reason": "حتى تنقل للحي التاني عالبحر",
+    "concept_id": "transport:water_taxi",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "electricity",
+    "en_items": [
+      "the household electricity bill",
+      "our home power bill",
+      "the monthly electric utility charge"
+    ],
+    "ar_items": [
+      "فاتورة كهربا البيت",
+      "حساب الكهرباء للمنزل",
+      "رسم استهلاك الكهرباء الشهري"
+    ],
+    "en_place": "through the utility payment portal",
+    "ar_place": "عبر بوابة دفع المرافق",
+    "en_reason": "to settle this month's household usage",
+    "ar_reason": "حتى سدد استهلاك البيت لهالشهر",
+    "concept_id": "bills:electricity",
+    "split": "test"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "water_service",
+    "en_items": [
+      "the piped water service bill",
+      "the household water utility charge",
+      "our monthly mains water bill"
+    ],
+    "ar_items": [
+      "فاتورة اشتراك مي الشبكة",
+      "رسم خدمة المياه المنزلية",
+      "حساب مياه الشبكة الشهري"
+    ],
+    "en_place": "at the water supplier's office",
+    "ar_place": "بمكتب مؤسسة المياه",
+    "en_reason": "to keep the household water service active",
+    "ar_reason": "حتى تضل خدمة المياه شغالة بالبيت",
+    "concept_id": "bills:water_service",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "broadband",
+    "en_items": [
+      "the home internet bill",
+      "a fixed broadband subscription",
+      "our monthly home connection charge"
+    ],
+    "ar_items": [
+      "فاتورة إنترنت البيت",
+      "اشتراك برودباند منزلي",
+      "حساب اتصال الإنترنت الشهري"
+    ],
+    "en_place": "through the internet provider's website",
+    "ar_place": "عبر موقع شركة الإنترنت",
+    "en_reason": "to keep our home connection working",
+    "ar_reason": "حتى يضل اتصال البيت شغال",
+    "concept_id": "bills:broadband",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "mobile_plan",
+    "en_items": [
+      "a monthly mobile phone plan",
+      "the mobile service subscription",
+      "my phone plan renewal"
+    ],
+    "ar_items": [
+      "باقة موبايل شهرية",
+      "اشتراك خدمة الهاتف المحمول",
+      "تجديد خطة خطي الخلوي"
+    ],
+    "en_place": "in the phone operator's app",
+    "ar_place": "بتطبيق شركة الاتصالات",
+    "en_reason": "for calls and mobile data this month",
+    "ar_reason": "للمكالمات وبيانات الهاتف هالشهر",
+    "concept_id": "bills:mobile_plan",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "landline",
+    "en_items": [
+      "the home landline bill",
+      "a fixed telephone service charge",
+      "our household telephone line rental"
+    ],
+    "ar_items": [
+      "فاتورة تلفون البيت الأرضي",
+      "رسم خدمة الهاتف الثابت",
+      "بدل اشتراك الخط الأرضي"
+    ],
+    "en_place": "at the telephone company's counter",
+    "ar_place": "على شباك شركة الهاتف",
+    "en_reason": "to maintain the fixed phone connection",
+    "ar_reason": "حتى حافظ على اتصال الخط الثابت",
+    "concept_id": "bills:landline",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "cooking_gas",
+    "en_items": [
+      "a cooking gas refill",
+      "a refill for the kitchen gas cylinder",
+      "a replacement cylinder of household cooking gas"
+    ],
+    "ar_items": [
+      "تعبئة غاز الطبخ",
+      "تعبئة قنينة غاز المطبخ",
+      "تبديل جرة غاز منزلية"
+    ],
+    "en_place": "from the household gas supplier",
+    "ar_place": "من موزع الغاز المنزلي",
+    "en_reason": "because the stove's gas supply was finished",
+    "ar_reason": "لأن غاز فرن الطبخ خلص",
+    "concept_id": "bills:cooking_gas",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "generator",
+    "en_items": [
+      "the household generator subscription",
+      "the shared generator electricity charge",
+      "our backup power service bill"
+    ],
+    "ar_items": [
+      "اشتراك مولد البيت",
+      "رسم كهربا المولد المشترك",
+      "فاتورة خدمة كهرباء احتياطية"
+    ],
+    "en_place": "at the neighborhood generator office",
+    "ar_place": "بمكتب مولد الحي",
+    "en_reason": "for the backup electricity supplied this month",
+    "ar_reason": "بدل كهربا الاشتراك اللي وصلتنا هالشهر",
+    "concept_id": "bills:generator",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "sewerage",
+    "en_items": [
+      "the sewerage service charge",
+      "a household wastewater bill",
+      "the drainage utility charge"
+    ],
+    "ar_items": [
+      "رسم خدمة الصرف الصحي",
+      "فاتورة مياه مبتذلة منزلية",
+      "بدل خدمة شبكة المجاري"
+    ],
+    "en_place": "through the municipal utility desk",
+    "ar_place": "عبر مكتب خدمات البلدية",
+    "en_reason": "for the property's wastewater connection",
+    "ar_reason": "بدل خدمة الصرف الصحي للعقار",
+    "concept_id": "bills:sewerage",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "mobile_topup",
+    "en_items": [
+      "a prepaid mobile recharge",
+      "phone credit for calls",
+      "a top up for my prepaid phone line"
+    ],
+    "ar_items": [
+      "شحن خط موبايل مسبق الدفع",
+      "رصيد مكالمات للهاتف",
+      "تعبئة خطي الخلوي"
+    ],
+    "en_place": "at the phone credit kiosk",
+    "ar_place": "من كشك رصيد الهواتف",
+    "en_reason": "because I needed more calling credit",
+    "ar_reason": "لأني احتجت رصيد مكالمات إضافي",
+    "concept_id": "bills:mobile_topup",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "data_bundle",
+    "en_items": [
+      "a mobile data bundle",
+      "an extra cellular data package",
+      "a prepaid internet bundle for my phone"
+    ],
+    "ar_items": [
+      "باقة بيانات للهاتف",
+      "حزمة إنترنت خلوي إضافية",
+      "باقة نت مسبقة الدفع للموبايل"
+    ],
+    "en_place": "through the mobile network app",
+    "ar_place": "عبر تطبيق شبكة الهاتف",
+    "en_reason": "to stay connected after my data ran out",
+    "ar_reason": "حتى ضل متصل بعد ما خلص النت",
+    "concept_id": "bills:data_bundle",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "heating_gas",
+    "en_items": [
+      "the household gas utility bill",
+      "our metered heating gas charge",
+      "the residential gas service payment"
+    ],
+    "ar_items": [
+      "فاتورة غاز التدفئة المنزلي",
+      "رسم غاز التدفئة المقاس بالعداد",
+      "دفعة خدمة الغاز للسكن"
+    ],
+    "en_place": "in the gas supplier's online account",
+    "ar_place": "بحساب شركة الغاز الإلكتروني",
+    "en_reason": "for gas used to heat the home",
+    "ar_reason": "بدل الغاز المستعمل لتدفئة البيت",
+    "concept_id": "bills:heating_gas",
+    "split": "validation"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "waste_collection",
+    "en_items": [
+      "the household rubbish collection bill",
+      "a municipal waste collection charge",
+      "our residential refuse service fee"
+    ],
+    "ar_items": [
+      "فاتورة جمع نفايات البيت",
+      "رسم جمع القمامة البلدي",
+      "بدل خدمة النفايات للسكن"
+    ],
+    "en_place": "at the local council payment counter",
+    "ar_place": "على صندوق البلدية",
+    "en_reason": "for the regular collection of household waste",
+    "ar_reason": "بدل جمع نفايات البيت بشكل دوري",
+    "concept_id": "bills:waste_collection",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "district_heating",
+    "en_items": [
+      "the district heating bill",
+      "our shared heating network charge",
+      "the household communal heating payment"
+    ],
+    "ar_items": [
+      "فاتورة شبكة التدفئة المركزية",
+      "رسم خدمة التدفئة المشتركة",
+      "دفعة تدفئة البيت الجماعية"
+    ],
+    "en_place": "through the heating company's portal",
+    "ar_place": "عبر بوابة شركة التدفئة",
+    "en_reason": "for the heat supplied to our apartment",
+    "ar_reason": "بدل التدفئة اللي وصلت لشقتنا",
+    "concept_id": "bills:district_heating",
+    "split": "validation"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "fiber",
+    "en_items": [
+      "the fiber internet subscription",
+      "a monthly fiber broadband charge",
+      "our fiber connection renewal"
+    ],
+    "ar_items": [
+      "اشتراك إنترنت ألياف ضوئية",
+      "رسم فايبر شهري",
+      "تجديد خط الألياف للبيت"
+    ],
+    "en_place": "at the broadband provider's branch",
+    "ar_place": "بفرع مزود الإنترنت",
+    "en_reason": "to renew the household internet connection",
+    "ar_reason": "حتى جدد اتصال الإنترنت المنزلي",
+    "concept_id": "bills:fiber",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "postpaid",
+    "en_items": [
+      "the postpaid telephone bill",
+      "my monthly cellular service invoice",
+      "the billed mobile line balance"
+    ],
+    "ar_items": [
+      "فاتورة خط خلوي لاحق الدفع",
+      "حساب خدمة الموبايل الشهري",
+      "رصيد فاتورة خط الهاتف"
+    ],
+    "en_place": "using the mobile operator's payment page",
+    "ar_place": "عبر صفحة دفع شركة الخليوي",
+    "en_reason": "to clear the phone charges already incurred",
+    "ar_reason": "حتى سدد رسوم الهاتف المستهلكة",
+    "concept_id": "bills:postpaid",
+    "split": "test"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "heating_oil",
+    "en_items": [
+      "a delivery of home heating oil",
+      "fuel oil for the household heater",
+      "a refill of the home's heating tank"
+    ],
+    "ar_items": [
+      "طلبية مازوت تدفئة للبيت",
+      "وقود لمدفأة المنزل",
+      "تعبئة خزان تدفئة البيت"
+    ],
+    "en_place": "from the domestic heating supplier",
+    "ar_place": "من موزع وقود التدفئة المنزلية",
+    "en_reason": "to heat our rooms during cold weather",
+    "ar_reason": "حتى ندفي الغرف بأيام البرد",
+    "concept_id": "bills:heating_oil",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "connection_install",
+    "en_items": [
+      "the home broadband installation fee",
+      "an internet line activation charge",
+      "the charge for connecting our home internet"
+    ],
+    "ar_items": [
+      "رسم تركيب إنترنت البيت",
+      "بدل تفعيل خط الإنترنت",
+      "أجرة توصيل النت المنزلي"
+    ],
+    "en_place": "to the internet service provider",
+    "ar_place": "لمزود خدمة الإنترنت",
+    "en_reason": "to activate the fixed connection in our new flat",
+    "ar_reason": "حتى فعل الاتصال الثابت بالشقة الجديدة",
+    "concept_id": "bills:connection_install",
+    "split": "test"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "water_meter",
+    "en_items": [
+      "the metered household water balance",
+      "the water consumption invoice",
+      "our water meter usage bill"
+    ],
+    "ar_items": [
+      "رصيد استهلاك عداد مي البيت",
+      "فاتورة استهلاك المياه",
+      "حساب استعمال عداد المياه"
+    ],
+    "en_place": "through the water utility app",
+    "ar_place": "عبر تطبيق مؤسسة المياه",
+    "en_reason": "to pay for the water supplied to our taps",
+    "ar_reason": "بدل المياه اللي وصلت لحنفيات البيت",
+    "concept_id": "bills:water_meter",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "electricity_prepay",
+    "en_items": [
+      "prepaid household electricity credit",
+      "a top up for the home power meter",
+      "electricity meter recharge units"
+    ],
+    "ar_items": [
+      "رصيد كهربا منزلي مسبق الدفع",
+      "شحن عداد كهرباء البيت",
+      "وحدات تعبئة لعداد الكهربا"
+    ],
+    "en_place": "at the electricity recharge terminal",
+    "ar_place": "من جهاز شحن رصيد الكهرباء",
+    "en_reason": "so the house would still have electrical power",
+    "ar_reason": "حتى ما تنقطع كهربا البيت",
+    "concept_id": "bills:electricity_prepay",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "internet_arrears",
+    "en_items": [
+      "an overdue internet service bill",
+      "the unpaid broadband balance",
+      "a late home internet invoice"
+    ],
+    "ar_items": [
+      "فاتورة إنترنت متأخرة",
+      "رصيد برودباند غير مسدد",
+      "حساب نت منزلي متأخر"
+    ],
+    "en_place": "at the provider's collection desk",
+    "ar_place": "على صندوق شركة الإنترنت",
+    "en_reason": "to restore the suspended home connection",
+    "ar_reason": "حتى رجع اتصال البيت المقطوع",
+    "concept_id": "bills:internet_arrears",
+    "split": "validation"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "phone_arrears",
+    "en_items": [
+      "the outstanding phone service balance",
+      "an overdue mobile service invoice",
+      "the remaining telephone bill"
+    ],
+    "ar_items": [
+      "رصيد خدمة الهاتف المتأخر",
+      "فاتورة موبايل غير مدفوعة",
+      "باقي حساب التلفون"
+    ],
+    "en_place": "through the operator's bill payment screen",
+    "ar_place": "عبر شاشة دفع فواتير شركة الهاتف",
+    "en_reason": "to reconnect my phone line after suspension",
+    "ar_reason": "حتى رجع شغل خطي بعد التوقيف",
+    "concept_id": "bills:phone_arrears",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "internet_renewal",
+    "en_items": [
+      "a fixed wireless home internet renewal",
+      "the household wireless broadband plan",
+      "a home internet service extension"
+    ],
+    "ar_items": [
+      "تجديد إنترنت منزلي لاسلكي",
+      "خطة برودباند لاسلكي للبيت",
+      "تمديد خدمة نت البيت"
+    ],
+    "en_place": "at the wireless internet provider",
+    "ar_place": "عند شركة الإنترنت اللاسلكي",
+    "en_reason": "for another month of home internet access",
+    "ar_reason": "بدل شهر إضافي من النت المنزلي",
+    "concept_id": "bills:internet_renewal",
+    "split": "test"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "shared_power",
+    "en_items": [
+      "my share of the apartment electricity bill",
+      "a contribution to our shared power bill",
+      "my portion of the household electricity charge"
+    ],
+    "ar_items": [
+      "حصتي من فاتورة كهربا الشقة",
+      "مساهمتي بحساب الكهرباء المشترك",
+      "قسمي من رسم كهربا البيت"
+    ],
+    "en_place": "through the household utility payment account",
+    "ar_place": "عبر حساب دفع مرافق البيت",
+    "en_reason": "for the electricity our household already used",
+    "ar_reason": "بدل الكهربا اللي استهلكها بيتنا",
+    "concept_id": "bills:shared_power",
+    "split": "train"
+  },
+  {
+    "category": "Bills",
+    "subcategory": "shared_internet",
+    "en_items": [
+      "my share of the home internet bill",
+      "a contribution to the flat's broadband charge",
+      "my part of the shared internet subscription"
+    ],
+    "ar_items": [
+      "حصتي من فاتورة نت البيت",
+      "مساهمتي بحساب برودباند الشقة",
+      "قسمي من اشتراك الإنترنت المشترك"
+    ],
+    "en_place": "to the housemate handling the internet account",
+    "ar_place": "لرفيق السكن المسؤول عن حساب الإنترنت",
+    "en_reason": "for our household's monthly internet service",
+    "ar_reason": "بدل خدمة الإنترنت الشهرية لبيتنا",
+    "concept_id": "bills:shared_internet",
+    "split": "validation"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "plate",
+    "en_items": [
+      "a ceramic dinner plate",
+      "a porcelain serving dish",
+      "a reusable dining plate"
+    ],
+    "ar_items": [
+      "صحن عشا من السيراميك",
+      "طبق تقديم من الخزف",
+      "صحن سفرة قابل لإعادة الاستخدام"
+    ],
+    "en_place": "in the supermarket household aisle",
+    "ar_place": "من ممر الأدوات المنزلية بالسوبرماركت",
+    "en_reason": "to replace a plate that broke at home",
+    "ar_reason": "بدل الصحن اللي انكسر بالبيت",
+    "concept_id": "shopping:plate",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "shoes",
+    "en_items": [
+      "a pair of walking shoes",
+      "comfortable everyday footwear",
+      "a pair of new trainers"
+    ],
+    "ar_items": [
+      "حذاء للمشي",
+      "جزمة مريحة للاستعمال اليومي",
+      "حذاء رياضي جديد"
+    ],
+    "en_place": "at the footwear shop",
+    "ar_place": "من محل الأحذية",
+    "en_reason": "because the soles of my old pair were worn out",
+    "ar_reason": "لأن نعل حذائي القديم صار مهترئ",
+    "concept_id": "shopping:shoes",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "shirt",
+    "en_items": [
+      "a cotton shirt",
+      "a casual long sleeved shirt",
+      "a new everyday top"
+    ],
+    "ar_items": [
+      "قميص قطن",
+      "قميص كاجوال بأكمام طويلة",
+      "بلوزة جديدة للاستعمال اليومي"
+    ],
+    "en_place": "at the clothing outlet",
+    "ar_place": "من محل التياب",
+    "en_reason": "to replace an old shirt in my wardrobe",
+    "ar_reason": "بدل قميص قديم بالخزانة",
+    "concept_id": "shopping:shirt",
+    "split": "test"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "phone_device",
+    "en_items": [
+      "a new mobile phone",
+      "a replacement smartphone",
+      "a basic handset"
+    ],
+    "ar_items": [
+      "جهاز موبايل جديد",
+      "هاتف ذكي بديل",
+      "جهاز تلفون بسيط"
+    ],
+    "en_place": "at the electronics counter",
+    "ar_place": "من قسم الإلكترونيات",
+    "en_reason": "because my old phone no longer switched on",
+    "ar_reason": "لأن موبايلي القديم بطل يشتغل",
+    "concept_id": "shopping:phone_device",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "charger",
+    "en_items": [
+      "a phone charger",
+      "a charging adapter for my phone",
+      "a replacement mobile charging cable"
+    ],
+    "ar_items": [
+      "شاحن هاتف",
+      "محول شحن للموبايل",
+      "سلك شحن خلوي بديل"
+    ],
+    "en_place": "at the phone accessories stall",
+    "ar_place": "من بسطة إكسسوارات الموبايل",
+    "en_reason": "because my charging cable had stopped working",
+    "ar_reason": "لأن سلك الشحن عندي تعطل",
+    "concept_id": "shopping:charger",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "headphones",
+    "en_items": [
+      "a pair of headphones",
+      "wireless earphones",
+      "a wired headset"
+    ],
+    "ar_items": [
+      "سماعات للرأس",
+      "سماعات أذن لاسلكية",
+      "سماعة بسلك"
+    ],
+    "en_place": "from the electronics shop",
+    "ar_place": "من محل الإلكترونيات",
+    "en_reason": "to listen privately without disturbing anyone",
+    "ar_reason": "حتى اسمع لحالي بلا ما ازعج حدا",
+    "concept_id": "shopping:headphones",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "kettle",
+    "en_items": [
+      "an electric kettle",
+      "a small water boiling kettle",
+      "a replacement kitchen kettle"
+    ],
+    "ar_items": [
+      "غلاية كهربائية",
+      "إبريق غلي مي صغير",
+      "غلاية مطبخ بديلة"
+    ],
+    "en_place": "at the home appliance store",
+    "ar_place": "من متجر الأجهزة المنزلية",
+    "en_reason": "because the old appliance had stopped heating",
+    "ar_reason": "لأن الجهاز القديم بطل يسخن",
+    "concept_id": "shopping:kettle",
+    "split": "validation"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "chair",
+    "en_items": [
+      "a desk chair",
+      "a padded office chair",
+      "an adjustable study chair"
+    ],
+    "ar_items": [
+      "كرسي مكتب",
+      "كرسي شغل مبطن",
+      "كرسي دراسة قابل للتعديل"
+    ],
+    "en_place": "from the furniture showroom",
+    "ar_place": "من معرض المفروشات",
+    "en_reason": "to have a seat for my home desk",
+    "ar_reason": "حتى يكون عندي كرسي لمكتب البيت",
+    "concept_id": "shopping:chair",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "bedding",
+    "en_items": [
+      "a set of bed sheets",
+      "a cotton duvet cover",
+      "fresh pillowcases and sheets"
+    ],
+    "ar_items": [
+      "طقم شراشف للسرير",
+      "غطا لحاف قطني",
+      "أكياس مخدات وشراشف جديدة"
+    ],
+    "en_place": "at the home textiles shop",
+    "ar_place": "من محل البياضات",
+    "en_reason": "to replace the torn bedding in my room",
+    "ar_reason": "بدل شراشف الغرفة الممزقة",
+    "concept_id": "shopping:bedding",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "cleaning_supplies",
+    "en_items": [
+      "laundry detergent",
+      "a bottle of floor cleaner",
+      "washing liquid and cleaning sponges"
+    ],
+    "ar_items": [
+      "مسحوق غسيل",
+      "قنينة منظف أرض",
+      "سائل جلي وإسفنج تنظيف"
+    ],
+    "en_place": "from the supermarket cleaning aisle",
+    "ar_place": "من ممر المنظفات بالسوبرماركت",
+    "en_reason": "to clean the house and wash household items",
+    "ar_reason": "حتى نضف البيت واغسل أغراضه",
+    "concept_id": "shopping:cleaning_supplies",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "school_bag",
+    "en_items": [
+      "a school backpack",
+      "a new book bag",
+      "a sturdy bag for textbooks"
+    ],
+    "ar_items": [
+      "شنطة مدرسية",
+      "حقيبة كتب جديدة",
+      "شنطة متينة للكتب"
+    ],
+    "en_place": "at the bags and accessories shop",
+    "ar_place": "من محل الشنط والإكسسوارات",
+    "en_reason": "because the strap on the old bag had snapped",
+    "ar_reason": "لأن حمالة الشنطة القديمة انقطعت",
+    "concept_id": "shopping:school_bag",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "cookware",
+    "en_items": [
+      "a frying pan",
+      "a stainless steel cooking pot",
+      "a nonstick saucepan"
+    ],
+    "ar_items": [
+      "مقلاة طبخ",
+      "طنجرة ستانلس",
+      "قدر ما بيلزق"
+    ],
+    "en_place": "at the kitchenware stall",
+    "ar_place": "من بسطة أدوات المطبخ",
+    "en_reason": "to replace damaged cookware in our kitchen",
+    "ar_reason": "بدل أدوات الطبخ التالفة بمطبخنا",
+    "concept_id": "shopping:cookware",
+    "split": "validation"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "coat",
+    "en_items": [
+      "a winter coat",
+      "a warm jacket",
+      "a waterproof outer jacket"
+    ],
+    "ar_items": [
+      "معطف شتوي",
+      "جاكيت دافي",
+      "سترة خارجية ضد المطر"
+    ],
+    "en_place": "from the clothing department",
+    "ar_place": "من قسم الملابس",
+    "en_reason": "to wear outdoors when the weather turns cold",
+    "ar_reason": "حتى البسها برا وقت يبرد الطقس",
+    "concept_id": "shopping:coat",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "laptop",
+    "en_items": [
+      "a laptop computer",
+      "a replacement notebook computer",
+      "a portable computer"
+    ],
+    "ar_items": [
+      "لابتوب",
+      "حاسوب محمول بديل",
+      "كمبيوتر قابل للحمل"
+    ],
+    "en_place": "from the computer shop",
+    "ar_place": "من محل الكمبيوترات",
+    "en_reason": "to replace my broken computer at home",
+    "ar_reason": "بدل حاسوبي المعطل بالبيت",
+    "concept_id": "shopping:laptop",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "router",
+    "en_items": [
+      "a home internet router",
+      "a replacement wireless router",
+      "a WiFi router device"
+    ],
+    "ar_items": [
+      "جهاز راوتر للبيت",
+      "راوتر لاسلكي بديل",
+      "جهاز توزيع واي فاي"
+    ],
+    "en_place": "at the network equipment shop",
+    "ar_place": "من محل معدات الشبكات",
+    "en_reason": "because I needed to replace the damaged device",
+    "ar_reason": "لأني احتجت بدل الجهاز المعطل",
+    "concept_id": "shopping:router",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "lamp",
+    "en_items": [
+      "a bedside lamp",
+      "a small reading light",
+      "an adjustable desk lamp"
+    ],
+    "ar_items": [
+      "مصباح حد السرير",
+      "ضو قراءة صغير",
+      "لمبة مكتب قابلة للتعديل"
+    ],
+    "en_place": "at the household lighting shop",
+    "ar_place": "من محل إنارة منزلية",
+    "en_reason": "to light the corner where I read at night",
+    "ar_reason": "حتى ضوي الزاوية اللي بقرا فيها بالليل",
+    "concept_id": "shopping:lamp",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "towels",
+    "en_items": [
+      "a set of bath towels",
+      "fresh cotton towels",
+      "a large household towel"
+    ],
+    "ar_items": [
+      "طقم مناشف حمام",
+      "مناشف قطن جديدة",
+      "منشفة منزلية كبيرة"
+    ],
+    "en_place": "from the homeware department",
+    "ar_place": "من قسم الأدوات المنزلية",
+    "en_reason": "because the old towels were badly worn",
+    "ar_reason": "لأن المناشف القديمة اهترت كتير",
+    "concept_id": "shopping:towels",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "curtains",
+    "en_items": [
+      "window curtains",
+      "a pair of bedroom drapes",
+      "a curtain panel for the room"
+    ],
+    "ar_items": [
+      "ستائر شبابيك",
+      "بردايات لغرفة النوم",
+      "قطعة برداية للغرفة"
+    ],
+    "en_place": "at the curtain fabric shop",
+    "ar_place": "من محل قماش الستائر",
+    "en_reason": "to cover the window in my bedroom",
+    "ar_reason": "حتى غطي شباك غرفة نومي",
+    "concept_id": "shopping:curtains",
+    "split": "test"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "storage",
+    "en_items": [
+      "plastic storage boxes",
+      "a set of household containers",
+      "stackable storage bins"
+    ],
+    "ar_items": [
+      "علب تخزين بلاستيك",
+      "طقم أوعية للبيت",
+      "صناديق تخزين فوق بعضها"
+    ],
+    "en_place": "from the hardware and home shop",
+    "ar_place": "من متجر العدد وأغراض البيت",
+    "en_reason": "to organize the things in our cupboard",
+    "ar_reason": "حتى رتب الأغراض بخزانتنا",
+    "concept_id": "shopping:storage",
+    "split": "validation"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "lightbulbs",
+    "en_items": [
+      "a pack of light bulbs",
+      "replacement LED bulbs",
+      "a bulb for the hallway light"
+    ],
+    "ar_items": [
+      "علبة لمبات",
+      "مصابيح ليد بديلة",
+      "لمبة لضو الممر"
+    ],
+    "en_place": "at the electrical supplies shop",
+    "ar_place": "من محل لوازم الكهربا",
+    "en_reason": "because the hallway bulb had burned out",
+    "ar_reason": "لأن لمبة الممر احترقت",
+    "concept_id": "shopping:lightbulbs",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "watch",
+    "en_items": [
+      "a wristwatch",
+      "a simple everyday watch",
+      "a replacement wrist timepiece"
+    ],
+    "ar_items": [
+      "ساعة إيد",
+      "ساعة بسيطة للاستعمال اليومي",
+      "ساعة معصم بديلة"
+    ],
+    "en_place": "from the accessories counter",
+    "ar_place": "من قسم الإكسسوارات",
+    "en_reason": "to replace the watch I lost last month",
+    "ar_reason": "بدل الساعة اللي ضاعت مني الشهر الماضي",
+    "concept_id": "shopping:watch",
+    "split": "train"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "umbrella",
+    "en_items": [
+      "an umbrella",
+      "a folding rain umbrella",
+      "a compact umbrella for my bag"
+    ],
+    "ar_items": [
+      "شمسية مطر",
+      "مظلة مطوية",
+      "شمسية صغيرة للشنطة"
+    ],
+    "en_place": "at the general goods shop",
+    "ar_place": "من محل البضائع العامة",
+    "en_reason": "to stay dry when walking in the rain",
+    "ar_reason": "حتى ما اتبلل وأنا ماشي بالمطر",
+    "concept_id": "shopping:umbrella",
+    "split": "test"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "notebooks",
+    "en_items": [
+      "blank notebooks and pens",
+      "a pack of writing pads",
+      "stationery for taking notes"
+    ],
+    "ar_items": [
+      "دفاتر فارغة وأقلام",
+      "علبة دفاتر كتابة",
+      "قرطاسية لتدوين الملاحظات"
+    ],
+    "en_place": "from the stationery store",
+    "ar_place": "من المكتبة",
+    "en_reason": "to write down my daily notes",
+    "ar_reason": "حتى دون ملاحظاتي اليومية",
+    "concept_id": "shopping:notebooks",
+    "split": "validation"
+  },
+  {
+    "category": "Shopping",
+    "subcategory": "toiletries",
+    "en_items": [
+      "shampoo and ordinary soap",
+      "a toothbrush and toothpaste",
+      "everyday personal cleaning products"
+    ],
+    "ar_items": [
+      "شامبو وصابون عادي",
+      "فرشاة ومعجون أسنان",
+      "مواد نظافة شخصية يومية"
+    ],
+    "en_place": "at the pharmacy retail counter",
+    "ar_place": "من قسم البيع بالصيدلية",
+    "en_reason": "to replenish ordinary toiletries in the bathroom",
+    "ar_reason": "حتى عبي أغراض النظافة العادية بالحمام",
+    "concept_id": "shopping:toiletries",
+    "split": "test"
+  },
+  {
+    "category": "Health",
+    "subcategory": "consultation",
+    "en_items": [
+      "a doctor's consultation",
+      "a medical appointment",
+      "a visit to the physician"
+    ],
+    "ar_items": [
+      "معاينة دكتور",
+      "موعد طبي",
+      "زيارة للطبيب"
+    ],
+    "en_place": "at the local medical clinic",
+    "ar_place": "بالعيادة الطبية القريبة",
+    "en_reason": "to discuss symptoms that had been bothering me",
+    "ar_reason": "حتى ناقش أعراض كانت عم تضايقني",
+    "concept_id": "health:consultation",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "prescription",
+    "en_items": [
+      "prescribed medicine",
+      "medication on my doctor's prescription",
+      "a refill of prescribed tablets"
+    ],
+    "ar_items": [
+      "دواء بوصفة",
+      "أدوية موصوفة من الدكتور",
+      "تجديد حبوب بوصفة طبية"
+    ],
+    "en_place": "from the pharmacy inside the shopping center",
+    "ar_place": "من الصيدلية جوا مركز التسوق",
+    "en_reason": "following the treatment my doctor prescribed",
+    "ar_reason": "حسب العلاج اللي وصفه الطبيب",
+    "concept_id": "health:prescription",
+    "split": "test"
+  },
+  {
+    "category": "Health",
+    "subcategory": "dental_cleaning",
+    "en_items": [
+      "a dental cleaning appointment",
+      "professional teeth cleaning",
+      "a hygienist visit for my teeth"
+    ],
+    "ar_items": [
+      "موعد تنظيف أسنان",
+      "تنظيف أسنان عند المختص",
+      "زيارة تنظيف عند أخصائي الأسنان"
+    ],
+    "en_place": "at the dental surgery",
+    "ar_place": "بعيادة طبيب الأسنان",
+    "en_reason": "as part of my scheduled dental care",
+    "ar_reason": "كجزء من العناية الدورية بأسناني",
+    "concept_id": "health:dental_cleaning",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "blood_test",
+    "en_items": [
+      "a medical blood test",
+      "a laboratory blood analysis",
+      "bloodwork ordered by my doctor"
+    ],
+    "ar_items": [
+      "فحص دم طبي",
+      "تحليل دم بالمختبر",
+      "تحاليل دم طلبها الدكتور"
+    ],
+    "en_place": "at the medical laboratory",
+    "ar_place": "بالمختبر الطبي",
+    "en_reason": "to complete the tests requested at my appointment",
+    "ar_reason": "حتى كمل الفحوصات المطلوبة بمعاينتي",
+    "concept_id": "health:blood_test",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "eye_exam",
+    "en_items": [
+      "an eye examination",
+      "an optometrist appointment",
+      "a medical vision check"
+    ],
+    "ar_items": [
+      "فحص عيون",
+      "موعد عند أخصائي نظر",
+      "فحص نظر طبي"
+    ],
+    "en_place": "at the eye clinic",
+    "ar_place": "بعيادة العيون",
+    "en_reason": "because my vision had recently become blurry",
+    "ar_reason": "لأن نظري صار مشوش بالفترة الأخيرة",
+    "concept_id": "health:eye_exam",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "physiotherapy",
+    "en_items": [
+      "a physiotherapy session",
+      "a physical therapy appointment",
+      "a rehabilitation treatment session"
+    ],
+    "ar_items": [
+      "جلسة علاج طبيعي",
+      "موعد علاج فيزيائي",
+      "جلسة تأهيل علاجي"
+    ],
+    "en_place": "at the rehabilitation center",
+    "ar_place": "بمركز إعادة التأهيل",
+    "en_reason": "for the rehabilitation plan arranged by my clinician",
+    "ar_reason": "حسب خطة التأهيل اللي حددها المعالج",
+    "concept_id": "health:physiotherapy",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "dental_filling",
+    "en_items": [
+      "a dental filling",
+      "treatment for a tooth cavity",
+      "a filling at the dentist"
+    ],
+    "ar_items": [
+      "حشوة سن",
+      "علاج تسوس ضرس",
+      "ترميم سن عند طبيب الأسنان"
+    ],
+    "en_place": "at the dentist's clinic",
+    "ar_place": "بعيادة طبيب الأسنان",
+    "en_reason": "to repair the damaged tooth the dentist examined",
+    "ar_reason": "حتى صلح السن المتضرر اللي فحصه الطبيب",
+    "concept_id": "health:dental_filling",
+    "split": "test"
+  },
+  {
+    "category": "Health",
+    "subcategory": "xray",
+    "en_items": [
+      "a medical X ray",
+      "a diagnostic radiograph",
+      "an X ray examination"
+    ],
+    "ar_items": [
+      "صورة أشعة طبية",
+      "تصوير شعاعي تشخيصي",
+      "فحص بالأشعة"
+    ],
+    "en_place": "at the hospital imaging department",
+    "ar_place": "بقسم التصوير بالمستشفى",
+    "en_reason": "to complete the imaging my doctor requested",
+    "ar_reason": "حتى كمل التصوير اللي طلبه الدكتور",
+    "concept_id": "health:xray",
+    "split": "validation"
+  },
+  {
+    "category": "Health",
+    "subcategory": "vaccination",
+    "en_items": [
+      "a vaccination appointment",
+      "an immunization service",
+      "a vaccine administered at the clinic"
+    ],
+    "ar_items": [
+      "موعد تطعيم",
+      "خدمة تلقيح",
+      "لقاح معطى بالعيادة"
+    ],
+    "en_place": "at the health center",
+    "ar_place": "بالمركز الصحي",
+    "en_reason": "as part of the vaccination appointment I booked",
+    "ar_reason": "ضمن موعد التلقيح اللي حجزته",
+    "concept_id": "health:vaccination",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "bandages",
+    "en_items": [
+      "medical dressings",
+      "sterile wound bandages",
+      "gauze and medical tape"
+    ],
+    "ar_items": [
+      "ضمادات طبية",
+      "شاش معقم للجروح",
+      "شاش ولاصق طبي"
+    ],
+    "en_place": "from the medical supplies counter",
+    "ar_place": "من قسم المستلزمات الطبية",
+    "en_reason": "for the wound care specified by the nurse",
+    "ar_reason": "للعناية بالجرح حسب تعليمات الممرض",
+    "concept_id": "health:bandages",
+    "split": "validation"
+  },
+  {
+    "category": "Health",
+    "subcategory": "therapy",
+    "en_items": [
+      "a counseling appointment",
+      "a mental health therapy session",
+      "a session with a clinical therapist"
+    ],
+    "ar_items": [
+      "موعد استشارة نفسية",
+      "جلسة علاج نفسي",
+      "جلسة مع معالج نفسي"
+    ],
+    "en_place": "at the therapy practice",
+    "ar_place": "بعيادة العلاج النفسي",
+    "en_reason": "for my scheduled mental health care visit",
+    "ar_reason": "بدل زيارتي المقررة للعناية بالصحة النفسية",
+    "concept_id": "health:therapy",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "ultrasound",
+    "en_items": [
+      "a diagnostic ultrasound",
+      "an ultrasound scan",
+      "a medical sonography appointment"
+    ],
+    "ar_items": [
+      "فحص سونار تشخيصي",
+      "صورة ألتراساوند",
+      "موعد تصوير بالموجات فوق الصوتية"
+    ],
+    "en_place": "at the diagnostic imaging clinic",
+    "ar_place": "بعيادة التصوير التشخيصي",
+    "en_reason": "to undergo the scan listed on my referral",
+    "ar_reason": "حتى اعمل التصوير المذكور بورقة التحويل",
+    "concept_id": "health:ultrasound",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "dermatology",
+    "en_items": [
+      "a dermatologist consultation",
+      "a skin specialist appointment",
+      "a medical skin examination"
+    ],
+    "ar_items": [
+      "معاينة طبيب جلدية",
+      "موعد عند أخصائي جلد",
+      "فحص جلدي طبي"
+    ],
+    "en_place": "at the specialist medical practice",
+    "ar_place": "بعيادة الأخصائي",
+    "en_reason": "to have a persistent skin problem examined",
+    "ar_reason": "حتى افحص مشكلة جلدية مستمرة",
+    "concept_id": "health:dermatology",
+    "split": "validation"
+  },
+  {
+    "category": "Health",
+    "subcategory": "hearing_test",
+    "en_items": [
+      "a clinical hearing test",
+      "an audiology appointment",
+      "a hearing assessment"
+    ],
+    "ar_items": [
+      "فحص سمع طبي",
+      "موعد أخصائي سمع",
+      "تقييم للقدرة السمعية"
+    ],
+    "en_place": "at the audiology clinic",
+    "ar_place": "بعيادة السمعيات",
+    "en_reason": "after my doctor referred me for an assessment",
+    "ar_reason": "بعد ما حولني الدكتور للتقييم",
+    "concept_id": "health:hearing_test",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "medical_glasses",
+    "en_items": [
+      "prescription eyeglasses",
+      "corrective spectacles",
+      "glasses made to my eye prescription"
+    ],
+    "ar_items": [
+      "نظارات طبية بوصفة",
+      "نظارات لتصحيح النظر",
+      "نظارات حسب وصفة العيون"
+    ],
+    "en_place": "at the optician's counter",
+    "ar_place": "عند محل البصريات",
+    "en_reason": "to correct my vision using the prescribed lenses",
+    "ar_reason": "حتى صحح نظري بالعدسات الموصوفة",
+    "concept_id": "health:medical_glasses",
+    "split": "validation"
+  },
+  {
+    "category": "Health",
+    "subcategory": "inhaler",
+    "en_items": [
+      "a prescribed inhaler",
+      "a refill of my prescription inhaler",
+      "an inhaler from my medical prescription"
+    ],
+    "ar_items": [
+      "بخاخ بوصفة طبية",
+      "تجديد بخاخ موصوف",
+      "بخاخ حسب وصفة الدكتور"
+    ],
+    "en_place": "from the dispensing pharmacy",
+    "ar_place": "من الصيدلية اللي بتصرف الوصفات",
+    "en_reason": "to refill the medication already prescribed to me",
+    "ar_reason": "حتى جدد الدواء الموصوف إلي",
+    "concept_id": "health:inhaler",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "pediatrician",
+    "en_items": [
+      "a pediatrician appointment",
+      "a child's medical checkup",
+      "a visit to the children's doctor"
+    ],
+    "ar_items": [
+      "موعد طبيب أطفال",
+      "كشف طبي للطفل",
+      "زيارة لدكتور الأطفال"
+    ],
+    "en_place": "at the children's clinic",
+    "ar_place": "بعيادة الأطفال",
+    "en_reason": "for the child’s scheduled medical review",
+    "ar_reason": "بدل المراجعة الطبية المقررة للطفل",
+    "concept_id": "health:pediatrician",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "mri",
+    "en_items": [
+      "a diagnostic MRI scan",
+      "a magnetic resonance examination",
+      "an MRI appointment"
+    ],
+    "ar_items": [
+      "تصوير رنين مغناطيسي تشخيصي",
+      "فحص بالرنين المغناطيسي",
+      "موعد صورة رنين"
+    ],
+    "en_place": "at the hospital scan unit",
+    "ar_place": "بوحدة التصوير بالمستشفى",
+    "en_reason": "to complete the examination on my medical referral",
+    "ar_reason": "حتى كمل الفحص المذكور بالتحويل الطبي",
+    "concept_id": "health:mri",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "cardiology",
+    "en_items": [
+      "a cardiology consultation",
+      "a heart specialist appointment",
+      "a medical cardiac checkup"
+    ],
+    "ar_items": [
+      "معاينة طبيب قلب",
+      "موعد أخصائي قلب",
+      "فحص طبي للقلب"
+    ],
+    "en_place": "at the cardiac clinic",
+    "ar_place": "بعيادة القلب",
+    "en_reason": "for a follow up requested by my doctor",
+    "ar_reason": "بدل متابعة طلبها الدكتور",
+    "concept_id": "health:cardiology",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "nurse_visit",
+    "en_items": [
+      "a home nursing visit",
+      "a scheduled nurse appointment at home",
+      "a household nursing care session"
+    ],
+    "ar_items": [
+      "زيارة تمريض منزلية",
+      "موعد ممرض بالبيت",
+      "جلسة عناية تمريضية منزلية"
+    ],
+    "en_place": "through the nursing care service",
+    "ar_place": "عبر خدمة العناية التمريضية",
+    "en_reason": "for the medical care already arranged at home",
+    "ar_reason": "بدل العناية الطبية المتفق عليها بالبيت",
+    "concept_id": "health:nurse_visit",
+    "split": "test"
+  },
+  {
+    "category": "Health",
+    "subcategory": "medical_brace",
+    "en_items": [
+      "a prescribed wrist brace",
+      "a medical ankle support",
+      "an orthopedic support recommended by my clinician"
+    ],
+    "ar_items": [
+      "جبيرة معصم موصوفة",
+      "دعامة كاحل طبية",
+      "دعامة عظمية نصح فيها المعالج"
+    ],
+    "en_place": "at the medical equipment shop",
+    "ar_place": "من محل معدات طبية",
+    "en_reason": "to use as part of my clinician's treatment plan",
+    "ar_reason": "حتى استعملها ضمن خطة علاج المختص",
+    "concept_id": "health:medical_brace",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "clinic_copay",
+    "en_items": [
+      "the clinic consultation copayment",
+      "my share of a medical appointment charge",
+      "the patient contribution for a consultation"
+    ],
+    "ar_items": [
+      "مساهمة معاينة العيادة",
+      "حصتي من رسم الموعد الطبي",
+      "مساهمة المريض بتكلفة الاستشارة"
+    ],
+    "en_place": "at the clinic reception desk",
+    "ar_place": "على استقبال العيادة",
+    "en_reason": "for the doctor visit that took place today",
+    "ar_reason": "بدل زيارة الدكتور اللي صارت اليوم",
+    "concept_id": "health:clinic_copay",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "allergy_test",
+    "en_items": [
+      "a clinical allergy test",
+      "an allergy assessment appointment",
+      "a medical allergy panel"
+    ],
+    "ar_items": [
+      "فحص حساسية طبي",
+      "موعد تقييم للحساسية",
+      "مجموعة تحاليل حساسية"
+    ],
+    "en_place": "at the specialist laboratory",
+    "ar_place": "بمختبر الأخصائي",
+    "en_reason": "to carry out the tests ordered by the specialist",
+    "ar_reason": "حتى اعمل الفحوصات اللي طلبها الأخصائي",
+    "concept_id": "health:allergy_test",
+    "split": "train"
+  },
+  {
+    "category": "Health",
+    "subcategory": "medicine_delivery",
+    "en_items": [
+      "a delivery of prescribed medication",
+      "my prescription refill brought home",
+      "prescription medicines ordered from the pharmacy"
+    ],
+    "ar_items": [
+      "توصيل دواء موصوف",
+      "تجديد وصفتي واصلة للبيت",
+      "أدوية بوصفة مطلوبة من الصيدلية"
+    ],
+    "en_place": "through the pharmacy delivery service",
+    "ar_place": "عبر خدمة توصيل الصيدلية",
+    "en_reason": "because I needed the prescribed refill at home",
+    "ar_reason": "لأني احتجت تجديد الوصفة واصل عالبيت",
+    "concept_id": "health:medicine_delivery",
+    "split": "test"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "cinema",
+    "en_items": [
+      "a cinema ticket",
+      "a movie screening admission",
+      "a seat for a film showing"
+    ],
+    "ar_items": [
+      "تذكرة سينما",
+      "دخول عرض فيلم",
+      "مقعد لحضور فيلم"
+    ],
+    "en_place": "at the movie theater box office",
+    "ar_place": "من شباك السينما",
+    "en_reason": "to watch a film with my friends",
+    "ar_reason": "حتى احضر فيلم مع رفقاتي",
+    "concept_id": "entertainment:cinema",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "streaming",
+    "en_items": [
+      "a film streaming subscription",
+      "a monthly movie streaming plan",
+      "a renewal of my video entertainment subscription"
+    ],
+    "ar_items": [
+      "اشتراك مشاهدة أفلام",
+      "خطة شهرية لبث الأفلام",
+      "تجديد اشتراك الفيديو الترفيهي"
+    ],
+    "en_place": "through the streaming service website",
+    "ar_place": "عبر موقع خدمة مشاهدة الأفلام",
+    "en_reason": "to watch series and films in my free time",
+    "ar_reason": "حتى احضر مسلسلات وأفلام بوقت فراغي",
+    "concept_id": "entertainment:streaming",
+    "split": "validation"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "concert",
+    "en_items": [
+      "a concert ticket",
+      "admission to a live music show",
+      "a seat at a musical performance"
+    ],
+    "ar_items": [
+      "تذكرة حفلة موسيقية",
+      "دخول عرض موسيقى مباشر",
+      "مقعد بأمسية موسيقية"
+    ],
+    "en_place": "at the concert venue ticket desk",
+    "ar_place": "من شباك تذاكر موقع الحفلة",
+    "en_reason": "to hear the band play that evening",
+    "ar_reason": "حتى اسمع الفرقة تعزف هالمسا",
+    "concept_id": "entertainment:concert",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "video_game",
+    "en_items": [
+      "a downloadable video game",
+      "a digital console game",
+      "a new computer game"
+    ],
+    "ar_items": [
+      "لعبة فيديو للتحميل",
+      "لعبة رقمية للكونسول",
+      "لعبة كمبيوتر جديدة"
+    ],
+    "en_place": "from the online game store",
+    "ar_place": "من متجر الألعاب الإلكتروني",
+    "en_reason": "to play during the weekend at home",
+    "ar_reason": "حتى العب بالبيت بنهاية الأسبوع",
+    "concept_id": "entertainment:video_game",
+    "split": "validation"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "theater",
+    "en_items": [
+      "a theater admission ticket",
+      "a seat for a stage play",
+      "a ticket to a live drama performance"
+    ],
+    "ar_items": [
+      "تذكرة دخول مسرح",
+      "مقعد لحضور مسرحية",
+      "بطاقة عرض تمثيلي مباشر"
+    ],
+    "en_place": "at the theater booking office",
+    "ar_place": "من مكتب حجوزات المسرح",
+    "en_reason": "to watch the evening performance",
+    "ar_reason": "حتى احضر عرض المسا",
+    "concept_id": "entertainment:theater",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "bowling",
+    "en_items": [
+      "a game of bowling",
+      "a bowling lane session",
+      "an hour at the bowling alley"
+    ],
+    "ar_items": [
+      "جولة بولينغ",
+      "حجز مسار بولينغ",
+      "ساعة بصالة البولينغ"
+    ],
+    "en_place": "at the leisure center",
+    "ar_place": "بمركز التسلية",
+    "en_reason": "to play with my cousins after meeting up",
+    "ar_reason": "حتى العب مع ولاد عمي بعد ما اجتمعنا",
+    "concept_id": "entertainment:bowling",
+    "split": "test"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "music_streaming",
+    "en_items": [
+      "a music streaming membership",
+      "a monthly music listening subscription",
+      "a renewal of my music app plan"
+    ],
+    "ar_items": [
+      "عضوية استماع موسيقى",
+      "اشتراك موسيقى شهري",
+      "تجديد خطة تطبيق الموسيقى"
+    ],
+    "en_place": "inside the music streaming app",
+    "ar_place": "جوا تطبيق بث الموسيقى",
+    "en_reason": "to listen to songs during my free time",
+    "ar_reason": "حتى اسمع أغاني بوقت فراغي",
+    "concept_id": "entertainment:music_streaming",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "museum",
+    "en_items": [
+      "a museum admission ticket",
+      "entry to a museum exhibition",
+      "a pass to see the museum galleries"
+    ],
+    "ar_items": [
+      "تذكرة دخول متحف",
+      "دخول معرض بالمتحف",
+      "بطاقة زيارة قاعات المتحف"
+    ],
+    "en_place": "at the museum entrance",
+    "ar_place": "عند مدخل المتحف",
+    "en_reason": "to spend the afternoon looking at the exhibits",
+    "ar_reason": "حتى اقضي بعد الضهر عم شوف المعروضات",
+    "concept_id": "entertainment:museum",
+    "split": "test"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "amusement_park",
+    "en_items": [
+      "an amusement park ticket",
+      "a theme park entry pass",
+      "admission to the funfair rides"
+    ],
+    "ar_items": [
+      "تذكرة مدينة ملاهي",
+      "بطاقة دخول حديقة ترفيهية",
+      "دخول ألعاب الملاهي"
+    ],
+    "en_place": "at the park ticket booth",
+    "ar_place": "من شباك تذاكر الملاهي",
+    "en_reason": "for a family leisure outing",
+    "ar_reason": "بدل طلعة تسلية مع العيلة",
+    "concept_id": "entertainment:amusement_park",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "arcade",
+    "en_items": [
+      "arcade game tokens",
+      "credit for amusement machines",
+      "a prepaid arcade play card"
+    ],
+    "ar_items": [
+      "قطع لعب أركيد",
+      "رصيد ماكينات تسلية",
+      "كرت لعب مسبق الدفع للأركيد"
+    ],
+    "en_place": "at the shopping center arcade",
+    "ar_place": "بصالة ألعاب مركز التسوق",
+    "en_reason": "to spend time playing with my brother",
+    "ar_reason": "حتى اقضي وقت باللعب مع أخي",
+    "concept_id": "entertainment:arcade",
+    "split": "validation"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "escape_room",
+    "en_items": [
+      "an escape room booking",
+      "entry to an escape game",
+      "a place in a puzzle room session"
+    ],
+    "ar_items": [
+      "حجز غرفة هروب",
+      "دخول لعبة الهروب",
+      "مقعد بجلسة غرفة ألغاز"
+    ],
+    "en_place": "at the indoor games venue",
+    "ar_place": "بمكان الألعاب الداخلية",
+    "en_reason": "to solve the puzzles with my friends",
+    "ar_reason": "حتى حل الألغاز مع رفقاتي",
+    "concept_id": "entertainment:escape_room",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "sports_spectator",
+    "en_items": [
+      "a football match ticket",
+      "a seat to watch a sports match",
+      "admission to a live football game"
+    ],
+    "ar_items": [
+      "تذكرة مباراة كرة قدم",
+      "مقعد لمشاهدة مباراة",
+      "دخول مباراة فوتبول مباشرة"
+    ],
+    "en_place": "at the stadium box office",
+    "ar_place": "من شباك الملعب",
+    "en_reason": "to watch the teams play that evening",
+    "ar_reason": "حتى احضر الفرق عم تلعب هالمسا",
+    "concept_id": "entertainment:sports_spectator",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "comedy",
+    "en_items": [
+      "a stand up comedy ticket",
+      "a seat at a comedy performance",
+      "admission to a live comedy show"
+    ],
+    "ar_items": [
+      "تذكرة ستاند أب كوميدي",
+      "مقعد بعرض فكاهي",
+      "دخول سهرة كوميديا مباشرة"
+    ],
+    "en_place": "at the performance venue",
+    "ar_place": "بمكان العرض",
+    "en_reason": "to enjoy a comedy evening with friends",
+    "ar_reason": "حتى انبسط بسهرة ضحك مع الرفقات",
+    "concept_id": "entertainment:comedy",
+    "split": "validation"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "boardgame_cafe",
+    "en_items": [
+      "a board game table booking",
+      "an evening board game session",
+      "a table rental for playing board games"
+    ],
+    "ar_items": [
+      "حجز طاولة ألعاب لوحية",
+      "جلسة ألعاب طاولة مسائية",
+      "إيجار طاولة للعب ألعاب جماعية"
+    ],
+    "en_place": "at the board game lounge",
+    "ar_place": "بصالة الألعاب اللوحية",
+    "en_reason": "to play games with the group that evening",
+    "ar_reason": "حتى العب مع المجموعة هالمسا",
+    "concept_id": "entertainment:boardgame_cafe",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "karaoke",
+    "en_items": [
+      "a karaoke room booking",
+      "an hour in a karaoke booth",
+      "a group karaoke session"
+    ],
+    "ar_items": [
+      "حجز غرفة كاريوكي",
+      "ساعة بغرفة غناء كاريوكي",
+      "جلسة كاريوكي جماعية"
+    ],
+    "en_place": "at the karaoke venue",
+    "ar_place": "بمحل الكاريوكي",
+    "en_reason": "to sing with my friends during our outing",
+    "ar_reason": "حتى غني مع رفقاتي خلال الطلعة",
+    "concept_id": "entertainment:karaoke",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "festival",
+    "en_items": [
+      "a music festival day pass",
+      "an entry ticket for a cultural festival",
+      "admission to an outdoor arts festival"
+    ],
+    "ar_items": [
+      "بطاقة يوم لمهرجان موسيقى",
+      "تذكرة دخول مهرجان ثقافي",
+      "دخول مهرجان فنون خارجي"
+    ],
+    "en_place": "at the festival entrance",
+    "ar_place": "عند مدخل المهرجان",
+    "en_reason": "to attend the performances during the day",
+    "ar_reason": "حتى احضر العروض خلال النهار",
+    "concept_id": "entertainment:festival",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "game_membership",
+    "en_items": [
+      "an online gaming subscription",
+      "a console multiplayer membership",
+      "a renewal of my game service plan"
+    ],
+    "ar_items": [
+      "اشتراك ألعاب أونلاين",
+      "عضوية لعب جماعي للكونسول",
+      "تجديد خطة خدمة الألعاب"
+    ],
+    "en_place": "through the console game account",
+    "ar_place": "عبر حساب ألعاب الكونسول",
+    "en_reason": "to play online games with my friends",
+    "ar_reason": "حتى العب أونلاين مع رفقاتي",
+    "concept_id": "entertainment:game_membership",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "mini_golf",
+    "en_items": [
+      "a miniature golf session",
+      "entry for a round of mini golf",
+      "a mini golf course ticket"
+    ],
+    "ar_items": [
+      "جلسة ميني غولف",
+      "دخول جولة غولف مصغر",
+      "تذكرة ملعب ميني غولف"
+    ],
+    "en_place": "at the recreation park",
+    "ar_place": "بحديقة الترفيه",
+    "en_reason": "for a casual game with my cousins",
+    "ar_reason": "بدل لعبة للتسلية مع ولاد عمي",
+    "concept_id": "entertainment:mini_golf",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "planetarium",
+    "en_items": [
+      "a planetarium show ticket",
+      "admission to a star projection show",
+      "a seat at the planetarium presentation"
+    ],
+    "ar_items": [
+      "تذكرة عرض قبة فلكية",
+      "دخول عرض نجوم ضوئي",
+      "مقعد بعرض القبة السماوية"
+    ],
+    "en_place": "at the planetarium desk",
+    "ar_place": "على شباك القبة الفلكية",
+    "en_reason": "to enjoy the evening astronomy presentation",
+    "ar_reason": "حتى استمتع بعرض الفلك المسائي",
+    "concept_id": "entertainment:planetarium",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "billiards",
+    "en_items": [
+      "a billiards table rental",
+      "an hour of pool table use",
+      "a session playing billiards"
+    ],
+    "ar_items": [
+      "إيجار طاولة بلياردو",
+      "ساعة استعمال طاولة بول",
+      "جلسة لعب بلياردو"
+    ],
+    "en_place": "at the games hall",
+    "ar_place": "بصالة الألعاب",
+    "en_reason": "to play a few rounds with my friend",
+    "ar_reason": "حتى العب كذا جولة مع رفيقي",
+    "concept_id": "entertainment:billiards",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "art_exhibition",
+    "en_items": [
+      "an art exhibition entry ticket",
+      "admission to a gallery exhibition",
+      "a ticket for the visiting art show"
+    ],
+    "ar_items": [
+      "تذكرة دخول معرض فن",
+      "دخول معرض بالصالة الفنية",
+      "بطاقة زيارة عرض فني"
+    ],
+    "en_place": "at the gallery reception",
+    "ar_place": "على استقبال الصالة الفنية",
+    "en_reason": "to look around the exhibition for pleasure",
+    "ar_reason": "حتى اتفرج على المعرض للتسلية",
+    "concept_id": "entertainment:art_exhibition",
+    "split": "test"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "audiobook",
+    "en_items": [
+      "an audiobook entertainment subscription",
+      "a fiction listening membership",
+      "a monthly audiobook app plan"
+    ],
+    "ar_items": [
+      "اشتراك سماع كتب ترفيهي",
+      "عضوية سماع روايات",
+      "خطة شهرية لتطبيق كتب صوتية"
+    ],
+    "en_place": "through the audiobook platform",
+    "ar_place": "عبر منصة الكتب الصوتية",
+    "en_reason": "to listen to stories in my leisure time",
+    "ar_reason": "حتى اسمع قصص بوقت فراغي",
+    "concept_id": "entertainment:audiobook",
+    "split": "train"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "laser_tag",
+    "en_items": [
+      "a laser tag game",
+      "entry to a laser tag session",
+      "a team laser game booking"
+    ],
+    "ar_items": [
+      "جولة ليزر تاغ",
+      "دخول جلسة لعبة ليزر",
+      "حجز لعبة ليزر جماعية"
+    ],
+    "en_place": "at the indoor recreation venue",
+    "ar_place": "بمكان التسلية الداخلي",
+    "en_reason": "to play with our group during the outing",
+    "ar_reason": "حتى العب مع مجموعتنا خلال الطلعة",
+    "concept_id": "entertainment:laser_tag",
+    "split": "test"
+  },
+  {
+    "category": "Entertainment",
+    "subcategory": "comedy_streaming",
+    "en_items": [
+      "a comedy streaming rental",
+      "online access to a recorded show",
+      "a digital rental of a stand up special"
+    ],
+    "ar_items": [
+      "استئجار عرض كوميدي بالبث",
+      "دخول إلكتروني لعرض مسجل",
+      "إيجار رقمي لسهرة ستاند أب"
+    ],
+    "en_place": "on the video rental platform",
+    "ar_place": "على منصة تأجير الفيديو",
+    "en_reason": "to watch a funny show at home",
+    "ar_reason": "حتى احضر عرض بيضحك بالبيت",
+    "concept_id": "entertainment:comedy_streaming",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "rent",
+    "en_items": [
+      "the monthly apartment rent",
+      "a residential rent payment",
+      "rent for the flat I live in"
+    ],
+    "ar_items": [
+      "إيجار الشقة الشهري",
+      "دفعة إيجار سكن",
+      "بدل إيجار الشقة اللي ساكن فيها"
+    ],
+    "en_place": "to the property owner",
+    "ar_place": "لصاحب العقار",
+    "en_reason": "for another month living in the apartment",
+    "ar_reason": "بدل شهر تاني سكن بالشقة",
+    "concept_id": "other:rent",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "education",
+    "en_items": [
+      "a language course tuition payment",
+      "fees for a language class",
+      "a term of language lessons"
+    ],
+    "ar_items": [
+      "قسط دورة لغة",
+      "رسوم صف لغة",
+      "فصل دروس لغة"
+    ],
+    "en_place": "at the adult learning center",
+    "ar_place": "بمركز تعليم الكبار",
+    "en_reason": "to enroll in the course I planned to attend",
+    "ar_reason": "حتى سجل بالدورة اللي ناوي احضرها",
+    "concept_id": "other:education",
+    "split": "test"
+  },
+  {
+    "category": "Other",
+    "subcategory": "bank_fee",
+    "en_items": [
+      "a bank account maintenance fee",
+      "the monthly account service charge",
+      "a banking administration charge"
+    ],
+    "ar_items": [
+      "رسم صيانة حساب بنكي",
+      "عمولة خدمة الحساب الشهرية",
+      "رسم إدارة مصرفية"
+    ],
+    "en_place": "through my bank statement",
+    "ar_place": "عبر كشف حساب المصرف",
+    "en_reason": "for keeping the bank account open",
+    "ar_reason": "بدل إبقاء الحساب المصرفي مفتوح",
+    "concept_id": "other:bank_fee",
+    "split": "test"
+  },
+  {
+    "category": "Other",
+    "subcategory": "donation",
+    "en_items": [
+      "a charitable donation",
+      "a contribution to a relief fund",
+      "a donation to the local charity"
+    ],
+    "ar_items": [
+      "تبرع خيري",
+      "مساهمة بصندوق إغاثة",
+      "تبرع للجمعية المحلية"
+    ],
+    "en_place": "through the charity's payment page",
+    "ar_place": "عبر صفحة دفع الجمعية",
+    "en_reason": "to support its community assistance work",
+    "ar_reason": "حتى ادعم شغل المساعدة بالمجتمع",
+    "concept_id": "other:donation",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "hotel",
+    "en_items": [
+      "a hotel room for one night",
+      "an overnight guest room booking",
+      "a one night hotel stay"
+    ],
+    "ar_items": [
+      "غرفة فندق لليلة",
+      "حجز غرفة ضيوف لمبيت",
+      "مبيت ليلة بفندق"
+    ],
+    "en_place": "at a hotel near the airport",
+    "ar_place": "بفندق قريب من المطار",
+    "en_reason": "to have somewhere to sleep before travelling",
+    "ar_reason": "حتى يكون عندي محل نام فيه قبل السفر",
+    "concept_id": "other:hotel",
+    "split": "validation"
+  },
+  {
+    "category": "Other",
+    "subcategory": "insurance",
+    "en_items": [
+      "a household insurance premium",
+      "a home insurance renewal",
+      "an insurance policy payment"
+    ],
+    "ar_items": [
+      "قسط تأمين منزلي",
+      "تجديد تأمين البيت",
+      "دفعة بوليصة تأمين"
+    ],
+    "en_place": "to the insurance provider",
+    "ar_place": "لشركة التأمين",
+    "en_reason": "to renew the insurance cover for my home",
+    "ar_reason": "حتى جدد تغطية تأمين البيت",
+    "concept_id": "other:insurance",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "haircut",
+    "en_items": [
+      "a haircut",
+      "a barber appointment",
+      "a trim at the hairdresser"
+    ],
+    "ar_items": [
+      "قصة شعر",
+      "موعد عند الحلاق",
+      "تخفيف شعر عند الكوافير"
+    ],
+    "en_place": "at the neighborhood barber",
+    "ar_place": "عند حلاق الحي",
+    "en_reason": "because my hair needed cutting",
+    "ar_reason": "لأن شعري احتاج قص",
+    "concept_id": "other:haircut",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "passport",
+    "en_items": [
+      "a passport renewal fee",
+      "a charge for renewing my passport",
+      "passport application processing fees"
+    ],
+    "ar_items": [
+      "رسم تجديد جواز سفر",
+      "بدل تجديد الباسبور",
+      "رسوم معالجة طلب جواز"
+    ],
+    "en_place": "at the government service office",
+    "ar_place": "بمكتب الخدمات الحكومية",
+    "en_reason": "to renew the document before it expired",
+    "ar_reason": "حتى جدد الوثيقة قبل انتهاء صلاحيتها",
+    "concept_id": "other:passport",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "childcare",
+    "en_items": [
+      "a childcare session",
+      "an afternoon of babysitting",
+      "a daycare attendance fee"
+    ],
+    "ar_items": [
+      "جلسة رعاية طفل",
+      "بعد ضهر مع جليسة أطفال",
+      "رسم حضور حضانة"
+    ],
+    "en_place": "to the childcare service",
+    "ar_place": "لخدمة رعاية الأطفال",
+    "en_reason": "for supervision while I was unavailable",
+    "ar_reason": "بدل الإشراف وقت ما كنت متاح",
+    "concept_id": "other:childcare",
+    "split": "validation"
+  },
+  {
+    "category": "Other",
+    "subcategory": "legal",
+    "en_items": [
+      "a legal consultation",
+      "a lawyer's appointment",
+      "professional legal advice"
+    ],
+    "ar_items": [
+      "استشارة قانونية",
+      "موعد محامي",
+      "نصيحة قانونية مختصة"
+    ],
+    "en_place": "at the solicitor's office",
+    "ar_place": "بمكتب المحامي",
+    "en_reason": "to discuss the paperwork for a private matter",
+    "ar_reason": "حتى ناقش أوراق معاملة شخصية",
+    "concept_id": "other:legal",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "membership_fees",
+    "en_items": [
+      "a professional association membership",
+      "an annual trade association fee",
+      "dues for my professional society"
+    ],
+    "ar_items": [
+      "عضوية نقابة مهنية",
+      "رسم سنوي لرابطة المهنة",
+      "اشتراك جمعية اختصاصي"
+    ],
+    "en_place": "through the association's office",
+    "ar_place": "عبر مكتب الرابطة",
+    "en_reason": "to keep my professional membership active",
+    "ar_reason": "حتى ضل محافظ على عضويتي المهنية",
+    "concept_id": "other:membership_fees",
+    "split": "test"
+  },
+  {
+    "category": "Other",
+    "subcategory": "unspecified_transfer",
+    "en_items": [
+      "an unexplained personal transfer",
+      "a transfer with no purchase purpose recorded",
+      "a payment to someone without an explanation"
+    ],
+    "ar_items": [
+      "تحويل شخصي بلا توضيح",
+      "حوالة بلا ذكر سبب شراء",
+      "دفعة لشخص بلا تفسير"
+    ],
+    "en_place": "in my payment history",
+    "ar_place": "بسجل دفعاتي",
+    "en_reason": "and the note does not say what it was for",
+    "ar_reason": "والملاحظة ما بتقول شو كان سببها",
+    "concept_id": "other:unspecified_transfer",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "tuition",
+    "en_items": [
+      "a school tuition installment",
+      "a payment toward school fees",
+      "an education fee installment"
+    ],
+    "ar_items": [
+      "دفعة قسط مدرسة",
+      "دفعة من رسوم المدرسة",
+      "جزء من قسط التعليم"
+    ],
+    "en_place": "at the school administration office",
+    "ar_place": "بمكتب إدارة المدرسة",
+    "en_reason": "for the child's enrollment this term",
+    "ar_reason": "بدل تسجيل الطفل بهالفصل",
+    "concept_id": "other:tuition",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "laundry_service",
+    "en_items": [
+      "a laundry service charge",
+      "professional clothes washing",
+      "a wash and fold laundry service"
+    ],
+    "ar_items": [
+      "رسم خدمة مغسلة",
+      "غسيل تياب عند مختص",
+      "خدمة غسيل وطي ملابس"
+    ],
+    "en_place": "at the neighborhood laundry",
+    "ar_place": "بمغسلة الحي",
+    "en_reason": "because I needed my clothes washed there",
+    "ar_reason": "لأني احتجت غسل تيابي هونيك",
+    "concept_id": "other:laundry_service",
+    "split": "validation"
+  },
+  {
+    "category": "Other",
+    "subcategory": "postage",
+    "en_items": [
+      "a parcel postage charge",
+      "a postal mailing fee",
+      "the cost of sending a package"
+    ],
+    "ar_items": [
+      "رسم إرسال طرد بريدي",
+      "أجرة إرسال بالبريد",
+      "تكلفة بعث رزمة"
+    ],
+    "en_place": "at the post office counter",
+    "ar_place": "على شباك مكتب البريد",
+    "en_reason": "to send personal documents to my family",
+    "ar_reason": "حتى ابعت مستندات شخصية لأهلي",
+    "concept_id": "other:postage",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "storage_service",
+    "en_items": [
+      "a storage unit rental",
+      "a month of self storage",
+      "a rented space for storing belongings"
+    ],
+    "ar_items": [
+      "إيجار مستودع أغراض",
+      "شهر تخزين ذاتي",
+      "مساحة مستأجرة لحفظ الأغراض"
+    ],
+    "en_place": "at the storage facility office",
+    "ar_place": "بمكتب مركز التخزين",
+    "en_reason": "to keep my belongings while moving house",
+    "ar_reason": "حتى حافظ على أغراضي وقت نقل البيت",
+    "concept_id": "other:storage_service",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "repair_service",
+    "en_items": [
+      "a household plumbing repair",
+      "a plumber's service visit",
+      "a repair to a leaking home tap"
+    ],
+    "ar_items": [
+      "تصليح سباكة منزلية",
+      "زيارة خدمة سباك",
+      "إصلاح حنفية مي بالبيت"
+    ],
+    "en_place": "to the local plumbing service",
+    "ar_place": "لخدمة السباكة المحلية",
+    "en_reason": "to fix a leak in the bathroom",
+    "ar_reason": "حتى صلح تسريب بالحمام",
+    "concept_id": "other:repair_service",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "tax",
+    "en_items": [
+      "a personal tax payment",
+      "a tax installment",
+      "an amount due on my tax notice"
+    ],
+    "ar_items": [
+      "دفعة ضريبة شخصية",
+      "قسط ضريبي",
+      "مبلغ مستحق بإشعار الضريبة"
+    ],
+    "en_place": "through the tax payment portal",
+    "ar_place": "عبر بوابة دفع الضرائب",
+    "en_reason": "to settle the amount shown on the notice",
+    "ar_reason": "حتى سدد المبلغ المذكور بالإشعار",
+    "concept_id": "other:tax",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "notary",
+    "en_items": [
+      "a document notarization fee",
+      "a notary service charge",
+      "fees for authenticating a document"
+    ],
+    "ar_items": [
+      "رسم تصديق مستند",
+      "بدل خدمة كاتب عدل",
+      "رسوم توثيق وثيقة"
+    ],
+    "en_place": "at the notary's office",
+    "ar_place": "بمكتب كاتب العدل",
+    "en_reason": "to have the required paperwork authenticated",
+    "ar_reason": "حتى صدق الأوراق المطلوبة",
+    "concept_id": "other:notary",
+    "split": "validation"
+  },
+  {
+    "category": "Other",
+    "subcategory": "cleaning_service",
+    "en_items": [
+      "a home cleaning service",
+      "a professional household cleaning visit",
+      "a cleaner's appointment"
+    ],
+    "ar_items": [
+      "خدمة تنظيف منزلية",
+      "زيارة تنظيف بيت احترافية",
+      "موعد مع عامل تنظيف"
+    ],
+    "en_place": "through the domestic cleaning company",
+    "ar_place": "عبر شركة تنظيف البيوت",
+    "en_reason": "to have the apartment cleaned before moving in",
+    "ar_reason": "حتى تتنضف الشقة قبل السكن",
+    "concept_id": "other:cleaning_service",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "unspecified_cash",
+    "en_items": [
+      "an unitemized cash payment",
+      "a cash expense with no purchase details",
+      "an unidentified cash outlay"
+    ],
+    "ar_items": [
+      "دفعة كاش بلا تفصيل",
+      "مصروف نقدي بلا تفاصيل شراء",
+      "مبلغ نقدي مجهول الغرض"
+    ],
+    "en_place": "in my handwritten expense note",
+    "ar_place": "بملاحظة مصاريفي المكتوبة",
+    "en_reason": "and I cannot remember what the payment covered",
+    "ar_reason": "وما بتذكر شو كانت الدفعة بتغطي",
+    "concept_id": "other:unspecified_cash",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "university_fees",
+    "en_items": [
+      "a university registration fee",
+      "a college enrollment charge",
+      "fees for enrolling at university"
+    ],
+    "ar_items": [
+      "رسم تسجيل جامعة",
+      "بدل انتساب للكلية",
+      "رسوم قيد بالجامعة"
+    ],
+    "en_place": "at the university finance desk",
+    "ar_place": "على صندوق الجامعة",
+    "en_reason": "to register for the upcoming academic term",
+    "ar_reason": "حتى سجل بالفصل الدراسي الجايي",
+    "concept_id": "other:university_fees",
+    "split": "train"
+  },
+  {
+    "category": "Other",
+    "subcategory": "visa_fees",
+    "en_items": [
+      "a travel visa application fee",
+      "a visa processing charge",
+      "fees for submitting my visa application"
+    ],
+    "ar_items": [
+      "رسم طلب تأشيرة سفر",
+      "بدل معالجة الفيزا",
+      "رسوم تقديم طلب التأشيرة"
+    ],
+    "en_place": "at the visa application office",
+    "ar_place": "بمكتب طلبات التأشيرات",
+    "en_reason": "to submit the documents needed for the application",
+    "ar_reason": "حتى قدم المستندات اللازمة للطلب",
+    "concept_id": "other:visa_fees",
+    "split": "test"
+  },
+  {
+    "category": "Other",
+    "subcategory": "pet_boarding",
+    "en_items": [
+      "a pet boarding service",
+      "an overnight stay at the pet boarding facility",
+      "a day of pet sitting"
+    ],
+    "ar_items": [
+      "خدمة إيواء حيوان أليف",
+      "مبيت بمركز رعاية الحيوانات",
+      "يوم جليس للحيوان الأليف"
+    ],
+    "en_place": "at the pet care business",
+    "ar_place": "بمؤسسة رعاية الحيوانات",
+    "en_reason": "so someone would look after my pet while away",
+    "ar_reason": "حتى يهتم حدا بحيواني وقت غيابي",
+    "concept_id": "other:pet_boarding",
+    "split": "train"
+  }
+]

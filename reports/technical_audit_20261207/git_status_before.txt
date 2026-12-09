@@ -1,0 +1,82 @@
+ M .gitignore
+ M 01_data_inspection.ipynb
+ M HANDOFF.md
+ M app/main.py
+ M mobile/.gitignore
+ M mobile/android/app/build.gradle
+ M mobile/android/gradle/wrapper/gradle-wrapper.properties
+ M mobile/android/settings.gradle
+ M mobile/export_arabic.py
+ M mobile/integration_test/arabic_expense_test.dart
+ D mobile/lib/arabic_classifier.dart
+ M mobile/lib/main.dart
+ M mobile/pubspec.lock
+ M mobile/pubspec.yaml
+ M models/expense_classifier.joblib
+ M models/expense_classifier_final.joblib
+ M notebooks/02_final_project.ipynb.ipynb
+ M notebooks/03_model_recovery.ipynb
+ M src/language_predict.py
+?? COMPARISON_HANDOFF.md
+?? CONTINUE_EXPENSE_AUDIT.md
+?? README.md
+?? app/api.py
+?? app/comparison.py
+?? app/comparison_web/
+?? app/violet_v3.py
+?? app/violet_v3_web/
+?? data/benchmark/
+?? data/multiple_unified_connectors.json
+?? data/scaled/
+?? data/scenario_catalog.tsv
+?? data/scenario_schema.json
+?? data/scenario_sources.json
+?? data/unified_expenses.csv
+?? experiments/authentic_benchmark.py
+?? experiments/benchmark_android.py
+?? experiments/build_comparison_notebook.py
+?? experiments/build_scaled_comparison_notebook.py
+?? experiments/build_scaled_dataset.py
+?? experiments/compare_expansion_baseline.py
+?? experiments/expense_audit.py
+?? experiments/package_scaled_dataset.py
+?? experiments/run_scaled_comparison.py
+?? experiments/serve_scaled_comparison.py
+?? experiments/train_unified.py
+?? experiments/validate_scaled_dataset.py
+?? experiments/verify_authentic_benchmark.py
+?? experiments/verify_comparison.py
+?? experiments/verify_scaled_comparison.py
+?? experiments/verify_streamlit_batch.cjs
+?? experiments/verify_violet_v3.cjs
+?? mobile/assets/unified.tflite
+?? mobile/assets/unified_features.json
+?? mobile/benchmark/
+?? mobile/lib/expense_classifier.dart
+?? model_health/
+?? models/comparison_top3.joblib
+?? models/comparison_top3_scaled_v1.joblib
+?? models/scaled_v1_candidates/
+?? models/unified.joblib
+?? notebooks/04_unified_model_comparison.ipynb
+?? notebooks/05_scaled_unified_model_comparison.ipynb
+?? output/
+?? "reports/Weekly Report Abbass Hamadi 27 November 2026.docx"
+?? reports/comparison_execution.log
+?? reports/comparison_leaderboard.csv
+?? reports/comparison_metrics.json
+?? reports/comparison_verification.json
+?? reports/expense_audit/
+?? reports/scaled_v1_comparison/
+?? reports/technical_audit_20261207/
+?? reports/unified_metrics.json
+?? reports/weekly_report_work/
+?? requirements-comparison.txt
+?? requirements-dataset.txt
+?? src/model_comparison.py
+?? src/scenario_generation.py
+?? src/unified_review.py
+?? src/violet_v3_models.py
+?? tests/test_scenario_audit.py
+?? tests/test_scenario_generation.py
+?? tmp/

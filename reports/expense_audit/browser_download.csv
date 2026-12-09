@@ -1,0 +1,7 @@
+﻿id,confidence,note,predicted_category,confidence_2,review_status,review_reason
+001,001.70,paid the electricity bill,Bills,0.867309033870697,Accepted,
+002,NA,دفعت فاتورة الإنترنت,Bills,0.9991949200630188,Accepted,
+003,,طلبت pizza للبيت,Food,0.8819549083709717,Accepted,
+004,keep,,,,Needs review,Blank description
+005,,!!!,,,Needs review,No recognized words
+006," a,b ",pizza,Food,0.9771507978439331,Accepted,

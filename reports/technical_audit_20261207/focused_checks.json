@@ -1,0 +1,118 @@
+{
+  "policy_with_wrong_hash_and_path": {
+    "returned_threshold": 0.6
+  },
+  "nan_review_decision": [
+    "Accepted",
+    ""
+  ],
+  "unified_legacy_reproduction": {
+    "validation": {
+      "exact_match": true,
+      "metrics": {
+        "overall": {
+          "rows": 8044,
+          "correct": 7855,
+          "accuracy": 0.9765042267528593,
+          "macro_precision": 0.9810774590297597,
+          "macro_recall": 0.9722219911262517,
+          "macro_f1": 0.9753760506106194
+        },
+        "arabic": {
+          "rows": 56,
+          "correct": 46,
+          "accuracy": 0.8214285714285714,
+          "macro_precision": 0.8276077097505669,
+          "macro_recall": 0.8214285714285714,
+          "macro_f1": 0.8200847005468853
+        },
+        "bank": {
+          "rows": 7932,
+          "correct": 7758,
+          "accuracy": 0.9780635400907716,
+          "macro_precision": 0.9830517035556644,
+          "macro_recall": 0.97426534543931,
+          "macro_f1": 0.9773534625039283
+        },
+        "everyday": {
+          "rows": 35,
+          "correct": 32,
+          "accuracy": 0.9142857142857143,
+          "macro_precision": 0.9238095238095239,
+          "macro_recall": 0.9142857142857143,
+          "macro_f1": 0.9137085137085137
+        },
+        "mixed": {
+          "rows": 21,
+          "correct": 19,
+          "accuracy": 0.9047619047619048,
+          "macro_precision": 0.9285714285714286,
+          "macro_recall": 0.9047619047619048,
+          "macro_f1": 0.9020408163265304
+        }
+      }
+    },
+    "test": {
+      "exact_match": true,
+      "metrics": {
+        "overall": {
+          "rows": 7728,
+          "correct": 7688,
+          "accuracy": 0.994824016563147,
+          "macro_precision": 0.9948572302199903,
+          "macro_recall": 0.9926500349656961,
+          "macro_f1": 0.9937154114974254
+        },
+        "arabic": {
+          "rows": 56,
+          "correct": 50,
+          "accuracy": 0.8928571428571429,
+          "macro_precision": 0.9007936507936508,
+          "macro_recall": 0.8928571428571429,
+          "macro_f1": 0.8923369347739094
+        },
+        "bank": {
+          "rows": 7595,
+          "correct": 7567,
+          "accuracy": 0.9963133640552996,
+          "macro_precision": 0.996879048092116,
+          "macro_recall": 0.9944191684185938,
+          "macro_f1": 0.9956184794213115
+        },
+        "everyday": {
+          "rows": 56,
+          "correct": 53,
+          "accuracy": 0.9464285714285714,
+          "macro_precision": 0.9503968253968255,
+          "macro_recall": 0.9464285714285714,
+          "macro_f1": 0.9462885154061624
+        },
+        "mixed": {
+          "rows": 21,
+          "correct": 18,
+          "accuracy": 0.8571428571428571,
+          "macro_precision": 0.880952380952381,
+          "macro_recall": 0.8571428571428573,
+          "macro_f1": 0.854421768707483
+        }
+      }
+    }
+  },
+  "english_serving": {
+    "class_orders_equal": true,
+    "validation_notes": 35,
+    "base_correct": 31,
+    "served_blend_correct": 33,
+    "prediction_changes": 2,
+    "score_delta": 0.4076247234628888
+  },
+  "conflicting_reviewer_validation": {
+    "reached_screening": true,
+    "labels": [
+      "Bills",
+      "Health",
+      "Shopping"
+    ],
+    "exception": null
+  }
+}

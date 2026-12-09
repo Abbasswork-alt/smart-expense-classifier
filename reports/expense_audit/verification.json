@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "verification_date": "2026-12-06",
+  "checks": [
+    "All nine recorded numeric and figure hashes reproduced",
+    "Serving threshold and standalone model hash match recorded policy",
+    "All 42 Android rows, exact per-input outcomes, nearest-rank p95, medians, offline states, APK hash and bundled assets verified",
+    "Four synthetic benchmark workflow checks passed; no fixture or authentic-score report left behind",
+    "Saved six-row actual browser download preserves input values and review behavior; browser upload/single-result test exited 0",
+    "All nine quoted error descriptions and the three focused pattern counts match errors.csv",
+    "All 61 local Markdown links in the five relevant documents resolve",
+    "All four edited Python scripts compile"
+  ]
+}
