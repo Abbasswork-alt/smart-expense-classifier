@@ -2,6 +2,9 @@
 
 ## Work log
 
+- 2026-12-27 — Recovered interrupted GitHub pull. Preserved partial checkout in external git-recovery-20261227 backup and existing stashes. Resolved documentation conflicts, retaining current instructions and archiving local handoff in docs/history/HANDOFF_LOCAL_20261209.md. Verified origin/main is an ancestor of HEAD, clean working tree, no conflict markers, and Python syntax in app/violet_v3.py and src/violet_v3_models.py. Original one-space Python edit remains in stash because restoring it would break syntax. Git LFS assets total about 1.27 GB; download is still in progress and stalling. All 543 backed-up paths exist in the updated checkout; backups and stashes retained.
+
+
 - 2026-12-27 — Added browser-specific SQLite learning in app/feedback.py, app/violet_v3.py and app/violet_v3_web. Purchase Ensemble and Plus chat remember opt-in corrections and suggest similar labels. Updated README and .gitignore. Verified 14 Python tests including tests/test_feedback.py, Node feedback_controls and voice tests, and live save/replay/forget on port 8545 with a changed price. Shared weights unchanged. Browser walkthrough and accuracy on independent user notes remain open.
 
 - 2026-12-26 — Built data/pe_item_pilot/{contrasts.psv,expanded.csv} and offline supplement via experiments/retrain_v2/{item_data,item_conversations}.py. Verified 11,588 unique rows, model reload and reports/item_data/ scores. V4 active/control/expanded 478/475/493 of 560. Synthetic complete notes improved from 4,583 to 4,607 of 5,000 across all languages. Live model unchanged. Review nine regressions and evaluate independent real notes before rollout.

@@ -1,3 +1,5 @@
+> Historical handoff. For the current state, full chronology, later Multiple Unified work and unresolved audits, start with [HANDOFF.md](HANDOFF.md) and [DEVICE_SETUP.md](DEVICE_SETUP.md). Earlier next-step statements below may have been superseded.
+
 # Handoff for the unified model comparison chat
 
 ## Expanded-data run — current deployment

@@ -1,3 +1,5 @@
+> Historical handoff. For the current state, full chronology, later Multiple Unified work and unresolved audits, start with [HANDOFF.md](HANDOFF.md) and [DEVICE_SETUP.md](DEVICE_SETUP.md). Earlier next-step statements below may have been superseded.
+
 # Smart Expense Classifier handoff · 6 December 2026
 
 **Completion update · 6 December 2026.** The five-item assignment has been finished
