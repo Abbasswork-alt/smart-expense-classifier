@@ -1,0 +1,444 @@
+{
+  "accuracy": 0.6023809523809524,
+  "macro_f1": 0.585649581230595,
+  "seconds": 45.78587260004133,
+  "labels": [
+    "Bills",
+    "Entertainment",
+    "Food",
+    "Health",
+    "Other",
+    "Shopping",
+    "Transport"
+  ],
+  "confusion": [
+    [
+      284,
+      0,
+      6,
+      1,
+      5,
+      3,
+      1
+    ],
+    [
+      28,
+      216,
+      15,
+      6,
+      3,
+      13,
+      19
+    ],
+    [
+      22,
+      3,
+      232,
+      8,
+      9,
+      19,
+      7
+    ],
+    [
+      4,
+      35,
+      21,
+      161,
+      12,
+      57,
+      10
+    ],
+    [
+      21,
+      53,
+      47,
+      25,
+      78,
+      62,
+      14
+    ],
+    [
+      47,
+      13,
+      71,
+      12,
+      29,
+      114,
+      14
+    ],
+    [
+      61,
+      18,
+      16,
+      5,
+      9,
+      11,
+      180
+    ]
+  ],
+  "class_report": {
+    "Bills": {
+      "precision": 0.6081370449678801,
+      "recall": 0.9466666666666667,
+      "f1-score": 0.7405475880052151,
+      "support": 300.0
+    },
+    "Entertainment": {
+      "precision": 0.6390532544378699,
+      "recall": 0.72,
+      "f1-score": 0.677115987460815,
+      "support": 300.0
+    },
+    "Food": {
+      "precision": 0.5686274509803921,
+      "recall": 0.7733333333333333,
+      "f1-score": 0.655367231638418,
+      "support": 300.0
+    },
+    "Health": {
+      "precision": 0.7385321100917431,
+      "recall": 0.5366666666666666,
+      "f1-score": 0.6216216216216216,
+      "support": 300.0
+    },
+    "Other": {
+      "precision": 0.5379310344827586,
+      "recall": 0.26,
+      "f1-score": 0.350561797752809,
+      "support": 300.0
+    },
+    "Shopping": {
+      "precision": 0.40860215053763443,
+      "recall": 0.38,
+      "f1-score": 0.39378238341968913,
+      "support": 300.0
+    },
+    "Transport": {
+      "precision": 0.7346938775510204,
+      "recall": 0.6,
+      "f1-score": 0.6605504587155964,
+      "support": 300.0
+    },
+    "accuracy": 0.6023809523809524,
+    "macro avg": {
+      "precision": 0.6050824175784714,
+      "recall": 0.6023809523809522,
+      "f1-score": 0.585649581230595,
+      "support": 2100.0
+    },
+    "weighted avg": {
+      "precision": 0.6050824175784714,
+      "recall": 0.6023809523809524,
+      "f1-score": 0.585649581230595,
+      "support": 2100.0
+    }
+  },
+  "arabic": 0.5078912738390452,
+  "english": 0.664851717876334,
+  "mixed": 0.5774810178942155,
+  "v2": 0.6210171230716679,
+  "v3": 0.5446163310654847,
+  "ece_10_bins": 0.19871428608894348,
+  "high_confidence_errors": [
+    [
+      "fifty dollars on gas",
+      "Transport",
+      "Bills",
+      0.999904990196228
+    ],
+    [
+      "a hotel room for 2000 thousand lira",
+      "Other",
+      "Entertainment",
+      0.9997277855873108
+    ],
+    [
+      "دفعت 18 USD على gas",
+      "Transport",
+      "Bills",
+      0.9997060894966125
+    ],
+    [
+      "حسبلي غلاية كهربائية بالدولار الخميس",
+      "Shopping",
+      "Bills",
+      0.999663233757019
+    ],
+    [
+      "I paid twelve dollars for gas in cash",
+      "Transport",
+      "Bills",
+      0.9996557235717773
+    ],
+    [
+      "I spent twelve dollars on gas",
+      "Transport",
+      "Bills",
+      0.9995285272598267
+    ],
+    [
+      "gas for 45 dollars",
+      "Transport",
+      "Bills",
+      0.9995192289352417
+    ],
+    [
+      "I paid 20 USD for gas in cash",
+      "Transport",
+      "Bills",
+      0.9994924068450928
+    ],
+    [
+      "gas at twenty five dollars",
+      "Transport",
+      "Bills",
+      0.9994654059410095
+    ],
+    [
+      "I spent 300000 Lebanese pounds on the locksmith actually it was 200 thousand lira",
+      "Other",
+      "Shopping",
+      0.9994643330574036
+    ],
+    [
+      "الخميس the charge was for غلاية كهربائية من متجر الأجهزة المنزلية",
+      "Shopping",
+      "Bills",
+      0.9993935823440552
+    ],
+    [
+      "حاسبت على a hotel room بـ 3000 ألف ليرة",
+      "Other",
+      "Entertainment",
+      0.9993865489959717
+    ],
+    [
+      "بصراحة حسبلي a hotel room for one night بالبطاقة",
+      "Other",
+      "Entertainment",
+      0.9993763566017151
+    ],
+    [
+      "من شي تلات أيام حسبلي غلاية كهربائية بمساعدة أهلي",
+      "Shopping",
+      "Bills",
+      0.999347984790802
+    ],
+    [
+      "oh and that was for a nonstick saucepan with the cash I had",
+      "Shopping",
+      "Food",
+      0.9993126392364502
+    ],
+    [
+      "this payment was for a walking aid on Saturday in dollars",
+      "Health",
+      "Transport",
+      0.9992444515228271
+    ],
+    [
+      "I chipped in for professional clothes washing during the holidays in Lebanese pounds",
+      "Other",
+      "Shopping",
+      0.9991239905357361
+    ],
+    [
+      "this eevning دفعت تكلفة a hotel room for one night من مصرياتي",
+      "Other",
+      "Entertainment",
+      0.998969554901123
+    ],
+    [
+      "I spent 2,500,000 LBP on gas in cash",
+      "Transport",
+      "Bills",
+      0.9989509582519531
+    ],
+    [
+      "I paid for professional clothes washing with my own money",
+      "Other",
+      "Shopping",
+      0.9987131357192993
+    ],
+    [
+      "gas for 1,500,000 LBP",
+      "Transport",
+      "Bills",
+      0.9986955523490906
+    ],
+    [
+      "دفعت 5,000,000 LBP على one night at the hotel بالبطاقة",
+      "Other",
+      "Entertainment",
+      0.9986473917961121
+    ],
+    [
+      "دفعت 500,000 LBP على the locksmith",
+      "Other",
+      "Shopping",
+      0.998601496219635
+    ],
+    [
+      "4 dollars on the locksmith",
+      "Other",
+      "Shopping",
+      0.9985203146934509
+    ],
+    [
+      "I mean الخميس I got charged for غلاية كهربائية",
+      "Shopping",
+      "Bills",
+      0.9984363913536072
+    ],
+    [
+      "السبت أنا اللي دفعت حق غلاية مطبخ بديلة من متجر الأجهزة المنزلية",
+      "Shopping",
+      "Bills",
+      0.998412013053894
+    ],
+    [
+      "3 USD on the locksmith",
+      "Other",
+      "Shopping",
+      0.9982965588569641
+    ],
+    [
+      "right so on Saturday put down a zoo ticket",
+      "Entertainment",
+      "Transport",
+      0.9981383085250854
+    ],
+    [
+      "I split the cost of professional clothes washing on Thursday in Lebanese pounds",
+      "Other",
+      "Shopping",
+      0.9980853796005249
+    ],
+    [
+      "over lunch اكتب عندك a hotel room for one night من جيبتي",
+      "Other",
+      "Entertainment",
+      0.9980223178863525
+    ],
+    [
+      "oh and that was for a nonstick saucepan two days ago",
+      "Shopping",
+      "Food",
+      0.998009979724884
+    ],
+    [
+      "the locksmith for 2 dollars",
+      "Other",
+      "Shopping",
+      0.9978631138801575
+    ],
+    [
+      "I paid 350000 Lebanese pounds for the locksmith",
+      "Other",
+      "Shopping",
+      0.9977642297744751
+    ],
+    [
+      "a hotel room at 7 million LBP",
+      "Other",
+      "Entertainment",
+      0.9977059364318848
+    ],
+    [
+      "my part of the cost of a fuel top-up from my weekly budget",
+      "Transport",
+      "Bills",
+      0.9975827932357788
+    ],
+    [
+      "I paid for ضمادات with ten dollars",
+      "Health",
+      "Shopping",
+      0.9975789189338684
+    ],
+    [
+      "سجلي professional clothes washing باللبناني",
+      "Other",
+      "Shopping",
+      0.9975544810295105
+    ],
+    [
+      "دفعت fifty dollars على a hotel room",
+      "Other",
+      "Entertainment",
+      0.9975051283836365
+    ],
+    [
+      "I chipped in for a nonstick saucepan on Thursday out of my own pocket",
+      "Shopping",
+      "Food",
+      0.9974290728569031
+    ],
+    [
+      "gas ب 50 dollars",
+      "Transport",
+      "Bills",
+      0.9970955848693848
+    ],
+    [
+      "حاسبت على one night at the hotel بـ 90 دولار",
+      "Other",
+      "Entertainment",
+      0.9970375299453735
+    ],
+    [
+      "I paid three dollars for gauze",
+      "Health",
+      "Food",
+      0.9966766834259033
+    ],
+    [
+      "دفعت 900,000 ليرة على gas",
+      "Transport",
+      "Bills",
+      0.996615469455719
+    ],
+    [
+      "I spent 500 thousand lira on gas",
+      "Transport",
+      "Bills",
+      0.9965676069259644
+    ],
+    [
+      "4 million LBP on a hotel room",
+      "Other",
+      "Entertainment",
+      0.9964853525161743
+    ],
+    [
+      "سجلي غلاية كهربائية باللبناني من يومين",
+      "Shopping",
+      "Bills",
+      0.995966911315918
+    ],
+    [
+      "actually two days ago paid for a hotel room for one night",
+      "Other",
+      "Entertainment",
+      0.9958464503288269
+    ],
+    [
+      "log a zoo ticket with some help from my family",
+      "Entertainment",
+      "Transport",
+      0.9957626461982727
+    ],
+    [
+      "the locksmith at 200,000 LBP",
+      "Other",
+      "Shopping",
+      0.9957162737846375
+    ],
+    [
+      "I was charged 500 thousand lira for gauze",
+      "Health",
+      "Food",
+      0.9955667853355408
+    ]
+  ]
+}

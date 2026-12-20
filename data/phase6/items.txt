@@ -1,0 +1,147 @@
+# Food
+labneh wrap|سندويشة لبنة|sandwishet labne
+lentil soup|شوربة عدس|shorbet 3adas
+roasted chickpeas|قضامة|2dame
+cherry tomatoes|بندورة كرزية|banadoura zghire
+date cookies|معمول تمر|ma3moul tamer
+pomegranate molasses|دبس رمان|debes remmen
+grape leaves|ورق عنب|wara2 3enab
+fresh thyme|زعتر أخضر|za3tar akhdar
+orange blossom water|مي زهر|may zaher
+almond milk|حليب لوز|7alib loz
+frozen peas|بازيلا مثلجة|bazella mjammade
+canned tuna|علبة طون|3elbet ton
+smoked turkey slices|شرحات حبش|shar7at 7abash
+carob juice|عصير خروب|3asir kharroub
+cheese rolls|رقاقات جبنة|ra2a2at jebne
+stuffed zucchini|كوسا محشي|koussa me7she
+sesame paste|طحينة|t7ine
+beef skewers|شقف مشوية|sha2af meshwiye
+artichoke hearts|قلوب أرضي شوكي|ardishawke
+rice pudding|رز بحليب|rezz b 7alib
+# Shopping
+wireless mouse|ماوس لاسلكي|mouse bala selk
+oven mitts|كفوف فرن|kfouf forn
+shower curtain|برداية حمام|berdayet 7ammem
+extension cord|وصلة كهربا|waslet kahraba
+laundry basket|سلة غسيل|sallet ghasil
+bicycle helmet|خوذة بسكليت|khawzet bisiklet
+cotton pillowcases|وجوه مخدات|wjoud mkhaddet
+travel adapter|فيشة سفر|fishet safar
+stainless steel thermos|ترمس ستانلس|termos may
+silicone spatula|ملعقة سيليكون|mal3a2et silikon
+electric toothbrush|فرشاية سنان كهربا|fersheyet snen kahraba
+bluetooth speaker|بافل بلوتوث|bafel bluetooth
+reusable shopping bag|كيس قماش|kis 2mesh
+measuring tape|متر قياس|metr 2yes
+phone screen protector|حماية شاشة|7imeyet sheshe
+portable fan|مروحة صغيرة|marwa7a zghire
+bedside lamp|لمبة تخت|lambet takhet
+yoga mat|فرشة يوغا|farshet yoga
+glass vase|مزهرية قزاز|mazhariyet 2zez
+electric kettle filter|فلتر غلاية|filter ghallaye
+# Other
+shoe polishing service|تلميع صباط|talmi3 sabbat
+passport renewal|تجديد جواز السفر|tajdid jawaz safar
+translation fee|أجرة ترجمة|ojret tarjame
+watch repair|تصليح ساعة|tasli7 se3a
+sewing alterations|تضييق فستان|tadyee2 festan
+pet grooming|حمام للكلب|7ammem lal kaleb
+wedding gift money|نقوط عرس|n2out 3eres
+math tutoring|درس رياضيات خصوصي|dars riyadiyet khsouse
+apartment deposit|تأمين شقة|ta2min sha22a
+parcel postage|بدل بريد|badal barid
+bank transfer fee|عمولة تحويل|3moulet ta7wil
+sofa cleaning service|تنظيف كنبايات|tandif kanabayet
+pest control service|رش حشرات|rash 7asharat
+visa application fee|رسم طلب فيزا|rasem talab visa
+babysitter wages|أجرة جليسة أطفال|ojret jaliset atfal
+plumber visit|أجرة سنكري|ojret sankare
+lost card replacement fee|رسم بدل ضايع|rasem badal daye3
+funeral contribution|مساهمة بالعزا|msehme bel 3aza
+moving company|شركة نقل عفش|sherket na2el 3afesh
+photocopying documents|تصوير مستندات|taswir mostanadet
+# Transport
+minibus fare|أجرة فان|ojret van
+motorbike fuel|بنزين الموتسيك|benzin moto
+airport shuttle fare|بدل نقل عالمطار|na2le 3al matar
+round trip bus pass|بطاقة باص رايح جايي|bita2et bus rayi7 jeye
+scooter hire|تأجير سكوتر|te2jir scooter
+carpool contribution|حصتي بمشوار مشترك|7essete bel meshwar
+train pass|اشتراك قطار|eshterak 2tar
+valet fee|بدل صف السيارة|badal saff siyara
+shared cab ride|مشوار سيارة عمومي|meshwar siyara 3oumoume
+highway toll|رسم مرور طريق سريع|rasem mourour
+bike rental|إيجار دراجة|ijar darraje
+airport bus ticket|بطاقة باص المطار|bita2et bus matar
+return flight|تذكرة طيران رجعة|tezkeret tayaran raj3a
+fuel refill|تعباية وقود|ta3beyet wa2oud
+night bus ride|نقلة باص ليلية|na2let bus layliye
+electric car charging|شحن السيارة الكهربا|sha7en siyara kahraba
+water taxi fare|أجرة تاكسي بحري|ojret taxi ba7re
+commuter van pass|اشتراك فان الشغل|eshterak van sheghel
+parking meter|عداد موقف|3added maw2af
+ride to university|توصيلة عالجامعة|tawsile 3al jem3a
+# Bills
+landline rental|اشتراك خط أرضي|eshterak khat arde
+prepaid data bundle|باقة داتا|be2et data
+municipal water fees|رسوم مياه البلدية|rsoum may baladiye
+generator amperage fee|بدل أمبيرات|badal amperat
+fiber connection bill|فاتورة فايبر|fatouret fiber
+mobile top up|تشريج خط|tashrij khat
+roaming package|باقة تجوال|be2et tajawol
+monthly sewage charge|رسم صرف صحي|rasem saref se77e
+building power dues|اشتراك كهربا البناية|eshterak kahraba bineye
+water meter charge|بدل عداد المي|badal 3added may
+postpaid mobile bill|فاتورة خط خلوي|fatouret khat khal awe
+home broadband renewal|تجديد اشتراك الإنترنت|tajdid eshterak internet
+monthly waste collection|رسم جمع النفايات|rasem jame3 nfeyet
+electricity arrears|متأخرات كهربا|met2akhrat kahraba
+extra gigabytes|جيغابايت زيادة|gigabytes zyede
+hotspot subscription|اشتراك هوتسبوت|eshterak hotspot
+water supply bill|فاتورة مياه الشرب|fatouret may sherb
+phone line renewal|تجديد صلاحية الخط|tajdid sala7iyet el khat
+off peak power bill|فاتورة كهربا ليلية|fatouret kahraba layliye
+monthly heating fee|بدل تدفئة شهري|badal tadfi2a shahre
+# Health
+eye exam|فحص نظر|fa7es nazar
+asthma inhaler|بخاخ ربو|bakhakh rabo
+orthodontic adjustment|شد تقويم|shadd ta2wim
+ultrasound scan|صورة إيكو|sourit echo
+hearing test|فحص سمع|fa7es same3
+allergy tablets|حبوب حساسية|7boub 7asesiye
+insulin pen|قلم أنسولين|2alam insulin
+root canal treatment|علاج عصب ضرس|3ilej 3asab ders
+migraine medication|علاج شقيقة|3ilej sha2i2a
+ankle brace|مشد كاحل|mshadd ke7el
+cardiology visit|كشفية قلب|kashfiyet 2alb
+cough syrup|شراب سعال|sharab so3al
+hospital copay|فرق استشفاء|fare2 esteshefa
+thyroid lab work|تحليل غدة|ta7lil ghedde
+flu vaccine|لقاح رشح|la2a7 rashe7
+prescription lenses|عدسات طبية|3adaset tebbiye
+physio session|جلسة علاج فيزيائي|jalset 3ilej fizye2e
+antiseptic ointment|مرهم مطهر|marham mtahher
+pediatric consultation|معاينة أطفال|m3aynet atfal
+wrist splint|جبيرة إيد|jbiret id
+# Entertainment
+escape room entry|دخول غرفة ألغاز|dkhoul gherfet alghaz
+bowling round|جولة بولينغ|jawlet bowling
+museum admission|دخول المتحف|dkhoul mat7af
+karaoke night|سهرة كاريوكي|sahret karaoke
+music festival pass|بطاقة مهرجان موسيقى|bita2et mahrajan mousi2a
+standup show|عرض ستانداب|3ared standup
+football match ticket|تذكرة ماتش|tezkeret match
+playstation subscription|اشتراك بلايستيشن|eshterak playstation
+water park entry|دخول مدينة مائية|dkhoul madine me2iye
+dance performance ticket|بطاقة عرض رقص|bita2et 3ared ra2es
+billiards game|دور بلياردو|dor billiardo
+podcast subscription|اشتراك بودكاست|eshterak podcast
+puppet show|مسرح دمى|masra7 doma
+amusement rides|ألعاب ملاهي|al3ab malehe
+comedy club entry|دخول نادي كوميدي|dkhoul comedy club
+game expansion pack|إضافة للعبة|idafe lal le3be
+live jazz show|حفلة جاز|7aflet jazz
+circus admission|تذكرة سيرك|tezkeret cirque
+karting session|جولة كارتينغ|jawlet karting
+outdoor film screening|عرض فيلم بالهوا الطلق|3ared film barra

@@ -1,11 +1,12 @@
 """Serve the existing expense classifiers and the saved twelve-model experiment."""
 import json
-import re
 from functools import lru_cache
 from pathlib import Path
 
 import joblib
 
+from src.conversation import extract
+from src.category_cues import cue
 from src import predict as english_predict
 from src.language_predict import explain_language, load_language
 from src.model_comparison import MAX_DESCRIPTION_LENGTH, MODEL_FILE, compare_expense
@@ -18,6 +19,7 @@ MODELS = ROOT / "models"
 CHECKPOINTS = MODELS / "scaled_v1_candidates"
 REPORT = ROOT / "reports/scaled_v1_comparison/comparison_metrics.json"
 MODE_NAMES = {
+    "semantic": "Encoder + NN + Unified", "learned": "Learned bilingual", "phase5": "Phase 5 pilot", "bilingual": "Bilingual pilot",
     "multiple": "Multiple Unified", "unified": "Unified", "top3": "Top 3 models", "all": "All 12 models",
     "english": "English", "arabic": "Arabic", "mixed": "Arabic + English",
 }
@@ -50,6 +52,12 @@ def metadata():
             "available": checkpoint_path(name).is_file() and feature_file.is_file(),
         })
     availability = {key: (MODELS / f"{key}.joblib").is_file() for key in ("unified", "arabic", "mixed")}
+    availability["phase5"] = availability["unified"] and all((MODELS / path).is_file() for path in (
+        "phase5/blend.json", "phase5/encoder64.joblib", "semantic_encoder/tokenizer.json",
+        "semantic_encoder/model_quantized.onnx"))
+    availability["learned"] = availability["unified"] and all((MODELS / "phase5" / name).is_file() for name in ("typo_ann.joblib", "typo_stack.joblib"))
+    availability["semantic"] = availability["learned"] and availability["phase5"] and (MODELS / "phase5/semantic_stack.joblib").is_file()
+    availability["bilingual"] = availability["phase5"]
     availability.update(multiple=availability["unified"], english=english_predict.MODEL_PATH.is_file(), top3=MODEL_FILE.is_file(),
                         all=any(item["available"] for item in candidates))
     return {"classes": report["classes"], "winners": report["winners"], "candidates": candidates,
@@ -128,29 +136,62 @@ def standalone_result(description, mode):
             "scores": dict(zip(map(str, classes), map(float, probabilities))), "review": review_status, "error": None}
 
 
-@lru_cache(maxsize=1)
-def purchase_boundary():
-    # Inter-event gaps observed at least ten times in the synthetic training split.
-    gaps = json.loads((ROOT / "data/multiple_unified_connectors.json").read_text(encoding="utf-8"))
-    # Unpunctuated "also" occurs inside ordinary single expenses.
-    gaps = [gap for gap in gaps if gap.strip() != "also"]
-    # Notes often use "payed for" or "paying for" to introduce the next purchase.
-    verbs = r"(?:bought|paid|pay(?:ed|ing)?(?=\s+for\b)|took|purchased|ordered|spent|booked|got|اشتريت|شريت|دفعت|طلبت|أخذت|اخدت|ركبت|حجزت)"
-    conjunction = rf"(?:[,،]\s*(?:(?:and|ثم)\s+|و\s*)?|\s+(?:and\s+|ثم\s+|و\s*))(?=(?:I\s+)?{verbs}\b)"
-    patterns = [re.escape(gap) for gap in sorted(gaps, key=len, reverse=True)]
-    return re.compile("|".join([*patterns, conjunction, r"[;؛\n]+"]), re.IGNORECASE)
-
-
 def purchase_segments(description):
-    # A pasted result can end with a category cell followed by the score disclosure.
-    # Require both markers; a purchase can legitimately end with a category word.
-    description = re.sub(
-        r"[ \t]+(?:Bills|Entertainment|Food|Health|Other|Shopping|Transport)"
-        r"[ \t]*\r?\n[ \t]*Scores(?: and review status)?[ \t\r\n]*\Z",
-        "", description,
-    )
-    return [text for part in purchase_boundary().split(description)
-            if (text := part.strip(" ,،.\t\r\n"))]
+    return [item.description for item in extract(description)]
+
+
+@lru_cache(maxsize=1)
+def pilot_encoder():
+    from src.semantic_encoder import Encoder
+    return Encoder(MODELS / "semantic_encoder")
+
+
+def pilot_result(text):
+    from src.text_processing import clean_text
+    base = standalone_result(text, "unified")
+    if not clean_text(text):
+        return base
+    folder = MODELS / "phase5"
+    weight = json.loads((folder / "blend.json").read_text())["encoder_weight"]
+    head = checkpoint(folder / "encoder64.joblib")
+    probs = head.predict_proba(pilot_encoder().encode([text]))[0]
+    if base["scores"] and set(base["scores"]) != set(head.classes_):
+        raise ValueError("Pilot and Unified label sets differ.")
+    if not base["scores"]:
+        weight = 1.0
+    scores = {str(label): float(weight * prob + (1 - weight) * base["scores"].get(label, 0))
+              for label, prob in zip(head.classes_, probs)}
+    category = max(scores, key=scores.get)
+    return dict(base, category=category, scores=scores, score=scores[category], score_kind="Pilot score",
+                words=[], review={"status": "Needs review", "reason": "Experimental model, uncalibrated score"})
+
+
+def learned_result(text, semantic=False):
+    import numpy as np
+    base = load_language("unified")
+    ann = checkpoint(MODELS / "phase5/typo_ann.joblib")
+    stack = checkpoint(MODELS / "phase5" / ("semantic_stack.joblib" if semantic else "typo_stack.joblib"))
+    features = np.hstack([model.predict_proba([text]) for model in (base, ann)])
+    if semantic:
+        head = checkpoint(MODELS / "phase5/encoder64.joblib")
+        features = np.hstack((features, head.predict_proba(pilot_encoder().encode([text]))))
+    scores = dict(zip(stack.classes_, map(float, stack.predict_proba(features)[0])))
+    label = max(scores, key=scores.get)
+    review_needed = scores[label] < 0.85
+    result = empty_result(MODE_NAMES["semantic" if semantic else "learned"], review_status={
+        "status": "Needs review" if review_needed else "Accepted",
+        "reason": "Confirm the purchase category." if review_needed else ""})
+    return dict(result, category=label, scores=scores, score=scores[label], score_kind="Stack score")
+
+
+def bilingual_result(text):
+    label = cue(text)
+    if not label:
+        return pilot_result(text)
+    result = empty_result("Bilingual pilot", review_status={
+        "status": "Needs review", "reason": "Category suggested by a purchase keyword. Confirm the item."})
+    result["category"] = label
+    return result
 
 
 def analyze(description, mode):
@@ -158,14 +199,28 @@ def analyze(description, mode):
         raise ValueError("Choose one of the available model modes.")
     if not isinstance(description, str) or len(description) > MAX_DESCRIPTION_LENGTH:
         raise ValueError(f"Enter an expense description up to {MAX_DESCRIPTION_LENGTH} characters long.")
-    if mode == "multiple":
-        segments = purchase_segments(description)
-        if not segments:
+    if mode in ("multiple", "phase5", "bilingual", "learned", "semantic"):
+        if not description.strip():
             raise ValueError("Describe at least one purchase.")
+        purchases = extract(description)
+        if not purchases:
+            return {"mode": mode, "results": [], "message": "No completed purchase detected. Check the wording before recording an expense."}
         results = []
-        for index, text in enumerate(segments, 1):
-            result = standalone_result(text, "unified")
-            result.update(name=f"Purchase {index}", description=text)
+        for index, purchase in enumerate(purchases, 1):
+            result = (learned_result(purchase.model_text, semantic=mode == "semantic") if mode in ("learned", "semantic")
+                      else bilingual_result(purchase.model_text) if mode == "bilingual"
+                      else pilot_result(purchase.model_text) if mode == "phase5"
+                      else standalone_result(purchase.model_text, "unified"))
+            price = purchase.price
+            result.update(name=f"Purchase {index}", description=purchase.description,
+                          start=purchase.start, end=purchase.end, model_text=purchase.model_text,
+                          amount=price.value if price else None, currency=price.currency if price else None,
+                          amount_span=[price.start, price.end] if price else None,
+                          resolution=purchase.resolution)
+            if purchase.warning:
+                prior = result["review"]["reason"]
+                result["review"] = {"status": "Needs review",
+                                    "reason": " ".join(filter(None, [purchase.warning, prior]))}
             results.append(result)
     elif mode == "top3":
         results = [comparison_result(result) for result in compare_expense(description)]

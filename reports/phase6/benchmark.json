@@ -1,0 +1,26 @@
+{
+  "seed": 61219,
+  "retained": {
+    "Food": 20,
+    "Shopping": 20,
+    "Other": 20,
+    "Transport": 18,
+    "Bills": 20,
+    "Health": 18,
+    "Entertainment": 18
+  },
+  "excluded_terms": [
+    "minibus fare",
+    "motorbike fuel",
+    "بخاخ ربو",
+    "تذكرة ماتش",
+    "دور بلياردو",
+    "فحص نظر"
+  ],
+  "files": {
+    "reports\\phase6\\model.json": "80463be78afc2a4247080a7cd8cf84893c397531c5d4ca07c3c357f2936610c0",
+    "data\\phase6\\stress.jsonl": "7210013e38f9a02c92265930aca1788222b6741cb334054b02229ab6b13005d2",
+    "data\\phase6\\items.txt": "d720cedd68df2c29cb741d47683ca53dd5de128abcb6b420667a328e90cdd125",
+    "C:\\Users\\legion\\Desktop\\Ai intership Violet pro\\experiments\\phase6_build.py": "580fd61bd3c04d5418a47508ee22999ae083f4e12eeb07cac9737e7846919902"
+  }
+}

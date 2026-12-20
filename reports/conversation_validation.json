@@ -1,0 +1,342 @@
+{
+  "arabic": {
+    "v2": {
+      "single": {
+        "rows": 80000,
+        "old_count": 78404,
+        "old_exact": 78404,
+        "new_count": 80000,
+        "new_exact": 80000
+      },
+      "multiple": {
+        "rows": 20000,
+        "old_count": 6913,
+        "old_exact": 6451,
+        "new_count": 18887,
+        "new_exact": 18786
+      }
+    },
+    "v3": {
+      "shared_verb": {
+        "old_count": 536,
+        "rows": 3500,
+        "expenses": 12556,
+        "new_count": 3500,
+        "aligned": 3500,
+        "aligned_amounts": 3500,
+        "correct_labels": 8688,
+        "all_fields": 976
+      },
+      "all": {
+        "old_count": 11863,
+        "rows": 20000,
+        "expenses": 30494,
+        "new_count": 20000,
+        "aligned": 20000,
+        "aligned_amounts": 20000,
+        "correct_labels": 20505,
+        "all_fields": 11701
+      },
+      "negation": {
+        "old_count": 3000,
+        "rows": 3000,
+        "expenses": 3000,
+        "new_count": 3000,
+        "aligned": 3000,
+        "aligned_amounts": 3000,
+        "correct_labels": 2119,
+        "all_fields": 2119
+      },
+      "long_context": {
+        "old_count": 3004,
+        "rows": 4500,
+        "expenses": 4500,
+        "new_count": 4500,
+        "aligned": 4500,
+        "aligned_amounts": 4500,
+        "correct_labels": 3285,
+        "all_fields": 3285
+      },
+      "simulated_asr": {
+        "old_count": 1107,
+        "rows": 1500,
+        "expenses": 1500,
+        "new_count": 1500,
+        "aligned": 1500,
+        "aligned_amounts": 1500,
+        "correct_labels": 365,
+        "all_fields": 365
+      },
+      "same_category": {
+        "old_count": 552,
+        "rows": 2000,
+        "expenses": 4688,
+        "new_count": 2000,
+        "aligned": 2000,
+        "aligned_amounts": 2000,
+        "correct_labels": 3255,
+        "all_fields": 913
+      },
+      "correction": {
+        "old_count": 2414,
+        "rows": 3000,
+        "expenses": 3000,
+        "new_count": 3000,
+        "aligned": 3000,
+        "aligned_amounts": 3000,
+        "correct_labels": 2012,
+        "all_fields": 2012
+      },
+      "no_expense": {
+        "old_count": 0,
+        "rows": 1250,
+        "expenses": 0,
+        "new_count": 1250,
+        "aligned": 1250,
+        "aligned_amounts": 1250,
+        "correct_labels": 0,
+        "all_fields": 1250
+      },
+      "personal_share": {
+        "old_count": 1250,
+        "rows": 1250,
+        "expenses": 1250,
+        "new_count": 1250,
+        "aligned": 1250,
+        "aligned_amounts": 1250,
+        "correct_labels": 781,
+        "all_fields": 781
+      }
+    }
+  },
+  "english": {
+    "v2": {
+      "single": {
+        "rows": 80000,
+        "old_count": 79765,
+        "old_exact": 79765,
+        "new_count": 80000,
+        "new_exact": 80000
+      },
+      "multiple": {
+        "rows": 20000,
+        "old_count": 6609,
+        "old_exact": 4109,
+        "new_count": 18710,
+        "new_exact": 18651
+      }
+    },
+    "v3": {
+      "personal_share": {
+        "old_count": 1250,
+        "rows": 1250,
+        "expenses": 1250,
+        "new_count": 1250,
+        "aligned": 1250,
+        "aligned_amounts": 1250,
+        "correct_labels": 682,
+        "all_fields": 682
+      },
+      "all": {
+        "old_count": 11732,
+        "rows": 20000,
+        "expenses": 30333,
+        "new_count": 20000,
+        "aligned": 20000,
+        "aligned_amounts": 20000,
+        "correct_labels": 19159,
+        "all_fields": 10581
+      },
+      "correction": {
+        "old_count": 2173,
+        "rows": 3000,
+        "expenses": 3000,
+        "new_count": 3000,
+        "aligned": 3000,
+        "aligned_amounts": 3000,
+        "correct_labels": 1883,
+        "all_fields": 1883
+      },
+      "long_context": {
+        "old_count": 3245,
+        "rows": 4500,
+        "expenses": 4500,
+        "new_count": 4500,
+        "aligned": 4500,
+        "aligned_amounts": 4500,
+        "correct_labels": 2860,
+        "all_fields": 2860
+      },
+      "negation": {
+        "old_count": 3000,
+        "rows": 3000,
+        "expenses": 3000,
+        "new_count": 3000,
+        "aligned": 3000,
+        "aligned_amounts": 3000,
+        "correct_labels": 1993,
+        "all_fields": 1993
+      },
+      "shared_verb": {
+        "old_count": 431,
+        "rows": 3500,
+        "expenses": 12418,
+        "new_count": 3500,
+        "aligned": 3500,
+        "aligned_amounts": 3500,
+        "correct_labels": 8548,
+        "all_fields": 1020
+      },
+      "same_category": {
+        "old_count": 508,
+        "rows": 2000,
+        "expenses": 4665,
+        "new_count": 2000,
+        "aligned": 2000,
+        "aligned_amounts": 2000,
+        "correct_labels": 3170,
+        "all_fields": 870
+      },
+      "no_expense": {
+        "old_count": 0,
+        "rows": 1250,
+        "expenses": 0,
+        "new_count": 1250,
+        "aligned": 1250,
+        "aligned_amounts": 1250,
+        "correct_labels": 0,
+        "all_fields": 1250
+      },
+      "simulated_asr": {
+        "old_count": 1125,
+        "rows": 1500,
+        "expenses": 1500,
+        "new_count": 1500,
+        "aligned": 1500,
+        "aligned_amounts": 1500,
+        "correct_labels": 23,
+        "all_fields": 23
+      }
+    }
+  },
+  "mixed": {
+    "v2": {
+      "single": {
+        "rows": 80000,
+        "old_count": 79020,
+        "old_exact": 79020,
+        "new_count": 80000,
+        "new_exact": 80000
+      },
+      "multiple": {
+        "rows": 20000,
+        "old_count": 6686,
+        "old_exact": 5247,
+        "new_count": 18736,
+        "new_exact": 18651
+      }
+    },
+    "v3": {
+      "long_context": {
+        "old_count": 2109,
+        "rows": 3000,
+        "expenses": 3000,
+        "new_count": 3000,
+        "aligned": 3000,
+        "aligned_amounts": 3000,
+        "correct_labels": 1998,
+        "all_fields": 1998
+      },
+      "all": {
+        "old_count": 11276,
+        "rows": 20000,
+        "expenses": 37390,
+        "new_count": 20000,
+        "aligned": 20000,
+        "aligned_amounts": 20000,
+        "correct_labels": 24375,
+        "all_fields": 9464
+      },
+      "same_category": {
+        "old_count": 560,
+        "rows": 2000,
+        "expenses": 4652,
+        "new_count": 2000,
+        "aligned": 2000,
+        "aligned_amounts": 2000,
+        "correct_labels": 3078,
+        "all_fields": 849
+      },
+      "code_switch": {
+        "old_count": 4050,
+        "rows": 7500,
+        "expenses": 17502,
+        "new_count": 7500,
+        "aligned": 7500,
+        "aligned_amounts": 7500,
+        "correct_labels": 11901,
+        "all_fields": 3122
+      },
+      "negation": {
+        "old_count": 1500,
+        "rows": 1500,
+        "expenses": 1500,
+        "new_count": 1500,
+        "aligned": 1500,
+        "aligned_amounts": 1500,
+        "correct_labels": 1020,
+        "all_fields": 1020
+      },
+      "correction": {
+        "old_count": 1162,
+        "rows": 1500,
+        "expenses": 1500,
+        "new_count": 1500,
+        "aligned": 1500,
+        "aligned_amounts": 1500,
+        "correct_labels": 1000,
+        "all_fields": 1000
+      },
+      "shared_verb": {
+        "old_count": 259,
+        "rows": 2000,
+        "expenses": 7236,
+        "new_count": 2000,
+        "aligned": 2000,
+        "aligned_amounts": 2000,
+        "correct_labels": 4974,
+        "all_fields": 571
+      },
+      "simulated_asr": {
+        "old_count": 1136,
+        "rows": 1500,
+        "expenses": 1500,
+        "new_count": 1500,
+        "aligned": 1500,
+        "aligned_amounts": 1500,
+        "correct_labels": 110,
+        "all_fields": 110
+      },
+      "personal_share": {
+        "old_count": 500,
+        "rows": 500,
+        "expenses": 500,
+        "new_count": 500,
+        "aligned": 500,
+        "aligned_amounts": 500,
+        "correct_labels": 294,
+        "all_fields": 294
+      },
+      "no_expense": {
+        "old_count": 0,
+        "rows": 500,
+        "expenses": 0,
+        "new_count": 500,
+        "aligned": 500,
+        "aligned_amounts": 500,
+        "correct_labels": 0,
+        "all_fields": 500
+      }
+    }
+  }
+}

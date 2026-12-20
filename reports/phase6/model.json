@@ -1,0 +1,30 @@
+{
+  "environment": {
+    "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3",
+    "threadpoolctl": "3.8.0"
+  },
+  "files": {
+    "src/__init__.py": "ba1683b883ad7f49c3c554771edf025b59e92b18d35776fca046cd58df7fe25e",
+    "src/category_cues.py": "d5d089f9d9b15c8b23d14a24156ed22077d8d4b9bf04d5e9b9288f294b3da9c4",
+    "src/conversation.py": "801b7298ddc5e9a98edb67393615e655c59cc7981bf1083e455a3d0ec00a6c45",
+    "src/language_predict.py": "b5fea894fe0861bb2200aa880329214365c35fd45d823d4c1a2fc9ec47c0b8ff",
+    "src/model_comparison.py": "279628ba2a1956c3d86f7359c66893f04de1a7d076d2946d2ce3cc9474be9079",
+    "src/predict.py": "be95b689fd996e6a81c2724f13bad4509e2ceeaa85a4f1e181e1dc83f632c68a",
+    "src/semantic_encoder.py": "2748063825a4df00d8d586ff58110f76001482cd8515b61830de7fc78f5eb529",
+    "src/text_processing.py": "7f5f9943640545a08915a711cd52e678e9aa2d54a3e55fb4f7020165e76a35da",
+    "src/unified_review.py": "224e2b112d8a1f24817ba736006f621658a430a4ccba0f14dad5ecbfa72eba72",
+    "src/violet_v3_models.py": "98b8fd90f3f0a5417acf42f13590d072e30c7cc55a10e9e0478ed3cad5ee0a71",
+    "models/unified.joblib": "b483ffe1ce49fcc3354e51971e8566d74a27e5a9c839c3d4238a8cbc1a1e9f4d",
+    "models/phase5/encoder64.joblib": "6355fcbc01d95d9aca95903da2ede05eb5deed3a712cb5f72a33a40e00507012",
+    "models/phase5/blend.json": "53a1e34278bbcba5c50033dd18f9162e1a22db0a48892017bd8ecd8da1767c4c",
+    "models/semantic_encoder/tokenizer.json": "b60b6b43406a48bf3638526314f3d232d97058bc93472ff2de930d43686fa441",
+    "models/semantic_encoder/model_quantized.onnx": "66fc00f5f29afcaff34092e1bdd20008ca3918265a82fb9695a551e510cc4ebc",
+    "reports/expense_audit/review_policy.json": "4b8dc69935adbc3f84c6f7c94226467ab309ececb3e57f730237431d6894fb2b"
+  }
+}

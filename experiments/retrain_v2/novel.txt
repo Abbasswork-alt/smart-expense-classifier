@@ -1,0 +1,7 @@
+Bills|واي فاي|كهرباء|مياه|إنترنت|كهربا|خلوي|broadband|telecom|utilities|electricity|cellular|landline|wastewater|propane|ADSL|تلفون|فايبر|اتصالات|مجاري
+Entertainment|ملاهي|مسرحية|بلياردو|سيرك|كونسرت|غناء|ديسكو|مهرجانات|ألعاب|سينما|ملاعب|أكواريوم|مسرحيات|paintball|aquarium|opera|cinema|circus|concert|karaoke|pinball|disneyplus|podcasts|كارتينغ|ستانداب
+Food|تبولة|مجدرة|كنافة|كباب|كوسا|سوشي|كبة|محشي|فريكة|كفتة|معكرونة|سمبوسك|مناقيش|فلافل|فتة|بطيخ|avocados|croissants|risotto|waffles|tacos|lasagna|espresso|grapes|sardines
+Health|إسعاف|لقاح|مضاد حيوي|بنج|أشعة|تخدير|طبيب|استشفاء|عيادة|إبرة|فيتامينات|أسبرين|تطعيم|صيدلية|insulin|antibiotics|dialysis|dentist|ambulance|dermatologist|vaccination|radiology|braces
+Other|حداد|نجار|سباك|خياط|ميكانيكي|مترجم|طوابع|محاسب|رشوة|وصية|ميراث|هبة|صدقة|بقشيش|سباكة|plumber|tipping|donations|haircut|accountant|carpenter|tailor|attorney
+Shopping|مشط|مراية|خزانة|كنباية|طاولة|فستان|جرابات|حزام|قميص|كندرة|بوط|مكنسة|فرشة|مقص|سجادة|مصباح|wallet|pillow|toaster|socks|blouse|backpack|scissors|suitcase
+Transport|باصات|ميكروباص|سرفيسات|تكسي|مترو|تاكسي|بنزين|فان|توكتوك|قطارات|باص|نقليات|مواصلات|محروقات|نقل|كازية|subway|taxicab|metro|tramway|carpool|minibus|rickshaw|gasoline|railway

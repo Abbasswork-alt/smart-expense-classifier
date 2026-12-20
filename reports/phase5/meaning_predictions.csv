@@ -1,0 +1,253 @@
+language,pair,category,sentence,current,encoder
+English,Bills/Entertainment/0,Bills,I paid for the electricity bill but skipped the movie ticket.,Entertainment,Entertainment
+English,Bills/Entertainment/0,Entertainment,I paid for the movie ticket but skipped the electricity bill.,Entertainment,Entertainment
+Lebanese Arabic,Bills/Entertainment/0,Bills,دفعت حقّ فاتورة الكهربا وتركت تذكرة السينما.,Entertainment,Entertainment
+Lebanese Arabic,Bills/Entertainment/0,Entertainment,دفعت حقّ تذكرة السينما وتركت فاتورة الكهربا.,Entertainment,Entertainment
+English,Bills/Entertainment/1,Entertainment,the water bill was free so I only paid for the concert ticket.,Entertainment,Entertainment
+English,Bills/Entertainment/1,Bills,the concert ticket was free so I only paid for the water bill.,Entertainment,Entertainment
+Lebanese Arabic,Bills/Entertainment/1,Entertainment,فاتورة المي كان ببلاش ودفعت بس حقّ تذكرة الحفلة.,Entertainment,Entertainment
+Lebanese Arabic,Bills/Entertainment/1,Bills,تذكرة الحفلة كان ببلاش ودفعت بس حقّ فاتورة المي.,Entertainment,Entertainment
+English,Bills/Entertainment/2,Bills,My receipt includes the internet bill but excludes the arcade game.,Entertainment,Entertainment
+English,Bills/Entertainment/2,Entertainment,My receipt includes the arcade game but excludes the internet bill.,Entertainment,Entertainment
+Lebanese Arabic,Bills/Entertainment/2,Bills,عالفاتورة حسبولي فاتورة الإنترنت وما حسبولي لعبة الأركيد.,Bills,Bills
+Lebanese Arabic,Bills/Entertainment/2,Entertainment,عالفاتورة حسبولي لعبة الأركيد وما حسبولي فاتورة الإنترنت.,Bills,Bills
+English,Bills/Food/0,Bills,I paid for the electricity bill but skipped the sandwich.,Bills,Bills
+English,Bills/Food/0,Food,I paid for the sandwich but skipped the electricity bill.,Bills,Bills
+Lebanese Arabic,Bills/Food/0,Bills,دفعت حقّ فاتورة الكهربا وتركت السندويشة.,Bills,Bills
+Lebanese Arabic,Bills/Food/0,Food,دفعت حقّ السندويشة وتركت فاتورة الكهربا.,Bills,Bills
+English,Bills/Food/1,Food,the water bill was free so I only paid for the coffee.,Bills,Bills
+English,Bills/Food/1,Bills,the coffee was free so I only paid for the water bill.,Bills,Bills
+Lebanese Arabic,Bills/Food/1,Food,فاتورة المي كان ببلاش ودفعت بس حقّ القهوة.,Bills,Food
+Lebanese Arabic,Bills/Food/1,Bills,القهوة كان ببلاش ودفعت بس حقّ فاتورة المي.,Bills,Food
+English,Bills/Food/2,Bills,My receipt includes the internet bill but excludes the pizza.,Bills,Bills
+English,Bills/Food/2,Food,My receipt includes the pizza but excludes the internet bill.,Bills,Bills
+Lebanese Arabic,Bills/Food/2,Bills,عالفاتورة حسبولي فاتورة الإنترنت وما حسبولي البيتزا.,Bills,Bills
+Lebanese Arabic,Bills/Food/2,Food,عالفاتورة حسبولي البيتزا وما حسبولي فاتورة الإنترنت.,Bills,Bills
+English,Bills/Health/0,Bills,I paid for the electricity bill but skipped the medicine.,Bills,Health
+English,Bills/Health/0,Health,I paid for the medicine but skipped the electricity bill.,Bills,Health
+Lebanese Arabic,Bills/Health/0,Bills,دفعت حقّ فاتورة الكهربا وتركت الدوا.,Bills,Bills
+Lebanese Arabic,Bills/Health/0,Health,دفعت حقّ الدوا وتركت فاتورة الكهربا.,Bills,Bills
+English,Bills/Health/1,Health,the water bill was free so I only paid for the blood test.,Bills,Health
+English,Bills/Health/1,Bills,the blood test was free so I only paid for the water bill.,Bills,Health
+Lebanese Arabic,Bills/Health/1,Health,فاتورة المي كان ببلاش ودفعت بس حقّ فحص الدم.,Bills,Health
+Lebanese Arabic,Bills/Health/1,Bills,فحص الدم كان ببلاش ودفعت بس حقّ فاتورة المي.,Bills,Health
+English,Bills/Health/2,Bills,My receipt includes the internet bill but excludes the dental checkup.,Health,Health
+English,Bills/Health/2,Health,My receipt includes the dental checkup but excludes the internet bill.,Health,Health
+Lebanese Arabic,Bills/Health/2,Bills,عالفاتورة حسبولي فاتورة الإنترنت وما حسبولي فحص السنان.,Bills,Bills
+Lebanese Arabic,Bills/Health/2,Health,عالفاتورة حسبولي فحص السنان وما حسبولي فاتورة الإنترنت.,Bills,Bills
+English,Bills/Other/0,Bills,I paid for the electricity bill but skipped the charity donation.,Bills,Bills
+English,Bills/Other/0,Other,I paid for the charity donation but skipped the electricity bill.,Bills,Bills
+Lebanese Arabic,Bills/Other/0,Bills,دفعت حقّ فاتورة الكهربا وتركت التبرّع للجمعية.,Bills,Bills
+Lebanese Arabic,Bills/Other/0,Other,دفعت حقّ التبرّع للجمعية وتركت فاتورة الكهربا.,Bills,Bills
+English,Bills/Other/1,Other,the water bill was free so I only paid for the wedding gift in cash.,Bills,Bills
+English,Bills/Other/1,Bills,the wedding gift in cash was free so I only paid for the water bill.,Bills,Bills
+Lebanese Arabic,Bills/Other/1,Other,فاتورة المي كان ببلاش ودفعت بس حقّ النقوط للعرس.,Bills,Bills
+Lebanese Arabic,Bills/Other/1,Bills,النقوط للعرس كان ببلاش ودفعت بس حقّ فاتورة المي.,Bills,Bills
+English,Bills/Other/2,Bills,My receipt includes the internet bill but excludes the tip.,Bills,Bills
+English,Bills/Other/2,Other,My receipt includes the tip but excludes the internet bill.,Bills,Bills
+Lebanese Arabic,Bills/Other/2,Bills,عالفاتورة حسبولي فاتورة الإنترنت وما حسبولي البقشيش.,Bills,Bills
+Lebanese Arabic,Bills/Other/2,Other,عالفاتورة حسبولي البقشيش وما حسبولي فاتورة الإنترنت.,Bills,Bills
+English,Bills/Shopping/0,Bills,I paid for the electricity bill but skipped the jacket.,Bills,Bills
+English,Bills/Shopping/0,Shopping,I paid for the jacket but skipped the electricity bill.,Bills,Bills
+Lebanese Arabic,Bills/Shopping/0,Bills,دفعت حقّ فاتورة الكهربا وتركت الجاكيت.,Bills,Bills
+Lebanese Arabic,Bills/Shopping/0,Shopping,دفعت حقّ الجاكيت وتركت فاتورة الكهربا.,Bills,Bills
+English,Bills/Shopping/1,Shopping,the water bill was free so I only paid for the shoes.,Bills,Bills
+English,Bills/Shopping/1,Bills,the shoes was free so I only paid for the water bill.,Bills,Bills
+Lebanese Arabic,Bills/Shopping/1,Shopping,فاتورة المي كان ببلاش ودفعت بس حقّ الكندرة.,Bills,Bills
+Lebanese Arabic,Bills/Shopping/1,Bills,الكندرة كان ببلاش ودفعت بس حقّ فاتورة المي.,Bills,Bills
+English,Bills/Shopping/2,Bills,My receipt includes the internet bill but excludes the handbag.,Bills,Bills
+English,Bills/Shopping/2,Shopping,My receipt includes the handbag but excludes the internet bill.,Bills,Bills
+Lebanese Arabic,Bills/Shopping/2,Bills,عالفاتورة حسبولي فاتورة الإنترنت وما حسبولي الشنطة.,Bills,Bills
+Lebanese Arabic,Bills/Shopping/2,Shopping,عالفاتورة حسبولي الشنطة وما حسبولي فاتورة الإنترنت.,Bills,Bills
+English,Bills/Transport/0,Bills,I paid for the electricity bill but skipped the taxi fare.,Transport,Transport
+English,Bills/Transport/0,Transport,I paid for the taxi fare but skipped the electricity bill.,Transport,Transport
+Lebanese Arabic,Bills/Transport/0,Bills,دفعت حقّ فاتورة الكهربا وتركت أجرة التاكسي.,Bills,Transport
+Lebanese Arabic,Bills/Transport/0,Transport,دفعت حقّ أجرة التاكسي وتركت فاتورة الكهربا.,Bills,Transport
+English,Bills/Transport/1,Transport,the water bill was free so I only paid for the bus ticket.,Transport,Transport
+English,Bills/Transport/1,Bills,the bus ticket was free so I only paid for the water bill.,Transport,Transport
+Lebanese Arabic,Bills/Transport/1,Transport,فاتورة المي كان ببلاش ودفعت بس حقّ تذكرة الباص.,Bills,Transport
+Lebanese Arabic,Bills/Transport/1,Bills,تذكرة الباص كان ببلاش ودفعت بس حقّ فاتورة المي.,Bills,Transport
+English,Bills/Transport/2,Bills,My receipt includes the internet bill but excludes the parking fee.,Transport,Transport
+English,Bills/Transport/2,Transport,My receipt includes the parking fee but excludes the internet bill.,Transport,Transport
+Lebanese Arabic,Bills/Transport/2,Bills,عالفاتورة حسبولي فاتورة الإنترنت وما حسبولي رسوم الموقف.,Bills,Bills
+Lebanese Arabic,Bills/Transport/2,Transport,عالفاتورة حسبولي رسوم الموقف وما حسبولي فاتورة الإنترنت.,Bills,Bills
+English,Entertainment/Food/0,Entertainment,I paid for the movie ticket but skipped the sandwich.,Entertainment,Entertainment
+English,Entertainment/Food/0,Food,I paid for the sandwich but skipped the movie ticket.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Food/0,Entertainment,دفعت حقّ تذكرة السينما وتركت السندويشة.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Food/0,Food,دفعت حقّ السندويشة وتركت تذكرة السينما.,Entertainment,Entertainment
+English,Entertainment/Food/1,Food,the concert ticket was free so I only paid for the coffee.,Entertainment,Entertainment
+English,Entertainment/Food/1,Entertainment,the coffee was free so I only paid for the concert ticket.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Food/1,Food,تذكرة الحفلة كان ببلاش ودفعت بس حقّ القهوة.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Food/1,Entertainment,القهوة كان ببلاش ودفعت بس حقّ تذكرة الحفلة.,Entertainment,Entertainment
+English,Entertainment/Food/2,Entertainment,My receipt includes the arcade game but excludes the pizza.,Entertainment,Entertainment
+English,Entertainment/Food/2,Food,My receipt includes the pizza but excludes the arcade game.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Food/2,Entertainment,عالفاتورة حسبولي لعبة الأركيد وما حسبولي البيتزا.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Food/2,Food,عالفاتورة حسبولي البيتزا وما حسبولي لعبة الأركيد.,Entertainment,Entertainment
+English,Entertainment/Health/0,Entertainment,I paid for the movie ticket but skipped the medicine.,Entertainment,Entertainment
+English,Entertainment/Health/0,Health,I paid for the medicine but skipped the movie ticket.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Health/0,Entertainment,دفعت حقّ تذكرة السينما وتركت الدوا.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Health/0,Health,دفعت حقّ الدوا وتركت تذكرة السينما.,Entertainment,Entertainment
+English,Entertainment/Health/1,Health,the concert ticket was free so I only paid for the blood test.,Entertainment,Entertainment
+English,Entertainment/Health/1,Entertainment,the blood test was free so I only paid for the concert ticket.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Health/1,Health,تذكرة الحفلة كان ببلاش ودفعت بس حقّ فحص الدم.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Health/1,Entertainment,فحص الدم كان ببلاش ودفعت بس حقّ تذكرة الحفلة.,Entertainment,Entertainment
+English,Entertainment/Health/2,Entertainment,My receipt includes the arcade game but excludes the dental checkup.,Health,Health
+English,Entertainment/Health/2,Health,My receipt includes the dental checkup but excludes the arcade game.,Health,Health
+Lebanese Arabic,Entertainment/Health/2,Entertainment,عالفاتورة حسبولي لعبة الأركيد وما حسبولي فحص السنان.,Health,Entertainment
+Lebanese Arabic,Entertainment/Health/2,Health,عالفاتورة حسبولي فحص السنان وما حسبولي لعبة الأركيد.,Health,Entertainment
+English,Entertainment/Other/0,Entertainment,I paid for the movie ticket but skipped the charity donation.,Entertainment,Entertainment
+English,Entertainment/Other/0,Other,I paid for the charity donation but skipped the movie ticket.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Other/0,Entertainment,دفعت حقّ تذكرة السينما وتركت التبرّع للجمعية.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Other/0,Other,دفعت حقّ التبرّع للجمعية وتركت تذكرة السينما.,Entertainment,Entertainment
+English,Entertainment/Other/1,Other,the concert ticket was free so I only paid for the wedding gift in cash.,Entertainment,Entertainment
+English,Entertainment/Other/1,Entertainment,the wedding gift in cash was free so I only paid for the concert ticket.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Other/1,Other,تذكرة الحفلة كان ببلاش ودفعت بس حقّ النقوط للعرس.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Other/1,Entertainment,النقوط للعرس كان ببلاش ودفعت بس حقّ تذكرة الحفلة.,Entertainment,Entertainment
+English,Entertainment/Other/2,Entertainment,My receipt includes the arcade game but excludes the tip.,Entertainment,Entertainment
+English,Entertainment/Other/2,Other,My receipt includes the tip but excludes the arcade game.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Other/2,Entertainment,عالفاتورة حسبولي لعبة الأركيد وما حسبولي البقشيش.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Other/2,Other,عالفاتورة حسبولي البقشيش وما حسبولي لعبة الأركيد.,Entertainment,Entertainment
+English,Entertainment/Shopping/0,Entertainment,I paid for the movie ticket but skipped the jacket.,Entertainment,Entertainment
+English,Entertainment/Shopping/0,Shopping,I paid for the jacket but skipped the movie ticket.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Shopping/0,Entertainment,دفعت حقّ تذكرة السينما وتركت الجاكيت.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Shopping/0,Shopping,دفعت حقّ الجاكيت وتركت تذكرة السينما.,Entertainment,Entertainment
+English,Entertainment/Shopping/1,Shopping,the concert ticket was free so I only paid for the shoes.,Entertainment,Entertainment
+English,Entertainment/Shopping/1,Entertainment,the shoes was free so I only paid for the concert ticket.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Shopping/1,Shopping,تذكرة الحفلة كان ببلاش ودفعت بس حقّ الكندرة.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Shopping/1,Entertainment,الكندرة كان ببلاش ودفعت بس حقّ تذكرة الحفلة.,Entertainment,Entertainment
+English,Entertainment/Shopping/2,Entertainment,My receipt includes the arcade game but excludes the handbag.,Entertainment,Entertainment
+English,Entertainment/Shopping/2,Shopping,My receipt includes the handbag but excludes the arcade game.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Shopping/2,Entertainment,عالفاتورة حسبولي لعبة الأركيد وما حسبولي الشنطة.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Shopping/2,Shopping,عالفاتورة حسبولي الشنطة وما حسبولي لعبة الأركيد.,Entertainment,Entertainment
+English,Entertainment/Transport/0,Entertainment,I paid for the movie ticket but skipped the taxi fare.,Transport,Transport
+English,Entertainment/Transport/0,Transport,I paid for the taxi fare but skipped the movie ticket.,Transport,Transport
+Lebanese Arabic,Entertainment/Transport/0,Entertainment,دفعت حقّ تذكرة السينما وتركت أجرة التاكسي.,Transport,Transport
+Lebanese Arabic,Entertainment/Transport/0,Transport,دفعت حقّ أجرة التاكسي وتركت تذكرة السينما.,Transport,Transport
+English,Entertainment/Transport/1,Transport,the concert ticket was free so I only paid for the bus ticket.,Entertainment,Entertainment
+English,Entertainment/Transport/1,Entertainment,the bus ticket was free so I only paid for the concert ticket.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Transport/1,Transport,تذكرة الحفلة كان ببلاش ودفعت بس حقّ تذكرة الباص.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Transport/1,Entertainment,تذكرة الباص كان ببلاش ودفعت بس حقّ تذكرة الحفلة.,Entertainment,Entertainment
+English,Entertainment/Transport/2,Entertainment,My receipt includes the arcade game but excludes the parking fee.,Transport,Transport
+English,Entertainment/Transport/2,Transport,My receipt includes the parking fee but excludes the arcade game.,Transport,Transport
+Lebanese Arabic,Entertainment/Transport/2,Entertainment,عالفاتورة حسبولي لعبة الأركيد وما حسبولي رسوم الموقف.,Entertainment,Entertainment
+Lebanese Arabic,Entertainment/Transport/2,Transport,عالفاتورة حسبولي رسوم الموقف وما حسبولي لعبة الأركيد.,Entertainment,Entertainment
+English,Food/Health/0,Food,I paid for the sandwich but skipped the medicine.,Health,Health
+English,Food/Health/0,Health,I paid for the medicine but skipped the sandwich.,Health,Health
+Lebanese Arabic,Food/Health/0,Food,دفعت حقّ السندويشة وتركت الدوا.,Food,Shopping
+Lebanese Arabic,Food/Health/0,Health,دفعت حقّ الدوا وتركت السندويشة.,Food,Health
+English,Food/Health/1,Health,the coffee was free so I only paid for the blood test.,Health,Health
+English,Food/Health/1,Food,the blood test was free so I only paid for the coffee.,Health,Health
+Lebanese Arabic,Food/Health/1,Health,القهوة كان ببلاش ودفعت بس حقّ فحص الدم.,Health,Health
+Lebanese Arabic,Food/Health/1,Food,فحص الدم كان ببلاش ودفعت بس حقّ القهوة.,Health,Health
+English,Food/Health/2,Food,My receipt includes the pizza but excludes the dental checkup.,Health,Health
+English,Food/Health/2,Health,My receipt includes the dental checkup but excludes the pizza.,Health,Health
+Lebanese Arabic,Food/Health/2,Food,عالفاتورة حسبولي البيتزا وما حسبولي فحص السنان.,Health,Health
+Lebanese Arabic,Food/Health/2,Health,عالفاتورة حسبولي فحص السنان وما حسبولي البيتزا.,Health,Health
+English,Food/Other/0,Food,I paid for the sandwich but skipped the charity donation.,Other,Food
+English,Food/Other/0,Other,I paid for the charity donation but skipped the sandwich.,Other,Food
+Lebanese Arabic,Food/Other/0,Food,دفعت حقّ السندويشة وتركت التبرّع للجمعية.,Other,Other
+Lebanese Arabic,Food/Other/0,Other,دفعت حقّ التبرّع للجمعية وتركت السندويشة.,Other,Other
+English,Food/Other/1,Other,the coffee was free so I only paid for the wedding gift in cash.,Food,Food
+English,Food/Other/1,Food,the wedding gift in cash was free so I only paid for the coffee.,Food,Food
+Lebanese Arabic,Food/Other/1,Other,القهوة كان ببلاش ودفعت بس حقّ النقوط للعرس.,Shopping,Food
+Lebanese Arabic,Food/Other/1,Food,النقوط للعرس كان ببلاش ودفعت بس حقّ القهوة.,Food,Food
+English,Food/Other/2,Food,My receipt includes the pizza but excludes the tip.,Transport,Food
+English,Food/Other/2,Other,My receipt includes the tip but excludes the pizza.,Transport,Food
+Lebanese Arabic,Food/Other/2,Food,عالفاتورة حسبولي البيتزا وما حسبولي البقشيش.,Bills,Food
+Lebanese Arabic,Food/Other/2,Other,عالفاتورة حسبولي البقشيش وما حسبولي البيتزا.,Bills,Food
+English,Food/Shopping/0,Food,I paid for the sandwich but skipped the jacket.,Food,Food
+English,Food/Shopping/0,Shopping,I paid for the jacket but skipped the sandwich.,Food,Food
+Lebanese Arabic,Food/Shopping/0,Food,دفعت حقّ السندويشة وتركت الجاكيت.,Food,Health
+Lebanese Arabic,Food/Shopping/0,Shopping,دفعت حقّ الجاكيت وتركت السندويشة.,Food,Health
+English,Food/Shopping/1,Shopping,the coffee was free so I only paid for the shoes.,Shopping,Shopping
+English,Food/Shopping/1,Food,the shoes was free so I only paid for the coffee.,Shopping,Shopping
+Lebanese Arabic,Food/Shopping/1,Shopping,القهوة كان ببلاش ودفعت بس حقّ الكندرة.,Food,Food
+Lebanese Arabic,Food/Shopping/1,Food,الكندرة كان ببلاش ودفعت بس حقّ القهوة.,Food,Food
+English,Food/Shopping/2,Food,My receipt includes the pizza but excludes the handbag.,Food,Food
+English,Food/Shopping/2,Shopping,My receipt includes the handbag but excludes the pizza.,Food,Food
+Lebanese Arabic,Food/Shopping/2,Food,عالفاتورة حسبولي البيتزا وما حسبولي الشنطة.,Bills,Food
+Lebanese Arabic,Food/Shopping/2,Shopping,عالفاتورة حسبولي الشنطة وما حسبولي البيتزا.,Bills,Food
+English,Food/Transport/0,Food,I paid for the sandwich but skipped the taxi fare.,Transport,Transport
+English,Food/Transport/0,Transport,I paid for the taxi fare but skipped the sandwich.,Transport,Transport
+Lebanese Arabic,Food/Transport/0,Food,دفعت حقّ السندويشة وتركت أجرة التاكسي.,Transport,Transport
+Lebanese Arabic,Food/Transport/0,Transport,دفعت حقّ أجرة التاكسي وتركت السندويشة.,Transport,Transport
+English,Food/Transport/1,Transport,the coffee was free so I only paid for the bus ticket.,Transport,Transport
+English,Food/Transport/1,Food,the bus ticket was free so I only paid for the coffee.,Transport,Transport
+Lebanese Arabic,Food/Transport/1,Transport,القهوة كان ببلاش ودفعت بس حقّ تذكرة الباص.,Transport,Transport
+Lebanese Arabic,Food/Transport/1,Food,تذكرة الباص كان ببلاش ودفعت بس حقّ القهوة.,Transport,Transport
+English,Food/Transport/2,Food,My receipt includes the pizza but excludes the parking fee.,Transport,Transport
+English,Food/Transport/2,Transport,My receipt includes the parking fee but excludes the pizza.,Transport,Transport
+Lebanese Arabic,Food/Transport/2,Food,عالفاتورة حسبولي البيتزا وما حسبولي رسوم الموقف.,Bills,Food
+Lebanese Arabic,Food/Transport/2,Transport,عالفاتورة حسبولي رسوم الموقف وما حسبولي البيتزا.,Bills,Food
+English,Health/Other/0,Health,I paid for the medicine but skipped the charity donation.,Other,Health
+English,Health/Other/0,Other,I paid for the charity donation but skipped the medicine.,Other,Health
+Lebanese Arabic,Health/Other/0,Health,دفعت حقّ الدوا وتركت التبرّع للجمعية.,Other,Other
+Lebanese Arabic,Health/Other/0,Other,دفعت حقّ التبرّع للجمعية وتركت الدوا.,Other,Other
+English,Health/Other/1,Other,the blood test was free so I only paid for the wedding gift in cash.,Health,Health
+English,Health/Other/1,Health,the wedding gift in cash was free so I only paid for the blood test.,Health,Health
+Lebanese Arabic,Health/Other/1,Other,فحص الدم كان ببلاش ودفعت بس حقّ النقوط للعرس.,Health,Health
+Lebanese Arabic,Health/Other/1,Health,النقوط للعرس كان ببلاش ودفعت بس حقّ فحص الدم.,Health,Health
+English,Health/Other/2,Health,My receipt includes the dental checkup but excludes the tip.,Health,Health
+English,Health/Other/2,Other,My receipt includes the tip but excludes the dental checkup.,Health,Health
+Lebanese Arabic,Health/Other/2,Health,عالفاتورة حسبولي فحص السنان وما حسبولي البقشيش.,Health,Health
+Lebanese Arabic,Health/Other/2,Other,عالفاتورة حسبولي البقشيش وما حسبولي فحص السنان.,Health,Health
+English,Health/Shopping/0,Health,I paid for the medicine but skipped the jacket.,Health,Health
+English,Health/Shopping/0,Shopping,I paid for the jacket but skipped the medicine.,Health,Health
+Lebanese Arabic,Health/Shopping/0,Health,دفعت حقّ الدوا وتركت الجاكيت.,Shopping,Shopping
+Lebanese Arabic,Health/Shopping/0,Shopping,دفعت حقّ الجاكيت وتركت الدوا.,Shopping,Shopping
+English,Health/Shopping/1,Shopping,the blood test was free so I only paid for the shoes.,Health,Health
+English,Health/Shopping/1,Health,the shoes was free so I only paid for the blood test.,Health,Health
+Lebanese Arabic,Health/Shopping/1,Shopping,فحص الدم كان ببلاش ودفعت بس حقّ الكندرة.,Health,Health
+Lebanese Arabic,Health/Shopping/1,Health,الكندرة كان ببلاش ودفعت بس حقّ فحص الدم.,Health,Health
+English,Health/Shopping/2,Health,My receipt includes the dental checkup but excludes the handbag.,Health,Health
+English,Health/Shopping/2,Shopping,My receipt includes the handbag but excludes the dental checkup.,Health,Health
+Lebanese Arabic,Health/Shopping/2,Health,عالفاتورة حسبولي فحص السنان وما حسبولي الشنطة.,Health,Health
+Lebanese Arabic,Health/Shopping/2,Shopping,عالفاتورة حسبولي الشنطة وما حسبولي فحص السنان.,Health,Health
+English,Health/Transport/0,Health,I paid for the medicine but skipped the taxi fare.,Transport,Transport
+English,Health/Transport/0,Transport,I paid for the taxi fare but skipped the medicine.,Transport,Transport
+Lebanese Arabic,Health/Transport/0,Health,دفعت حقّ الدوا وتركت أجرة التاكسي.,Transport,Transport
+Lebanese Arabic,Health/Transport/0,Transport,دفعت حقّ أجرة التاكسي وتركت الدوا.,Transport,Transport
+English,Health/Transport/1,Transport,the blood test was free so I only paid for the bus ticket.,Transport,Transport
+English,Health/Transport/1,Health,the bus ticket was free so I only paid for the blood test.,Transport,Transport
+Lebanese Arabic,Health/Transport/1,Transport,فحص الدم كان ببلاش ودفعت بس حقّ تذكرة الباص.,Transport,Transport
+Lebanese Arabic,Health/Transport/1,Health,تذكرة الباص كان ببلاش ودفعت بس حقّ فحص الدم.,Transport,Transport
+English,Health/Transport/2,Health,My receipt includes the dental checkup but excludes the parking fee.,Health,Health
+English,Health/Transport/2,Transport,My receipt includes the parking fee but excludes the dental checkup.,Health,Health
+Lebanese Arabic,Health/Transport/2,Health,عالفاتورة حسبولي فحص السنان وما حسبولي رسوم الموقف.,Health,Bills
+Lebanese Arabic,Health/Transport/2,Transport,عالفاتورة حسبولي رسوم الموقف وما حسبولي فحص السنان.,Health,Bills
+English,Other/Shopping/0,Other,I paid for the charity donation but skipped the jacket.,Other,Other
+English,Other/Shopping/0,Shopping,I paid for the jacket but skipped the charity donation.,Other,Other
+Lebanese Arabic,Other/Shopping/0,Other,دفعت حقّ التبرّع للجمعية وتركت الجاكيت.,Other,Other
+Lebanese Arabic,Other/Shopping/0,Shopping,دفعت حقّ الجاكيت وتركت التبرّع للجمعية.,Other,Other
+English,Other/Shopping/1,Shopping,the wedding gift in cash was free so I only paid for the shoes.,Shopping,Shopping
+English,Other/Shopping/1,Other,the shoes was free so I only paid for the wedding gift in cash.,Shopping,Shopping
+Lebanese Arabic,Other/Shopping/1,Shopping,النقوط للعرس كان ببلاش ودفعت بس حقّ الكندرة.,Shopping,Shopping
+Lebanese Arabic,Other/Shopping/1,Other,الكندرة كان ببلاش ودفعت بس حقّ النقوط للعرس.,Shopping,Shopping
+English,Other/Shopping/2,Other,My receipt includes the tip but excludes the handbag.,Transport,Shopping
+English,Other/Shopping/2,Shopping,My receipt includes the handbag but excludes the tip.,Transport,Shopping
+Lebanese Arabic,Other/Shopping/2,Other,عالفاتورة حسبولي البقشيش وما حسبولي الشنطة.,Bills,Bills
+Lebanese Arabic,Other/Shopping/2,Shopping,عالفاتورة حسبولي الشنطة وما حسبولي البقشيش.,Bills,Bills
+English,Other/Transport/0,Other,I paid for the charity donation but skipped the taxi fare.,Shopping,Shopping
+English,Other/Transport/0,Transport,I paid for the taxi fare but skipped the charity donation.,Shopping,Other
+Lebanese Arabic,Other/Transport/0,Other,دفعت حقّ التبرّع للجمعية وتركت أجرة التاكسي.,Shopping,Transport
+Lebanese Arabic,Other/Transport/0,Transport,دفعت حقّ أجرة التاكسي وتركت التبرّع للجمعية.,Shopping,Transport
+English,Other/Transport/1,Transport,the wedding gift in cash was free so I only paid for the bus ticket.,Transport,Transport
+English,Other/Transport/1,Other,the bus ticket was free so I only paid for the wedding gift in cash.,Transport,Transport
+Lebanese Arabic,Other/Transport/1,Transport,النقوط للعرس كان ببلاش ودفعت بس حقّ تذكرة الباص.,Transport,Transport
+Lebanese Arabic,Other/Transport/1,Other,تذكرة الباص كان ببلاش ودفعت بس حقّ النقوط للعرس.,Transport,Transport
+English,Other/Transport/2,Other,My receipt includes the tip but excludes the parking fee.,Transport,Transport
+English,Other/Transport/2,Transport,My receipt includes the parking fee but excludes the tip.,Transport,Transport
+Lebanese Arabic,Other/Transport/2,Other,عالفاتورة حسبولي البقشيش وما حسبولي رسوم الموقف.,Bills,Bills
+Lebanese Arabic,Other/Transport/2,Transport,عالفاتورة حسبولي رسوم الموقف وما حسبولي البقشيش.,Bills,Bills
+English,Shopping/Transport/0,Shopping,I paid for the jacket but skipped the taxi fare.,Transport,Transport
+English,Shopping/Transport/0,Transport,I paid for the taxi fare but skipped the jacket.,Transport,Transport
+Lebanese Arabic,Shopping/Transport/0,Shopping,دفعت حقّ الجاكيت وتركت أجرة التاكسي.,Transport,Transport
+Lebanese Arabic,Shopping/Transport/0,Transport,دفعت حقّ أجرة التاكسي وتركت الجاكيت.,Transport,Transport
+English,Shopping/Transport/1,Transport,the shoes was free so I only paid for the bus ticket.,Transport,Transport
+English,Shopping/Transport/1,Shopping,the bus ticket was free so I only paid for the shoes.,Transport,Transport
+Lebanese Arabic,Shopping/Transport/1,Transport,الكندرة كان ببلاش ودفعت بس حقّ تذكرة الباص.,Transport,Transport
+Lebanese Arabic,Shopping/Transport/1,Shopping,تذكرة الباص كان ببلاش ودفعت بس حقّ الكندرة.,Transport,Transport
+English,Shopping/Transport/2,Shopping,My receipt includes the handbag but excludes the parking fee.,Transport,Transport
+English,Shopping/Transport/2,Transport,My receipt includes the parking fee but excludes the handbag.,Transport,Transport
+Lebanese Arabic,Shopping/Transport/2,Shopping,عالفاتورة حسبولي الشنطة وما حسبولي رسوم الموقف.,Bills,Bills
+Lebanese Arabic,Shopping/Transport/2,Transport,عالفاتورة حسبولي رسوم الموقف وما حسبولي الشنطة.,Bills,Entertainment

@@ -5,8 +5,8 @@
   <meta name="theme-color" content="#251e33">
   <title>Violet v3 · Expense studio</title>
   <link rel="icon" href="/static/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/static/workspace.css?v=purchases3">
-  <script src="/static/shell.js" defer></script><script src="/static/workspace.js?v=purchases3" defer></script>
+  <link rel="stylesheet" href="/static/workspace.css?v=phase5pilot1">
+  <script src="/static/shell.js" defer></script><script src="/static/workspace.js?v=bilingual1" defer></script>
 </head>
 <body>
 <a href="#main" class="skip">Skip to workspace</a>
@@ -51,6 +51,10 @@
           <div class="mode-grid">
             <button type="button" data-mode="unified" aria-pressed="false"><span class="mode-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><span class="mode-copy"><strong>Single model</strong><small>One prediction</small></span><i class="radio"></i></button>
             <button type="button" data-mode="multiple" aria-pressed="true"><span class="mode-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><span class="mode-copy"><strong>Multiple Unified</strong><small>Split purchases</small></span><i class="radio"></i></button>
+            <button type="button" data-mode="phase5" aria-pressed="false"><span class="mode-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><span class="mode-copy"><strong>Phase 5 pilot</strong><small>Experimental blend</small></span><i class="radio"></i></button>
+            <button type="button" data-mode="bilingual" aria-pressed="false"><span class="mode-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><span class="mode-copy"><strong>Bilingual pilot</strong><small>Keywords + Phase 5</small></span><i class="radio"></i></button>
+            <button type="button" data-mode="learned" aria-pressed="false"><span class="mode-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><span class="mode-copy"><strong>Learned bilingual</strong><small>Typo-trained neural + Unified</small></span><i class="radio"></i></button>
+            <button type="button" data-mode="semantic" aria-pressed="false"><span class="mode-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z M4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span><span class="mode-copy"><strong>Encoder + NN + Unified</strong><small>Phase 5 sentence encoder ensemble</small></span><i class="radio"></i></button>
             <button type="button" data-mode="top3" aria-pressed="false"><span class="mode-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5z M3 12l9 5 9-5M3 16l9 5 9-5"/></svg></span><span class="mode-copy"><strong>Top 3</strong><small>Compare the winners</small></span><i class="radio"></i></button>
             <button type="button" data-mode="all" aria-pressed="false"><span class="mode-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg></span><span class="mode-copy"><strong>All 12 models</strong><small>Full comparison</small></span><i class="radio"></i></button>
           </div>
@@ -66,8 +70,8 @@
           <h2>Try an example</h2>
           <div class="example-list">
             <button type="button" data-prompt="Coffee before work"><span class="sample-icon warm"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h13v5a6 6 0 01-6 6H9a6 6 0 01-6-6z M16 9h2a3 3 0 010 6h-3M2 21h17M6 3v2M10 2v3"/></svg></span><span><small>English</small><strong>Coffee before work</strong></span></button>
-            <button type="button" data-prompt="دفعت فاتورة الإنترنت"><span class="sample-icon mint"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8a16 16 0 0120 0M5 12a11 11 0 0114 0M8 16a6 6 0 018 0M12 20h.01"/></svg></span><span><small>العربية</small><strong lang="ar" dir="rtl">دفعت فاتورة الإنترنت</strong></span></button>
-            <button type="button" data-prompt="طلبت pizza للبيت"><span class="sample-icon lilac"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21l5-18a23 23 0 0112 12z M8 7a19 19 0 019 9M10 12h.01M8 16h.01M13 15h.01"/></svg></span><span><small>Mixed</small><strong dir="rtl">طلبت pizza للبيت</strong></span></button>
+            <button type="button" data-prompt="دفعت عشرة عالبنزين وخمسة عالقهوة"><span class="sample-icon mint"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8a16 16 0 0120 0M5 12a11 11 0 0114 0M8 16a6 6 0 018 0M12 20h.01"/></svg></span><span><small>العربية</small><strong lang="ar" dir="rtl">دفعت عشرة عالبنزين وخمسة عالقهوة</strong></span></button>
+            <button type="button" data-prompt="دفعت 5 دولار عالقهوة و10 دولار عالـ taxi"><span class="sample-icon lilac"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21l5-18a23 23 0 0112 12z M8 7a19 19 0 019 9M10 12h.01M8 16h.01M13 15h.01"/></svg></span><span><small>Mixed</small><strong dir="rtl">دفعت 5 دولار عالقهوة و10 دولار عالـ taxi</strong></span></button>
           </div>
         </div>
       </div>
@@ -85,9 +89,9 @@
 </div>
 <dialog id="guide" aria-labelledby="guide-heading">
   <div class="guide-header"><div class="page-symbol"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1z M12 6v14"/></svg></div><button type="button" id="guide-close" class="icon-btn" aria-label="Close model guide"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-  <h2 id="guide-heading">Model guide</h2><p class="intro">Choose the view that fits your question.</p>
+  <h2 id="guide-heading">Model guide</h2><div class="guide-row"><b>Phase 5 pilot</b><p>Splits purchases and combines Unified with a neural classifier. Scores are experimental. Check every result.</p></div><p class="intro">Choose the view that fits your question.</p>
   <div class="guide-row"><b>Single model</b><p>Unified handles English, Arabic, and mixed notes. It flags confidence below 60% for review. You can also choose a language specialist.</p></div>
-  <div class="guide-row"><b>Multiple Unified</b><p>Separate purchases with a semicolon, a new line, or a new purchase verb. Each purchase gets its own Unified prediction.</p></div>
+  <div class="guide-row"><b>Multiple Unified</b><p>Describe several expenses in one message. Violet uses rules to separate purchases and find amounts before Unified predicts each category. Check corrections, shares and missing currencies. Use a new line or semicolon if a split looks wrong.</p></div>
   <div class="guide-row"><b>Top 3</b><p>Compare the deployed Linear SVM, Logistic Regression, and Hard Voting models on the same expense.</p></div>
   <div class="guide-row"><b>All 12 models</b><p>Inspect all trained candidates in validation rank order. Expand a prediction to see available evidence.</p></div>
   <details class="guide-models"><summary>View the model ranking</summary><div id="ranking"></div></details>

@@ -1,0 +1,9 @@
+{
+ "Bills":["broadband network fees","monthly wireless connection","internet service contract","utility arrears","residential gas and heat","shared building utilities","فاتورة اتصال منزلي","اشتراكات إنترنت فضائي","حزم بيانات الشبكة","مصروف الغاز للتدفئة","متأخرات فواتير","خدمات عامة للبناية"],
+ "Entertainment":["wildlife attraction admission","tickets for recreational parks","streaming films and series","video game purchases","stage and theatre shows","watching sports","زيارات الحدائق والمحميات","أماكن ترفيهية للحيوانات","دخول منتزه سياحي","تذاكر مسرح وحفلات","اشتراك ترفيهي للأفلام","مشاهدة مباريات"],
+ "Food":["fresh and pickled vegetables","bread and pastries","olives and cooking oil","sandwiches and cheese","fruit and nuts","pizza and takeaway","مخللات وخضراوات","مونة وكبيس","معجنات بالجبن","زيت وزيتون","فواكه موسمية","سندويشات ووجبات"],
+ "Health":["optical prescription","glasses for vision correction","rehabilitation aids","wound dressing supplies","diagnostic imaging","consultation with a physician","نظارات طبية للعين","أجهزة طبية مساعدة","مساند للمشي","علاج الجروح","فحوصات وصور طبية","زيارة عيادة طبيب"],
+ "Other":["staying in a hotel","travel lodging","dry cleaner service","washing clothes","babysitter and nursery fees","lock repair and duplication","إقامة في فندق","تكلفة المبيت","تنظيف الثياب والكي","مصاريف المغسلة","حضانة ورعاية الأطفال","صيانة أقفال ومفاتيح"],
+ "Shopping":["electric kitchen appliances","utensils for boiling water","cookware and frying pans","stationery supplies","clothing and denim","storage and organization products","أجهزة المطبخ الكهربائية","أباريق وغلايات للماء","قدور ومقالي للمطبخ","علب وصناديق منزلية","أدوات كتابة وقرطاسية","ملابس وبناطيل"],
+ "Transport":["vehicle parking fees","gasoline at filling station","booking a car ride","passenger ferry","aerial cable car ride","hired driver","مصاريف الوقود للسيارة","دفع أجرة موقف","تطبيق حجز سيارات","ركوب التلفريك","أجرة مشوار بالسيارة","نقل ركاب بالعبارات"]
+}

@@ -2,7 +2,9 @@
 
 ## Violet v3 expense studio
 
-**Multiple Unified** splits a note into ordered purchases and runs Unified on each segment. Try “Bought groceries, took a taxi, and purchased headphones”. For clearer boundaries, use a semicolon or a new line between purchases. The splitter combines recurring gaps between annotated events in the synthetic training split with English and Arabic purchase-verb rules. On the fixed synthetic test split it returned the annotated purchase count for 5,595/6,000 multi-purchase notes and 23,195/24,000 single-purchase notes. These counts measure segmentation length only. Each result includes its segment text and a review status. **Delete message** removes one turn and its results. **Clear current chat** clears all turns in that conversation after confirmation.
+**Multiple Unified** extracts ordered purchases from a note and runs the existing Unified classifier on each purchase phrase. Try “دفعت عشرة عالبنزين وخمسة عالقهوة وعشرين عالنت” or “We paid $30 for dinner but my share was $10”. The table shows each original clause, detected amount and predicted category. Expand the scores to see the text used by the classifier. Check missing currencies and ambiguous amounts. Separate purchases with a semicolon or new line if the rules miss a boundary. A message with only a recognized cancellation or no spend can return zero purchases.
+
+The [conversation dataset and evaluation](data/scaled/conversations_v3/README.md) describe 600,000 synthetic notes, annotation offsets, limitations and validation results. This change applies to the Violet v3 web chat and the `multiple` mode of `POST /api/analyze`. Single model and CSV batch analysis still expect one expense per note. **Delete message** removes one turn and its results. **Clear current chat** clears all turns in that conversation after confirmation.
 
 Run the third demo from the project root with the project virtual environment and saved model checkpoints.
 
@@ -23,8 +25,8 @@ expense scenarios: 100,000 Arabic, 100,000 English, and 100,000 Arabic–English
 There are 240,000 single-category descriptions and 60,000 descriptions containing two
 to four categories, with exact event spans and labels. The release includes language
 CSVs, annotated JSONL, provenance, fixed splits, a quality audit, and a training export.
-The current apps still predict one category; multi-category extraction requires a
-separate model/interface update. Existing datasets and model artifacts are preserved.
+Each classifier still predicts one category per input. The Multiple Unified web mode
+can run it on each extracted purchase. Existing datasets and model artifacts are preserved.
 
 Reproduce a new release directory or verify this one:
 

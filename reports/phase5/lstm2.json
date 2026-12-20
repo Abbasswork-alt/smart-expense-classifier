@@ -1,0 +1,444 @@
+{
+  "accuracy": 0.4604761904761905,
+  "macro_f1": 0.44370377783985415,
+  "seconds": 0.2974202000768855,
+  "labels": [
+    "Bills",
+    "Entertainment",
+    "Food",
+    "Health",
+    "Other",
+    "Shopping",
+    "Transport"
+  ],
+  "confusion": [
+    [
+      254,
+      14,
+      6,
+      0,
+      7,
+      15,
+      4
+    ],
+    [
+      4,
+      279,
+      8,
+      0,
+      0,
+      6,
+      3
+    ],
+    [
+      13,
+      187,
+      81,
+      2,
+      0,
+      15,
+      2
+    ],
+    [
+      0,
+      149,
+      3,
+      143,
+      0,
+      1,
+      4
+    ],
+    [
+      13,
+      200,
+      3,
+      20,
+      17,
+      15,
+      32
+    ],
+    [
+      5,
+      253,
+      5,
+      3,
+      0,
+      28,
+      6
+    ],
+    [
+      16,
+      93,
+      3,
+      4,
+      18,
+      1,
+      165
+    ]
+  ],
+  "class_report": {
+    "Bills": {
+      "precision": 0.8327868852459016,
+      "recall": 0.8466666666666667,
+      "f1-score": 0.8396694214876033,
+      "support": 300.0
+    },
+    "Entertainment": {
+      "precision": 0.2374468085106383,
+      "recall": 0.93,
+      "f1-score": 0.3783050847457627,
+      "support": 300.0
+    },
+    "Food": {
+      "precision": 0.7431192660550459,
+      "recall": 0.27,
+      "f1-score": 0.3960880195599022,
+      "support": 300.0
+    },
+    "Health": {
+      "precision": 0.8313953488372093,
+      "recall": 0.4766666666666667,
+      "f1-score": 0.6059322033898306,
+      "support": 300.0
+    },
+    "Other": {
+      "precision": 0.40476190476190477,
+      "recall": 0.056666666666666664,
+      "f1-score": 0.09941520467836257,
+      "support": 300.0
+    },
+    "Shopping": {
+      "precision": 0.345679012345679,
+      "recall": 0.09333333333333334,
+      "f1-score": 0.14698162729658792,
+      "support": 300.0
+    },
+    "Transport": {
+      "precision": 0.7638888888888888,
+      "recall": 0.55,
+      "f1-score": 0.6395348837209303,
+      "support": 300.0
+    },
+    "accuracy": 0.4604761904761905,
+    "macro avg": {
+      "precision": 0.5941540163778954,
+      "recall": 0.46047619047619054,
+      "f1-score": 0.44370377783985415,
+      "support": 2100.0
+    },
+    "weighted avg": {
+      "precision": 0.5941540163778954,
+      "recall": 0.4604761904761905,
+      "f1-score": 0.44370377783985426,
+      "support": 2100.0
+    }
+  },
+  "arabic": 0.43888497529684517,
+  "english": 0.4218946603843828,
+  "mixed": 0.465518103003034,
+  "v2": 0.41780881550248045,
+  "v3": 0.46617676815012293,
+  "ece_10_bins": 0.4152624309062958,
+  "high_confidence_errors": [
+    [
+      "a few days ago this payment was for a ferry ticket at the harbor ticket office",
+      "Transport",
+      "Entertainment",
+      0.9999324083328247
+    ],
+    [
+      "a few days ago اكتب عندك fees for authenticating a document at the notary's ofifce",
+      "Other",
+      "Entertainment",
+      0.9999256134033203
+    ],
+    [
+      "stationery for taking notes with my debit card a few days ago",
+      "Shopping",
+      "Entertainment",
+      0.9999074935913086
+    ],
+    [
+      "إيه وكمان a few days ago دفعت حصتي من كلفة an overnight guest room booking",
+      "Other",
+      "Entertainment",
+      0.9998860359191895
+    ],
+    [
+      "a few days ago I paid for a ticket for the harbor ferry using my credit card",
+      "Transport",
+      "Entertainment",
+      0.9998742341995239
+    ],
+    [
+      "a few days ago دفعت حق blank notebooks and pens",
+      "Shopping",
+      "Entertainment",
+      0.9998587369918823
+    ],
+    [
+      "on Saturday سجلي a one night hotel stay at a hotel near the airport",
+      "Other",
+      "Transport",
+      0.9997197985649109
+    ],
+    [
+      "let me think a few days ago I split the cost of a daycare attendance fee",
+      "Other",
+      "Entertainment",
+      0.9997043013572693
+    ],
+    [
+      "a few days ago I got charged for apples and bananas out of my own pocket",
+      "Food",
+      "Entertainment",
+      0.9996224641799927
+    ],
+    [
+      "two days ago my part of the cost of fees for authenticating a document in two payments",
+      "Other",
+      "Entertainment",
+      0.9996155500411987
+    ],
+    [
+      "paid for sterile wound bandages from my weekly budget during the holidays",
+      "Health",
+      "Entertainment",
+      0.9996083378791809
+    ],
+    [
+      "on Saturday the charge was for a nonstick saucepan at the kitchenware stall",
+      "Shopping",
+      "Entertainment",
+      0.9995684027671814
+    ],
+    [
+      "on Saturday اكتب عندك a ferry ticket at the harbor ticket office",
+      "Transport",
+      "Entertainment",
+      0.9995579123497009
+    ],
+    [
+      "نزللي a ticket for the habror ferry كاش two days ago",
+      "Transport",
+      "Entertainment",
+      0.9995536208152771
+    ],
+    [
+      "a few days ago سجل olive oil for cooikng بالدولار",
+      "Food",
+      "Entertainment",
+      0.999437153339386
+    ],
+    [
+      "إيه وكمان الخميس طلع علي حق حجز غرفة ضيوف لمبيت بالدولار",
+      "Other",
+      "Entertainment",
+      0.9993884563446045
+    ],
+    [
+      "on Thursday I spent some money on stationery for taking notes from the statoinery store",
+      "Shopping",
+      "Entertainment",
+      0.9993770718574524
+    ],
+    [
+      "يعني a few days ago زيد corrective spectacles",
+      "Health",
+      "Entertainment",
+      0.9993708729743958
+    ],
+    [
+      "late last night I got chraged for a hotel room for one night at a hotel near the airport",
+      "Other",
+      "Transport",
+      0.9992924928665161
+    ],
+    [
+      "حسبلي غرفة فندق لليلة بالأعياد نقدي",
+      "Other",
+      "Entertainment",
+      0.999258816242218
+    ],
+    [
+      "two days ago أنا اللي دفعت حق a gondola lift ticket من جيبتي",
+      "Transport",
+      "Entertainment",
+      0.9992573857307434
+    ],
+    [
+      "سجلي قرطاسية لتدوين الملاحظات بمساعدة أهلي الخميس",
+      "Shopping",
+      "Entertainment",
+      0.9992419481277466
+    ],
+    [
+      "two days ago that was for sterile wound bandages with some help from my family",
+      "Health",
+      "Entertainment",
+      0.9992145299911499
+    ],
+    [
+      "دفعت بدل gauze and meidcal tape من مصروف الاسبوع on Thursday",
+      "Health",
+      "Entertainment",
+      0.9991626739501953
+    ],
+    [
+      "بطاقة عبور بعبارة المرفأ بالدولار",
+      "Transport",
+      "Entertainment",
+      0.9990059733390808
+    ],
+    [
+      "طلع علي حق بطاقة عبور بعبارة المرفأ من شي تلات أيام",
+      "Transport",
+      "Entertainment",
+      0.9989894032478333
+    ],
+    [
+      "السبت دفعت تكلفة دفاتر فارغة وأقلام من المكتبة",
+      "Shopping",
+      "Entertainment",
+      0.9989767074584961
+    ],
+    [
+      "هالمسا spent money on بدل خدمة كاتب عدل بمكتب كاتب العدل",
+      "Other",
+      "Entertainment",
+      0.9989725351333618
+    ],
+    [
+      "سجلي بطاقة عبور بعبارة المرفأ السبت من مصروف الأسبوع",
+      "Transport",
+      "Entertainment",
+      0.9989691972732544
+    ],
+    [
+      "من يومين ساهمت بـ ٥ دولار كرمال حجز غرفة ضيوف لمبيت",
+      "Other",
+      "Entertainment",
+      0.9989401698112488
+    ],
+    [
+      "over lunch هيدا المبلغ مقابل a ticket for the harbor ferry at the harbor ticket ofifce",
+      "Transport",
+      "Entertainment",
+      0.9989190101623535
+    ],
+    [
+      "قدر ما بيلزق بالأعياد من جيبتي",
+      "Shopping",
+      "Entertainment",
+      0.9988545179367065
+    ],
+    [
+      "دفعت 18 USD على gas",
+      "Transport",
+      "Bills",
+      0.9988263249397278
+    ],
+    [
+      "add a tin of olive oil a few days ago in cash",
+      "Food",
+      "Entertainment",
+      0.9988104104995728
+    ],
+    [
+      "الخميس the charge was for غلاية كهربائية من متجر الأجهزة المنزلية",
+      "Shopping",
+      "Entertainment",
+      0.9987754225730896
+    ],
+    [
+      "السبت ساهمت بـ ٢٠ دولار كرمال غرفة فندق لليلة",
+      "Other",
+      "Entertainment",
+      0.9987537860870361
+    ],
+    [
+      "بالأعياد ساهمت بـ ٥ دولار كرمال غرفة فندق لليلة",
+      "Other",
+      "Entertainment",
+      0.9987537860870361
+    ],
+    [
+      "من شي تلات أيام I split the cost of شورت جينز in Lebanese pounds",
+      "Shopping",
+      "Entertainment",
+      0.9987030029296875
+    ],
+    [
+      "a few days ago I paid for jeans by card",
+      "Shopping",
+      "Entertainment",
+      0.9986875653266907
+    ],
+    [
+      "a few days ago log crutches in two payments",
+      "Health",
+      "Entertainment",
+      0.9986605644226074
+    ],
+    [
+      "during the holidays زيد a loaf of brown bread at the neighborhood bakery",
+      "Food",
+      "Entertainment",
+      0.9986145496368408
+    ],
+    [
+      "um log a ticket for the harbor ferry in cash",
+      "Transport",
+      "Entertainment",
+      0.998599112033844
+    ],
+    [
+      "ايه وكمان بالاعياد دفعت علي دفاتر فارغة واقلام",
+      "Shopping",
+      "Entertainment",
+      0.9985766410827637
+    ],
+    [
+      "من شي تلات أيام نزللي تنكة زيت زيتون",
+      "Food",
+      "Entertainment",
+      0.998572826385498
+    ],
+    [
+      "um I got charged for a document notraization fee a few days ago",
+      "Other",
+      "Entertainment",
+      0.9985554814338684
+    ],
+    [
+      "الخميس حسبلي تذكرة عبارة من مكتب تذاكر المرفأ",
+      "Transport",
+      "Entertainment",
+      0.9985150694847107
+    ],
+    [
+      "سجلي kaak a few days ago",
+      "Food",
+      "Entertainment",
+      0.9984917640686035
+    ],
+    [
+      "on Thursday I split the cost of a frying pan with my own money",
+      "Shopping",
+      "Entertainment",
+      0.9983300566673279
+    ],
+    [
+      "before my shift that was for a pack of writing pads from the stationery store",
+      "Shopping",
+      "Entertainment",
+      0.9982520937919617
+    ],
+    [
+      "طيب يعني during the holidays دفعت تكلفة a bottle of cooking oil",
+      "Food",
+      "Bills",
+      0.9982277750968933
+    ]
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "classes": [
+    "Bills",
+    "Entertainment",
+    "Food",
+    "Health",
+    "Other",
+    "Shopping",
+    "Transport"
+  ],
+  "purchases": 3120000,
+  "pairs": 9869,
+  "features": "Frozen multilingual ONNX + centered +/- channels or train PCA32",
+  "seed": 42
+}

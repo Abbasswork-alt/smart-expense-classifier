@@ -1,0 +1,62 @@
+{
+  "seed": 20261218,
+  "per_language": 1000000,
+  "origin": "synthetic",
+  "concepts": 189,
+  "files": {
+    "arabic": {
+      "counts": {
+        "train:1": 640000,
+        "train:2": 96000,
+        "train:3": 48000,
+        "train:4": 16000,
+        "validation:1": 80000,
+        "validation:2": 12000,
+        "validation:3": 6000,
+        "validation:4": 2000,
+        "test:1": 80000,
+        "test:2": 12000,
+        "test:3": 6000,
+        "test:4": 2000
+      },
+      "retries": 146368,
+      "sha256": "d77f9b517abf16effa856cbea7891248249ccad4e725a1a1718f18eb50e5f457"
+    },
+    "english": {
+      "counts": {
+        "train:1": 640000,
+        "train:2": 96000,
+        "train:3": 48000,
+        "train:4": 16000,
+        "validation:1": 80000,
+        "validation:2": 12000,
+        "validation:3": 6000,
+        "validation:4": 2000,
+        "test:1": 80000,
+        "test:2": 12000,
+        "test:3": 6000,
+        "test:4": 2000
+      },
+      "retries": 126799,
+      "sha256": "19274069846423b3d0acac1c9acb42f381de2794b1ee0a761ee85c957cd64d55"
+    },
+    "mixed": {
+      "counts": {
+        "train:1": 640000,
+        "train:2": 96000,
+        "train:3": 48000,
+        "train:4": 16000,
+        "validation:1": 80000,
+        "validation:2": 12000,
+        "validation:3": 6000,
+        "validation:4": 2000,
+        "test:1": 80000,
+        "test:2": 12000,
+        "test:3": 6000,
+        "test:4": 2000
+      },
+      "retries": 114630,
+      "sha256": "7e36427b4ce5f6f1aa6398e859009c58c69529a5bcd6bfbbc11df573b7c2bcfc"
+    }
+  }
+}

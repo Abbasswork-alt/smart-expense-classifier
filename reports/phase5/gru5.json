@@ -1,0 +1,444 @@
+{
+  "accuracy": 0.5566666666666666,
+  "macro_f1": 0.5507549157231848,
+  "seconds": 0.14623569999821484,
+  "labels": [
+    "Bills",
+    "Entertainment",
+    "Food",
+    "Health",
+    "Other",
+    "Shopping",
+    "Transport"
+  ],
+  "confusion": [
+    [
+      286,
+      0,
+      0,
+      0,
+      14,
+      0,
+      0
+    ],
+    [
+      48,
+      170,
+      4,
+      0,
+      60,
+      8,
+      10
+    ],
+    [
+      26,
+      0,
+      120,
+      3,
+      131,
+      15,
+      5
+    ],
+    [
+      2,
+      0,
+      19,
+      144,
+      127,
+      7,
+      1
+    ],
+    [
+      7,
+      20,
+      21,
+      5,
+      223,
+      14,
+      10
+    ],
+    [
+      22,
+      1,
+      42,
+      5,
+      204,
+      24,
+      2
+    ],
+    [
+      32,
+      17,
+      9,
+      0,
+      35,
+      5,
+      202
+    ]
+  ],
+  "class_report": {
+    "Bills": {
+      "precision": 0.6761229314420804,
+      "recall": 0.9533333333333334,
+      "f1-score": 0.7911479944674965,
+      "support": 300.0
+    },
+    "Entertainment": {
+      "precision": 0.8173076923076923,
+      "recall": 0.5666666666666667,
+      "f1-score": 0.6692913385826772,
+      "support": 300.0
+    },
+    "Food": {
+      "precision": 0.5581395348837209,
+      "recall": 0.4,
+      "f1-score": 0.46601941747572817,
+      "support": 300.0
+    },
+    "Health": {
+      "precision": 0.9171974522292994,
+      "recall": 0.48,
+      "f1-score": 0.6301969365426696,
+      "support": 300.0
+    },
+    "Other": {
+      "precision": 0.28085642317380355,
+      "recall": 0.7433333333333333,
+      "f1-score": 0.4076782449725777,
+      "support": 300.0
+    },
+    "Shopping": {
+      "precision": 0.3287671232876712,
+      "recall": 0.08,
+      "f1-score": 0.128686327077748,
+      "support": 300.0
+    },
+    "Transport": {
+      "precision": 0.8782608695652174,
+      "recall": 0.6733333333333333,
+      "f1-score": 0.7622641509433963,
+      "support": 300.0
+    },
+    "accuracy": 0.5566666666666666,
+    "macro avg": {
+      "precision": 0.6366645752699265,
+      "recall": 0.5566666666666666,
+      "f1-score": 0.5507549157231848,
+      "support": 2100.0
+    },
+    "weighted avg": {
+      "precision": 0.6366645752699265,
+      "recall": 0.5566666666666666,
+      "f1-score": 0.5507549157231848,
+      "support": 2100.0
+    }
+  },
+  "arabic": 0.5506260900599502,
+  "english": 0.546605756968962,
+  "mixed": 0.5495125338022139,
+  "v2": 0.536537714207505,
+  "v3": 0.5601001990307981,
+  "ece_10_bins": 0.32614433765411377,
+  "high_confidence_errors": [
+    [
+      "من شي تلات ايام ساهمت بـ خمس دولارات كرمال خيار مكبوس",
+      "Food",
+      "Other",
+      0.9999804496765137
+    ],
+    [
+      "من شي تلات أيام أنا اللي دفعت حق بيتزا جبنة نقدي",
+      "Food",
+      "Other",
+      0.9999736547470093
+    ],
+    [
+      "من شي تلات أيام I split the cost of شورت جينز in Lebanese pounds",
+      "Shopping",
+      "Other",
+      0.999963641166687
+    ],
+    [
+      "on Saturday سجلي a one night hotel stay at a hotel near the airport",
+      "Other",
+      "Transport",
+      0.9999479055404663
+    ],
+    [
+      "stationery for taking notes with my debit card a few days ago",
+      "Shopping",
+      "Other",
+      0.9999456405639648
+    ],
+    [
+      "من شي تلات أيام paid for بيتزا جبنة in Lebanese pounds",
+      "Food",
+      "Other",
+      0.9999198913574219
+    ],
+    [
+      "دفعت حق علب تخزين بلاستيك بالبطاقة من شي تلات ايام",
+      "Shopping",
+      "Other",
+      0.9998856782913208
+    ],
+    [
+      "I split the cost of علب تخزين بلاستيك من شي تلات أيام from my weekly budget",
+      "Shopping",
+      "Other",
+      0.999879002571106
+    ],
+    [
+      "I paid for a nonstick saucepan in two payments during the holidays",
+      "Shopping",
+      "Other",
+      0.9998471736907959
+    ],
+    [
+      "on Saturday the charge was for a nonstick saucepan at the kitchenware stall",
+      "Shopping",
+      "Other",
+      0.9998339414596558
+    ],
+    [
+      "من شي تلات أيام حسبلي غلاية كهربائية بمساعدة أهلي",
+      "Shopping",
+      "Other",
+      0.999823272228241
+    ],
+    [
+      "my part of the cost of كرت لعب مسبق الدفع للأركيد بطريقي عالبيت in Lebanese pounds",
+      "Entertainment",
+      "Bills",
+      0.999817430973053
+    ],
+    [
+      "طلع علي حق كرت لعب مسبق الدفع للأركيد من مصرياتي هالمسا",
+      "Entertainment",
+      "Bills",
+      0.9997610449790955
+    ],
+    [
+      "on Thursday I spent some money on stationery for taking notes from the statoinery store",
+      "Shopping",
+      "Other",
+      0.9997536540031433
+    ],
+    [
+      "يعني a few days ago زيد corrective spectacles",
+      "Health",
+      "Other",
+      0.9997521042823792
+    ],
+    [
+      "استنى شوي هيدي الدفعة كرمال لعبة كمبيوتر جديدة بمساعدة أهلي",
+      "Entertainment",
+      "Shopping",
+      0.9997175335884094
+    ],
+    [
+      "a few days ago log crutches in two payments",
+      "Health",
+      "Other",
+      0.9997108578681946
+    ],
+    [
+      "on Thursday I split the cost of a frying pan with my own money",
+      "Shopping",
+      "Other",
+      0.9997099041938782
+    ],
+    [
+      "a few days ago دفعت حق blank notebooks and pens",
+      "Shopping",
+      "Other",
+      0.9997081160545349
+    ],
+    [
+      "on Thursday I chipped in for stackable storage bins out of my own pocket",
+      "Shopping",
+      "Other",
+      0.9996637105941772
+    ],
+    [
+      "بالأعياد طلع علي حق شاش معقم للجروح من قسم المستلزمات الطبية",
+      "Health",
+      "Other",
+      0.9995145797729492
+    ],
+    [
+      "oh and I split the cost of كرت لعب مسبق الدفع للاركيد قبل دوامي",
+      "Entertainment",
+      "Bills",
+      0.9995065927505493
+    ],
+    [
+      "هيدي الدفعة كرمال قرطاسية لتدوين الملاحظات من شي تلات أيام على دفعتين",
+      "Shopping",
+      "Other",
+      0.9994595646858215
+    ],
+    [
+      "دفعت حق زيت زيتون للطبخ نقدي من شي تلات أيام",
+      "Food",
+      "Other",
+      0.9994586110115051
+    ],
+    [
+      "a few days ago I paid for jeans by card",
+      "Shopping",
+      "Other",
+      0.9994503855705261
+    ],
+    [
+      "paid for plsatic storage boxes in dollars",
+      "Shopping",
+      "Other",
+      0.9994367957115173
+    ],
+    [
+      "قبل دوامي دفعت بدل جينز أزرق على دفعتين",
+      "Shopping",
+      "Other",
+      0.9994353652000427
+    ],
+    [
+      "I chipped in for a vegetable pizza before my shift with some help from my family",
+      "Food",
+      "Other",
+      0.9994331002235413
+    ],
+    [
+      "a few days ago نزللي a basket of fresh fruit from the fruit seller",
+      "Food",
+      "Other",
+      0.9993927478790283
+    ],
+    [
+      "سجلي شاش ولاصق طبي نقدي من شي تلات أيام",
+      "Health",
+      "Other",
+      0.9993889331817627
+    ],
+    [
+      "دفعت علي an electric ketlte during the holidays علي دفعتين",
+      "Shopping",
+      "Other",
+      0.999376118183136
+    ],
+    [
+      "wait I forgot on Saturday paid my share for stackable storage bins in dollars",
+      "Shopping",
+      "Other",
+      0.9993450045585632
+    ],
+    [
+      "خليني اتذكر هالمسا دفعت حصتي من كلفة كرت لعب مسبق الدفع للأركيد بالدولار",
+      "Entertainment",
+      "Bills",
+      0.9993365406990051
+    ],
+    [
+      "بصراحة من شي تلات أيام حط عندك طنجرة ستانلس",
+      "Shopping",
+      "Other",
+      0.9993318915367126
+    ],
+    [
+      "من شي تلات أيام نزللي تنكة زيت زيتون",
+      "Food",
+      "Other",
+      0.9993047714233398
+    ],
+    [
+      "this evening put down olive oil for cooking out of my own pocket",
+      "Food",
+      "Bills",
+      0.9992780089378357
+    ],
+    [
+      "oh right a few days ago log gasoline by card",
+      "Transport",
+      "Other",
+      0.9992352724075317
+    ],
+    [
+      "قصدي من يومين حط عندك رصيد ماكينات تسلية باللبناني",
+      "Entertainment",
+      "Bills",
+      0.999228835105896
+    ],
+    [
+      "I chipped in for a nonstick saucepan on Thursday out of my own pocket",
+      "Shopping",
+      "Other",
+      0.9991907477378845
+    ],
+    [
+      "دفعت بدل gauze and meidcal tape من مصروف الاسبوع on Thursday",
+      "Health",
+      "Other",
+      0.999180018901825
+    ],
+    [
+      "دفعت مصاري مقابل مشاية طبية من شي تلات أيام باللبناني",
+      "Health",
+      "Other",
+      0.9991517066955566
+    ],
+    [
+      "هيدي الدفعة كرمال رصيد ماكينات تسلية من يومين",
+      "Entertainment",
+      "Bills",
+      0.9990752935409546
+    ],
+    [
+      "من يومين نزللي شاش معقم للجروح من قسم المستلزمات الطبية",
+      "Health",
+      "Other",
+      0.9990702271461487
+    ],
+    [
+      "سجلي kaak a few days ago",
+      "Food",
+      "Other",
+      0.999007523059845
+    ],
+    [
+      "إيه السبت حسبلي علب تخزين بلاستيك من جيبتي",
+      "Shopping",
+      "Other",
+      0.9989786148071289
+    ],
+    [
+      "آه صح دفعت بدل a frying pan on Saturday",
+      "Shopping",
+      "Other",
+      0.9989542961120605
+    ],
+    [
+      "يعني on Saturday انا اللي دفعت حق blank notbeooks and pens",
+      "Shopping",
+      "Other",
+      0.9988021850585938
+    ],
+    [
+      "دفعت حصتي من كلفة كرت لعب مسبق الدفع للأركيد من حسابي",
+      "Entertainment",
+      "Bills",
+      0.9987961053848267
+    ],
+    [
+      "let me think add a bottle of cooking oil before my shift",
+      "Food",
+      "Bills",
+      0.9987499713897705
+    ],
+    [
+      "on Thursday I put ten bucks toward stacakble storage bins",
+      "Shopping",
+      "Other",
+      0.9987133741378784
+    ]
+  ]
+}

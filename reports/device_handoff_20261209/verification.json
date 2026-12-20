@@ -1,0 +1,251 @@
+{
+  "basic_api": [
+    {
+      "text": "paid the electricity bill",
+      "status": 200,
+      "category": "Bills",
+      "confidence": 0.867309033870697
+    },
+    {
+      "text": "دفعت فاتورة الإنترنت",
+      "status": 200,
+      "category": "Bills",
+      "confidence": 0.9991949200630188
+    },
+    {
+      "text": "طلبت pizza للبيت",
+      "status": 200,
+      "category": "Food",
+      "confidence": 0.8819549083709717
+    }
+  ],
+  "basic_api_invalid_inputs": "passed",
+  "comparison": {
+    "models": [
+      "Linear SVM",
+      "Logistic Regression",
+      "Voting (Hard)"
+    ],
+    "sample_results": {
+      "results": [
+        {
+          "model": "Linear SVM",
+          "category": "Food",
+          "confidence": 0.8238139196288076,
+          "score_type": "Estimated probability",
+          "words": [
+            "pizza"
+          ],
+          "scores": {
+            "Bills": 0.01215401614041668,
+            "Entertainment": 0.00024464424013181024,
+            "Food": 0.8238139196288076,
+            "Health": 3.015918960746272e-06,
+            "Other": 0.0016010753747710135,
+            "Shopping": 0.16215832294064328,
+            "Transport": 2.5005756268914892e-05
+          }
+        },
+        {
+          "model": "Logistic Regression",
+          "category": "Food",
+          "confidence": 0.8923640847206116,
+          "score_type": "Estimated probability",
+          "words": [
+            "pizza"
+          ],
+          "scores": {
+            "Bills": 0.015648575499653816,
+            "Entertainment": 0.008990333415567875,
+            "Food": 0.8923640847206116,
+            "Health": 0.010485523380339146,
+            "Other": 0.00894678384065628,
+            "Shopping": 0.0577877014875412,
+            "Transport": 0.005777075421065092
+          }
+        },
+        {
+          "model": "Voting (Hard)",
+          "category": "Food",
+          "confidence": 1.0,
+          "score_type": "Vote share",
+          "words": [
+            "pizza"
+          ],
+          "scores": {
+            "Bills": 0.0,
+            "Entertainment": 0.0,
+            "Food": 1.0,
+            "Health": 0.0,
+            "Other": 0.0,
+            "Shopping": 0.0,
+            "Transport": 0.0
+          }
+        }
+      ]
+    }
+  },
+  "violet_catalog": {
+    "candidates": 12,
+    "all_checkpoints_available": true,
+    "modes": [
+      {
+        "id": "multiple",
+        "name": "Multiple Unified",
+        "available": true
+      },
+      {
+        "id": "unified",
+        "name": "Unified",
+        "available": true
+      },
+      {
+        "id": "top3",
+        "name": "Top 3 models",
+        "available": true
+      },
+      {
+        "id": "all",
+        "name": "All 12 models",
+        "available": true
+      },
+      {
+        "id": "english",
+        "name": "English",
+        "available": true
+      },
+      {
+        "id": "arabic",
+        "name": "Arabic",
+        "available": true
+      },
+      {
+        "id": "mixed",
+        "name": "Arabic + English",
+        "available": true
+      }
+    ]
+  },
+  "violet_unified": {
+    "result_count": 1
+  },
+  "violet_english": {
+    "result_count": 1
+  },
+  "violet_arabic": {
+    "result_count": 1
+  },
+  "violet_mixed": {
+    "result_count": 1
+  },
+  "violet_top3": {
+    "result_count": 3
+  },
+  "violet_all": {
+    "result_count": 12
+  },
+  "multiple_example": {
+    "mode": "multiple",
+    "results": [
+      {
+        "name": "Purchase 1",
+        "category": "Food",
+        "score": 0.8712954521179199,
+        "score_kind": "Estimated probability",
+        "words": [
+          "groceries"
+        ],
+        "scores": {
+          "Bills": 0.005472005810588598,
+          "Entertainment": 0.015313520096242428,
+          "Food": 0.8712954521179199,
+          "Health": 0.012998685240745544,
+          "Other": 0.014582077972590923,
+          "Shopping": 0.07180839031934738,
+          "Transport": 0.00852980837225914
+        },
+        "review": {
+          "status": "Accepted",
+          "reason": ""
+        },
+        "error": null,
+        "description": "Bought groceries"
+      },
+      {
+        "name": "Purchase 2",
+        "category": "Transport",
+        "score": 0.4963814914226532,
+        "score_kind": "Estimated probability",
+        "words": [
+          "taxi"
+        ],
+        "scores": {
+          "Bills": 0.020487135276198387,
+          "Entertainment": 0.08227803558111191,
+          "Food": 0.19389225542545319,
+          "Health": 0.0520482212305069,
+          "Other": 0.04737572744488716,
+          "Shopping": 0.10753712803125381,
+          "Transport": 0.4963814914226532
+        },
+        "review": {
+          "status": "Needs review",
+          "reason": "Confidence below 60%"
+        },
+        "error": null,
+        "description": "took a taxi"
+      },
+      {
+        "name": "Purchase 3",
+        "category": "Shopping",
+        "score": 0.6013132929801941,
+        "score_kind": "Estimated probability",
+        "words": [
+          "headphones",
+          "purchased"
+        ],
+        "scores": {
+          "Bills": 0.03849085420370102,
+          "Entertainment": 0.08455348014831543,
+          "Food": 0.03901379182934761,
+          "Health": 0.11662664264440536,
+          "Other": 0.09139566123485565,
+          "Shopping": 0.6013132929801941,
+          "Transport": 0.02860630676150322
+        },
+        "review": {
+          "status": "Accepted",
+          "reason": ""
+        },
+        "error": null,
+        "description": "purchased headphones"
+      }
+    ]
+  },
+  "batch_csv_preservation": "passed: leading-zero ID, existing confidence, blank review",
+  "date": "2026-12-09",
+  "scope": "in-process Starlette TestClient and saved models; no new browser or Android-device run",
+  "unit_tests": {
+    "passed": 7,
+    "command": "python -m unittest discover -s tests -p 'test_*.py'"
+  },
+  "pip_check": "No broken requirements found.",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "streamlit": "1.67.0",
+    "starlette": "1.10.0",
+    "uvicorn": "0.54.0",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.7.0",
+    "catboost": "1.2.10",
+    "onnxruntime": "1.32.0",
+    "tokenizers": "0.23.3",
+    "ai-edge-litert": "2.4.0",
+    "flatbuffers": "25.12.19"
+  },
+  "elapsed_s": 12.791590599999836
+}

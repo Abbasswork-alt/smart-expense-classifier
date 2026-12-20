@@ -1,0 +1,20 @@
+training 9869 distinct phrase/label pairs 3120000
+06:34:40 saved and reloaded naive_bayes
+06:34:49 saved and reloaded logistic_regression
+06:35:06 saved and reloaded linear_svm
+06:35:06 saved and reloaded voting_soft
+06:35:06 saved and reloaded voting_hard
+fitting random_forest
+06:35:15 saved and reloaded random_forest
+fitting lightgbm
+06:36:26 saved and reloaded lightgbm
+fitting xgboost
+06:36:53 saved and reloaded xgboost
+fitting catboost
+06:37:02 saved and reloaded catboost
+fitting bagging
+06:38:04 saved and reloaded bagging
+fitting adaboost
+06:38:16 saved and reloaded adaboost
+fitting gradient_boosting
+06:38:23 saved and reloaded gradient_boosting

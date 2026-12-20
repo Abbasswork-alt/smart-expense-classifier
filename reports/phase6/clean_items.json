@@ -1,0 +1,2027 @@
+{
+  "english": {
+    "macro_f1": 0.7384665221399915,
+    "items": [
+      [
+        "labneh wrap",
+        "Food",
+        "Health"
+      ],
+      [
+        "lentil soup",
+        "Food",
+        "Food"
+      ],
+      [
+        "roasted chickpeas",
+        "Food",
+        "Food"
+      ],
+      [
+        "cherry tomatoes",
+        "Food",
+        "Food"
+      ],
+      [
+        "date cookies",
+        "Food",
+        "Food"
+      ],
+      [
+        "pomegranate molasses",
+        "Food",
+        "Other"
+      ],
+      [
+        "grape leaves",
+        "Food",
+        "Food"
+      ],
+      [
+        "fresh thyme",
+        "Food",
+        "Food"
+      ],
+      [
+        "orange blossom water",
+        "Food",
+        "Bills"
+      ],
+      [
+        "almond milk",
+        "Food",
+        "Food"
+      ],
+      [
+        "frozen peas",
+        "Food",
+        "Food"
+      ],
+      [
+        "canned tuna",
+        "Food",
+        "Food"
+      ],
+      [
+        "smoked turkey slices",
+        "Food",
+        "Food"
+      ],
+      [
+        "carob juice",
+        "Food",
+        "Food"
+      ],
+      [
+        "cheese rolls",
+        "Food",
+        "Food"
+      ],
+      [
+        "stuffed zucchini",
+        "Food",
+        "Food"
+      ],
+      [
+        "sesame paste",
+        "Food",
+        "Health"
+      ],
+      [
+        "beef skewers",
+        "Food",
+        "Food"
+      ],
+      [
+        "artichoke hearts",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "rice pudding",
+        "Food",
+        "Food"
+      ],
+      [
+        "wireless mouse",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "oven mitts",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "shower curtain",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "extension cord",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "laundry basket",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "bicycle helmet",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "cotton pillowcases",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "travel adapter",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "stainless steel thermos",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "silicone spatula",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "electric toothbrush",
+        "Shopping",
+        "Bills"
+      ],
+      [
+        "bluetooth speaker",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "reusable shopping bag",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "measuring tape",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "phone screen protector",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "portable fan",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "bedside lamp",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "yoga mat",
+        "Shopping",
+        "Health"
+      ],
+      [
+        "glass vase",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "electric kettle filter",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "shoe polishing service",
+        "Other",
+        "Other"
+      ],
+      [
+        "passport renewal",
+        "Other",
+        "Other"
+      ],
+      [
+        "translation fee",
+        "Other",
+        "Other"
+      ],
+      [
+        "watch repair",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "sewing alterations",
+        "Other",
+        "Other"
+      ],
+      [
+        "pet grooming",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "wedding gift money",
+        "Other",
+        "Other"
+      ],
+      [
+        "math tutoring",
+        "Other",
+        "Other"
+      ],
+      [
+        "apartment deposit",
+        "Other",
+        "Other"
+      ],
+      [
+        "parcel postage",
+        "Other",
+        "Other"
+      ],
+      [
+        "bank transfer fee",
+        "Other",
+        "Other"
+      ],
+      [
+        "sofa cleaning service",
+        "Other",
+        "Other"
+      ],
+      [
+        "pest control service",
+        "Other",
+        "Bills"
+      ],
+      [
+        "visa application fee",
+        "Other",
+        "Other"
+      ],
+      [
+        "babysitter wages",
+        "Other",
+        "Bills"
+      ],
+      [
+        "plumber visit",
+        "Other",
+        "Health"
+      ],
+      [
+        "lost card replacement fee",
+        "Other",
+        "Other"
+      ],
+      [
+        "funeral contribution",
+        "Other",
+        "Other"
+      ],
+      [
+        "moving company",
+        "Other",
+        "Other"
+      ],
+      [
+        "photocopying documents",
+        "Other",
+        "Other"
+      ],
+      [
+        "airport shuttle fare",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "round trip bus pass",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "scooter hire",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "carpool contribution",
+        "Transport",
+        "Other"
+      ],
+      [
+        "train pass",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "valet fee",
+        "Transport",
+        "Other"
+      ],
+      [
+        "shared cab ride",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "highway toll",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "bike rental",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "airport bus ticket",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "return flight",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "fuel refill",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "night bus ride",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "electric car charging",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "water taxi fare",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "commuter van pass",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "parking meter",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "ride to university",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "landline rental",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "prepaid data bundle",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "municipal water fees",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "generator amperage fee",
+        "Bills",
+        "Other"
+      ],
+      [
+        "fiber connection bill",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "mobile top up",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "roaming package",
+        "Bills",
+        "Other"
+      ],
+      [
+        "monthly sewage charge",
+        "Bills",
+        "Other"
+      ],
+      [
+        "building power dues",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "water meter charge",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "postpaid mobile bill",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "home broadband renewal",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "monthly waste collection",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "electricity arrears",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "extra gigabytes",
+        "Bills",
+        "Shopping"
+      ],
+      [
+        "hotspot subscription",
+        "Bills",
+        "Other"
+      ],
+      [
+        "water supply bill",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "phone line renewal",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "off peak power bill",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "monthly heating fee",
+        "Bills",
+        "Other"
+      ],
+      [
+        "orthodontic adjustment",
+        "Health",
+        "Other"
+      ],
+      [
+        "ultrasound scan",
+        "Health",
+        "Health"
+      ],
+      [
+        "hearing test",
+        "Health",
+        "Health"
+      ],
+      [
+        "allergy tablets",
+        "Health",
+        "Shopping"
+      ],
+      [
+        "insulin pen",
+        "Health",
+        "Health"
+      ],
+      [
+        "root canal treatment",
+        "Health",
+        "Health"
+      ],
+      [
+        "migraine medication",
+        "Health",
+        "Health"
+      ],
+      [
+        "ankle brace",
+        "Health",
+        "Shopping"
+      ],
+      [
+        "cardiology visit",
+        "Health",
+        "Health"
+      ],
+      [
+        "cough syrup",
+        "Health",
+        "Shopping"
+      ],
+      [
+        "hospital copay",
+        "Health",
+        "Health"
+      ],
+      [
+        "thyroid lab work",
+        "Health",
+        "Health"
+      ],
+      [
+        "flu vaccine",
+        "Health",
+        "Health"
+      ],
+      [
+        "prescription lenses",
+        "Health",
+        "Health"
+      ],
+      [
+        "physio session",
+        "Health",
+        "Health"
+      ],
+      [
+        "antiseptic ointment",
+        "Health",
+        "Health"
+      ],
+      [
+        "pediatric consultation",
+        "Health",
+        "Health"
+      ],
+      [
+        "wrist splint",
+        "Health",
+        "Food"
+      ],
+      [
+        "escape room entry",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "bowling round",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "museum admission",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "karaoke night",
+        "Entertainment",
+        "Other"
+      ],
+      [
+        "music festival pass",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "standup show",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "playstation subscription",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "water park entry",
+        "Entertainment",
+        "Bills"
+      ],
+      [
+        "dance performance ticket",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "podcast subscription",
+        "Entertainment",
+        "Other"
+      ],
+      [
+        "puppet show",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "amusement rides",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "comedy club entry",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "game expansion pack",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "live jazz show",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "circus admission",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "karting session",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "outdoor film screening",
+        "Entertainment",
+        "Entertainment"
+      ]
+    ]
+  },
+  "lebanese_arabic": {
+    "macro_f1": 0.768527736297771,
+    "items": [
+      [
+        "سندويشة لبنة",
+        "Food",
+        "Food"
+      ],
+      [
+        "شوربة عدس",
+        "Food",
+        "Food"
+      ],
+      [
+        "قضامة",
+        "Food",
+        "Other"
+      ],
+      [
+        "بندورة كرزية",
+        "Food",
+        "Food"
+      ],
+      [
+        "معمول تمر",
+        "Food",
+        "Food"
+      ],
+      [
+        "دبس رمان",
+        "Food",
+        "Food"
+      ],
+      [
+        "ورق عنب",
+        "Food",
+        "Food"
+      ],
+      [
+        "زعتر أخضر",
+        "Food",
+        "Food"
+      ],
+      [
+        "مي زهر",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "حليب لوز",
+        "Food",
+        "Food"
+      ],
+      [
+        "بازيلا مثلجة",
+        "Food",
+        "Food"
+      ],
+      [
+        "علبة طون",
+        "Food",
+        "Food"
+      ],
+      [
+        "شرحات حبش",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "عصير خروب",
+        "Food",
+        "Food"
+      ],
+      [
+        "رقاقات جبنة",
+        "Food",
+        "Food"
+      ],
+      [
+        "كوسا محشي",
+        "Food",
+        "Food"
+      ],
+      [
+        "طحينة",
+        "Food",
+        "Food"
+      ],
+      [
+        "شقف مشوية",
+        "Food",
+        "Food"
+      ],
+      [
+        "قلوب أرضي شوكي",
+        "Food",
+        "Food"
+      ],
+      [
+        "رز بحليب",
+        "Food",
+        "Food"
+      ],
+      [
+        "ماوس لاسلكي",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "كفوف فرن",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "برداية حمام",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "وصلة كهربا",
+        "Shopping",
+        "Bills"
+      ],
+      [
+        "سلة غسيل",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "خوذة بسكليت",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "وجوه مخدات",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "فيشة سفر",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "ترمس ستانلس",
+        "Shopping",
+        "Health"
+      ],
+      [
+        "ملعقة سيليكون",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "فرشاية سنان كهربا",
+        "Shopping",
+        "Bills"
+      ],
+      [
+        "بافل بلوتوث",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "كيس قماش",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "متر قياس",
+        "Shopping",
+        "Health"
+      ],
+      [
+        "حماية شاشة",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "مروحة صغيرة",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "لمبة تخت",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "فرشة يوغا",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "مزهرية قزاز",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "فلتر غلاية",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "تلميع صباط",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "تجديد جواز السفر",
+        "Other",
+        "Other"
+      ],
+      [
+        "أجرة ترجمة",
+        "Other",
+        "Other"
+      ],
+      [
+        "تصليح ساعة",
+        "Other",
+        "Other"
+      ],
+      [
+        "تضييق فستان",
+        "Other",
+        "Other"
+      ],
+      [
+        "حمام للكلب",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "نقوط عرس",
+        "Other",
+        "Food"
+      ],
+      [
+        "درس رياضيات خصوصي",
+        "Other",
+        "Entertainment"
+      ],
+      [
+        "تأمين شقة",
+        "Other",
+        "Other"
+      ],
+      [
+        "بدل بريد",
+        "Other",
+        "Other"
+      ],
+      [
+        "عمولة تحويل",
+        "Other",
+        "Other"
+      ],
+      [
+        "تنظيف كنبايات",
+        "Other",
+        "Other"
+      ],
+      [
+        "رش حشرات",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "رسم طلب فيزا",
+        "Other",
+        "Other"
+      ],
+      [
+        "أجرة جليسة أطفال",
+        "Other",
+        "Transport"
+      ],
+      [
+        "أجرة سنكري",
+        "Other",
+        "Transport"
+      ],
+      [
+        "رسم بدل ضايع",
+        "Other",
+        "Other"
+      ],
+      [
+        "مساهمة بالعزا",
+        "Other",
+        "Other"
+      ],
+      [
+        "شركة نقل عفش",
+        "Other",
+        "Transport"
+      ],
+      [
+        "تصوير مستندات",
+        "Other",
+        "Other"
+      ],
+      [
+        "بدل نقل عالمطار",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "بطاقة باص رايح جايي",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "تأجير سكوتر",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "حصتي بمشوار مشترك",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "اشتراك قطار",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "بدل صف السيارة",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "مشوار سيارة عمومي",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "رسم مرور طريق سريع",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "إيجار دراجة",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "بطاقة باص المطار",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "تذكرة طيران رجعة",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "تعباية وقود",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "نقلة باص ليلية",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "شحن السيارة الكهربا",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "أجرة تاكسي بحري",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "اشتراك فان الشغل",
+        "Transport",
+        "Bills"
+      ],
+      [
+        "عداد موقف",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "توصيلة عالجامعة",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "اشتراك خط أرضي",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "باقة داتا",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "رسوم مياه البلدية",
+        "Bills",
+        "Other"
+      ],
+      [
+        "بدل أمبيرات",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "فاتورة فايبر",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "تشريج خط",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "باقة تجوال",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "رسم صرف صحي",
+        "Bills",
+        "Other"
+      ],
+      [
+        "اشتراك كهربا البناية",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "بدل عداد المي",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "فاتورة خط خلوي",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "تجديد اشتراك الإنترنت",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "رسم جمع النفايات",
+        "Bills",
+        "Other"
+      ],
+      [
+        "متأخرات كهربا",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "جيغابايت زيادة",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "اشتراك هوتسبوت",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "فاتورة مياه الشرب",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "تجديد صلاحية الخط",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "فاتورة كهربا ليلية",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "بدل تدفئة شهري",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "شد تقويم",
+        "Health",
+        "Health"
+      ],
+      [
+        "صورة إيكو",
+        "Health",
+        "Health"
+      ],
+      [
+        "فحص سمع",
+        "Health",
+        "Health"
+      ],
+      [
+        "حبوب حساسية",
+        "Health",
+        "Health"
+      ],
+      [
+        "قلم أنسولين",
+        "Health",
+        "Shopping"
+      ],
+      [
+        "علاج عصب ضرس",
+        "Health",
+        "Health"
+      ],
+      [
+        "علاج شقيقة",
+        "Health",
+        "Health"
+      ],
+      [
+        "مشد كاحل",
+        "Health",
+        "Food"
+      ],
+      [
+        "كشفية قلب",
+        "Health",
+        "Health"
+      ],
+      [
+        "شراب سعال",
+        "Health",
+        "Health"
+      ],
+      [
+        "فرق استشفاء",
+        "Health",
+        "Health"
+      ],
+      [
+        "تحليل غدة",
+        "Health",
+        "Health"
+      ],
+      [
+        "لقاح رشح",
+        "Health",
+        "Food"
+      ],
+      [
+        "عدسات طبية",
+        "Health",
+        "Health"
+      ],
+      [
+        "جلسة علاج فيزيائي",
+        "Health",
+        "Health"
+      ],
+      [
+        "مرهم مطهر",
+        "Health",
+        "Health"
+      ],
+      [
+        "معاينة أطفال",
+        "Health",
+        "Health"
+      ],
+      [
+        "جبيرة إيد",
+        "Health",
+        "Health"
+      ],
+      [
+        "دخول غرفة ألغاز",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "جولة بولينغ",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "دخول المتحف",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "سهرة كاريوكي",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "بطاقة مهرجان موسيقى",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "عرض ستانداب",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "اشتراك بلايستيشن",
+        "Entertainment",
+        "Bills"
+      ],
+      [
+        "دخول مدينة مائية",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "بطاقة عرض رقص",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "اشتراك بودكاست",
+        "Entertainment",
+        "Bills"
+      ],
+      [
+        "مسرح دمى",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "ألعاب ملاهي",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "دخول نادي كوميدي",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "إضافة للعبة",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "حفلة جاز",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "تذكرة سيرك",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "جولة كارتينغ",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "عرض فيلم بالهوا الطلق",
+        "Entertainment",
+        "Entertainment"
+      ]
+    ]
+  },
+  "arabizi": {
+    "macro_f1": 0.2609086009990396,
+    "items": [
+      [
+        "sandwishet labne",
+        "Food",
+        "Other"
+      ],
+      [
+        "shorbet 3adas",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "2dame",
+        "Food",
+        "Food"
+      ],
+      [
+        "banadoura zghire",
+        "Food",
+        "Other"
+      ],
+      [
+        "ma3moul tamer",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "debes remmen",
+        "Food",
+        "Food"
+      ],
+      [
+        "wara2 3enab",
+        "Food",
+        "Other"
+      ],
+      [
+        "za3tar akhdar",
+        "Food",
+        "Transport"
+      ],
+      [
+        "may zaher",
+        "Food",
+        "Food"
+      ],
+      [
+        "7alib loz",
+        "Food",
+        "Food"
+      ],
+      [
+        "bazella mjammade",
+        "Food",
+        "Food"
+      ],
+      [
+        "3elbet ton",
+        "Food",
+        "Bills"
+      ],
+      [
+        "shar7at 7abash",
+        "Food",
+        "Bills"
+      ],
+      [
+        "3asir kharroub",
+        "Food",
+        "Food"
+      ],
+      [
+        "ra2a2at jebne",
+        "Food",
+        "Bills"
+      ],
+      [
+        "koussa me7she",
+        "Food",
+        "Food"
+      ],
+      [
+        "t7ine",
+        "Food",
+        "Bills"
+      ],
+      [
+        "sha2af meshwiye",
+        "Food",
+        "Food"
+      ],
+      [
+        "ardishawke",
+        "Food",
+        "Food"
+      ],
+      [
+        "rezz b 7alib",
+        "Food",
+        "Food"
+      ],
+      [
+        "mouse bala selk",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "kfouf forn",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "berdayet 7ammem",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "waslet kahraba",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "sallet ghasil",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "khawzet bisiklet",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "wjoud mkhaddet",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "fishet safar",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "termos may",
+        "Shopping",
+        "Health"
+      ],
+      [
+        "mal3a2et silikon",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "fersheyet snen kahraba",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "bafel bluetooth",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "kis 2mesh",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "metr 2yes",
+        "Shopping",
+        "Shopping"
+      ],
+      [
+        "7imeyet sheshe",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "marwa7a zghire",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "lambet takhet",
+        "Shopping",
+        "Health"
+      ],
+      [
+        "farshet yoga",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "mazhariyet 2zez",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "filter ghallaye",
+        "Shopping",
+        "Health"
+      ],
+      [
+        "talmi3 sabbat",
+        "Other",
+        "Health"
+      ],
+      [
+        "tajdid jawaz safar",
+        "Other",
+        "Food"
+      ],
+      [
+        "ojret tarjame",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "tasli7 se3a",
+        "Other",
+        "Food"
+      ],
+      [
+        "tadyee2 festan",
+        "Other",
+        "Entertainment"
+      ],
+      [
+        "7ammem lal kaleb",
+        "Other",
+        "Other"
+      ],
+      [
+        "n2out 3eres",
+        "Other",
+        "Food"
+      ],
+      [
+        "dars riyadiyet khsouse",
+        "Other",
+        "Food"
+      ],
+      [
+        "ta2min sha22a",
+        "Other",
+        "Food"
+      ],
+      [
+        "badal barid",
+        "Other",
+        "Health"
+      ],
+      [
+        "3moulet ta7wil",
+        "Other",
+        "Food"
+      ],
+      [
+        "tandif kanabayet",
+        "Other",
+        "Health"
+      ],
+      [
+        "rash 7asharat",
+        "Other",
+        "Food"
+      ],
+      [
+        "rasem talab visa",
+        "Other",
+        "Health"
+      ],
+      [
+        "ojret jaliset atfal",
+        "Other",
+        "Other"
+      ],
+      [
+        "ojret sankare",
+        "Other",
+        "Other"
+      ],
+      [
+        "rasem badal daye3",
+        "Other",
+        "Food"
+      ],
+      [
+        "msehme bel 3aza",
+        "Other",
+        "Food"
+      ],
+      [
+        "sherket na2el 3afesh",
+        "Other",
+        "Food"
+      ],
+      [
+        "taswir mostanadet",
+        "Other",
+        "Other"
+      ],
+      [
+        "na2le 3al matar",
+        "Transport",
+        "Other"
+      ],
+      [
+        "bita2et bus rayi7 jeye",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "te2jir scooter",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "7essete bel meshwar",
+        "Transport",
+        "Food"
+      ],
+      [
+        "eshterak 2tar",
+        "Transport",
+        "Shopping"
+      ],
+      [
+        "badal saff siyara",
+        "Transport",
+        "Food"
+      ],
+      [
+        "meshwar siyara 3oumoume",
+        "Transport",
+        "Food"
+      ],
+      [
+        "rasem mourour",
+        "Transport",
+        "Food"
+      ],
+      [
+        "ijar darraje",
+        "Transport",
+        "Other"
+      ],
+      [
+        "bita2et bus matar",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "tezkeret tayaran raj3a",
+        "Transport",
+        "Food"
+      ],
+      [
+        "ta3beyet wa2oud",
+        "Transport",
+        "Health"
+      ],
+      [
+        "na2let bus layliye",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "sha7en siyara kahraba",
+        "Transport",
+        "Food"
+      ],
+      [
+        "ojret taxi ba7re",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "eshterak van sheghel",
+        "Transport",
+        "Transport"
+      ],
+      [
+        "3added maw2af",
+        "Transport",
+        "Other"
+      ],
+      [
+        "tawsile 3al jem3a",
+        "Transport",
+        "Food"
+      ],
+      [
+        "eshterak khat arde",
+        "Bills",
+        "Food"
+      ],
+      [
+        "be2et data",
+        "Bills",
+        "Health"
+      ],
+      [
+        "rsoum may baladiye",
+        "Bills",
+        "Other"
+      ],
+      [
+        "badal amperat",
+        "Bills",
+        "Other"
+      ],
+      [
+        "fatouret fiber",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "tashrij khat",
+        "Bills",
+        "Other"
+      ],
+      [
+        "be2et tajawol",
+        "Bills",
+        "Shopping"
+      ],
+      [
+        "rasem saref se77e",
+        "Bills",
+        "Food"
+      ],
+      [
+        "eshterak kahraba bineye",
+        "Bills",
+        "Food"
+      ],
+      [
+        "badal 3added may",
+        "Bills",
+        "Other"
+      ],
+      [
+        "fatouret khat khal awe",
+        "Bills",
+        "Other"
+      ],
+      [
+        "tajdid eshterak internet",
+        "Bills",
+        "Bills"
+      ],
+      [
+        "rasem jame3 nfeyet",
+        "Bills",
+        "Food"
+      ],
+      [
+        "met2akhrat kahraba",
+        "Bills",
+        "Food"
+      ],
+      [
+        "gigabytes zyede",
+        "Bills",
+        "Food"
+      ],
+      [
+        "eshterak hotspot",
+        "Bills",
+        "Other"
+      ],
+      [
+        "fatouret may sherb",
+        "Bills",
+        "Other"
+      ],
+      [
+        "tajdid sala7iyet el khat",
+        "Bills",
+        "Food"
+      ],
+      [
+        "fatouret kahraba layliye",
+        "Bills",
+        "Food"
+      ],
+      [
+        "badal tadfi2a shahre",
+        "Bills",
+        "Food"
+      ],
+      [
+        "shadd ta2wim",
+        "Health",
+        "Food"
+      ],
+      [
+        "sourit echo",
+        "Health",
+        "Shopping"
+      ],
+      [
+        "fa7es same3",
+        "Health",
+        "Food"
+      ],
+      [
+        "7boub 7asesiye",
+        "Health",
+        "Bills"
+      ],
+      [
+        "2alam insulin",
+        "Health",
+        "Other"
+      ],
+      [
+        "3ilej 3asab ders",
+        "Health",
+        "Health"
+      ],
+      [
+        "3ilej sha2i2a",
+        "Health",
+        "Food"
+      ],
+      [
+        "mshadd ke7el",
+        "Health",
+        "Food"
+      ],
+      [
+        "kashfiyet 2alb",
+        "Health",
+        "Bills"
+      ],
+      [
+        "sharab so3al",
+        "Health",
+        "Food"
+      ],
+      [
+        "fare2 esteshefa",
+        "Health",
+        "Other"
+      ],
+      [
+        "ta7lil ghedde",
+        "Health",
+        "Food"
+      ],
+      [
+        "la2a7 rashe7",
+        "Health",
+        "Other"
+      ],
+      [
+        "3adaset tebbiye",
+        "Health",
+        "Other"
+      ],
+      [
+        "jalset 3ilej fizye2e",
+        "Health",
+        "Bills"
+      ],
+      [
+        "marham mtahher",
+        "Health",
+        "Food"
+      ],
+      [
+        "m3aynet atfal",
+        "Health",
+        "Shopping"
+      ],
+      [
+        "jbiret id",
+        "Health",
+        "Other"
+      ],
+      [
+        "dkhoul gherfet alghaz",
+        "Entertainment",
+        "Health"
+      ],
+      [
+        "jawlet bowling",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "dkhoul mat7af",
+        "Entertainment",
+        "Food"
+      ],
+      [
+        "sahret karaoke",
+        "Entertainment",
+        "Health"
+      ],
+      [
+        "bita2et mahrajan mousi2a",
+        "Entertainment",
+        "Health"
+      ],
+      [
+        "3ared standup",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "eshterak playstation",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "dkhoul madine me2iye",
+        "Entertainment",
+        "Food"
+      ],
+      [
+        "bita2et 3ared ra2es",
+        "Entertainment",
+        "Food"
+      ],
+      [
+        "eshterak podcast",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "masra7 doma",
+        "Entertainment",
+        "Other"
+      ],
+      [
+        "al3ab malehe",
+        "Entertainment",
+        "Food"
+      ],
+      [
+        "dkhoul comedy club",
+        "Entertainment",
+        "Food"
+      ],
+      [
+        "idafe lal le3be",
+        "Entertainment",
+        "Food"
+      ],
+      [
+        "7aflet jazz",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "tezkeret cirque",
+        "Entertainment",
+        "Food"
+      ],
+      [
+        "jawlet karting",
+        "Entertainment",
+        "Entertainment"
+      ],
+      [
+        "3ared film barra",
+        "Entertainment",
+        "Entertainment"
+      ]
+    ]
+  }
+}

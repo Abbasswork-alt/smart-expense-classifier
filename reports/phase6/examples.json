@@ -1,0 +1,1438 @@
+{
+  "category": [
+    {
+      "row": {
+        "record_id": "s6-02387",
+        "origin": "synthetic",
+        "language": "english",
+        "scenario": "simulated_asr",
+        "description": "I paid $31 for insulinpen",
+        "expenses": [
+          {
+            "category": "Health",
+            "start": 0,
+            "end": 25,
+            "item": "insulinpen",
+            "item_span": [
+              15,
+              25
+            ],
+            "amount": 31,
+            "currency": "USD",
+            "amount_span": [
+              7,
+              10
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-02387",
+        "fixed": [
+          "Other"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 25,
+            "category": "Other",
+            "price": {
+              "start": 7,
+              "end": 10,
+              "value": 31,
+              "currency": "USD"
+            }
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-07355",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "simulated_asr",
+        "description": "dafa3et 1950000 LBP 3a ta3beyetwa2oud",
+        "expenses": [
+          {
+            "category": "Transport",
+            "start": 0,
+            "end": 37,
+            "item": "ta3beyetwa2oud",
+            "item_span": [
+              23,
+              37
+            ],
+            "amount": 1950000,
+            "currency": "LBP",
+            "amount_span": [
+              8,
+              19
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-07355",
+        "fixed": [
+          "Shopping"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 37,
+            "category": "Shopping",
+            "price": {
+              "start": 8,
+              "end": 19,
+              "value": 1950000,
+              "currency": "LBP"
+            }
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-08262",
+        "origin": "synthetic",
+        "language": "mixed",
+        "scenario": "correction",
+        "description": "دفعت 3500000 LBP قصدي 3450000 LBP for valet fee",
+        "expenses": [
+          {
+            "category": "Transport",
+            "start": 0,
+            "end": 47,
+            "item": "valet fee",
+            "item_span": [
+              38,
+              47
+            ],
+            "amount": 3450000,
+            "currency": "LBP",
+            "amount_span": [
+              22,
+              33
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-08262",
+        "fixed": [
+          "Other"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 47,
+            "category": "Other",
+            "price": {
+              "start": 22,
+              "end": 33,
+              "value": 3450000,
+              "currency": "LBP"
+            }
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-02080",
+        "origin": "synthetic",
+        "language": "english",
+        "scenario": "typo",
+        "description": "I paid scoter hire 4650000 LBP",
+        "expenses": [
+          {
+            "category": "Transport",
+            "start": 0,
+            "end": 30,
+            "item": "scoter hire",
+            "item_span": [
+              7,
+              18
+            ],
+            "amount": 4650000,
+            "currency": "LBP",
+            "amount_span": [
+              19,
+              30
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-02080",
+        "fixed": [
+          "Other"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 30,
+            "category": "Other",
+            "price": {
+              "start": 19,
+              "end": 30,
+              "value": 4650000,
+              "currency": "LBP"
+            }
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-09256",
+        "origin": "synthetic",
+        "language": "mixed",
+        "scenario": "distraction",
+        "description": "بالصيدلية دفعت yoga mat 2900000 LBP",
+        "expenses": [
+          {
+            "category": "Shopping",
+            "start": 0,
+            "end": 35,
+            "item": "yoga mat",
+            "item_span": [
+              15,
+              23
+            ],
+            "amount": 2900000,
+            "currency": "LBP",
+            "amount_span": [
+              24,
+              35
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-09256",
+        "fixed": [
+          "Health"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 35,
+            "category": "Health",
+            "price": {
+              "start": 24,
+              "end": 35,
+              "value": 2900000,
+              "currency": "LBP"
+            }
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-06915",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "distraction",
+        "description": "bel saydaliye dafa3et jbiret id 2700000 LBP",
+        "expenses": [
+          {
+            "category": "Health",
+            "start": 0,
+            "end": 43,
+            "item": "jbiret id",
+            "item_span": [
+              22,
+              31
+            ],
+            "amount": 2700000,
+            "currency": "LBP",
+            "amount_span": [
+              32,
+              43
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-06915",
+        "fixed": [
+          "Food"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 43,
+            "category": "Food",
+            "price": {
+              "start": 32,
+              "end": 43,
+              "value": 2700000,
+              "currency": "LBP"
+            }
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-06751",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "distraction",
+        "description": "bel saydaliye dafa3et 4200000 LBP 3a tadyee2 festan",
+        "expenses": [
+          {
+            "category": "Other",
+            "start": 0,
+            "end": 51,
+            "item": "tadyee2 festan",
+            "item_span": [
+              37,
+              51
+            ],
+            "amount": 4200000,
+            "currency": "LBP",
+            "amount_span": [
+              22,
+              33
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-06751",
+        "fixed": [
+          "Food"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 51,
+            "category": "Food",
+            "price": {
+              "start": 22,
+              "end": 33,
+              "value": 4200000,
+              "currency": "LBP"
+            }
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-04230",
+        "origin": "synthetic",
+        "language": "lebanese_arabic",
+        "scenario": "mixed_currency",
+        "description": "دفعت $96 حق قلم أنسولين و1500000 ليرة حق تذكرة طيران رجعة",
+        "expenses": [
+          {
+            "category": "Health",
+            "start": 0,
+            "end": 23,
+            "item": "قلم أنسولين",
+            "item_span": [
+              12,
+              23
+            ],
+            "amount": 96,
+            "currency": "USD",
+            "amount_span": [
+              5,
+              8
+            ]
+          },
+          {
+            "category": "Transport",
+            "start": 25,
+            "end": 57,
+            "item": "تذكرة طيران رجعة",
+            "item_span": [
+              41,
+              57
+            ],
+            "amount": 1500000,
+            "currency": "LBP",
+            "amount_span": [
+              25,
+              37
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-04230",
+        "fixed": [
+          "Shopping",
+          "Transport"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 23,
+            "category": "Shopping",
+            "price": {
+              "start": 5,
+              "end": 8,
+              "value": 96,
+              "currency": "USD"
+            }
+          },
+          {
+            "start": 25,
+            "end": 57,
+            "category": "Transport",
+            "price": {
+              "start": 25,
+              "end": 37,
+              "value": 1500000,
+              "currency": "LBP"
+            }
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "separation": [
+    {
+      "row": {
+        "record_id": "s6-06538",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "mixed_currency",
+        "description": "dafa3et 4450000 LBP 3a te2jir scooter w $12 3a jawlet bowling",
+        "expenses": [
+          {
+            "category": "Transport",
+            "start": 0,
+            "end": 37,
+            "item": "te2jir scooter",
+            "item_span": [
+              23,
+              37
+            ],
+            "amount": 4450000,
+            "currency": "LBP",
+            "amount_span": [
+              8,
+              19
+            ]
+          },
+          {
+            "category": "Entertainment",
+            "start": 40,
+            "end": 61,
+            "item": "jawlet bowling",
+            "item_span": [
+              47,
+              61
+            ],
+            "amount": 12,
+            "currency": "USD",
+            "amount_span": [
+              40,
+              43
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-06538",
+        "fixed": [
+          "Transport",
+          "Entertainment"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 61,
+            "category": "Entertainment",
+            "price": null
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_amount",
+          0,
+          0
+        ],
+        [
+          "wrong_currency",
+          0,
+          0
+        ],
+        [
+          "wrong_category",
+          0,
+          0
+        ],
+        [
+          "missed_purchase",
+          1,
+          null
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-05625",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "repeated",
+        "description": "dafa3et n2out 3eres 850000 LBP w 3moulet ta7wil 1100000 LBP",
+        "expenses": [
+          {
+            "category": "Other",
+            "start": 0,
+            "end": 30,
+            "item": "n2out 3eres",
+            "item_span": [
+              8,
+              19
+            ],
+            "amount": 850000,
+            "currency": "LBP",
+            "amount_span": [
+              20,
+              30
+            ]
+          },
+          {
+            "category": "Other",
+            "start": 33,
+            "end": 59,
+            "item": "3moulet ta7wil",
+            "item_span": [
+              33,
+              47
+            ],
+            "amount": 1100000,
+            "currency": "LBP",
+            "amount_span": [
+              48,
+              59
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-05625",
+        "fixed": [
+          "Food",
+          "Food"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 59,
+            "category": "Food",
+            "price": null
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_amount",
+          0,
+          0
+        ],
+        [
+          "wrong_currency",
+          0,
+          0
+        ],
+        [
+          "wrong_category",
+          0,
+          0
+        ],
+        [
+          "missed_purchase",
+          1,
+          null
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-06334",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "cancellation",
+        "description": "laghet talab eshterak playstation USD 108",
+        "expenses": []
+      },
+      "prediction": {
+        "record_id": "s6-06334",
+        "fixed": [],
+        "parts": [
+          {
+            "start": 0,
+            "end": 41,
+            "category": "Entertainment",
+            "price": {
+              "start": 34,
+              "end": 41,
+              "value": 108,
+              "currency": "USD"
+            }
+          }
+        ]
+      },
+      "issues": [
+        [
+          "extra_purchase",
+          null,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-05522",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "repeated",
+        "description": "dafa3et eshterak hotspot $4 w fatouret kahraba layliye $69",
+        "expenses": [
+          {
+            "category": "Bills",
+            "start": 0,
+            "end": 27,
+            "item": "eshterak hotspot",
+            "item_span": [
+              8,
+              24
+            ],
+            "amount": 4,
+            "currency": "USD",
+            "amount_span": [
+              25,
+              27
+            ]
+          },
+          {
+            "category": "Bills",
+            "start": 30,
+            "end": 58,
+            "item": "fatouret kahraba layliye",
+            "item_span": [
+              30,
+              54
+            ],
+            "amount": 69,
+            "currency": "USD",
+            "amount_span": [
+              55,
+              58
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-05522",
+        "fixed": [
+          "Other",
+          "Food"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 58,
+            "category": "Food",
+            "price": null
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_amount",
+          0,
+          0
+        ],
+        [
+          "wrong_currency",
+          0,
+          0
+        ],
+        [
+          "wrong_category",
+          0,
+          0
+        ],
+        [
+          "missed_purchase",
+          1,
+          null
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-06480",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "cancellation",
+        "description": "laghet talab ta7lil ghedde USD 68",
+        "expenses": []
+      },
+      "prediction": {
+        "record_id": "s6-06480",
+        "fixed": [],
+        "parts": [
+          {
+            "start": 0,
+            "end": 33,
+            "category": "Food",
+            "price": {
+              "start": 27,
+              "end": 33,
+              "value": 68,
+              "currency": "USD"
+            }
+          }
+        ]
+      },
+      "issues": [
+        [
+          "extra_purchase",
+          null,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-05368",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "shared_verb",
+        "description": "dafa3et mazhariyet 2zez 2700000 LBP w masra7 doma 1000000 LBP w eshterak 2tar 3050000 LBP",
+        "expenses": [
+          {
+            "category": "Shopping",
+            "start": 0,
+            "end": 35,
+            "item": "mazhariyet 2zez",
+            "item_span": [
+              8,
+              23
+            ],
+            "amount": 2700000,
+            "currency": "LBP",
+            "amount_span": [
+              24,
+              35
+            ]
+          },
+          {
+            "category": "Entertainment",
+            "start": 38,
+            "end": 61,
+            "item": "masra7 doma",
+            "item_span": [
+              38,
+              49
+            ],
+            "amount": 1000000,
+            "currency": "LBP",
+            "amount_span": [
+              50,
+              61
+            ]
+          },
+          {
+            "category": "Transport",
+            "start": 64,
+            "end": 89,
+            "item": "eshterak 2tar",
+            "item_span": [
+              64,
+              77
+            ],
+            "amount": 3050000,
+            "currency": "LBP",
+            "amount_span": [
+              78,
+              89
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-05368",
+        "fixed": [
+          "Food",
+          "Other",
+          "Shopping"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 89,
+            "category": "Food",
+            "price": null
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_amount",
+          0,
+          0
+        ],
+        [
+          "wrong_currency",
+          0,
+          0
+        ],
+        [
+          "wrong_category",
+          0,
+          0
+        ],
+        [
+          "missed_purchase",
+          1,
+          null
+        ],
+        [
+          "missed_purchase",
+          2,
+          null
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-06346",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "cancellation",
+        "description": "laghet talab rasem saref se77e $87",
+        "expenses": []
+      },
+      "prediction": {
+        "record_id": "s6-06346",
+        "fixed": [],
+        "parts": [
+          {
+            "start": 0,
+            "end": 34,
+            "category": "Food",
+            "price": {
+              "start": 31,
+              "end": 34,
+              "value": 87,
+              "currency": "USD"
+            }
+          }
+        ]
+      },
+      "issues": [
+        [
+          "extra_purchase",
+          null,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-05557",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "repeated",
+        "description": "dafa3et 4550000 LBP 3a eshterak khat arde w 1150000 LBP 3a rsoum may baladiye",
+        "expenses": [
+          {
+            "category": "Bills",
+            "start": 0,
+            "end": 41,
+            "item": "eshterak khat arde",
+            "item_span": [
+              23,
+              41
+            ],
+            "amount": 4550000,
+            "currency": "LBP",
+            "amount_span": [
+              8,
+              19
+            ]
+          },
+          {
+            "category": "Bills",
+            "start": 44,
+            "end": 77,
+            "item": "rsoum may baladiye",
+            "item_span": [
+              59,
+              77
+            ],
+            "amount": 1150000,
+            "currency": "LBP",
+            "amount_span": [
+              44,
+              55
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-05557",
+        "fixed": [
+          "Food",
+          "Food"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 77,
+            "category": "Food",
+            "price": null
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_amount",
+          0,
+          0
+        ],
+        [
+          "wrong_currency",
+          0,
+          0
+        ],
+        [
+          "wrong_category",
+          0,
+          0
+        ],
+        [
+          "missed_purchase",
+          1,
+          null
+        ]
+      ]
+    }
+  ],
+  "price": [
+    {
+      "row": {
+        "record_id": "s6-05908",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "correction",
+        "description": "dafa3et 1000000 LBP 2asde 950000 LBP 3a filter ghallaye",
+        "expenses": [
+          {
+            "category": "Shopping",
+            "start": 0,
+            "end": 55,
+            "item": "filter ghallaye",
+            "item_span": [
+              40,
+              55
+            ],
+            "amount": 950000,
+            "currency": "LBP",
+            "amount_span": [
+              26,
+              36
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-05908",
+        "fixed": [
+          "Health"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 55,
+            "category": "Health",
+            "price": null
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_amount",
+          0,
+          0
+        ],
+        [
+          "wrong_currency",
+          0,
+          0
+        ],
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-05852",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "correction",
+        "description": "dafa3et 200000 LBP 2asde 150000 LBP 3a wjoud mkhaddet",
+        "expenses": [
+          {
+            "category": "Shopping",
+            "start": 0,
+            "end": 53,
+            "item": "wjoud mkhaddet",
+            "item_span": [
+              39,
+              53
+            ],
+            "amount": 150000,
+            "currency": "LBP",
+            "amount_span": [
+              25,
+              35
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-05852",
+        "fixed": [
+          "Other"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 53,
+            "category": "Other",
+            "price": null
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_amount",
+          0,
+          0
+        ],
+        [
+          "wrong_currency",
+          0,
+          0
+        ],
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-05947",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "correction",
+        "description": "dafa3et m3aynet atfal 2100000 LBP 2asde 2050000 LBP",
+        "expenses": [
+          {
+            "category": "Health",
+            "start": 0,
+            "end": 51,
+            "item": "m3aynet atfal",
+            "item_span": [
+              8,
+              21
+            ],
+            "amount": 2050000,
+            "currency": "LBP",
+            "amount_span": [
+              40,
+              51
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-05947",
+        "fixed": [
+          "Shopping"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 51,
+            "category": "Shopping",
+            "price": null
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_amount",
+          0,
+          0
+        ],
+        [
+          "wrong_currency",
+          0,
+          0
+        ],
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-05990",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "correction",
+        "description": "dafa3et $71 2asde $70 3a masra7 doma",
+        "expenses": [
+          {
+            "category": "Entertainment",
+            "start": 0,
+            "end": 36,
+            "item": "masra7 doma",
+            "item_span": [
+              25,
+              36
+            ],
+            "amount": 70,
+            "currency": "USD",
+            "amount_span": [
+              18,
+              21
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-05990",
+        "fixed": [
+          "Food"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 36,
+            "category": "Food",
+            "price": null
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_amount",
+          0,
+          0
+        ],
+        [
+          "wrong_currency",
+          0,
+          0
+        ],
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-05962",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "correction",
+        "description": "dafa3et al3ab malehe $78 2asde $77",
+        "expenses": [
+          {
+            "category": "Entertainment",
+            "start": 0,
+            "end": 34,
+            "item": "al3ab malehe",
+            "item_span": [
+              8,
+              20
+            ],
+            "amount": 77,
+            "currency": "USD",
+            "amount_span": [
+              31,
+              34
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-05962",
+        "fixed": [
+          "Food"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 34,
+            "category": "Food",
+            "price": null
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_amount",
+          0,
+          0
+        ],
+        [
+          "wrong_currency",
+          0,
+          0
+        ],
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-05978",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "correction",
+        "description": "dafa3et 1750000 LBP 2asde 1700000 LBP 3a mal3a2et silikon",
+        "expenses": [
+          {
+            "category": "Shopping",
+            "start": 0,
+            "end": 57,
+            "item": "mal3a2et silikon",
+            "item_span": [
+              41,
+              57
+            ],
+            "amount": 1700000,
+            "currency": "LBP",
+            "amount_span": [
+              26,
+              37
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-05978",
+        "fixed": [
+          "Shopping"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 57,
+            "category": "Shopping",
+            "price": null
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_amount",
+          0,
+          0
+        ],
+        [
+          "wrong_currency",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-05948",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "correction",
+        "description": "dafa3et $18 2asde $17 3a 3ared film barra",
+        "expenses": [
+          {
+            "category": "Entertainment",
+            "start": 0,
+            "end": 41,
+            "item": "3ared film barra",
+            "item_span": [
+              25,
+              41
+            ],
+            "amount": 17,
+            "currency": "USD",
+            "amount_span": [
+              18,
+              21
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-05948",
+        "fixed": [
+          "Entertainment"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 41,
+            "category": "Entertainment",
+            "price": null
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_amount",
+          0,
+          0
+        ],
+        [
+          "wrong_currency",
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "row": {
+        "record_id": "s6-05924",
+        "origin": "synthetic",
+        "language": "arabizi",
+        "scenario": "correction",
+        "description": "dafa3et $46 2asde $45 3a 3added maw2af",
+        "expenses": [
+          {
+            "category": "Transport",
+            "start": 0,
+            "end": 38,
+            "item": "3added maw2af",
+            "item_span": [
+              25,
+              38
+            ],
+            "amount": 45,
+            "currency": "USD",
+            "amount_span": [
+              18,
+              21
+            ]
+          }
+        ]
+      },
+      "prediction": {
+        "record_id": "s6-05924",
+        "fixed": [
+          "Food"
+        ],
+        "parts": [
+          {
+            "start": 0,
+            "end": 38,
+            "category": "Food",
+            "price": null
+          }
+        ]
+      },
+      "issues": [
+        [
+          "wrong_amount",
+          0,
+          0
+        ],
+        [
+          "wrong_currency",
+          0,
+          0
+        ],
+        [
+          "wrong_category",
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

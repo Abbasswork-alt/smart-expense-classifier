@@ -1,0 +1,436 @@
+{
+  "confusion": {
+    "Health": {
+      "Other": 118,
+      "Health": 1141,
+      "Food": 310,
+      "Shopping": 234,
+      "Bills": 31,
+      "Transport": 11,
+      "Entertainment": 3
+    },
+    "Entertainment": {
+      "Entertainment": 1315,
+      "Health": 89,
+      "Other": 125,
+      "Food": 228,
+      "Bills": 85,
+      "Shopping": 13,
+      "Transport": 2
+    },
+    "Transport": {
+      "Shopping": 42,
+      "Other": 123,
+      "Transport": 1354,
+      "Bills": 44,
+      "Food": 250,
+      "Health": 40,
+      "Entertainment": 4
+    },
+    "Bills": {
+      "Bills": 1065,
+      "Other": 358,
+      "Food": 261,
+      "Transport": 31,
+      "Entertainment": 3,
+      "Shopping": 85,
+      "Health": 69
+    },
+    "Other": {
+      "Food": 347,
+      "Other": 1009,
+      "Shopping": 187,
+      "Bills": 74,
+      "Entertainment": 25,
+      "Transport": 87,
+      "Health": 118
+    },
+    "Food": {
+      "Food": 1343,
+      "Health": 91,
+      "Other": 119,
+      "Shopping": 170,
+      "Entertainment": 43,
+      "Bills": 82,
+      "Transport": 8
+    },
+    "Shopping": {
+      "Health": 177,
+      "Food": 549,
+      "Shopping": 738,
+      "Transport": 88,
+      "Other": 164,
+      "Bills": 106,
+      "Entertainment": 41
+    }
+  },
+  "cohort": "synthetic Phase 6 stress",
+  "priority": [
+    [
+      "wrong_category",
+      4286
+    ],
+    [
+      "missed_purchase",
+      1019
+    ],
+    [
+      "wrong_amount",
+      1019
+    ],
+    [
+      "wrong_currency",
+      1005
+    ],
+    [
+      "extra_purchase",
+      250
+    ]
+  ],
+  "scores": {
+    "overall": {
+      "attached": 10957,
+      "conversations": 10000,
+      "exact_match": 0.5432,
+      "spans": 13000,
+      "f1": {
+        "Bills": 0.6341172968145281,
+        "Entertainment": 0.799149194773625,
+        "Food": 0.5221617418351477,
+        "Health": 0.6386789812482507,
+        "Other": 0.5223919233756148,
+        "Shopping": 0.4429771908763505,
+        "Transport": 0.7876672484002327
+      },
+      "macro_f1": 0.62102051104625
+    },
+    "language/english": {
+      "attached": 3250,
+      "conversations": 2500,
+      "exact_match": 0.6712,
+      "spans": 3250,
+      "f1": {
+        "Bills": 0.7170236753100339,
+        "Entertainment": 0.8387096774193549,
+        "Food": 0.7388949079089924,
+        "Health": 0.7444933920704846,
+        "Other": 0.5953408110440035,
+        "Shopping": 0.5134189031505251,
+        "Transport": 0.9198218262806236
+      },
+      "macro_f1": 0.7239575990262883
+    },
+    "scenario/simulated_asr": {
+      "attached": 1000,
+      "conversations": 1000,
+      "exact_match": 0.594,
+      "spans": 1000,
+      "f1": {
+        "Bills": 0.5916666666666667,
+        "Entertainment": 0.7136929460580913,
+        "Food": 0.5660377358490566,
+        "Health": 0.6013071895424836,
+        "Other": 0.5439093484419264,
+        "Shopping": 0.4505928853754941,
+        "Transport": 0.7372881355932204
+      },
+      "macro_f1": 0.6006421296467056
+    },
+    "category/Health": {
+      "attached": 2342,
+      "conversations": 1671,
+      "exact_match": 0.49790544584081387,
+      "spans": 2883,
+      "f1": {
+        "Bills": 0.5982404692082112,
+        "Entertainment": 0.7898550724637681,
+        "Food": 0.35019455252918286,
+        "Health": 0.7536327608982827,
+        "Other": 0.4444444444444444,
+        "Shopping": 0.31956912028725315,
+        "Transport": 0.759493670886076
+      },
+      "macro_f1": 0.5736328701024597
+    },
+    "language/mixed": {
+      "attached": 3238,
+      "conversations": 2500,
+      "exact_match": 0.6856,
+      "spans": 3250,
+      "f1": {
+        "Bills": 0.7272727272727273,
+        "Entertainment": 0.8676307007786429,
+        "Food": 0.7529162248144221,
+        "Health": 0.7918088737201365,
+        "Other": 0.6202643171806167,
+        "Shopping": 0.5474189675870348,
+        "Transport": 0.8819599109131403
+      },
+      "macro_f1": 0.7413245317523887
+    },
+    "scenario/negation": {
+      "attached": 1000,
+      "conversations": 1000,
+      "exact_match": 0.598,
+      "spans": 1000,
+      "f1": {
+        "Bills": 0.6746031746031746,
+        "Entertainment": 0.7244094488188977,
+        "Food": 0.47161572052401746,
+        "Health": 0.624,
+        "Other": 0.5724381625441696,
+        "Shopping": 0.42677824267782427,
+        "Transport": 0.7803030303030303
+      },
+      "macro_f1": 0.6105925399244448
+    },
+    "category/Entertainment": {
+      "attached": 2279,
+      "conversations": 1660,
+      "exact_match": 0.5506024096385542,
+      "spans": 2833,
+      "f1": {
+        "Bills": 0.5062034739454094,
+        "Entertainment": 0.8265241986172219,
+        "Food": 0.33167495854063017,
+        "Health": 0.4838709677419355,
+        "Other": 0.4041237113402062,
+        "Shopping": 0.4098939929328622,
+        "Transport": 0.7988165680473372
+      },
+      "macro_f1": 0.537301124452229
+    },
+    "scenario/single": {
+      "attached": 1000,
+      "conversations": 1000,
+      "exact_match": 0.617,
+      "spans": 1000,
+      "f1": {
+        "Bills": 0.5859375,
+        "Entertainment": 0.8207171314741036,
+        "Food": 0.5292620865139949,
+        "Health": 0.6458333333333334,
+        "Other": 0.5302013422818792,
+        "Shopping": 0.46511627906976744,
+        "Transport": 0.8046875
+      },
+      "macro_f1": 0.6259650246675826
+    },
+    "language/arabizi": {
+      "attached": 1252,
+      "conversations": 2500,
+      "exact_match": 0.1024,
+      "spans": 3250,
+      "f1": {
+        "Bills": 0.14383561643835616,
+        "Entertainment": 0.44408427876823336,
+        "Food": 0.24329159212880144,
+        "Health": 0.1688888888888889,
+        "Other": 0.08599167822468794,
+        "Shopping": 0.18666666666666668,
+        "Transport": 0.3338735818476499
+      },
+      "macro_f1": 0.22951890042332632
+    },
+    "category/Transport": {
+      "attached": 2268,
+      "conversations": 1671,
+      "exact_match": 0.5691202872531418,
+      "spans": 2860,
+      "f1": {
+        "Bills": 0.5921787709497207,
+        "Entertainment": 0.7975077881619937,
+        "Food": 0.36764705882352944,
+        "Health": 0.5317220543806647,
+        "Other": 0.4043478260869565,
+        "Shopping": 0.3905325443786982,
+        "Transport": 0.8378712871287128
+      },
+      "macro_f1": 0.5602581899871824
+    },
+    "scenario/correction": {
+      "attached": 750,
+      "conversations": 1000,
+      "exact_match": 0.557,
+      "spans": 1000,
+      "f1": {
+        "Bills": 0.6039215686274509,
+        "Entertainment": 0.8288973384030418,
+        "Food": 0.5319693094629157,
+        "Health": 0.6446886446886447,
+        "Other": 0.517799352750809,
+        "Shopping": 0.4268774703557312,
+        "Transport": 0.8046875
+      },
+      "macro_f1": 0.6226915977555133
+    },
+    "category/Bills": {
+      "attached": 2325,
+      "conversations": 1679,
+      "exact_match": 0.4615842763549732,
+      "spans": 2883,
+      "f1": {
+        "Bills": 0.7162071284465367,
+        "Entertainment": 0.8,
+        "Food": 0.34532374100719426,
+        "Health": 0.5130890052356021,
+        "Other": 0.2778625954198473,
+        "Shopping": 0.36363636363636365,
+        "Transport": 0.7401129943502824
+      },
+      "macro_f1": 0.5366045468708324
+    },
+    "scenario/mixed_currency": {
+      "attached": 1488,
+      "conversations": 1000,
+      "exact_match": 0.417,
+      "spans": 2000,
+      "f1": {
+        "Bills": 0.6174242424242424,
+        "Entertainment": 0.833976833976834,
+        "Food": 0.5019607843137255,
+        "Health": 0.6486486486486487,
+        "Other": 0.5181347150259067,
+        "Shopping": 0.4329501915708812,
+        "Transport": 0.7964912280701755
+      },
+      "macro_f1": 0.6213695205757734
+    },
+    "language/lebanese_arabic": {
+      "attached": 3217,
+      "conversations": 2500,
+      "exact_match": 0.7136,
+      "spans": 3250,
+      "f1": {
+        "Bills": 0.7651282051282051,
+        "Entertainment": 0.9349503858875413,
+        "Food": 0.7197696737044146,
+        "Health": 0.8555304740406321,
+        "Other": 0.6627358490566038,
+        "Shopping": 0.5214198286413708,
+        "Transport": 0.8624390243902439
+      },
+      "macro_f1": 0.7602819201212874
+    },
+    "scenario/typo": {
+      "attached": 1000,
+      "conversations": 1000,
+      "exact_match": 0.531,
+      "spans": 1000,
+      "f1": {
+        "Bills": 0.5761316872427984,
+        "Entertainment": 0.7035573122529645,
+        "Food": 0.477326968973747,
+        "Health": 0.5985401459854015,
+        "Other": 0.3818770226537217,
+        "Shopping": 0.376,
+        "Transport": 0.6666666666666666
+      },
+      "macro_f1": 0.5400142576821857
+    },
+    "scenario/cancellation": {
+      "attached": null,
+      "conversations": 1000,
+      "exact_match": 0.75,
+      "spans": 0,
+      "f1": {},
+      "macro_f1": null
+    },
+    "scenario/repeated": {
+      "attached": 1496,
+      "conversations": 1000,
+      "exact_match": 0.454,
+      "spans": 2000,
+      "f1": {
+        "Bills": 0.6679316888045541,
+        "Entertainment": 0.8349514563106796,
+        "Food": 0.5391527599486521,
+        "Health": 0.6490299823633157,
+        "Other": 0.5127272727272727,
+        "Shopping": 0.4854368932038835,
+        "Transport": 0.8263254113345521
+      },
+      "macro_f1": 0.6450793520989871
+    },
+    "category/Other": {
+      "attached": 2296,
+      "conversations": 1666,
+      "exact_match": 0.4381752701080432,
+      "spans": 2861,
+      "f1": {
+        "Bills": 0.49025069637883006,
+        "Entertainment": 0.7846607669616519,
+        "Food": 0.31151832460732987,
+        "Health": 0.5,
+        "Other": 0.6840677966101695,
+        "Shopping": 0.2657952069716776,
+        "Transport": 0.630272952853598
+      },
+      "macro_f1": 0.5237951063404652
+    },
+    "category/Food": {
+      "attached": 2321,
+      "conversations": 1672,
+      "exact_match": 0.5472488038277512,
+      "spans": 2874,
+      "f1": {
+        "Bills": 0.5360824742268041,
+        "Entertainment": 0.7027027027027027,
+        "Food": 0.7956161137440758,
+        "Health": 0.5752808988764045,
+        "Other": 0.388646288209607,
+        "Shopping": 0.2892561983471074,
+        "Transport": 0.7906976744186046
+      },
+      "macro_f1": 0.582611764360758
+    },
+    "scenario/distraction": {
+      "attached": 1000,
+      "conversations": 1000,
+      "exact_match": 0.599,
+      "spans": 1000,
+      "f1": {
+        "Bills": 0.640625,
+        "Entertainment": 0.7967479674796748,
+        "Food": 0.49282296650717705,
+        "Health": 0.635036496350365,
+        "Other": 0.5342960288808665,
+        "Shopping": 0.40892193308550184,
+        "Transport": 0.7692307692307693
+      },
+      "macro_f1": 0.6110973087906221
+    },
+    "category/Shopping": {
+      "attached": 2343,
+      "conversations": 1675,
+      "exact_match": 0.3062686567164179,
+      "spans": 2888,
+      "f1": {
+        "Bills": 0.49877750611246946,
+        "Entertainment": 0.7484276729559748,
+        "Food": 0.2684157416750757,
+        "Health": 0.45759368836291914,
+        "Other": 0.3903420523138833,
+        "Shopping": 0.5542621104018025,
+        "Transport": 0.6547314578005116
+      },
+      "macro_f1": 0.5103643185175195
+    },
+    "scenario/shared_verb": {
+      "attached": 2223,
+      "conversations": 1000,
+      "exact_match": 0.315,
+      "spans": 3000,
+      "f1": {
+        "Bills": 0.6633416458852868,
+        "Entertainment": 0.8186666666666667,
+        "Food": 0.551304347826087,
+        "Health": 0.6537059538274606,
+        "Other": 0.5502762430939226,
+        "Shopping": 0.4553686934023286,
+        "Transport": 0.8055207026348808
+      },
+      "macro_f1": 0.6425977504766618
+    }
+  }
+}

@@ -1,0 +1,2825 @@
+{
+  "Bills": {
+    "raw": {
+      "Bills": 234,
+      "Other": 43,
+      "Food": 10,
+      "Transport": 9,
+      "Shopping": 3,
+      "Health": 1
+    },
+    "focused": {
+      "Bills": 239,
+      "Other": 40,
+      "Food": 13,
+      "Transport": 7,
+      "Health": 1
+    },
+    "fixes": 11,
+    "regressions": 6,
+    "changes": [
+      [
+        "صرفت five dollars على the shared broadband bill",
+        "the shared broadband bill",
+        "Food",
+        "Bills"
+      ],
+      [
+        "I paid forty dollars for the satellite internet plan sorry I mean 75 dollars",
+        "the satellite internet plan",
+        "Shopping",
+        "Bills"
+      ],
+      [
+        "during the holidays this payment was for the district heating bill out of my own pocket",
+        "was for the district heating bill",
+        "Other",
+        "Bills"
+      ],
+      [
+        "before my shift I put five dollars toward our shared heating network charge",
+        "before my shift I put toward our shared heating network charge",
+        "Food",
+        "Bills"
+      ],
+      [
+        "السبت I covered the cost of رسم غاز التدفئة المقاس بالعداد in dollars",
+        "رسم غاز التدفئة المقاس بالعداد in dollars",
+        "Other",
+        "Bills"
+      ],
+      [
+        "150,000 LBP for the shared WiFi plan",
+        "the shared WiFi plan",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "حسبلي my share of the home internet bill باللبناني a few days ago",
+        "the home internet bill باللبناني a few days ago",
+        "Other",
+        "Bills"
+      ],
+      [
+        "I split the cost of satellite internet charges by card",
+        "of satellite internet charges",
+        "Transport",
+        "Bills"
+      ],
+      [
+        "wait I forgot on Staurday I spent some money on an overdue internet service bill with my debit card",
+        "some money on an overdue internet service bill with my debit card",
+        "Bills",
+        "Other"
+      ],
+      [
+        "I covered the cost of the household communal heating paymnet in Lebanese pounds during the holidays",
+        "the household communal heating paymnet in Lebanese pounds during the holidays",
+        "Other",
+        "Food"
+      ],
+      [
+        "I paid 200,000 LBP for the shared WiFi plan in cash",
+        "the shared WiFi plan",
+        "Bills",
+        "Food"
+      ],
+      [
+        "I mean paid my share for the unpaid broadband balance with my debit card",
+        "my share for the unpaid broadband balance with my debit card",
+        "Other",
+        "Transport"
+      ],
+      [
+        "I chipped in for my part of the shared internet subscription during the holidays with my debit card",
+        "my part of the shared internet subscription during the holidays with my debit card",
+        "Transport",
+        "Other"
+      ],
+      [
+        "دفعت ستة دولار حق the shared WiFi plan كاش",
+        "the shared WiFi plan",
+        "Transport",
+        "Food"
+      ],
+      [
+        "اه صح السبت دفعت تكلفة رسوم الانترنت الفضائي",
+        "تكلفة رسوم الانترنت الفضائي",
+        "Bills",
+        "Other"
+      ],
+      [
+        "the unpaid internet bill cost 900000 Lebanese pounds wait no 500000 Lebanese pounds",
+        "the unpaid internet bill",
+        "Other",
+        "Bills"
+      ],
+      [
+        "internet arrears cost 1000 thousand lira wait no 900,000 LBP",
+        "internet arrears",
+        "Other",
+        "Bills"
+      ],
+      [
+        "uh yeah من شي تلات أيام this payment was for دفعة خدمة الغاز للسكن",
+        "was for دفعة خدمة الغاز للسكن",
+        "Shopping",
+        "Bills"
+      ],
+      [
+        "a few days ago that was for a satellite broadband plan in Lebanese pounds",
+        "a satellite broadband plan in Lebanese pounds",
+        "Bills",
+        "Food"
+      ],
+      [
+        "over lunch I chipped in for a late home internet invoice out of my own pocket",
+        "a late home internet invoice",
+        "Food",
+        "Other"
+      ],
+      [
+        "هيدا المبلغ مقابل the household communal heating payment من جيبتي this evening",
+        "the household communal heating payment من جيبتي this evening",
+        "Bills",
+        "Food"
+      ],
+      [
+        "yeah I had to pay for a contribution to the flat's broadband charge in Lebanese pounds",
+        "a contribution to the flat's broadband charge in Lebanese pounds",
+        "Bills",
+        "Other"
+      ],
+      [
+        "during the holidays I got charged for the district heating bill",
+        "charged for the district heating bill",
+        "Other",
+        "Bills"
+      ]
+    ]
+  },
+  "Entertainment": {
+    "raw": {
+      "Food": 23,
+      "Transport": 24,
+      "Shopping": 29,
+      "Entertainment": 147,
+      "Other": 42,
+      "Bills": 33,
+      "Health": 2
+    },
+    "focused": {
+      "Other": 42,
+      "Food": 19,
+      "Entertainment": 181,
+      "Bills": 31,
+      "Transport": 11,
+      "Shopping": 16
+    },
+    "fixes": 38,
+    "regressions": 4,
+    "changes": [
+      [
+        "a Shahid subscription out of my own pocket",
+        "a Shahid subscription",
+        "Food",
+        "Other"
+      ],
+      [
+        "دفعت حصتي من كلفة مقعد بعرض فكاهي الخميس كاش",
+        "حصتي من كلفة مقعد بعرض فكاهي الخميس",
+        "Transport",
+        "Food"
+      ],
+      [
+        "من شي تلات أيام زيد لعبة رقمية للكونسول من متجر الألعاب الإلكتروني",
+        "لعبة رقمية للكونسول من متجر الألعاب الإلكتروني",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "300 ألف ليرة كرمال نتفلكس",
+        "نتفلكس",
+        "Other",
+        "Food"
+      ],
+      [
+        "من شي تلات أيام حط عندك مقعد بعرض فكاهي بمكان العرض",
+        "مقعد بعرض فكاهي بمكان العرض",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "خليني اتذكر هالمسا دفعت حصتي من كلفة كرت لعب مسبق الدفع للأركيد بالدولار",
+        "حصتي من كلفة كرت لعب مسبق الدفع للأركيد بالدولار",
+        "Bills",
+        "Food"
+      ],
+      [
+        "I paid 50 USD for تذاكر ستاند أب out of my own pocket",
+        "تذاكر ستاند أب",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "Netflix cost 300000 Lebanese pounds altogether and my part was 150 thousand lira",
+        "Netflix cost altogether",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "10 dollars for my Shahid subscription",
+        "my Shahid subscription",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "السبت that was for لعبة رقمية للكونسول in cash",
+        "لعبة رقمية للكونسول",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "دفعت ٤٥$ على تذاكر ستاند أب",
+        "تذاكر ستاند أب",
+        "Other",
+        "Entertainment"
+      ],
+      [
+        "هيدا المبلغ مقابل تجديد نتفلكس من مصروف الأسبوع بطريقي عالبيت",
+        "تجديد نتفلكس من مصروف الأسبوع بطريقي عالبيت",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "the arcade for 750,000 LBP",
+        "the arcade",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "تلاتين دولار كرمال تذاكر ستاند أب",
+        "تذاكر ستاند أب",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "okay so I paid for a new computer game during the holidays",
+        "a new computer game during the holidays",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "حاسبت على arcade tokens بـ 3 dollars",
+        "arcade tokens",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "نتفلكس at 100,000 ليرة",
+        "نتفلكس",
+        "Bills",
+        "Food"
+      ],
+      [
+        "I spent four dollars on the arcade in cash",
+        "the arcade",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "السبت دفعت حصتي من كلفة تذكرة جنينة الحيوانات كاش",
+        "حصتي من كلفة تذكرة جنينة الحيوانات",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "$4 on the arcade",
+        "the arcade",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "before my shift دفعت حق a seat at a coemdy performance بالدولار",
+        "a seat at a coemdy performance بالدولار",
+        "Health",
+        "Entertainment"
+      ],
+      [
+        "I spent $2 on نت فلكس in cash",
+        "نت فلكس",
+        "Food",
+        "Bills"
+      ],
+      [
+        "حق the comedy night طلع 90 USD بالمجموع وطلع عليي 45 bucks",
+        "the comedy night",
+        "Food",
+        "Other"
+      ],
+      [
+        "مبارح بآخر الليل سجل مقعد بعرض فكاهي",
+        "مقعد بعرض فكاهي",
+        "Entertainment",
+        "Transport"
+      ],
+      [
+        "I paid 1500 thousand lira for a comedy show sorry I mean 750000 Lebanese pounds",
+        "a comedy show",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "دفعت 500 ألف ليرة حق نتفلكس لا مش هيك قصدي 750000 ليرة",
+        "نتفلكس",
+        "Transport",
+        "Food"
+      ],
+      [
+        "over lunch دفعت حصتي من كلفة a seat at a comedy perfromance كاش",
+        "حصتي من كلفة a seat at a comedy perfromance",
+        "Food",
+        "Other"
+      ],
+      [
+        "قصدي من يومين حط عندك رصيد ماكينات تسلية باللبناني",
+        "رصيد ماكينات تسلية باللبناني",
+        "Food",
+        "Bills"
+      ],
+      [
+        "arcade tokens at seven dollars",
+        "arcade tokens",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "2 bucks on arcade tokens",
+        "arcade tokens",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "هيدي الدفعة كرمال رصيد ماكينات تسلية من يومين",
+        "رصيد ماكينات تسلية من يومين",
+        "Bills",
+        "Food"
+      ],
+      [
+        "تذاكر ستاند أب for 900 ألف ليرة",
+        "تذاكر ستاند أب",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "مبارح بآخر الليل paid my share for لعبة فيديو للتحميل من متجر الألعاب الإلكتروني",
+        "my share for لعبة فيديو للتحميل من متجر الألعاب الإلكتروني",
+        "Entertainment",
+        "Shopping"
+      ],
+      [
+        "حاسبت على the arcade بـ 3 dollars",
+        "the arcade",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "تذاكر ستاند أب cost me 35$",
+        "تذاكر ستاند أب",
+        "Other",
+        "Entertainment"
+      ],
+      [
+        "I paid ٣٠٠,٠٠٠ ليرة for نتفلكس in cash",
+        "نتفلكس",
+        "Other",
+        "Food"
+      ],
+      [
+        "قبل دوامي دفعت بدل تذكرة ستاند أب كوميدي",
+        "تذكرة ستاند أب كوميدي",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "دفعت حق نتفلكس ٢٠٠ ألف ليرة",
+        "نتفلكس",
+        "Transport",
+        "Food"
+      ],
+      [
+        "دفعت 250 ألف ليرة على نتفلكس بالبطاقة",
+        "نتفلكس",
+        "Other",
+        "Food"
+      ],
+      [
+        "arcade tokens for $12",
+        "arcade tokens",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "استنى شوي هيدي الدفعة كرمال لعبة كمبيوتر جديدة بمساعدة أهلي",
+        "لعبة كمبيوتر جديدة بمساعدة أهلي",
+        "Entertainment",
+        "Shopping"
+      ],
+      [
+        "20 dollars for the comedy night",
+        "the comedy night",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "حاسبت على تذاكر ستاند أب بـ ٣٥$",
+        "تذاكر ستاند أب",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "دفعت حصتي من كلفة كرت لعب مسبق الدفع للأركيد من حسابي",
+        "حصتي من كلفة كرت لعب مسبق الدفع للأركيد من حسابي",
+        "Bills",
+        "Food"
+      ],
+      [
+        "I was charged 400 thousand lira for net flicks",
+        "net flicks",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "abl el dawem حسبلي a Netflix renewal in Lebanese pounds",
+        "a Netflix renewal in Lebanese pounds",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "over lunch I had to pay for a movie rental in cash",
+        "a movie rental",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "12 for arcade tokens",
+        "arcade tokens",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "I mean before my shift spent money on a digital consloe game by card",
+        "money on a digital consloe game",
+        "Health",
+        "Entertainment"
+      ],
+      [
+        "I paid 7 dollars for net flicks",
+        "net flicks",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "$4 for the arcade",
+        "the arcade",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "أنا اللي دفعت حق تذكرة ستاند أب كوميدي نقدي",
+        "تذكرة ستاند أب كوميدي نقدي",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "I was charged 8 USD for the arcade",
+        "the arcade",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "I paid three dollars for the arcade in cash",
+        "the arcade",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "خليني اتذكر مبارح بآخر الليل صرفت على تجديد نتفلكس من مصروف الأسبوع",
+        "تجديد نتفلكس من مصروف الأسبوع",
+        "Entertainment",
+        "Other"
+      ],
+      [
+        "I spent five dollars on the arcade",
+        "the arcade",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "8 dollars حق arcade tokens",
+        "arcade tokens",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "أنا اللي دفعت حق تذكرة ستاند أب كوميدي",
+        "تذكرة ستاند أب كوميدي",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "this payment was for a Shahid subscription",
+        "was for a Shahid subscription",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "دفعت بدل اشتراك مشاهدة أفلام هالمسا نقدي",
+        "اشتراك مشاهدة أفلام هالمسا نقدي",
+        "Bills",
+        "Entertainment"
+      ],
+      [
+        "over lunch I covered the cost of a Netflix renewal with my own money",
+        "a Netflix renewal with my own money",
+        "Other",
+        "Entertainment"
+      ],
+      [
+        "فيش الألعاب cost me five dollars",
+        "فيش الألعاب",
+        "Shopping",
+        "Entertainment"
+      ],
+      [
+        "arcade tokens ب 100000 Lebanese pounds",
+        "arcade tokens",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "طيب يعني on my way home سجل creidt for amusement machines",
+        "creidt for amusement machines",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "قبل دوامي I got charged for اشتراك شاهد in dollars",
+        "charged for اشتراك شاهد in dollars",
+        "Transport",
+        "Bills"
+      ],
+      [
+        "six dollars for my Shahid subscription",
+        "my Shahid subscription",
+        "Shopping",
+        "Other"
+      ]
+    ]
+  },
+  "Food": {
+    "raw": {
+      "Food": 175,
+      "Other": 62,
+      "Transport": 30,
+      "Shopping": 25,
+      "Bills": 6,
+      "Health": 2
+    },
+    "focused": {
+      "Food": 237,
+      "Shopping": 15,
+      "Other": 32,
+      "Transport": 15,
+      "Health": 1
+    },
+    "fixes": 67,
+    "regressions": 5,
+    "changes": [
+      [
+        "دفعت على fruit 150 thousand lira",
+        "fruit",
+        "Other",
+        "Food"
+      ],
+      [
+        "دفعت 7 dollars على fruit بالبطاقة",
+        "fruit",
+        "Transport",
+        "Food"
+      ],
+      [
+        "I paid $4 no sorry ten dollars for fruit",
+        "fruit",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "دفعت 150000 Lebanese pounds عفوا 350 thousand lira على fruit",
+        "fruit",
+        "Other",
+        "Food"
+      ],
+      [
+        "I paid 10 دولار for خبز by card",
+        "خبز",
+        "Transport",
+        "Food"
+      ],
+      [
+        "دفعت 10$ على مناقيش بالبطاقة",
+        "مناقيش",
+        "Other",
+        "Food"
+      ],
+      [
+        "صرفت 35$ على بيتزا",
+        "بيتزا",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "لحظة نسيت السبت أنا اللي دفعت حق بيتزا عائلية باللبناني",
+        "بيتزا عائلية باللبناني",
+        "Transport",
+        "Food"
+      ],
+      [
+        "I covered the cost of بيتزا خضرة by card مبارح بآخر الليل",
+        "بيتزا خضرة by card مبارح بآخر الليل",
+        "Other",
+        "Transport"
+      ],
+      [
+        "بالأعياد دفعت مصاري مقابل برتقال وإجاص بالبطاقة",
+        "برتقال وإجاص",
+        "Other",
+        "Food"
+      ],
+      [
+        "bread at eight dollars",
+        "bread",
+        "Bills",
+        "Food"
+      ],
+      [
+        "I paid six dollars for منقوشة زعتر by card",
+        "منقوشة زعتر",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "during the holidays دفعت على a jar of pickles بالدولار",
+        "a jar of pickles بالدولار",
+        "Other",
+        "Food"
+      ],
+      [
+        "دفعت ٨ دولار كرمال bread",
+        "bread",
+        "Other",
+        "Food"
+      ],
+      [
+        "I paid three dollars towards موز",
+        "موز",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "$9 for apples",
+        "apples",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "I paid for منقوشة زعتر with four dollars",
+        "منقوشة زعتر",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "I spent 8 USD on manakish in cash",
+        "manakish",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "دفعت 450,000 ليرة على موز قصدي ٥٠٠٠٠٠ ليرة",
+        "موز",
+        "Transport",
+        "Food"
+      ],
+      [
+        "apples cost 350,000 LBP wait no 300,000 LBP",
+        "apples",
+        "Other",
+        "Food"
+      ],
+      [
+        "a large pizza for 15 dollars",
+        "a large pizza",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "دفعت 4$ عفوا ستة دولار على موز",
+        "موز",
+        "Other",
+        "Food"
+      ],
+      [
+        "السبت سجل تفاح وموز نقدي",
+        "تفاح وموز نقدي",
+        "Other",
+        "Food"
+      ],
+      [
+        "manakish cost 1000 thousand lira altogether and my part was 500,000 LBP",
+        "manakish cost altogether",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "دفعت 200,000 ليرة على fruit",
+        "fruit",
+        "Other",
+        "Food"
+      ],
+      [
+        "دفعت خمسة دولار على من قوشة",
+        "من قوشة",
+        "Other",
+        "Food"
+      ],
+      [
+        "750 thousand lira for fruit",
+        "fruit",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "I paid خمسطعش دولار for فواكه",
+        "فواكه",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "100,000 LBP for a zaatar manoushe",
+        "a zaatar manoushe",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "this evening put down olive oil for cooking out of my own pocket",
+        "olive oil for cooking",
+        "Food",
+        "Transport"
+      ],
+      [
+        "دفعت $7 كرمال fruit",
+        "fruit",
+        "Other",
+        "Food"
+      ],
+      [
+        "صرفنا خمسطعش دولار على موز وأنا ساهمت بـ خمسة دولار",
+        "موز",
+        "Other",
+        "Food"
+      ],
+      [
+        "دفعت على خبز 200 ألف ليرة",
+        "خبز",
+        "Other",
+        "Food"
+      ],
+      [
+        "fruit at 2 USD",
+        "fruit",
+        "Bills",
+        "Food"
+      ],
+      [
+        "دفعت 9$ على تفاح",
+        "تفاح",
+        "Other",
+        "Food"
+      ],
+      [
+        "I paid 750,000 LBP towards a zaatar manoushe",
+        "a zaatar manoushe",
+        "Other",
+        "Food"
+      ],
+      [
+        "دفعت تمانية دولار على من قوشة",
+        "من قوشة",
+        "Other",
+        "Food"
+      ],
+      [
+        "I paid 450000 Lebanese pounds for manakish in cash",
+        "manakish",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "دفعت 750000 Lebanese pounds على apples",
+        "apples",
+        "Other",
+        "Food"
+      ],
+      [
+        "دفعت على بيتزا 900000 ليرة",
+        "بيتزا",
+        "Transport",
+        "Shopping"
+      ],
+      [
+        "دفعت تسعة دولار حق موز كاش",
+        "موز",
+        "Transport",
+        "Food"
+      ],
+      [
+        "a few days ago I got charged for apples and bananas out of my own pocket",
+        "charged for apples and bananas",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "we paid 45$ for موز but my share was خمسطعش دولار",
+        "موز",
+        "Transport",
+        "Food"
+      ],
+      [
+        "bread at $8",
+        "bread",
+        "Bills",
+        "Food"
+      ],
+      [
+        "I paid $30 for بيتزا by card",
+        "بيتزا",
+        "Transport",
+        "Shopping"
+      ],
+      [
+        "قبل دوامي أنا اللي دفعت حق بيتزا عائلية من مطعم التوصيل",
+        "بيتزا عائلية من مطعم التوصيل",
+        "Transport",
+        "Food"
+      ],
+      [
+        "I spent 1000 thousand lira on بيتزا",
+        "بيتزا",
+        "Health",
+        "Shopping"
+      ],
+      [
+        "دفعت حق كرواسان جبنة كاش قبل دوامي",
+        "كرواسان جبنة كاش قبل دوامي",
+        "Transport",
+        "Food"
+      ],
+      [
+        "دفعت 6 دولار على fruit",
+        "fruit",
+        "Other",
+        "Food"
+      ],
+      [
+        "fruit at $2",
+        "fruit",
+        "Bills",
+        "Food"
+      ],
+      [
+        "دفعت 150,000 ليرة كرمال a zaatar manoushe",
+        "a zaatar manoushe",
+        "Transport",
+        "Food"
+      ],
+      [
+        "دفعت علي oarnges and pears بالبطاقة",
+        "oarnges and pears",
+        "Other",
+        "Food"
+      ],
+      [
+        "I spent 3 USD on fruit actually it was 5 dollars",
+        "fruit",
+        "Transport",
+        "Food"
+      ],
+      [
+        "مناقيش ب 100,000 ليرة",
+        "مناقيش",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "bananas cost 7 dollars wait no twelve dollars",
+        "bananas",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "بالأعياد دفعت مصاري مقابل خبز طازج على دفعتين",
+        "خبز طازج على دفعتين",
+        "Other",
+        "Food"
+      ],
+      [
+        "7 USD for bread",
+        "bread",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "بيتزا ب 18 دولار",
+        "بيتزا",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "150000 Lebanese pounds for a zaatar manoushe",
+        "a zaatar manoushe",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "bread for 8 USD",
+        "bread",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "لحظة نسيت دفعت حق بيتزا خضرة على دفعتين",
+        "بيتزا خضرة على دفعتين",
+        "Transport",
+        "Other"
+      ],
+      [
+        "دفعت حق a zaatar manoushe two dollars",
+        "a zaatar manoushe",
+        "Transport",
+        "Food"
+      ],
+      [
+        "دفعت 15 دولار كرمال فواكه",
+        "فواكه",
+        "Other",
+        "Food"
+      ],
+      [
+        "دفعت مصاري مقابل a loaf of brown bread on Thursday من حسابي",
+        "a loaf of brown bread on Thursday من حسابي",
+        "Other",
+        "Food"
+      ],
+      [
+        "دفعت حق من قوشة 8 دولار",
+        "من قوشة",
+        "Transport",
+        "Food"
+      ],
+      [
+        "a zaatar manoushe at $7",
+        "a zaatar manoushe",
+        "Bills",
+        "Food"
+      ],
+      [
+        "5 bucks for a zaatar manoushe",
+        "a zaatar manoushe",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "10 USD for a zaatar manoushe",
+        "a zaatar manoushe",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "بيتزا cost me تلاتين دولار",
+        "بيتزا",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "2 dollars on fruit",
+        "fruit",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "a zaatar manoushe at 8 USD",
+        "a zaatar manoushe",
+        "Bills",
+        "Food"
+      ],
+      [
+        "100,000 LBP on manakish",
+        "manakish",
+        "Transport",
+        "Shopping"
+      ],
+      [
+        "دفعت تلاتة دولار حق فواكه كاش",
+        "فواكه",
+        "Transport",
+        "Food"
+      ],
+      [
+        "دفعت 100,000 ليرة على منقوشة زعتر قصدي ٢٥٠٠٠٠ ليرة",
+        "منقوشة زعتر",
+        "Other",
+        "Food"
+      ],
+      [
+        "on Thursday I put ten bucks toward pickled turnips",
+        "Thursday I put toward pickled turnips",
+        "Food",
+        "Other"
+      ],
+      [
+        "بيتزا كبيرة for 500 ألف ليرة",
+        "بيتزا كبيرة",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "دفعت تمانية دولار عفوا 10$ على خبز",
+        "خبز",
+        "Other",
+        "Food"
+      ],
+      [
+        "طيب يعني during the holidays دفعت تكلفة a bottle of cooking oil",
+        "تكلفة a bottle of cooking oil",
+        "Other",
+        "Food"
+      ],
+      [
+        "six dollars for موز",
+        "موز",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "ten dollars for a zaatar manoushe",
+        "a zaatar manoushe",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "دفعت 150000 ليرة كرمال خبز",
+        "خبز",
+        "Other",
+        "Food"
+      ],
+      [
+        "دفعت 300 ألف ليرة على فواكه قصدي 350,000 ليرة",
+        "فواكه",
+        "Other",
+        "Food"
+      ],
+      [
+        "on Thursday هيدي الدفعة كرمال pickled turnips من مصروف الأسبوع",
+        "pickled turnips من مصروف الأسبوع",
+        "Transport",
+        "Food"
+      ],
+      [
+        "I paid 2500 ألف ليرة for بيتزا out of my own pocket",
+        "بيتزا",
+        "Food",
+        "Shopping"
+      ]
+    ]
+  },
+  "Health": {
+    "raw": {
+      "Bills": 3,
+      "Health": 183,
+      "Shopping": 28,
+      "Other": 29,
+      "Food": 36,
+      "Transport": 20,
+      "Entertainment": 1
+    },
+    "focused": {
+      "Food": 56,
+      "Health": 195,
+      "Shopping": 16,
+      "Other": 22,
+      "Transport": 9,
+      "Entertainment": 1,
+      "Bills": 1
+    },
+    "fixes": 17,
+    "regressions": 5,
+    "changes": [
+      [
+        "an X-ray at $25",
+        "an X-ray",
+        "Bills",
+        "Food"
+      ],
+      [
+        "دفعت حصتي من كلفة نظارات حسب وصفة العيون الخميس بالكارت",
+        "حصتي من كلفة نظارات حسب وصفة العيون الخميس بالكارت",
+        "Health",
+        "Food"
+      ],
+      [
+        "bandages for 5 USD",
+        "bandages",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "دفعت 3 دولار حق bandages كاش",
+        "bandages",
+        "Other",
+        "Food"
+      ],
+      [
+        "bandages for 400,000 LBP",
+        "bandages",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "تنين دولار حق شاش",
+        "شاش",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "تسعة دولار على شاش",
+        "شاش",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "bandages cost $6 wait no eight dollars",
+        "bandages",
+        "Other",
+        "Food"
+      ],
+      [
+        "gauze بـ 750000 ليرة",
+        "gauze",
+        "Transport",
+        "Food"
+      ],
+      [
+        "45 dollars for the skin consultation",
+        "the skin consultation",
+        "Shopping",
+        "Health"
+      ],
+      [
+        "دفعت على gauze ٣ دولار",
+        "gauze",
+        "Other",
+        "Food"
+      ],
+      [
+        "over lunch I covered the cost of a skin specialist appointemnt",
+        "a skin specialist appointemnt",
+        "Food",
+        "Health"
+      ],
+      [
+        "I paid أربعة دولار for ضمادات scratch that 10 دولار",
+        "ضمادات",
+        "Shopping",
+        "Health"
+      ],
+      [
+        "this evening I covered the cost of prescription eyeglasses in dollars",
+        "prescription eyeglasses in dollars",
+        "Other",
+        "Health"
+      ],
+      [
+        "دفعت ٢,٠٠٠,٠٠٠ ليرة على an X-ray",
+        "an X-ray",
+        "Transport",
+        "Food"
+      ],
+      [
+        "دفعت على an X-ray 15 dollars",
+        "an X-ray",
+        "Transport",
+        "Food"
+      ],
+      [
+        "ba3d el sheghel دفعت بدل glasses made to my eye prescription باللبناني",
+        "glasses made to my eye prescription باللبناني",
+        "Other",
+        "Health"
+      ],
+      [
+        "uh yeah add موعد عند أخصائي جلد with some help from my family",
+        "موعد عند أخصائي جلد with some help from my family",
+        "Other",
+        "Health"
+      ],
+      [
+        "صرفت أربعة دولار على ضمادات",
+        "ضمادات",
+        "Other",
+        "Health"
+      ],
+      [
+        "I paid for شاش with 500000 Lebanese pounds",
+        "شاش",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "gauze ب 750 ألف ليرة",
+        "gauze",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "دفعت على an X-ray fifty dollars",
+        "an X-ray",
+        "Transport",
+        "Food"
+      ],
+      [
+        "دفعت على ضمادات 9 دولار",
+        "ضمادات",
+        "Other",
+        "Health"
+      ],
+      [
+        "this payment was for a walking aid on Saturday in dollars",
+        "was for a walking aid on Saturday in dollars",
+        "Shopping",
+        "Health"
+      ],
+      [
+        "حساب the skin consultation كان 2000 ألف ليرة وأنا دفعت بس 1,000,000 ليرة",
+        "حساب the skin consultation",
+        "Transport",
+        "Health"
+      ],
+      [
+        "I paid three dollars for gauze",
+        "gauze",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "يعني a few days ago زيد corrective spectacles",
+        "corrective spectacles",
+        "Food",
+        "Bills"
+      ],
+      [
+        "دفعت مصاري مقابل مشاية طبية من شي تلات أيام باللبناني",
+        "مشاية طبية من شي تلات أيام باللبناني",
+        "Health",
+        "Food"
+      ],
+      [
+        "gauze for nine dollars",
+        "gauze",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "I paid for ضمادات with ten dollars",
+        "ضمادات",
+        "Shopping",
+        "Health"
+      ],
+      [
+        "I spent 400000 Lebanese pounds on لصقة جروح in cash",
+        "لصقة جروح",
+        "Food",
+        "Other"
+      ],
+      [
+        "I spent 450,000 LBP on gauze in cash",
+        "gauze",
+        "Transport",
+        "Food"
+      ],
+      [
+        "دفعت بدل a walking aid",
+        "a walking aid",
+        "Transport",
+        "Health"
+      ],
+      [
+        "twenty dollars for the dermatologist",
+        "the dermatologist",
+        "Shopping",
+        "Health"
+      ],
+      [
+        "I paid ستة دولار for لصقة جروح scratch that 8 دولار",
+        "لصقة جروح",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "دفعت حصتي من كلفة crutches من مصرياتي two days ago",
+        "حصتي من كلفة crutches من مصرياتي two days ago",
+        "Other",
+        "Food"
+      ],
+      [
+        "I was charged 45 dollars for chest X-rays",
+        "chest X-rays",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "chest X-rays for 30 USD",
+        "chest X-rays",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "بالأعياد I split the cost of مشاية طبية in cash",
+        "of مشاية طبية",
+        "Other",
+        "Health"
+      ],
+      [
+        "35 USD on an X-ray",
+        "an X-ray",
+        "Health",
+        "Food"
+      ],
+      [
+        "آه صح الخميس حسبلي تصوير شعاعي تشخيصي",
+        "تصوير شعاعي تشخيصي",
+        "Food",
+        "Other"
+      ],
+      [
+        "oh and two days ago I chipped in for a meidcal skin examination",
+        "a meidcal skin examination",
+        "Food",
+        "Health"
+      ],
+      [
+        "I paid $15 towards ضمادات",
+        "ضمادات",
+        "Other",
+        "Health"
+      ],
+      [
+        "دفعت بدل gauze and meidcal tape من مصروف الاسبوع on Thursday",
+        "gauze and meidcal tape من مصروف الاسبوع on Thursday",
+        "Transport",
+        "Food"
+      ],
+      [
+        "بالأعياد زيد موعد عند أخصائي جلد على دفعتين",
+        "موعد عند أخصائي جلد على دفعتين",
+        "Health",
+        "Shopping"
+      ],
+      [
+        "bandages at 300,000 LBP",
+        "bandages",
+        "Bills",
+        "Food"
+      ],
+      [
+        "I was charged 500 thousand lira for gauze",
+        "gauze",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "3 دولار على ضمادات",
+        "ضمادات",
+        "Other",
+        "Health"
+      ],
+      [
+        "I spent 300000 ليرة on لصقة جروح actually it was 500,000 ليرة",
+        "لصقة جروح",
+        "Transport",
+        "Other"
+      ],
+      [
+        "2,500,000 LBP كرمال an X-ray",
+        "an X-ray",
+        "Transport",
+        "Food"
+      ],
+      [
+        "$45 for chest X-rays",
+        "chest X-rays",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "بطريقي عالبيت دفعت حق موعد عند أخصائي جلد على دفعتين",
+        "موعد عند أخصائي جلد على دفعتين",
+        "Transport",
+        "Shopping"
+      ],
+      [
+        "I paid $12 no sorry 7 dollars for bandages",
+        "bandages",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "آه تذكرت وقت الغدا دفعت مصاري مقابل موعد عند أخصائي جلد من جيبتي",
+        "موعد عند أخصائي جلد من جيبتي",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "chest X-rays for 2,500,000 LBP",
+        "chest X-rays",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "hang on before my shift I split the cost of a diagnostic radiograph with the cash I had",
+        "of a diagnostic radiograph with the cash I had",
+        "Health",
+        "Other"
+      ],
+      [
+        "an X-ray cost 160 bucks altogether and my part was $40",
+        "an X-ray cost altogether",
+        "Food",
+        "Other"
+      ],
+      [
+        "on my way home ساهمت بـ عشرة دولار كرمال corrective spectacles",
+        "my way home ساهمت بـ كرمال corrective spectacles",
+        "Bills",
+        "Other"
+      ],
+      [
+        "1,500,000 LBP for an X-ray",
+        "an X-ray",
+        "Shopping",
+        "Food"
+      ]
+    ]
+  },
+  "Other": {
+    "raw": {
+      "Other": 208,
+      "Transport": 22,
+      "Bills": 6,
+      "Shopping": 31,
+      "Health": 9,
+      "Food": 21,
+      "Entertainment": 3
+    },
+    "focused": {
+      "Other": 211,
+      "Transport": 38,
+      "Shopping": 31,
+      "Health": 7,
+      "Food": 10,
+      "Entertainment": 2,
+      "Bills": 1
+    },
+    "fixes": 18,
+    "regressions": 15,
+    "changes": [
+      [
+        "late last night حط عندك an afternoon of bbaysitting to the childcare service",
+        "an afternoon of bbaysitting to the childcare service",
+        "Other",
+        "Transport"
+      ],
+      [
+        "I was charged 6 bucks for the laundry service",
+        "the laundry service",
+        "Transport",
+        "Other"
+      ],
+      [
+        "I covered the cost of نسخ مفتاح من يومين with my debit card",
+        "نسخ مفتاح من يومين with my debit card",
+        "Other",
+        "Transport"
+      ],
+      [
+        "لحظة نسيت هيدي الدفعة كرمال خدمة غسيل وطي ملابس هالمسا",
+        "خدمة غسيل وطي ملابس هالمسا",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "the laundromat at 15 USD",
+        "the laundromat",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "key cutting at 4 bucks",
+        "key cutting",
+        "Bills",
+        "Other"
+      ],
+      [
+        "I paid 2 dollars for نسخ مفاتيح out of my own pocket",
+        "نسخ مفاتيح",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "that was for غسيل تياب عند مختص in two payments",
+        "غسيل تياب عند مختص in two payments",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "the locksmith at 3 bucks",
+        "the locksmith",
+        "Food",
+        "Transport"
+      ],
+      [
+        "حاسبت على the laundromat بـ $15",
+        "the laundromat",
+        "Other",
+        "Transport"
+      ],
+      [
+        "the laundromat at fifteen dollars",
+        "the laundromat",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "yeah over lunch this payment was for fees for authenticating a document by card",
+        "was for fees for authenticating a document",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "دفعت مصاري مقابل a childcare session this evening",
+        "a childcare session this evening",
+        "Other",
+        "Food"
+      ],
+      [
+        "dry cleaning for twelve dollars",
+        "dry cleaning",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "late last night I chipped in for fees for authenticating a document in dollars",
+        "fees for authenticating a document in dollars",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "I was charged 100 ألف ليرة for المصبغة",
+        "المصبغة",
+        "Transport",
+        "Other"
+      ],
+      [
+        "من شي تلات أيام سجل جلسة رعاية طفل نقدي",
+        "جلسة رعاية طفل نقدي",
+        "Other",
+        "Health"
+      ],
+      [
+        "طيب يعني late last night هيدي الدفعة كرمال a childcare session من جيبتي",
+        "a childcare session من جيبتي",
+        "Other",
+        "Food"
+      ],
+      [
+        "key cutting for 12 bucks",
+        "key cutting",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "on Thursday I covered a childcare session to the childcare service",
+        "a childcare session to the childcare service",
+        "Health",
+        "Other"
+      ],
+      [
+        "the laundromat at 4 dollars",
+        "the laundromat",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "دفعت four dollars على a spare key",
+        "a spare key",
+        "Transport",
+        "Shopping"
+      ],
+      [
+        "وقت الغدا نزللي غسيل تياب عند مختص",
+        "غسيل تياب عند مختص",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "I paid 15 bucks for a spare key out of my own pocket",
+        "a spare key",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "the laundromat بـ 12 bucks",
+        "the laundromat",
+        "Food",
+        "Transport"
+      ],
+      [
+        "I paid $9 for نسخة مفتاح out of my own pocket",
+        "نسخة مفتاح",
+        "Food",
+        "Other"
+      ],
+      [
+        "the locksmith at 200,000 LBP",
+        "the locksmith",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "I paid 350000 Lebanese pounds for the locksmith",
+        "the locksmith",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "the locksmith for 2 dollars",
+        "the locksmith",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "I paid five dollars for key cutting by card",
+        "key cutting",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "um وقت الغدا I had to pay for رسم خدمة مغسلة by card",
+        "رسم خدمة مغسلة",
+        "Food",
+        "Other"
+      ],
+      [
+        "صرفنا 12 دولار على a spare key وأنا ساهمت بـ تلاتة دولار",
+        "a spare key",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "دفعت حق ليلة بالفندق 5 مليون ليرة",
+        "ليلة بالفندق",
+        "Transport",
+        "Other"
+      ],
+      [
+        "a spare key cost me 4 USD",
+        "a spare key",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "I spent 10 dollars on dry cleaning",
+        "dry cleaning",
+        "Health",
+        "Other"
+      ],
+      [
+        "I paid seven dollars for the laundromat sorry I mean 15 bucks",
+        "the laundromat",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "دفعت خمسة دولار على the laundromat بالبطاقة",
+        "the laundromat",
+        "Other",
+        "Transport"
+      ],
+      [
+        "uh yeah I got charged for a wash and fold laundry service out of my own pocket",
+        "charged for a wash and fold laundry service",
+        "Food",
+        "Bills"
+      ],
+      [
+        "بالأعياد that was for رسم حضور حضانة لخدمة رعاية الأطفال",
+        "رسم حضور حضانة لخدمة رعاية الأطفال",
+        "Health",
+        "Other"
+      ],
+      [
+        "I chipped in for professional clothes washing during the holidays in Lebanese pounds",
+        "professional clothes washing during the holidays in Lebanese pounds",
+        "Food",
+        "Other"
+      ],
+      [
+        "I paid 7 bucks for فتح القفل in cash",
+        "فتح القفل",
+        "Food",
+        "Other"
+      ],
+      [
+        "لحظة نسيت دفعت حق نسخ مفتاح بالدولار",
+        "نسخ مفتاح بالدولار",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "150000 Lebanese pounds for the laundromat",
+        "the laundromat",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "the laundromat for $5",
+        "the laundromat",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "$12 on key cutting",
+        "key cutting",
+        "Entertainment",
+        "Other"
+      ],
+      [
+        "طيب يعني من يومين دفعت حصتي من كلفة غسيل تياب عند مختص من حسابي",
+        "حصتي من كلفة غسيل تياب عند مختص من حسابي",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "the laundromat at $6",
+        "the laundromat",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "on Saturday paid my share for fees for authenticating a document at the notary's office",
+        "my share for fees for authenticating a document at the notary's office",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "the locksmith بـ 15 bucks",
+        "the locksmith",
+        "Food",
+        "Transport"
+      ],
+      [
+        "I paid eight dollars for the laundromat",
+        "the laundromat",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "دفعت 15 دولار على the laundromat بالبطاقة",
+        "the laundromat",
+        "Other",
+        "Transport"
+      ],
+      [
+        "I spent 300000 Lebanese pounds on the locksmith actually it was 200 thousand lira",
+        "the locksmith",
+        "Food",
+        "Transport"
+      ],
+      [
+        "on Saturday I covered an afternoon of babysitting in two payments",
+        "an afternoon of babysitting in two payments",
+        "Food",
+        "Other"
+      ]
+    ]
+  },
+  "Shopping": {
+    "raw": {
+      "Other": 86,
+      "Transport": 30,
+      "Food": 85,
+      "Shopping": 81,
+      "Entertainment": 2,
+      "Bills": 10,
+      "Health": 6
+    },
+    "focused": {
+      "Shopping": 95,
+      "Food": 88,
+      "Other": 88,
+      "Transport": 17,
+      "Health": 5,
+      "Bills": 5,
+      "Entertainment": 2
+    },
+    "fixes": 38,
+    "regressions": 24,
+    "changes": [
+      [
+        "دفعت تمانية دولار على أقلام",
+        "أقلام",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "دفعت على جينز أزرق من يومين على دفعتين",
+        "جينز أزرق من يومين على دفعتين",
+        "Transport",
+        "Food"
+      ],
+      [
+        "دفعت على أواني طبخ 500000 ليرة",
+        "أواني طبخ",
+        "Other",
+        "Food"
+      ],
+      [
+        "um I paid for بنطلون جينز قبل دوامي",
+        "بنطلون جينز قبل دوامي",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "fifteen dollars for blue jeans",
+        "blue jeans",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "قصدي مبارح بآخر الليل صرفت على علب تخزين بلاستيك",
+        "علب تخزين بلاستيك",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "حق مقلاية طلع 35$ لا قصدي 15 دولار",
+        "مقلاية",
+        "Food",
+        "Other"
+      ],
+      [
+        "blue jeans at 1,000,000 LBP",
+        "blue jeans",
+        "Food",
+        "Other"
+      ],
+      [
+        "men shway دفعت بدل a pair of jeans بالدولار",
+        "a pair of jeans بالدولار",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "I paid 750000 Lebanese pounds towards jeans",
+        "jeans",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "اكتب عندك مقلاة طبخ مبارح بآخر الليل بالبطاقة",
+        "مقلاة طبخ مبارح بآخر الليل",
+        "Entertainment",
+        "Shopping"
+      ],
+      [
+        "دفعت علي an electric ketlte during the holidays علي دفعتين",
+        "an electric ketlte during the holidays علي دفعتين",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "ten on دفاتر",
+        "دفاتر",
+        "Health",
+        "Other"
+      ],
+      [
+        "دفعت 250000 ليرة على قرطاسية بالبطاقة",
+        "قرطاسية",
+        "Other",
+        "Health"
+      ],
+      [
+        "I paid 3 bucks for notebooks sorry I mean four dollars",
+        "notebooks",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "I paid 45 bucks for new cookware scratch that $40",
+        "new cookware",
+        "Food",
+        "Other"
+      ],
+      [
+        "دفعت 400000 ليرة عفوا 450,000 ليرة على pens",
+        "pens",
+        "Transport",
+        "Shopping"
+      ],
+      [
+        "a pan for twenty five dollars",
+        "a pan",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "حاسبت على دفا تر بـ 9 دولار",
+        "دفا تر",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "denim shorts ب 12 bucks",
+        "denim shorts",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "بالأعياد I covered the cost of بنطلون جينز with my debit card",
+        "بنطلون جينز with my debit card",
+        "Other",
+        "Transport"
+      ],
+      [
+        "دفعت بدل طقم اوعية للبيت",
+        "طقم اوعية للبيت",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "over lunch I split the cost of a pair of jeans out of my own pocket",
+        "of a pair of jeans",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "we spent 4500 thousand lira on jeans and I chipped in 1,500,000 LBP",
+        "jeans",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "I paid 1,500,000 LBP for جينز in cash",
+        "جينز",
+        "Other",
+        "Food"
+      ],
+      [
+        "طنجرة at 1000000 ليرة",
+        "طنجرة",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "blue jeans at twelve dollars",
+        "blue jeans",
+        "Food",
+        "Other"
+      ],
+      [
+        "I was charged 7 dollars for stationary",
+        "stationary",
+        "Transport",
+        "Other"
+      ],
+      [
+        "a cooking pot cost me 1200 thousand lira",
+        "a cooking pot",
+        "Other",
+        "Food"
+      ],
+      [
+        "صرفت خمسة وعشرين دولار على بنطلون جينز",
+        "بنطلون جينز",
+        "Other",
+        "Food"
+      ],
+      [
+        "دفعت حق علب تخزين بلاستيك بالبطاقة من شي تلات ايام",
+        "علب تخزين بلاستيك بالبطاقة من شي تلات ايام",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "حاسبت على notebooks بـ خمسة دولار",
+        "notebooks",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "on Thursday I put ten bucks toward stacakble storage bins",
+        "Thursday I put toward stacakble storage bins",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "دفعت بدل غلاية مطبخ بديلة بالدولار هالمسا",
+        "غلاية مطبخ بديلة بالدولار هالمسا",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "حاسبت على بنطلون جينز بـ 1,000,000 ليرة",
+        "بنطلون جينز",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "بصراحة من شي تلات أيام حط عندك طنجرة ستانلس",
+        "طنجرة ستانلس",
+        "Food",
+        "Other"
+      ],
+      [
+        "a cooking pot for fifty dollars",
+        "a cooking pot",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "I paid six dollars for notebooks",
+        "notebooks",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "دفعت على بنطلون جينز 30 دولار",
+        "بنطلون جينز",
+        "Other",
+        "Food"
+      ],
+      [
+        "this payment was for a replacement kitchen kettle in two payments this evening",
+        "was for a replacement kitchen kettle in two payments this evening",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "1500000 Lebanese pounds on blue jeans",
+        "blue jeans",
+        "Food",
+        "Other"
+      ],
+      [
+        "I mean late last night paid for a set of household containers",
+        "a set of household containers",
+        "Other",
+        "Food"
+      ],
+      [
+        "I paid for a nonstick saucepan in two payments during the holidays",
+        "a nonstick saucepan in two payments during the holidays",
+        "Other",
+        "Food"
+      ],
+      [
+        "ten on jeans",
+        "jeans",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "I chipped in for a nonstick saucepan on Thursday out of my own pocket",
+        "a nonstick saucepan on Thursday",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "on my way home نزللي denim shorts من جيبتي",
+        "denim shorts من جيبتي",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "1,200,000 LBP on a pan",
+        "a pan",
+        "Transport",
+        "Food"
+      ],
+      [
+        "دفعت ستة دولار حق دفا تر كاش",
+        "دفا تر",
+        "Transport",
+        "Other"
+      ],
+      [
+        "pens cost 15 bucks wait no 3 bucks",
+        "pens",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "I spent 7 bucks on pens",
+        "pens",
+        "Health",
+        "Shopping"
+      ],
+      [
+        "I was charged $15 for stationary",
+        "stationary",
+        "Transport",
+        "Other"
+      ],
+      [
+        "صرفنا مية دولار على أواني طبخ وأنا ساهمت بـ خمسين دولار",
+        "أواني طبخ",
+        "Other",
+        "Food"
+      ],
+      [
+        "دفعت حق jeans 1,500,000 ليرة",
+        "jeans",
+        "Transport",
+        "Shopping"
+      ],
+      [
+        "آه صح on my way home صرفت على stackable storage bins بالبطاقة",
+        "stackable storage bins",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "دفعت 750 thousand lira على denim shorts بالبطاقة",
+        "denim shorts",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "stationery at 7 USD",
+        "stationery",
+        "Bills",
+        "Other"
+      ],
+      [
+        "ba3d el sheghel أنا اللي دفعت حق jeans in dollars",
+        "jeans in dollars",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "١٥$ for مقلاية",
+        "مقلاية",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "I spent 100 thousand lira on stationary",
+        "stationary",
+        "Transport",
+        "Other"
+      ],
+      [
+        "دفعت تنين دولار حق دفا تر كاش",
+        "دفا تر",
+        "Transport",
+        "Other"
+      ],
+      [
+        "a pan at مليون ليرة",
+        "a pan",
+        "Bills",
+        "Food"
+      ],
+      [
+        "استني شوي هيدا المبلغ مقابل بنطلون جينز الخميس",
+        "بنطلون جينز الخميس",
+        "Health",
+        "Food"
+      ],
+      [
+        "I was charged 4 dollars for قرطاسية",
+        "قرطاسية",
+        "Shopping",
+        "Health"
+      ],
+      [
+        "يعني on Saturday انا اللي دفعت حق blank notbeooks and pens",
+        "blank notbeooks and pens",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "on Thursday I chipped in for stackable storage bins out of my own pocket",
+        "stackable storage bins",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "okay so paid my share for a set of household containers this evening",
+        "my share for a set of household containers this evening",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "I paid $15 for stationery scratch that five dollars",
+        "stationery",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "دفعت حق جينز أربعين دولار",
+        "جينز",
+        "Transport",
+        "Food"
+      ],
+      [
+        "I paid for جينز with thirty dollars",
+        "جينز",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "I paid twenty five dollars for طنجرة",
+        "طنجرة",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "شورت جينز ب 12 dollars",
+        "شورت جينز",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "I paid 1200 thousand lira for blue jeans out of my own pocket",
+        "blue jeans",
+        "Food",
+        "Other"
+      ],
+      [
+        "I spent seven dollars on قرطاسية in cash",
+        "قرطاسية",
+        "Shopping",
+        "Health"
+      ],
+      [
+        "آه صح دفعت بدل a frying pan on Saturday",
+        "a frying pan on Saturday",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "stationery at 9 bucks",
+        "stationery",
+        "Bills",
+        "Other"
+      ],
+      [
+        "بطريقي عالبيت دفعت على شورت جينز على دفعتين",
+        "شورت جينز على دفعتين",
+        "Transport",
+        "Other"
+      ],
+      [
+        "I paid twenty dollars for a pan by card",
+        "a pan",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "1500000 Lebanese pounds on new cookware",
+        "new cookware",
+        "Food",
+        "Other"
+      ],
+      [
+        "20 bucks for blue jeans",
+        "blue jeans",
+        "Food",
+        "Other"
+      ],
+      [
+        "دفعت على بنطلون جينز 500,000 ليرة",
+        "بنطلون جينز",
+        "Other",
+        "Food"
+      ],
+      [
+        "دفاتر بـ 150000 ليرة",
+        "دفاتر",
+        "Transport",
+        "Other"
+      ],
+      [
+        "hang on paid for denim shorts in cash",
+        "denim shorts",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "hal osbou3 دفعت مصاري مقابل a stainless steel cooking pot من حسابي",
+        "a stainless steel cooking pot من حسابي",
+        "Other",
+        "Food"
+      ],
+      [
+        "late last night I chipped in for blank notebooks and pens by card",
+        "blank notebooks and pens",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "السبت دفعت تكلفة دفاتر فارغة وأقلام من المكتبة",
+        "تكلفة دفاتر فارغة وأقلام من المكتبة",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "مبارح بآخر الليل دفعت بدل علبة دفاتر كتابة من جيبتي",
+        "علبة دفاتر كتابة من جيبتي",
+        "Other",
+        "Food"
+      ],
+      [
+        "وقت الغدا دفعت بدل طقم أوعية للبيت من متجر العدد وأغراض البيت",
+        "طقم أوعية للبيت من متجر العدد وأغراض البيت",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "actually before my shift I chipped in for a frying pan with some help from my family",
+        "a frying pan with some help from my family",
+        "Health",
+        "Other"
+      ],
+      [
+        "بنطلون جينز ب 500 ألف ليرة",
+        "بنطلون جينز",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "دفعت 1200000 ليرة على شورت جينز",
+        "شورت جينز",
+        "Other",
+        "Food"
+      ],
+      [
+        "صرفت 2500000 Lebanese pounds على new cookware",
+        "new cookware",
+        "Food",
+        "Other"
+      ],
+      [
+        "I spent 10 USD on stationary",
+        "stationary",
+        "Transport",
+        "Other"
+      ],
+      [
+        "جينز بـ 1,500,000 ليرة",
+        "جينز",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "denim shorts at 900000 Lebanese pounds",
+        "denim shorts",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "jeans at a million lira",
+        "jeans",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "stationery بـ 100,000 ليرة",
+        "stationery",
+        "Transport",
+        "Other"
+      ],
+      [
+        "صرفت 15 USD على pens",
+        "pens",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "مقلاية ب ٧٥٠٠٠٠ ليرة",
+        "مقلاية",
+        "Food",
+        "Other"
+      ],
+      [
+        "blue jeans بـ 900000 Lebanese pounds",
+        "blue jeans",
+        "Food",
+        "Other"
+      ],
+      [
+        "دفعت 450000 ليرة كرمال دفا تر",
+        "دفا تر",
+        "Transport",
+        "Other"
+      ],
+      [
+        "من يومين I covered قدر ما بيلزق من بسطة أدوات المطبخ",
+        "قدر ما بيلزق من بسطة أدوات المطبخ",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "دفعت 35 دولار حق جينز كاش",
+        "جينز",
+        "Transport",
+        "Food"
+      ],
+      [
+        "10 bucks حق jeans",
+        "jeans",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "a cooking pot بـ تنعش دولار",
+        "a cooking pot",
+        "Other",
+        "Food"
+      ],
+      [
+        "hang on I chipped in for a replacement kitchen kettle before my shift",
+        "a replacement kitchen kettle before my shift",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "دفعت على jeans 35 bucks",
+        "jeans",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "I spent 15 dollars on دفاتر",
+        "دفاتر",
+        "Transport",
+        "Other"
+      ],
+      [
+        "دفعت 25$ عفوا 35$ على جينز",
+        "جينز",
+        "Other",
+        "Food"
+      ],
+      [
+        "دفعت 35$ على بنطلون جينز بالبطاقة",
+        "بنطلون جينز",
+        "Other",
+        "Food"
+      ],
+      [
+        "الخميس ساهمت بـ خمس دولارات كرمال غلاية مطبخ بديلة",
+        "الخميس ساهمت بـ كرمال غلاية مطبخ بديلة",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "٩٠٠,٠٠٠ ليرة على a pan",
+        "a pan",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "I paid 450,000 LBP for pens in cash",
+        "pens",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "denim shorts cost me 500000 Lebanese pounds",
+        "denim shorts",
+        "Food",
+        "Shopping"
+      ],
+      [
+        "ايه وكمان بالاعياد دفعت علي دفاتر فارغة واقلام",
+        "دفاتر فارغة واقلام",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "I paid forty dollars towards جينز",
+        "جينز",
+        "Other",
+        "Food"
+      ],
+      [
+        "a cooking pot for 1,000,000 LBP",
+        "a cooking pot",
+        "Shopping",
+        "Food"
+      ]
+    ]
+  },
+  "Transport": {
+    "raw": {
+      "Transport": 222,
+      "Health": 3,
+      "Other": 19,
+      "Food": 22,
+      "Shopping": 11,
+      "Entertainment": 17,
+      "Bills": 6
+    },
+    "focused": {
+      "Transport": 228,
+      "Other": 25,
+      "Food": 23,
+      "Entertainment": 23,
+      "Shopping": 1
+    },
+    "fixes": 15,
+    "regressions": 9,
+    "changes": [
+      [
+        "before my shift paid for a ride booked through an app",
+        "a ride booked through an app",
+        "Health",
+        "Transport"
+      ],
+      [
+        "I spent 35 bucks on patrol in cash",
+        "patrol",
+        "Food",
+        "Other"
+      ],
+      [
+        "15 dollars عالتلفريك",
+        "التلفريك",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "fifteen dollars كرمال التلفريك",
+        "التلفريك",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "on Saturday record a ferry tikcet",
+        "a ferry tikcet",
+        "Entertainment",
+        "Food"
+      ],
+      [
+        "I paid 20 USD for gas in cash",
+        "gas",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "I paid 45 USD for patrol",
+        "patrol",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "دفعت على بن زين 20 دولار",
+        "بن زين",
+        "Other",
+        "Food"
+      ],
+      [
+        "هالمسا دفعت مصاري مقابل ركنة حد محطة السكة من جهاز دفع رسوم الموقف",
+        "ركنة حد محطة السكة من جهاز دفع رسوم الموقف",
+        "Other",
+        "Transport"
+      ],
+      [
+        "oh right I had to pay for a gondola lift ticket by card",
+        "a gondola lift ticket",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "I chipped in for ركنة حد محطة السكة الخميس out of my own pocket",
+        "ركنة حد محطة السكة الخميس",
+        "Food",
+        "Transport"
+      ],
+      [
+        "من شي تلات ايام هيدي الدفعة كرمال بطاقة تلفريك من مصروف الاسبوع",
+        "بطاقة تلفريك من مصروف الاسبوع",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "let me think over lunch I covered a gondola lift ticket out of my own pocket",
+        "a gondola lift ticket",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "الخميس log تذكرة تلفريك out of my own pocket",
+        "تذكرة تلفريك",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "on my way home I chipped in for a cableway fare in dollars",
+        "a cableway fare in dollars",
+        "Health",
+        "Transport"
+      ],
+      [
+        "I paid 2,500,000 LBP for patrol out of my own pocket",
+        "patrol",
+        "Food",
+        "Other"
+      ],
+      [
+        "دفعنا 120 dollars على petrol بس حصتي كانت forty dollars",
+        "gas for the car",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "I paid ten dollars for patrol by card",
+        "patrol",
+        "Transport",
+        "Other"
+      ],
+      [
+        "I paid forty dollars for patrol in cash",
+        "patrol",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "two days ago حسبلي gasoline بالبطاقة",
+        "gasoline",
+        "Entertainment",
+        "Transport"
+      ],
+      [
+        "دفعت حق بن زين ١٢٠٠ ألف ليرة",
+        "بن زين",
+        "Transport",
+        "Food"
+      ],
+      [
+        "fifteen on petrol",
+        "gas for the car",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "that was for a ferry ticket by card",
+        "a ferry ticket",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "fifteen dollars on a gondola ticket",
+        "a gondola ticket",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "I paid 10 bucks for patrol",
+        "patrol",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "my ride home ب twelve dollars",
+        "my ride home",
+        "Transport",
+        "Other"
+      ],
+      [
+        "I spent 18 dollars on petrol",
+        "gas for the car",
+        "Shopping",
+        "Transport"
+      ],
+      [
+        "I paid twelve dollars for gas in cash",
+        "gas",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "توصيلة عالبلد at 500 thousand lira",
+        "توصيلة عالبلد",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "on Thursday أنا اللي دفعت حق a passenger boat fare بمساعدة أهلي",
+        "a passenger boat fare بمساعدة أهلي",
+        "Transport",
+        "Other"
+      ],
+      [
+        "my ride home cost 80 dollars altogether and my part was forty dollars",
+        "my ride home cost altogether",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "بنزين at 18 دولار",
+        "بنزين للسيارة",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "fifty dollars for my ride home",
+        "my ride home",
+        "Shopping",
+        "Other"
+      ],
+      [
+        "12 دولار on التلفريك",
+        "التلفريك",
+        "Health",
+        "Food"
+      ],
+      [
+        "التلفريك ب 200000 ليرة",
+        "التلفريك",
+        "Shopping",
+        "Food"
+      ],
+      [
+        "uh yeah I chipped in for a ferry ticket two days ago",
+        "a ferry ticket two days ago",
+        "Food",
+        "Entertainment"
+      ],
+      [
+        "gas at twenty five dollars",
+        "gas",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "late last night I covered the cost of a cableway fare in Lebanese pounds",
+        "a cableway fare in Lebanese pounds",
+        "Other",
+        "Food"
+      ],
+      [
+        "um late last night put down a petorl refill",
+        "a petorl refill",
+        "Other",
+        "Shopping"
+      ],
+      [
+        "تعباية بنزين cost me 45$",
+        "تعباية بنزين",
+        "Other",
+        "Transport"
+      ],
+      [
+        "دفعت 18 USD على gas",
+        "gas",
+        "Bills",
+        "Transport"
+      ],
+      [
+        "I paid 100 ألف ليرة for تذكرة تلفريك by card",
+        "تذكرة تلفريك",
+        "Transport",
+        "Entertainment"
+      ],
+      [
+        "10 bucks on my ride home",
+        "my ride home",
+        "Transport",
+        "Other"
+      ]
+    ]
+  }
+}

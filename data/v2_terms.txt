@@ -1,0 +1,92 @@
+Food bakery manousheh|a zaatar manouche|cheese manakish|kaak|a bag of pita|saj bread|spinach fatayer|a thyme flatbread
+منقوشة زعتر|مناقيش جبنة|كعكة عصرية|ربطة خبز|خبز صاج|فطاير سبانخ|مناقيش عالصاج|كرواسان جبنة
+Food dining mezze|a kebab platter|grilled chicken|a plate of kibbeh|mujaddara|a tabbouleh salad|hummus and fattoush|a lunch special
+مازة|صحن مشاوي|فروج مشوي|كبة بالصينية|مجدرة|تبولة|صحن حمص وفتوش|طبخة اليوم
+Food coffee a double espresso|iced coffee|a latte|a cappuccino|Lebanese coffee|a cold brew
+دبل اسبرسو|قهوة عالبارد|لاتيه|كابتشينو|قهوة عالركوة|نسكافيه
+Food sweets knefeh|a box of baklava|maamoul|a tray of namoura
+كنافة بكعكة|علبة بقلاوة|معمول تمر|صينية نمورة
+Food sandwich a tawouk wrap|a beef shawarma|a burger|a labneh sandwich
+سندويش طاووق|شاورما لحمة|برغر|عروسة لبنة
+Transport shared_taxi a service taxi|a shared cab|a seat in a shared taxi|a service ride to Hamra
+سرفيس|سيرفيس|أجرة السرفيس|سرفيس عالحمرا
+Transport fuel a tank of gas|a petrol refill|gasoline|diesel for the car|a fuel top-up
+تفويلة بنزين|تنكة بنزين|بنزين للسيارة|مازوت للسيارة|تعباية بنزين
+Transport taxi cab fare|a cab to the hospital|a taxi to the airport|a taxi downtown
+أجرة تاكسي|تاكسي عالمستشفى|تكسي عالمطار|تاكسي عالبلد
+Transport parking a valet parking fee|airport parking|a parking meter top-up|a garage parking fee
+صف السيارة|باركينغ المطار|عداد الموقف|أجرة الموقف
+Bills generator the generator bill|neighborhood power fees|the five amp generator fee|the genset subscription
+فاتورة الموتور|اشتراك المولد|حق الخمسة أمبير|اشتراك الموتور
+Bills mobile_topup an Alfa recharge|a touch top-up|prepaid phone credit|a mobile refill card
+تشريج ألفا|بطاقة تاتش|رصيد تلفون|كرت تشريج
+Bills broadband the Ogero internet bill|the Wi-Fi bill|home broadband charges|the DSL bill
+فاتورة نت أوجيرو|اشتراك الواي فاي|حق الإنترنت بالبيت|فاتورة الدي إس إل
+Bills electricity the power bill|electric utility charges|the EDL bill|the electricity balance
+فاتورة الكهربا|حق كهربا الدولة|فاتورة كهرباء لبنان|متأخرات الكهربا
+Shopping shoes sneakers|trainers|running shoes|sandals|boots|slippers
+بوط رياضة|سبادري|حذاء ركض|صندل|جزمة|شحاطة
+Shopping charger a USB charger|a charging cable|a power bank|a wall adapter
+شاحن يو إس بي|وصلة شحن|باور بانك|راس شاحن
+Shopping shirt a tee|a t-shirt|a blouse|a dress shirt
+تي شيرت|كنزة خفيفة|بلوزة|قميص رسمي
+Health consultation a checkup|a GP visit|a doctor's fee|a follow-up appointment with my doctor
+كشفية حكيم|زيارة طبيب عام|معاينة دكتور|مراجعة عند الحكيم
+Health prescription my meds|a prescription refill|antibiotics|painkillers|blood pressure medication
+دوايي|تجديد وصفة دوا|مضاد حيوي|مسكن وجع|دوا ضغط
+Health blood_test lab work|a blood panel|a cholesterol test|a blood sugar test
+تحاليل مختبر|فحص دم شامل|فحص كوليسترول|تحليل سكري
+Entertainment streaming a Netflix renewal|a Shahid subscription|a movie rental|a video streaming plan
+تجديد نتفلكس|اشتراك شاهد|استئجار فيلم|اشتراك منصة أفلام
+Entertainment cinema movie tickets|a film screening|two seats at the movies|a matinee ticket
+تيكيت سينما|عرض فيلم|بطاقتين للسينما|تذكرة سينما بعد الضهر
+Entertainment concert a gig ticket|a live music show|a band performance|a concert pass
+تذكرة حفلة|سهرة موسيقى حية|عرض فرقة موسيقية|بطاقة حفلة غنائية
+Other unspecified_transfer a transfer to a friend|money sent to my cousin|a personal transfer|a payment to someone
+حوالة لرفيقي|مصاري بعتتها لابن عمي|تحويلة شخصية|دفعة لحدا
+Other unspecified_cash something I forgot|an expense I can't place|a payment with no memo|something from the mall
+شغلة نسيتها|مصروف مش متذكر شو هو|دفعة بلا ملاحظة|شي من المول
+Other rent rent|my share of rent|the flat rental payment|this month's rent
+أجار البيت|حصتي من الإيجار|بدل إيجار الشقة|أجار هالشهر
+Food legumes_train canned chickpeas|a can of fava beans|tinned lentils|canned beans
+حمص معلب|علبة فول|عدس معلب|علبة فاصوليا
+Food pickles_validation pickled turnips|a jar of pickles|pickled cucumbers
+كبيس لفت|مرطبان مخلل|خيار مكبوس
+Food seafood_test prawns|a bag of shrimp|fresh squid
+قريدس|كيس جمبري|كالاماري طازج
+Transport flight_train airfare|a plane ticket|a domestic flight|a return flight
+تذكرة طيران|بطاقة سفر بالطيارة|رحلة طيران داخلية|تذكرة طيارة رايح جايي
+Transport cablecar_validation a cable car ride|a gondola lift ticket|a cableway fare
+مشوار تلفريك|بطاقة تلفريك|تذكرة تلفريك
+Transport carpool_test a carpool contribution|my share of a carpool ride|a carpool fee
+حصتي بمشوار السيارة المشترك|بدل نقلة مشتركة بالسيارة|مساهمة بمشوار سيارة مشترك
+Bills waterdelivery_train a household water tanker refill|a water truck delivery for the building|a rooftop water tank refill
+نقلة مي للخزان|صهريج مي للبناية|تعباية خزان المي عالسطح
+Bills satellite_validation satellite internet service|a satellite broadband plan|satellite internet charges
+اشتراك إنترنت فضائي|باقة نت عبر القمر الصناعي|رسوم الإنترنت الفضائي
+Bills roaming_test mobile roaming charges|a roaming pass|international phone roaming
+رسوم تجوال الخط|باقة تجوال|تجوال دولي للتلفون
+Shopping kitchen_train a blender|a food processor|a hand mixer|a juicer
+خلاط|محضرة طعام|خفاقة كهربا|عصارة
+Shopping denim_validation jeans|denim shorts|a pair of jeans
+بنطلون جينز|شورت جينز|جينز أزرق
+Shopping cosmetics_test lipstick|mascara|a makeup palette
+حمرة شفايف|ماسكارا|علبة مكياج
+Health dental_train a root canal|tooth extraction|wisdom tooth removal
+سحب عصب ضرس|خلع سن|قلع ضرس العقل
+Health crutches_validation crutches|a walking aid|a medical walker
+عكازات طبية|عكاز للمشي|مشاية طبية
+Health urgent_test emergency care|an ER visit|emergency room treatment
+علاج طوارئ|زيارة قسم الطوارئ|علاج بغرفة الطوارئ
+Entertainment games_train a pool hall session|a darts game|a round of darts
+لعبة دارتس|لعبة رمي سهام|جولة دارتس
+Entertainment zoo_validation zoo admission|a zoo ticket|a wildlife park entry pass
+دخول حديقة حيوانات|تذكرة جنينة الحيوانات|بطاقة دخول محمية حيوانات
+Entertainment standup_test a magic show ticket|a circus ticket|a puppet show
+بطاقة عرض سحر|تذكرة سيرك|عرض دمى
+Other tailor_train trouser alterations|a tailoring service|a zipper repair
+تقصير بنطلون|أجرة خياط|تصليح سحاب
+Other keys_validation key duplication|a locksmith visit|a lock repair
+نسخ مفتاح|أجرة فتح قفل|تصليح قفل
+Other moving_test removal services|house movers|a furniture moving service
+خدمة نقل عفش|أجرة عمال نقل البيت|نقل أثاث

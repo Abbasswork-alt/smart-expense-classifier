@@ -7,7 +7,7 @@
   const percent = new Intl.NumberFormat("en", {style: "percent", maximumFractionDigits: 1});
   const names = {
     unified: "Unified", english: "English", arabic: "Arabic", mixed: "Arabic + English",
-    multiple: "Multiple Unified", top3: "Top 3", all: "All 12",
+    semantic: "Encoder + NN + Unified", learned: "Learned bilingual", phase5: "Phase 5 pilot", bilingual: "Bilingual pilot", multiple: "Multiple Unified", top3: "Top 3", all: "All 12",
   };
   const chats = [];
   let current;
@@ -74,7 +74,7 @@
     get("language").value = current.language;
     setText("mode-label", names[effectiveMode()]);
     setText("thread-title", current.title || "New chat");
-    get("description").placeholder = current.mode === "multiple" ? "Bought groceries, took a taxi, and purchased headphones" : "What did you buy or pay for?";
+    get("description").placeholder = ["multiple","phase5","bilingual","learned","semantic"].includes(effectiveMode()) ? "Try “دفعت 10 دولار عالبنزين و5 دولار عالقهوة”" : "What did you buy or pay for?";
     syncComposer();
   }
 
@@ -176,7 +176,7 @@
     header.append(element("span", "result-category", result.category || (result.error ? "Unavailable" : "Unclassified")));
     if (Number.isFinite(result.score)) {
       const score = element("span", "result-score", percent.format(result.score));
-      score.append(element("small", "score-kind", result.score_kind === "Vote share" ? " vote share" : " confidence"));
+      score.append(element("small", "score-kind", result.score_kind === "Vote share" ? " vote share" : result.score_kind === "Pilot score" ? " pilot score" : " confidence"));
       header.append(score);
     }
     if (result.review) {
@@ -186,6 +186,11 @@
     card.append(header);
     if (result.error) card.append(element("p", "model-error", result.error));
     if (hasDetails) {
+      if (result.model_text && result.model_text !== result.description) {
+        const evidence = element("p", "review-detail", "Classified from “" + result.model_text + "”");
+        evidence.dir = "auto";
+        card.append(evidence);
+      }
       card.append(scoreBreakdown(result));
       card.open = turn.expanded.has(result.name);
       card.addEventListener("toggle", () => {
@@ -214,9 +219,9 @@
 
   function purchaseTable(results) {
     const table = element("table", "purchase-table");
-    table.setAttribute("aria-label", "Purchases and categories");
+    table.setAttribute("aria-label", "Purchases, amounts and categories");
     const head = table.createTHead().insertRow();
-    for (const label of ["Purchase", "Category"]) {
+    for (const label of ["Purchase", "Amount", "Category"]) {
       const cell = element("th", null, label);
       cell.scope = "col";
       head.append(cell);
@@ -227,12 +232,36 @@
       const description = row.insertCell();
       description.dir = "auto";
       description.textContent = result.description;
+      const amount = row.insertCell();
+      amount.dir = "ltr";
+      amount.textContent = result.amount == null ? "—" :
+        result.amount.toLocaleString("en-US", {maximumFractionDigits: 6}) + " " + (result.currency || "");
+      const note = {correction: "Corrected amount", personal_share: "Your share"}[result.resolution];
+      if (note) amount.append(element("small", "amount-note", note));
+      if (result.amount != null && !result.currency) {
+        amount.append(element("small", "purchase-review", "Confirm currency"));
+      }
       const category = row.insertCell();
-      category.textContent = result.category || "Unclassified";
-      if (result.review?.status === "Needs review") {
+      category.textContent = result.confirmedCategory || result.category || "Unclassified";
+      if (result.confirmedCategory) {
+        category.append(element("small", "purchase-review", "Confirmed by you"));
+      } else if (result.review?.status === "Needs review") {
         const flag = element("small", "purchase-review", "Needs review");
         flag.title = result.review.reason;
         category.append(flag);
+        if (result.choices?.length) {
+          const select = element("select");
+          select.setAttribute("aria-label", "Confirm category for " + result.description);
+          select.append(new Option("Choose category / اختار الفئة", ""));
+          for (const label of result.choices) select.append(new Option(label, label));
+          select.onchange = () => {
+            if (!select.value) return;
+            result.confirmedCategory = select.value;
+            category.textContent = select.value;
+            category.append(element("small", "purchase-review", "Confirmed by you"));
+          };
+          category.append(select);
+        }
       }
     }
     return table;
@@ -265,11 +294,13 @@
     } else if (!turn.results) {
       reply.setAttribute("aria-busy", "true");
       reply.append(element("p", "pending", turn.mode === "all" ? "Running the 12 classifiers…" : "Classifying expense…"));
+    } else if (["multiple","phase5","bilingual","learned","semantic"].includes(turn.mode) && !turn.results.length) {
+      reply.append(element("p", "reply-summary", turn.message || "No completed purchase detected."));
     } else {
-      reply.append(element("h3", "reply-summary", turn.mode === "multiple" ? turn.results.length + (turn.results.length === 1 ? " purchase" : " purchases") : resultSummary(turn.results)));
+      reply.append(element("h3", "reply-summary", ["multiple","phase5","bilingual","learned","semantic"].includes(turn.mode) ? turn.results.length + (turn.results.length === 1 ? " purchase" : " purchases") : resultSummary(turn.results)));
       const cards = element("div", "result-list");
       cards.append(...turn.results.map(result => modelCard(result, turn)));
-      if (turn.mode === "multiple") {
+      if (["multiple","phase5","bilingual","learned","semantic"].includes(turn.mode)) {
         reply.append(purchaseTable(turn.results));
         const details = element("details", "purchase-evidence");
         details.append(element("summary", null, "Scores and review status"), cards);
@@ -304,6 +335,8 @@
         body: JSON.stringify({mode: turn.mode, description: turn.description}),
       });
       turn.results = data.results;
+      for (const result of turn.results) result.choices = (await window.violetModels).classes;
+      turn.message = data.message;
     } catch (error) {
       turn.error = error.message;
     } finally {
@@ -494,6 +527,10 @@
     }
     for (const button of all("[data-mode]")) {
       const mode = metadata.modes.find(item => item.id === button.dataset.mode);
+      if (!mode && ["phase5","bilingual"].includes(button.dataset.mode)) {
+        button.disabled = true;
+        button.title = "Start the updated server to use this pilot";
+      }
       if (mode && !mode.available) { button.disabled = true; button.title = "Model files are unavailable"; }
     }
     setText("model-count", String(metadata.candidates.length));

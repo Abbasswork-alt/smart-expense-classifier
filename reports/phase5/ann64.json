@@ -1,0 +1,444 @@
+{
+  "accuracy": 0.5861904761904762,
+  "macro_f1": 0.5737664368141553,
+  "seconds": 0.11084700003266335,
+  "labels": [
+    "Bills",
+    "Entertainment",
+    "Food",
+    "Health",
+    "Other",
+    "Shopping",
+    "Transport"
+  ],
+  "confusion": [
+    [
+      278,
+      0,
+      6,
+      3,
+      9,
+      4,
+      0
+    ],
+    [
+      57,
+      154,
+      42,
+      1,
+      14,
+      24,
+      8
+    ],
+    [
+      21,
+      5,
+      192,
+      2,
+      14,
+      59,
+      7
+    ],
+    [
+      6,
+      3,
+      54,
+      200,
+      4,
+      26,
+      7
+    ],
+    [
+      19,
+      27,
+      41,
+      19,
+      97,
+      29,
+      68
+    ],
+    [
+      38,
+      18,
+      102,
+      11,
+      53,
+      70,
+      8
+    ],
+    [
+      28,
+      4,
+      10,
+      1,
+      6,
+      11,
+      240
+    ]
+  ],
+  "class_report": {
+    "Bills": {
+      "precision": 0.6219239373601789,
+      "recall": 0.9266666666666666,
+      "f1-score": 0.7443105756358769,
+      "support": 300.0
+    },
+    "Entertainment": {
+      "precision": 0.7298578199052133,
+      "recall": 0.5133333333333333,
+      "f1-score": 0.6027397260273972,
+      "support": 300.0
+    },
+    "Food": {
+      "precision": 0.42953020134228187,
+      "recall": 0.64,
+      "f1-score": 0.5140562248995983,
+      "support": 300.0
+    },
+    "Health": {
+      "precision": 0.8438818565400844,
+      "recall": 0.6666666666666666,
+      "f1-score": 0.74487895716946,
+      "support": 300.0
+    },
+    "Other": {
+      "precision": 0.49238578680203043,
+      "recall": 0.3233333333333333,
+      "f1-score": 0.3903420523138833,
+      "support": 300.0
+    },
+    "Shopping": {
+      "precision": 0.31390134529147984,
+      "recall": 0.23333333333333334,
+      "f1-score": 0.2676864244741874,
+      "support": 300.0
+    },
+    "Transport": {
+      "precision": 0.7100591715976331,
+      "recall": 0.8,
+      "f1-score": 0.7523510971786834,
+      "support": 300.0
+    },
+    "accuracy": 0.5861904761904762,
+    "macro avg": {
+      "precision": 0.5916485884055573,
+      "recall": 0.5861904761904763,
+      "f1-score": 0.5737664368141553,
+      "support": 2100.0
+    },
+    "weighted avg": {
+      "precision": 0.5916485884055575,
+      "recall": 0.5861904761904762,
+      "f1-score": 0.5737664368141551,
+      "support": 2100.0
+    }
+  },
+  "arabic": 0.5801230251168409,
+  "english": 0.5748307150682541,
+  "mixed": 0.5661581414713404,
+  "v2": 0.6128280275112802,
+  "v3": 0.5258477404603589,
+  "ece_10_bins": 0.19643449783325195,
+  "high_confidence_errors": [
+    [
+      "two days ago spent money on a new computer game in dollars",
+      "Entertainment",
+      "Shopping",
+      0.9999008178710938
+    ],
+    [
+      "I split the cost of لعبة كمبيوتر جديدة in dollars الخميس",
+      "Entertainment",
+      "Shopping",
+      0.9998550415039062
+    ],
+    [
+      "استنى شوي هيدي الدفعة كرمال لعبة كمبيوتر جديدة بمساعدة أهلي",
+      "Entertainment",
+      "Shopping",
+      0.999665379524231
+    ],
+    [
+      "okay so I paid for a new computer game during the holidays",
+      "Entertainment",
+      "Shopping",
+      0.999472439289093
+    ],
+    [
+      "اه تذكرت من شي تلات ايام اكتب عندك لعبة كمبيوتر جديدة كاش",
+      "Entertainment",
+      "Shopping",
+      0.999151349067688
+    ],
+    [
+      "on Saturday سجلي a one night hotel stay at a hotel near the airport",
+      "Other",
+      "Transport",
+      0.9990450739860535
+    ],
+    [
+      "سجلي لعبة كمبيوتر جديدة بطريقي عالبيت من حسابي",
+      "Entertainment",
+      "Shopping",
+      0.9984931945800781
+    ],
+    [
+      "I split the cost of تذكرة جنينة الحيوانات from my weekly budget قبل دوامي",
+      "Entertainment",
+      "Other",
+      0.9978109002113342
+    ],
+    [
+      "20$ حق بنطلون جينز",
+      "Shopping",
+      "Other",
+      0.9977127313613892
+    ],
+    [
+      "um I paid for بنطلون جينز قبل دوامي",
+      "Shopping",
+      "Other",
+      0.9970115423202515
+    ],
+    [
+      "on Thursday I put ten bucks toward stacakble storage bins",
+      "Shopping",
+      "Other",
+      0.9961387515068054
+    ],
+    [
+      "paid for plsatic storage boxes in dollars",
+      "Shopping",
+      "Other",
+      0.9960530996322632
+    ],
+    [
+      "I got charged for stackable storage bins on my way home by card",
+      "Shopping",
+      "Other",
+      0.9959871172904968
+    ],
+    [
+      "بطريقي عالبيت the chrage was for طنجرة ستانلس من بسطة ادوات المطبخ",
+      "Shopping",
+      "Bills",
+      0.9954053163528442
+    ],
+    [
+      "my part of the cost of كرت لعب مسبق الدفع للأركيد بطريقي عالبيت in Lebanese pounds",
+      "Entertainment",
+      "Bills",
+      0.9950481057167053
+    ],
+    [
+      "بنطلون جينز ب 500 ألف ليرة",
+      "Shopping",
+      "Other",
+      0.994398295879364
+    ],
+    [
+      "دفعت على بنطلون جينز 30 دولار",
+      "Shopping",
+      "Other",
+      0.9940808415412903
+    ],
+    [
+      "دفعت على بنطلون جينز 500,000 ليرة",
+      "Shopping",
+      "Other",
+      0.9937087297439575
+    ],
+    [
+      "wait I forgot on Saturday paid my share for stackable storage bins in dollars",
+      "Shopping",
+      "Other",
+      0.9925239682197571
+    ],
+    [
+      "on Thursday I chipped in for stackable storage bins out of my own pocket",
+      "Shopping",
+      "Other",
+      0.9917963743209839
+    ],
+    [
+      "من شي تلات ايام my part of the cost of لعبة كمبيوتر جديدة من متجر الالعاب الالكتروني",
+      "Entertainment",
+      "Shopping",
+      0.9905575513839722
+    ],
+    [
+      "on Thursday I covered the cost of olive oil for cooking in Lebanese pounds",
+      "Food",
+      "Bills",
+      0.9903103709220886
+    ],
+    [
+      "دفعت $150 حق a hotel room كاش",
+      "Other",
+      "Entertainment",
+      0.9898928999900818
+    ],
+    [
+      "late last night I got chraged for a hotel room for one night at a hotel near the airport",
+      "Other",
+      "Transport",
+      0.9897308349609375
+    ],
+    [
+      "من يومين دفعت على بنطلون جينز من حسابي",
+      "Shopping",
+      "Other",
+      0.9889919757843018
+    ],
+    [
+      "دفعت مصاري مقابل مساهمتي بحساب برودباند الشقة من حسابي هالمسا",
+      "Bills",
+      "Other",
+      0.9887785315513611
+    ],
+    [
+      "a cooking pot ب $15",
+      "Shopping",
+      "Bills",
+      0.9884428381919861
+    ],
+    [
+      "مبارح بآخر الليل I had to pay for بنطلون جينز with my own money",
+      "Shopping",
+      "Other",
+      0.9882977604866028
+    ],
+    [
+      "2500 ألف ليرة كرمال بنطلون جينز",
+      "Shopping",
+      "Other",
+      0.9879260063171387
+    ],
+    [
+      "آه صح on my way home صرفت على stackable storage bins بالبطاقة",
+      "Shopping",
+      "Other",
+      0.9878556132316589
+    ],
+    [
+      "غرفة فندق ب 60$",
+      "Other",
+      "Entertainment",
+      0.9877129793167114
+    ],
+    [
+      "on my way home add stackable storage bins from the hardware and home shop",
+      "Shopping",
+      "Other",
+      0.9876973032951355
+    ],
+    [
+      "before my shift add stackable storage bins by card",
+      "Shopping",
+      "Other",
+      0.9875175356864929
+    ],
+    [
+      "دفعت 35$ على بنطلون جينز بالبطاقة",
+      "Shopping",
+      "Other",
+      0.9870663285255432
+    ],
+    [
+      "right so on Saturday put down a zoo ticket",
+      "Entertainment",
+      "Transport",
+      0.9866963028907776
+    ],
+    [
+      "wait I forgot paid for إبريق غلي مي صغير هالمسا",
+      "Shopping",
+      "Food",
+      0.986212968826294
+    ],
+    [
+      "قصدي راحوا المصاري على تذكرة جنينة الحيوانات بالأعياد",
+      "Entertainment",
+      "Other",
+      0.9858065247535706
+    ],
+    [
+      "a cooking pot for 1,000,000 LBP",
+      "Shopping",
+      "Bills",
+      0.9844978451728821
+    ],
+    [
+      "دفعت حصتي من كلفة كرت لعب مسبق الدفع للأركيد من حسابي",
+      "Entertainment",
+      "Bills",
+      0.9830126166343689
+    ],
+    [
+      "حاسبت على بنطلون جينز بـ 1,000,000 ليرة",
+      "Shopping",
+      "Other",
+      0.9820266366004944
+    ],
+    [
+      "my part of the cost of تذكرة جنينة الحيوانات with the cash I had السبت",
+      "Entertainment",
+      "Other",
+      0.9811652898788452
+    ],
+    [
+      "add fresh pita bread this evening with some help from my family",
+      "Food",
+      "Shopping",
+      0.9806810021400452
+    ],
+    [
+      "السبت دفعت حصتي من كلفة تذكرة جنينة الحيوانات كاش",
+      "Entertainment",
+      "Other",
+      0.9805437922477722
+    ],
+    [
+      "دفعت حق jeans 1,500,000 ليرة",
+      "Shopping",
+      "Food",
+      0.9800590872764587
+    ],
+    [
+      "10 bucks حق jeans",
+      "Shopping",
+      "Food",
+      0.9793774485588074
+    ],
+    [
+      "الخميس طلع علي حق رصيد ماكينات تسلية على دفعتين",
+      "Entertainment",
+      "Bills",
+      0.9789718389511108
+    ],
+    [
+      "a few days ago I paid for jeans by card",
+      "Shopping",
+      "Food",
+      0.9787371158599854
+    ],
+    [
+      "spent money on اشتراك منصة أفلام الخميس using my credit card",
+      "Entertainment",
+      "Bills",
+      0.977214515209198
+    ],
+    [
+      "غرفة فندق ب 3000000 ليرة",
+      "Other",
+      "Entertainment",
+      0.9762365221977234
+    ],
+    [
+      "8$ حق التلفريك",
+      "Transport",
+      "Bills",
+      0.9759648442268372
+    ]
+  ]
+}

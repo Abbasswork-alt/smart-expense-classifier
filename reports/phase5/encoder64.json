@@ -1,0 +1,444 @@
+{
+  "accuracy": 0.6214285714285714,
+  "macro_f1": 0.6077155165603768,
+  "seconds": 5.7892321000108495,
+  "labels": [
+    "Bills",
+    "Entertainment",
+    "Food",
+    "Health",
+    "Other",
+    "Shopping",
+    "Transport"
+  ],
+  "confusion": [
+    [
+      241,
+      35,
+      5,
+      1,
+      7,
+      8,
+      3
+    ],
+    [
+      31,
+      212,
+      11,
+      15,
+      12,
+      10,
+      9
+    ],
+    [
+      14,
+      4,
+      245,
+      12,
+      14,
+      6,
+      5
+    ],
+    [
+      5,
+      7,
+      15,
+      238,
+      24,
+      11,
+      0
+    ],
+    [
+      25,
+      69,
+      7,
+      31,
+      70,
+      80,
+      18
+    ],
+    [
+      29,
+      5,
+      62,
+      9,
+      36,
+      144,
+      15
+    ],
+    [
+      52,
+      27,
+      5,
+      8,
+      19,
+      34,
+      155
+    ]
+  ],
+  "class_report": {
+    "Bills": {
+      "precision": 0.6070528967254408,
+      "recall": 0.8033333333333333,
+      "f1-score": 0.6915351506456241,
+      "support": 300.0
+    },
+    "Entertainment": {
+      "precision": 0.5905292479108635,
+      "recall": 0.7066666666666667,
+      "f1-score": 0.6433990895295902,
+      "support": 300.0
+    },
+    "Food": {
+      "precision": 0.7,
+      "recall": 0.8166666666666667,
+      "f1-score": 0.7538461538461538,
+      "support": 300.0
+    },
+    "Health": {
+      "precision": 0.7579617834394905,
+      "recall": 0.7933333333333333,
+      "f1-score": 0.7752442996742671,
+      "support": 300.0
+    },
+    "Other": {
+      "precision": 0.38461538461538464,
+      "recall": 0.23333333333333334,
+      "f1-score": 0.29045643153526973,
+      "support": 300.0
+    },
+    "Shopping": {
+      "precision": 0.49146757679180886,
+      "recall": 0.48,
+      "f1-score": 0.4856661045531197,
+      "support": 300.0
+    },
+    "Transport": {
+      "precision": 0.7560975609756098,
+      "recall": 0.5166666666666667,
+      "f1-score": 0.6138613861386139,
+      "support": 300.0
+    },
+    "accuracy": 0.6214285714285714,
+    "macro avg": {
+      "precision": 0.6125320643512282,
+      "recall": 0.6214285714285716,
+      "f1-score": 0.6077155165603768,
+      "support": 2100.0
+    },
+    "weighted avg": {
+      "precision": 0.6125320643512282,
+      "recall": 0.6214285714285714,
+      "f1-score": 0.6077155165603769,
+      "support": 2100.0
+    }
+  },
+  "arabic": 0.5433514764715811,
+  "english": 0.7090988021268616,
+  "mixed": 0.5695104576944258,
+  "v2": 0.6236737023227207,
+  "v3": 0.5869671154566128,
+  "ece_10_bins": 0.18365228176116943,
+  "high_confidence_errors": [
+    [
+      "a hotel room at 7 million LBP",
+      "Other",
+      "Entertainment",
+      0.9999982118606567
+    ],
+    [
+      "إيه وكمان a few days ago دفعت حصتي من كلفة an overnight guest room booking",
+      "Other",
+      "Entertainment",
+      0.9999974966049194
+    ],
+    [
+      "السبت ساهمت بـ ٢٠ دولار كرمال غرفة فندق لليلة",
+      "Other",
+      "Entertainment",
+      0.9999929666519165
+    ],
+    [
+      "100 كرمال غرفة فندق",
+      "Other",
+      "Entertainment",
+      0.9999887943267822
+    ],
+    [
+      "غرفة فندق ب 60$",
+      "Other",
+      "Entertainment",
+      0.9999879598617554
+    ],
+    [
+      "دفعت ٣٠ دولار كرمال غرفة فندق",
+      "Other",
+      "Entertainment",
+      0.9999837875366211
+    ],
+    [
+      "المنامة بالفندق ب 120 دولار",
+      "Other",
+      "Entertainment",
+      0.9999825954437256
+    ],
+    [
+      "تلاتين دولار كرمال ليلة بالفندق",
+      "Other",
+      "Entertainment",
+      0.9999823570251465
+    ],
+    [
+      "a hotel room for 2000 thousand lira",
+      "Other",
+      "Entertainment",
+      0.9999759197235107
+    ],
+    [
+      "بالأعياد ساهمت بـ ٥ دولار كرمال غرفة فندق لليلة",
+      "Other",
+      "Entertainment",
+      0.9999756813049316
+    ],
+    [
+      "حاسبت على a hotel room بـ 3000 ألف ليرة",
+      "Other",
+      "Entertainment",
+      0.9999672174453735
+    ],
+    [
+      "ليلة بالفندق ب 90 دولار",
+      "Other",
+      "Entertainment",
+      0.9999668598175049
+    ],
+    [
+      "مية دولار كرمال ليلة بالفندق",
+      "Other",
+      "Entertainment",
+      0.99996018409729
+    ],
+    [
+      "خمسين دولار حق ليلة بالفندق",
+      "Other",
+      "Entertainment",
+      0.9999593496322632
+    ],
+    [
+      "professional clothes washing الخميس",
+      "Other",
+      "Shopping",
+      0.9999563694000244
+    ],
+    [
+      "8 كرمال تنظيف جاف",
+      "Other",
+      "Shopping",
+      0.9999560117721558
+    ],
+    [
+      "دفعت ٩٠ دولار كرمال ليلة بالفندق",
+      "Other",
+      "Entertainment",
+      0.9999548196792603
+    ],
+    [
+      "بصراحة حسبلي a hotel room for one night بالبطاقة",
+      "Other",
+      "Entertainment",
+      0.9999399185180664
+    ],
+    [
+      "غرفة فندق ب 3000000 ليرة",
+      "Other",
+      "Entertainment",
+      0.9999312162399292
+    ],
+    [
+      "one night at the hotel for 60 USD",
+      "Other",
+      "Entertainment",
+      0.9998760223388672
+    ],
+    [
+      "دفعت fifty dollars على a hotel room",
+      "Other",
+      "Entertainment",
+      0.9998356103897095
+    ],
+    [
+      "120$ حق ليلة بالفندق",
+      "Other",
+      "Entertainment",
+      0.9998040795326233
+    ],
+    [
+      "one night at the hotel cost me 40 USD",
+      "Other",
+      "Entertainment",
+      0.9997970461845398
+    ],
+    [
+      "دفعت 2 مليون ليرة على غرفة فندق",
+      "Other",
+      "Entertainment",
+      0.9997788071632385
+    ],
+    [
+      "آه صح نزللي a hotel room for one night on my way home",
+      "Other",
+      "Entertainment",
+      0.9997777342796326
+    ],
+    [
+      "دفعت حق مبيت ليلة بفندق من مصرياتي السبت",
+      "Other",
+      "Entertainment",
+      0.9997716546058655
+    ],
+    [
+      "دفعت حق ليلة بالفندق 5 مليون ليرة",
+      "Other",
+      "Entertainment",
+      0.9997699856758118
+    ],
+    [
+      "the hotel stay cost me 7,000,000 LBP",
+      "Other",
+      "Entertainment",
+      0.9997102618217468
+    ],
+    [
+      "on Thursday add a walking aid with my own money",
+      "Health",
+      "Other",
+      0.9995935559272766
+    ],
+    [
+      "سجلي professional clothes washing باللبناني",
+      "Other",
+      "Shopping",
+      0.9995331764221191
+    ],
+    [
+      "5$ كرمال غسيل التياب",
+      "Other",
+      "Shopping",
+      0.9994375109672546
+    ],
+    [
+      "خدمة غسيل وطي ملابس السبت",
+      "Other",
+      "Shopping",
+      0.999376118183136
+    ],
+    [
+      "right so on Thursday record professional clothes washing in cash",
+      "Other",
+      "Shopping",
+      0.9993641972541809
+    ],
+    [
+      "زيد رسم تصديق مستند",
+      "Other",
+      "Health",
+      0.9993434548377991
+    ],
+    [
+      "حسبلي غرفة فندق لليلة بالأعياد نقدي",
+      "Other",
+      "Entertainment",
+      0.9992938041687012
+    ],
+    [
+      "4 million LBP on a hotel room",
+      "Other",
+      "Entertainment",
+      0.9991697072982788
+    ],
+    [
+      "دفعت حق غرفة فندق لليلة على دفعتين مبارح بآخر الليل",
+      "Other",
+      "Entertainment",
+      0.9991264939308167
+    ],
+    [
+      "400,000 LBP كرمال غسيل التياب",
+      "Other",
+      "Shopping",
+      0.999036431312561
+    ],
+    [
+      "this eevning دفعت تكلفة a hotel room for one night من مصرياتي",
+      "Other",
+      "Entertainment",
+      0.9989150762557983
+    ],
+    [
+      "I split the cost of professional clothes washing on Thursday in Lebanese pounds",
+      "Other",
+      "Shopping",
+      0.9987950325012207
+    ],
+    [
+      "دفعت على ليلة بالفندق أربعين دولار",
+      "Other",
+      "Entertainment",
+      0.9985564351081848
+    ],
+    [
+      "over lunch spent money on professional clothes washing out of my own pocket",
+      "Other",
+      "Shopping",
+      0.9983783960342407
+    ],
+    [
+      "دفعت 4000 ألف ليرة كرمال the hotel stay",
+      "Other",
+      "Entertainment",
+      0.9983048439025879
+    ],
+    [
+      "هيدا المبلغ مقابل مبيت ليلة بفندق",
+      "Other",
+      "Entertainment",
+      0.9982507824897766
+    ],
+    [
+      "late last night I covered an app based car ride",
+      "Transport",
+      "Entertainment",
+      0.9982383251190186
+    ],
+    [
+      "$150 on one night at the hotel",
+      "Other",
+      "Entertainment",
+      0.998172402381897
+    ],
+    [
+      "a spare key cost me 4 USD",
+      "Other",
+      "Shopping",
+      0.9980469942092896
+    ],
+    [
+      "٤٠٠٠٠٠٠ ليرة for ليلة بالفندق",
+      "Other",
+      "Entertainment",
+      0.9979508519172668
+    ],
+    [
+      "a zaatar manoushe at 8 USD",
+      "Food",
+      "Health",
+      0.9975903034210205
+    ],
+    [
+      "I paid for professional clothes washing with my own money",
+      "Other",
+      "Shopping",
+      0.9974989295005798
+    ]
+  ]
+}

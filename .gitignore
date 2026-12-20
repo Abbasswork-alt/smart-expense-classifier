@@ -31,3 +31,13 @@ reports/scaled_v1_comparison/progress.json
 transfer/
 tmp/
 output/
+data/scaled/lebanon_v2/prior.txt
+data/scaled/conversations_v3/english.jsonl
+data/scaled/conversations_v3/arabic.jsonl
+data/scaled/conversations_v3/mixed.jsonl
+models/phase5/*.joblib
+models/phase5/*.safetensors
+data/scaled/phase5/*.json
+
+/data/benchmark/private/
+/reports/phase6/snapshot/

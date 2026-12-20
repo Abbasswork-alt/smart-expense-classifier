@@ -1,0 +1,93 @@
+# v2 concept | price band | everyday English variants | Lebanese Arabic variants
+sandwich|s|a shawarma wrap;a falafel sandwich;chicken tawouk|سندويش شاورما;سندويشة فلافل;طاووق
+dining|m|dinner;lunch for two;mezze;grilled chicken|العشا;غدا لشخصين;مازة;فروج مشوي
+work_lunch|s|lunch;the lunch delivery;my lunch order|الغدا;طلبية الغدا;غدا المكتب
+water|s|bottled water;a pack of water;mineral water|قنينة مي;كرتونة مي;مي للشرب
+sweets|s|knefeh;baklava;a slice of cake|كنافة;بقلاوة;قطعة كيك
+breakfast|s|breakfast;eggs and toast;breakfast at the corner cafe|الترويقة;بيض وتوست;فطور بالمقهى
+juice|s|orange juice;lemonade;a smoothie|عصير برتقال;ليموناضة;كوكتيل
+produce|s|vegetables;tomatoes and cucumbers;salad greens|خضرة;بندورة وخيار;خضرة للسلطة
+dairy|s|labneh and cheese;milk;yogurt|لبنة وجبنة;حليب;لبن
+ice_cream|s|ice cream;gelato;a scoop of sorbet|بوظة;آيس كريم;بوظة عالحامض
+grocery_delivery|m|groceries;my grocery order;a supermarket delivery|أغراض السوبرماركت;طلبية الدكان;مونة البيت
+taxi|m|a taxi;a cab to Hamra;the airport taxi|تاكسي;تكسي عالحمرا;تاكسي المطار
+parking|s|parking;the valet;airport parking|الباركينغ;صف السيارة;موقف المطار
+bus|s|the bus;a bus ticket;bus fare|الباص;تذكرة الباص;أجرة الباص
+minibus|s|the minibus;the van to Beirut;minibus fare|الفان;فان بيروت;أجرة الفان
+motorbike_fuel|s|gas for my scooter;motorbike fuel;petrol for my bike|بنزين الموتو;بنزين للدراجة;تعباية بنزين للموتسيك
+shuttle|m|the shuttle;the airport shuttle;the shuttle bus|باص المطار;نقلة عالمطار;باص التوصيل
+car_hire|l|a rental car;car hire;the car rental|أجار سيارة;تأجير السيارة;بدل إيجار السيارة
+broadband|m|the WiFi bill;home internet;the Ogero internet bill|النت;فاتورة أوجيرو;اشتراك الإنترنت;الواي فاي
+generator|l|the generator bill;the backup power subscription;generator fees|اشتراك الموتور;فاتورة المولد;حق الأمبيرات
+mobile_topup|s|an Alfa recharge;a touch top-up;phone credit|تشريج ألفا;كرت تاتش;رصيد التلفون
+mobile_plan|m|my phone plan;the mobile package;the phone subscription|باقة التلفون;اشتراك الخط;باقة الموبايل
+cooking_gas|m|a gas cylinder;cooking gas;a propane refill|قنينة غاز;غاز المطبخ;تبديل جرة الغاز
+water_service|m|the water bill;water service;the water subscription|فاتورة المي;اشتراك المي;رسوم المياه
+data_bundle|s|mobile data;extra data;the data bundle|داتا;باقة إنترنت للموبايل;باقة الداتا
+cinema|s|a movie ticket;cinema tickets;the movies|تيكيت السينما;تذاكر سينما;دخلة السينما
+concert|m|a concert ticket;the gig;the live show|تذكرة حفلة;الحفلة;بطاقة الحفل
+theater|m|the play;theatre tickets;the theater show|المسرحية;تذاكر المسرح;عرض مسرحي
+music_streaming|s|Spotify Premium;music streaming;the music subscription|اشتراك سبوتيفاي;اشتراك الموسيقى;اشتراك الأغاني
+billiards|s|a game of pool;billiards;the pool table rental|دور بلياردو;البلياردو;ساعة بلياردو
+sports_spectator|m|a football ticket;the basketball game;match tickets|تذكرة ماتش;مباراة السلة;تذاكر المباراة
+consultation|m|a doctor visit;a checkup;the doctor's fee|كشفية الحكيم;معاينة;زيارة الدكتور
+blood_test|m|blood tests;lab work;a blood sugar test|تحاليل الدم;فحوصات المختبر;فحص السكري
+dental_cleaning|m|teeth cleaning;dental cleaning;a scale and polish|تنظيف سنان;تنضيف الأسنان;إزالة الجير
+physiotherapy|m|physiotherapy;physical therapy;a physio session|جلسة فيزيو;علاج فيزيائي;جلسة علاج طبيعي
+eye_exam|m|an eye exam;an eyesight test;the vision screening|فحص نظر;معاينة عيون;كشفية طبيب العيون
+inhaler|m|an inhaler;asthma medication;my asthma inhaler|بخاخ ربو;دوا الربو;بخاخ للصدر
+shoes|m|sneakers;boots;shoes|بوط رياضة;جزمة;حذاء
+charger|s|a charger;a charging cable;a USB adapter|شاحن;وصلة شحن;راس شاحن
+headphones|m|headphones;earbuds;a headset|سماعات;سماعات أذن;سماعة راس
+cleaning_supplies|s|detergent;dish soap;cleaning supplies|مسحوق غسيل;سائل جلي;مواد تنظيف
+coat|l|a jacket;a coat;a raincoat|جاكيت;مانطو;معطف شتوي
+phone_device|l|a phone;a new mobile;a replacement phone|تلفون جديد;موبايل;جهاز تلفون
+laptop|x|a laptop;a notebook computer;the new computer|لابتوب;كمبيوتر محمول;الكمبيوتر الجديد
+rent|x|rent;my apartment rent;the flat rental|أجار البيت;إيجار الشقة;بدل الإيجار
+haircut|s|a haircut;the barber;a trim|قصة شعر;الحلاق;قص الشعر
+donation|m|a donation;the charity drive;the fundraiser|تبرع;حملة التبرعات;مساعدة للجمعية
+tuition|x|school tuition;the school fees;the tuition installment|قسط المدرسة;رسوم المدرسة;القسط المدرسي
+repair_service|m|a plumbing repair;the plumber;fixing the sink|تصليح الحنفية;السنكري;تصليح المجلى
+tailor|s|the tailor;hemming my pants;alterations|الخياط;تقصير البنطلون;تعديل تياب
+bakery|s|manakish;a zaatar manoushe;bread|مناقيش;منقوشة زعتر;خبز
+pizza|m|a pizza;pizza delivery;a large pizza|بيتزا;طلبية بيتزا;بيتزا كبيرة
+fruit|s|fruit;apples;bananas|فواكه;تفاح;موز
+fuel|m|gas;petrol;diesel for the car|بنزين;تعباية بنزين;مازوت للسيارة
+ride_app|m|an Uber ride;the ride downtown;my ride home|مشوار أوبر;توصيلة عالبلد;مشوار عالبيت
+cablecar|s|the cable car;a gondola ticket;the cable car ride|التلفريك;تذكرة تلفريك;مشوار تلفريك
+internet_arrears|m|overdue internet fees;the unpaid internet bill;internet arrears|متأخرات النت;فاتورة الإنترنت المتأخرة;باقي حساب النت
+shared_internet|s|the shared WiFi plan;our building internet;the shared broadband bill|النت المشترك;إنترنت البناية;فاتورة الواي فاي المشتركة
+satellite|l|satellite internet;satellite broadband;the satellite internet plan|نت فضائي;إنترنت فضائي;اشتراك النت الفضائي
+streaming|s|Netflix;my Shahid subscription;movie streaming|نتفلكس;اشتراك شاهد;اشتراك الأفلام
+arcade|s|arcade tokens;the arcade;arcade games|فيش الألعاب;صالة الألعاب;ألعاب الأركيد
+comedy|m|standup tickets;a comedy show;the comedy night|تذاكر ستاند أب;عرض كوميدي;سهرة كوميديا
+xray|m|an X-ray;chest X-rays;the radiology test|صورة أشعة;صورة صدر;فحص الأشعة
+bandages|s|bandages;gauze;medical tape|ضمادات;شاش;لصقة جروح
+dermatology|m|the dermatologist;my skin check;the skin consultation|دكتور الجلد;فحص الجلد;معاينة جلدية
+denim|m|jeans;denim shorts;blue jeans|بنطلون جينز;شورت جينز;جينز
+notebooks|s|notebooks;pens;stationery|دفاتر;أقلام;قرطاسية
+cookware|m|a pan;a cooking pot;new cookware|مقلاية;طنجرة;أواني طبخ
+hotel|l|a hotel room;the hotel stay;one night at the hotel|غرفة فندق;المنامة بالفندق;ليلة بالفندق
+keys|s|a spare key;the locksmith;key cutting|نسخة مفتاح;فتح القفل;نسخ مفاتيح
+laundry_service|s|the laundromat;dry cleaning;the laundry service|المصبغة;تنظيف جاف;غسيل التياب
+coffee|s|coffee;an espresso;a latte|القهوة;فنجان إسبريسو;لاتيه
+tea|s|tea;green tea;a pot of tea|شاي;شاي أخضر;إبريق شاي
+staples|s|rice;lentils;beans and rice|رز;عدس;فاصوليا ورز
+shared_taxi|s|a shared taxi;a service taxi;the shared cab|سرفيس;سيرفيس;أجرة السرفيس
+toll|s|the road toll;toll fees;the highway toll|رسم المرور;رسوم العبور;بدل مرور
+scooter_hire|s|a scooter rental;scooter hire;renting a scooter|أجار سكوتر;تأجير سكوتر;أجرة السكوتر
+electricity|m|electricity;the electricity bill;the power bill|الكهربا;فاتورة الكهرباء;كهربا الدولة
+roaming|m|roaming;roaming fees;international roaming|تجوال;رسوم التجوال;تجوال دولي
+postpaid|m|the phone bill;the postpaid line;my monthly phone bill|فاتورة التلفون;خط الفاتورة;فاتورة الموبايل
+bowling|s|bowling;a bowling game;the bowling alley|بولينغ;دور بولينغ;صالة البولينغ
+museum|s|museum tickets;the museum;museum admission|تذاكر المتحف;المتحف;دخلة المتحف
+art_exhibition|s|the exhibition;the art show;gallery admission|المعرض;معرض الرسم;دخول المعرض
+prescription|s|medicine;my meds;a prescription|دوا;أدويتي;وصفة دوا
+dental_filling|m|a filling;dental work;a tooth filling|حشوة;علاج الأسنان;حشوة ضرس
+urgent|l|emergency care;the ER visit;emergency treatment|الطوارئ;زيارة الطوارئ;علاج مستعجل
+shirt|m|a shirt;a blouse;a t-shirt|قميص;بلوزة;تي شيرت
+umbrella|s|an umbrella;a folding umbrella;a rain umbrella|شمسية;شمسية صغيرة;مظلة
+toiletries|s|shampoo;soap;toiletries|شامبو;صابون;أغراض حمام
+education|l|a language course;English lessons;tutoring|دورة لغة;دروس إنكليزي;دروس خصوصية
+bank_fee|s|bank charges;the bank fee;account fees|رسوم البنك;عمولة المصرف;رسوم الحساب
+moving|l|the movers;moving expenses;the moving company|نقل العفش;مصاريف النقلة;شركة النقل

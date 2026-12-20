@@ -120,3 +120,5 @@ body.drawer-open { overflow: hidden; }
 .purchase-review { display:block; color:#86500c; font-size:.8rem; }
 .user-message .chat-delete { display:block; margin:8px 0 0 auto; }
 #clear-chat:disabled { opacity:.55; }
+.amount-note { display:block; font-size:.8rem; color:var(--muted); }
+@media(min-width:1150px){.mode-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.mode-grid .radio{display:none}}

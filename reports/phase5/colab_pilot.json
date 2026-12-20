@@ -1,0 +1,444 @@
+{
+  "accuracy": 0.7004761904761905,
+  "macro_f1": 0.6988864767708993,
+  "seconds": 0,
+  "labels": [
+    "Bills",
+    "Entertainment",
+    "Food",
+    "Health",
+    "Other",
+    "Shopping",
+    "Transport"
+  ],
+  "confusion": [
+    [
+      266,
+      2,
+      6,
+      0,
+      25,
+      0,
+      1
+    ],
+    [
+      38,
+      198,
+      10,
+      1,
+      23,
+      15,
+      15
+    ],
+    [
+      2,
+      0,
+      236,
+      0,
+      39,
+      13,
+      10
+    ],
+    [
+      3,
+      0,
+      22,
+      224,
+      27,
+      13,
+      11
+    ],
+    [
+      7,
+      10,
+      8,
+      6,
+      202,
+      47,
+      20
+    ],
+    [
+      16,
+      1,
+      70,
+      6,
+      76,
+      110,
+      21
+    ],
+    [
+      12,
+      16,
+      10,
+      3,
+      15,
+      9,
+      235
+    ]
+  ],
+  "class_report": {
+    "Bills": {
+      "precision": 0.7732558139534884,
+      "recall": 0.8866666666666667,
+      "f1-score": 0.8260869565217391,
+      "support": 300.0
+    },
+    "Entertainment": {
+      "precision": 0.8722466960352423,
+      "recall": 0.66,
+      "f1-score": 0.7514231499051234,
+      "support": 300.0
+    },
+    "Food": {
+      "precision": 0.6519337016574586,
+      "recall": 0.7866666666666666,
+      "f1-score": 0.7129909365558912,
+      "support": 300.0
+    },
+    "Health": {
+      "precision": 0.9333333333333333,
+      "recall": 0.7466666666666667,
+      "f1-score": 0.8296296296296296,
+      "support": 300.0
+    },
+    "Other": {
+      "precision": 0.4963144963144963,
+      "recall": 0.6733333333333333,
+      "f1-score": 0.5714285714285714,
+      "support": 300.0
+    },
+    "Shopping": {
+      "precision": 0.5314009661835749,
+      "recall": 0.36666666666666664,
+      "f1-score": 0.4339250493096647,
+      "support": 300.0
+    },
+    "Transport": {
+      "precision": 0.7507987220447284,
+      "recall": 0.7833333333333333,
+      "f1-score": 0.766721044045677,
+      "support": 300.0
+    },
+    "accuracy": 0.7004761904761905,
+    "macro avg": {
+      "precision": 0.7156119613603317,
+      "recall": 0.7004761904761905,
+      "f1-score": 0.6988864767708993,
+      "support": 2100.0
+    },
+    "weighted avg": {
+      "precision": 0.7156119613603318,
+      "recall": 0.7004761904761905,
+      "f1-score": 0.6988864767708995,
+      "support": 2100.0
+    }
+  },
+  "arabic": 0.7214236454092262,
+  "english": 0.6963167806633013,
+  "mixed": 0.6776657202723066,
+  "v2": 0.7124106272305168,
+  "v3": 0.6840127001156046,
+  "ece_10_bins": 0.16176123917102814,
+  "high_confidence_errors": [
+    [
+      "بالأعياد ساهمت بـ مليون ليرة كرمال تذكرة تلفريك",
+      "Transport",
+      "Entertainment",
+      0.8692424297332764
+    ],
+    [
+      "I split the cost of تذكرة جنينة الحيوانات from my weekly budget قبل دوامي",
+      "Entertainment",
+      "Transport",
+      0.8614984154701233
+    ],
+    [
+      "5$ كرمال غسيل التياب",
+      "Other",
+      "Shopping",
+      0.8166187405586243
+    ],
+    [
+      "gas at twenty five dollars",
+      "Transport",
+      "Bills",
+      0.8081340193748474
+    ],
+    [
+      "من يومين I put ten bucks toward رصيد برودباند غير مسدد",
+      "Bills",
+      "Food",
+      0.792912483215332
+    ],
+    [
+      "400,000 LBP كرمال غسيل التياب",
+      "Other",
+      "Shopping",
+      0.7897136211395264
+    ],
+    [
+      "I chipped in for a nonstick saucepan on Thursday out of my own pocket",
+      "Shopping",
+      "Food",
+      0.7738372087478638
+    ],
+    [
+      "حسبلي a wildlife park entry pass durnig the holidays نقدي",
+      "Entertainment",
+      "Other",
+      0.7320846915245056
+    ],
+    [
+      "حق غسيل التياب طلع 4 دولار لا قصدي تمانية دولار",
+      "Other",
+      "Shopping",
+      0.7235715985298157
+    ],
+    [
+      "طيب يعني over lunch دفعت بدل a wildlife park entry pass بالبطاقة",
+      "Entertainment",
+      "Other",
+      0.7232818603515625
+    ],
+    [
+      "400,000 LBP for a spare key",
+      "Other",
+      "Shopping",
+      0.7138639688491821
+    ],
+    [
+      "سجلي جينز أزرق من شي تلات أيام",
+      "Shopping",
+      "Food",
+      0.7048507928848267
+    ],
+    [
+      "spent money on my share of the home inetrnet bill with my debit card late last night",
+      "Bills",
+      "Other",
+      0.7041674256324768
+    ],
+    [
+      "إيه إيه late last night سجل the residential gas service payment نقدي",
+      "Bills",
+      "Other",
+      0.7024624347686768
+    ],
+    [
+      "six dollars for موز",
+      "Food",
+      "Shopping",
+      0.6995155811309814
+    ],
+    [
+      "before my shift spent money on a pack of writing pads with the cash I had",
+      "Shopping",
+      "Other",
+      0.6932289600372314
+    ],
+    [
+      "my part of the cost of a late home internet invoice in cash late last night",
+      "Bills",
+      "Other",
+      0.6925012469291687
+    ],
+    [
+      "200 ألف ليرة على a gondola ticket",
+      "Transport",
+      "Entertainment",
+      0.6920666098594666
+    ],
+    [
+      "key cutting for 12 bucks",
+      "Other",
+      "Shopping",
+      0.6860077977180481
+    ],
+    [
+      "اكتب عندك بطاقة تلفريك باللبناني مبارح بآخر الليل",
+      "Transport",
+      "Entertainment",
+      0.6843112111091614
+    ],
+    [
+      "I paid 20 USD for gas in cash",
+      "Transport",
+      "Bills",
+      0.6824302077293396
+    ],
+    [
+      "4 dollars on the locksmith",
+      "Other",
+      "Transport",
+      0.6794824600219727
+    ],
+    [
+      "تذكرة تلفريك بـ 750 ألف ليرة",
+      "Transport",
+      "Entertainment",
+      0.6772105097770691
+    ],
+    [
+      "gauze for nine dollars",
+      "Health",
+      "Shopping",
+      0.6693592071533203
+    ],
+    [
+      "طنجرة at 1000000 ليرة",
+      "Shopping",
+      "Bills",
+      0.6689363121986389
+    ],
+    [
+      "ten dollars for a zaatar manoushe",
+      "Food",
+      "Shopping",
+      0.6642627120018005
+    ],
+    [
+      "15 دولار كرمال تذكرة تلفريك",
+      "Transport",
+      "Entertainment",
+      0.6614537239074707
+    ],
+    [
+      "stationery at 7 USD",
+      "Shopping",
+      "Bills",
+      0.6590542793273926
+    ],
+    [
+      "نتفلكس at 100,000 ليرة",
+      "Entertainment",
+      "Bills",
+      0.6538266539573669
+    ],
+    [
+      "قصدي during the holidays دفعت بدل credit for amusement machines نقدي",
+      "Entertainment",
+      "Other",
+      0.6491395235061646
+    ],
+    [
+      "I paid 500,000 ليرة for اشتراك الأفلام in cash",
+      "Entertainment",
+      "Bills",
+      0.6485067009925842
+    ],
+    [
+      "تذكرة تلفريك ب 200,000 ليرة",
+      "Transport",
+      "Entertainment",
+      0.6457471251487732
+    ],
+    [
+      "10 dollars for my Shahid subscription",
+      "Entertainment",
+      "Shopping",
+      0.6436585187911987
+    ],
+    [
+      "قدر ما بيلزق بالأعياد من جيبتي",
+      "Shopping",
+      "Food",
+      0.642900288105011
+    ],
+    [
+      "دفعت تكلفة the residential gas service payment نقدي a few days ago",
+      "Bills",
+      "Other",
+      0.6428484916687012
+    ],
+    [
+      "دفعت حصتي من كلفة crutches late last night بمساعدة أهلي",
+      "Health",
+      "Other",
+      0.638967752456665
+    ],
+    [
+      "during the holidays paid for a pack of writing pads",
+      "Shopping",
+      "Other",
+      0.6383277177810669
+    ],
+    [
+      "دفعت 2 دولار على a gondola ticket",
+      "Transport",
+      "Entertainment",
+      0.6382927894592285
+    ],
+    [
+      "قبل دوامي دفعت بدل تذكرة ستاند أب كوميدي",
+      "Entertainment",
+      "Transport",
+      0.6274697184562683
+    ],
+    [
+      "I paid 2500000 Lebanese pounds for a pan out of my own pocket",
+      "Shopping",
+      "Food",
+      0.6266466975212097
+    ],
+    [
+      "دفعت 18 USD على gas",
+      "Transport",
+      "Bills",
+      0.6254296898841858
+    ],
+    [
+      "um late last night put down a petorl refill",
+      "Transport",
+      "Other",
+      0.622896671295166
+    ],
+    [
+      "I split the cost of علب تخزين بلاستيك من شي تلات أيام from my weekly budget",
+      "Shopping",
+      "Transport",
+      0.6175634264945984
+    ],
+    [
+      "من شي تلات أيام I split the cost of شورت جينز in Lebanese pounds",
+      "Shopping",
+      "Food",
+      0.6152670383453369
+    ],
+    [
+      "اشتراك الأفلام ب 10$",
+      "Entertainment",
+      "Bills",
+      0.6147693395614624
+    ],
+    [
+      "a small water boiling kettle هالمسا",
+      "Shopping",
+      "Bills",
+      0.614332377910614
+    ],
+    [
+      "oh and that was for a nonstick saucepan with the cash I had",
+      "Shopping",
+      "Food",
+      0.61390620470047
+    ],
+    [
+      "bandages ب 3 bucks",
+      "Health",
+      "Food",
+      0.6106882095336914
+    ],
+    [
+      "إيه وكمان حط عندك قرطاسية لتدوين الملاحظات من جيبتي",
+      "Shopping",
+      "Food",
+      0.6104922294616699
+    ],
+    [
+      "اشتراك الأفلام بـ خمسطعش دولار",
+      "Entertainment",
+      "Bills",
+      0.6053562164306641
+    ]
+  ]
+}

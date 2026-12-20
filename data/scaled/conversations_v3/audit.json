@@ -1,0 +1,107 @@
+{
+  "arabic": {
+    "rows": 200000,
+    "expense_counts": {
+      "1": 132500,
+      "5": 4935,
+      "2": 23516,
+      "3": 16719,
+      "0": 12500,
+      "4": 5014,
+      "6": 4816
+    },
+    "labels": {
+      "Other": 35908,
+      "Shopping": 40029,
+      "Food": 63054,
+      "Bills": 44700,
+      "Health": 36868,
+      "Entertainment": 38200,
+      "Transport": 44557
+    },
+    "units": {
+      "USD": 191891,
+      "LBP": 99859,
+      "unstated": 11566
+    },
+    "max_words": 46,
+    "at_least_30_words": 52647,
+    "concepts": 92,
+    "ignored": {
+      "corrected_amount": 30000,
+      "other_payer": 4181,
+      "not_purchased": 38319,
+      "group_total": 12500
+    }
+  },
+  "english": {
+    "rows": 200000,
+    "expense_counts": {
+      "2": 23433,
+      "1": 132500,
+      "3": 16638,
+      "5": 4917,
+      "0": 12500,
+      "4": 4909,
+      "6": 5103
+    },
+    "labels": {
+      "Shopping": 41151,
+      "Transport": 45080,
+      "Bills": 44552,
+      "Other": 35875,
+      "Entertainment": 37926,
+      "Health": 36176,
+      "Food": 63359
+    },
+    "units": {
+      "USD": 194905,
+      "LBP": 97419,
+      "unstated": 11795
+    },
+    "max_words": 60,
+    "at_least_30_words": 61266,
+    "concepts": 92,
+    "ignored": {
+      "not_purchased": 38191,
+      "group_total": 12500,
+      "corrected_amount": 30000,
+      "other_payer": 4309
+    }
+  },
+  "mixed": {
+    "rows": 200000,
+    "expense_counts": {
+      "2": 68906,
+      "1": 80000,
+      "0": 5000,
+      "3": 37445,
+      "5": 2903,
+      "4": 2816,
+      "6": 2930
+    },
+    "labels": {
+      "Bills": 54620,
+      "Other": 44606,
+      "Food": 76962,
+      "Health": 45615,
+      "Transport": 54685,
+      "Shopping": 50112,
+      "Entertainment": 46906
+    },
+    "units": {
+      "USD": 243829,
+      "LBP": 122959,
+      "unstated": 6718
+    },
+    "max_words": 60,
+    "at_least_30_words": 72333,
+    "concepts": 92,
+    "ignored": {
+      "other_payer": 1963,
+      "not_purchased": 18037,
+      "corrected_amount": 15000,
+      "group_total": 5000
+    }
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "pilot": {
+    "overall": 0.6988864767708993,
+    "arabic": 0.7214236454092262,
+    "mixed": 0.6776657202723066,
+    "english": 0.6963167806633013,
+    "recall": {
+      "Bills": 0.8866666666666667,
+      "Entertainment": 0.66,
+      "Food": 0.7866666666666666,
+      "Health": 0.7466666666666667,
+      "Other": 0.6733333333333333,
+      "Shopping": 0.36666666666666664,
+      "Transport": 0.7833333333333333
+    }
+  },
+  "distil": {
+    "selected_epoch": 1,
+    "scores": {
+      "overall": 0.5816599830999313,
+      "arabic": 0.4583659443484577,
+      "mixed": 0.6080757539877569,
+      "english": 0.6798488490392025,
+      "recall": {
+        "Bills": 0.75,
+        "Entertainment": 0.6966666666666667,
+        "Food": 0.6333333333333333,
+        "Health": 0.55,
+        "Other": 0.2866666666666667,
+        "Shopping": 0.48,
+        "Transport": 0.6766666666666666
+      }
+    },
+    "epochs": {
+      "1": {
+        "overall": 0.5816599830999313,
+        "arabic": 0.4583659443484577,
+        "mixed": 0.6080757539877569,
+        "english": 0.6798488490392025,
+        "recall": {
+          "Bills": 0.75,
+          "Entertainment": 0.6966666666666667,
+          "Food": 0.6333333333333333,
+          "Health": 0.55,
+          "Other": 0.2866666666666667,
+          "Shopping": 0.48,
+          "Transport": 0.6766666666666666
+        }
+      },
+      "2": {
+        "overall": 0.573693560681135,
+        "arabic": 0.5149926885455413,
+        "mixed": 0.5653393082353213,
+        "english": 0.6417265669667641,
+        "recall": {
+          "Bills": 0.9166666666666666,
+          "Entertainment": 0.66,
+          "Food": 0.7666666666666667,
+          "Health": 0.5866666666666667,
+          "Other": 0.22333333333333333,
+          "Shopping": 0.37333333333333335,
+          "Transport": 0.6166666666666667
+        }
+      }
+    },
+    "examples": {
+      "fixes": [
+        {
+          "index": 9,
+          "row": [
+            "دفعت تمانية دولار على أقلام",
+            "Shopping",
+            "arabic",
+            "v3",
+            "cv3-5c21e3eab0d59251c83cddd524be8d42"
+          ],
+          "pilot": "Other"
+        },
+        {
+          "index": 19,
+          "row": [
+            "دفعت على fruit 150 thousand lira",
+            "Food",
+            "mixed",
+            "v3",
+            "cv3-18753b6259170aff3b86e5371afced4c"
+          ],
+          "pilot": "Other"
+        },
+        {
+          "index": 21,
+          "row": [
+            "I was charged 6 bucks for the laundry service",
+            "Other",
+            "english",
+            "v3",
+            "cv3-ab6b9eeec3c4fc6d9e5d1ac2c1e064f4"
+          ],
+          "pilot": "Bills"
+        },
+        {
+          "index": 30,
+          "row": [
+            "500000 Lebanese pounds على شورت جينز",
+            "Shopping",
+            "mixed",
+            "v3",
+            "cv3-f9f4260db674319d35e2b07397b66ddb"
+          ],
+          "pilot": "Food"
+        },
+        {
+          "index": 33,
+          "row": [
+            "two days ago my part of the cost of credit for amusement machines in dollars",
+            "Entertainment",
+            "english",
+            "v2",
+            "lb2-8d4dba87e70ca944fbec250dab523d39"
+          ],
+          "pilot": "Other"
+        },
+        {
+          "index": 40,
+          "row": [
+            "دفعت على patrol عشرة دولار",
+            "Transport",
+            "mixed",
+            "v3",
+            "cv3-1edc32815edd6867162cd5fc6d8e8281"
+          ],
+          "pilot": "Other"
+        },
+        {
+          "index": 55,
+          "row": [
+            "دفعت حق اشتراك الأفلام ١٥ دولار",
+            "Entertainment",
+            "arabic",
+            "v3",
+            "cv3-87849668c2819b8945729df9482c5b5c"
+          ],
+          "pilot": "Bills"
+        },
+        {
+          "index": 59,
+          "row": [
+            "I spent 35 bucks on patrol in cash",
+            "Transport",
+            "english",
+            "v3",
+            "cv3-3e61ff22ef93ed93d3ff7a2d7684568a"
+          ],
+          "pilot": "Food"
+        },
+        {
+          "index": 63,
+          "row": [
+            "دفعت 1000 thousand lira على new cookware",
+            "Shopping",
+            "mixed",
+            "v3",
+            "cv3-7aee786f7f5501c2bb323240a78f8d10"
+          ],
+          "pilot": "Other"
+        },
+        {
+          "index": 64,
+          "row": [
+            "um I paid for بنطلون جينز قبل دوامي",
+            "Shopping",
+            "mixed",
+            "v2",
+            "lb2-6408857135a9431c30b24e259efb57b9"
+          ],
+          "pilot": "Food"
+        }
+      ],
+      "breaks": [
+        {
+          "index": 3,
+          "row": [
+            "late last night حط عندك an afternoon of bbaysitting to the childcare service",
+            "Other",
+            "mixed",
+            "v2",
+            "lb2-52ad7d3b28803adf46ee2e1c2bfaa6bc"
+          ],
+          "model": "Health"
+        },
+        {
+          "index": 4,
+          "row": [
+            "دفعت حق مشوار أوبر ١,٠٠٠,٠٠٠ ليرة",
+            "Transport",
+            "arabic",
+            "v3",
+            "cv3-cbfa94dc1dab8c24edeb6c211b4e6d3b"
+          ],
+          "model": "Other"
+        },
+        {
+          "index": 5,
+          "row": [
+            "750000 ليرة على نسخ مفاتيح",
+            "Other",
+            "arabic",
+            "v3",
+            "cv3-db674f942634358388cc9a89c53730c8"
+          ],
+          "model": "Shopping"
+        },
+        {
+          "index": 8,
+          "row": [
+            "professional clothes washing الخميس",
+            "Other",
+            "mixed",
+            "v2",
+            "lb2-b502e73b18def22cc928a24d791719a9"
+          ],
+          "model": "Shopping"
+        },
+        {
+          "index": 10,
+          "row": [
+            "تنظيف جاف ب 400,000 ليرة",
+            "Other",
+            "arabic",
+            "v3",
+            "cv3-5973b7803a1919f31fc1d9e498bd552c"
+          ],
+          "model": "Shopping"
+        },
+        {
+          "index": 14,
+          "row": [
+            "خمسطعش على تذاكر ستاند أب",
+            "Entertainment",
+            "arabic",
+            "v3",
+            "cv3-f10e618f0be3e5978941ce6ad842a7d5"
+          ],
+          "model": "Shopping"
+        },
+        {
+          "index": 20,
+          "row": [
+            "200 ألف ليرة على تفاح",
+            "Food",
+            "arabic",
+            "v3",
+            "cv3-834673ce524e8fbe272626c34e9f7504"
+          ],
+          "model": "Other"
+        },
+        {
+          "index": 22,
+          "row": [
+            "I covered the cost of نسخ مفتاح من يومين with my debit card",
+            "Other",
+            "mixed",
+            "v2",
+            "lb2-b72132263a206b30e5d291dd8db09986"
+          ],
+          "model": "Shopping"
+        },
+        {
+          "index": 31,
+          "row": [
+            "this payment was for zoo admission in two payments on my way home",
+            "Entertainment",
+            "english",
+            "v2",
+            "lb2-160babc41d3624ef3623584fa40121fb"
+          ],
+          "model": "Other"
+        },
+        {
+          "index": 35,
+          "row": [
+            "right so I covered the cost of ربطة خبز أسمر with my debit card",
+            "Food",
+            "mixed",
+            "v2",
+            "lb2-f288ef2e6201e91aba19a8e1baacf157"
+          ],
+          "model": "Health"
+        }
+      ]
+    },
+    "changed_counts": {
+      "fixes": 256,
+      "breaks": 505
+    }
+  },
+  "xlm": {
+    "selected_epoch": 1,
+    "scores": {
+      "overall": 0.6837126411253928,
+      "arabic": 0.6254896041398782,
+      "mixed": 0.6486398476644777,
+      "english": 0.7737069100124313,
+      "recall": {
+        "Bills": 0.9466666666666667,
+        "Entertainment": 0.7166666666666667,
+        "Food": 0.7333333333333333,
+        "Health": 0.64,
+        "Other": 0.49,
+        "Shopping": 0.6066666666666667,
+        "Transport": 0.66
+      }
+    },
+    "epochs": {
+      "1": {
+        "overall": 0.6837126411253928,
+        "arabic": 0.6254896041398782,
+        "mixed": 0.6486398476644777,
+        "english": 0.7737069100124313,
+        "recall": {
+          "Bills": 0.9466666666666667,
+          "Entertainment": 0.7166666666666667,
+          "Food": 0.7333333333333333,
+          "Health": 0.64,
+          "Other": 0.49,
+          "Shopping": 0.6066666666666667,
+          "Transport": 0.66
+        }
+      },
+      "2": {
+        "overall": 0.6772415217768492,
+        "arabic": 0.5856252848460882,
+        "mixed": 0.6598346170232364,
+        "english": 0.775963671907174,
+        "recall": {
+          "Bills": 0.9633333333333334,
+          "Entertainment": 0.7266666666666667,
+          "Food": 0.8,
+          "Health": 0.6733333333333333,
+          "Other": 0.43333333333333335,
+          "Shopping": 0.5233333333333333,
+          "Transport": 0.6533333333333333
+        }
+      }
+    },
+    "examples": {
+      "fixes": [
+        {
+          "index": 17,
+          "row": [
+            "4 dollars on the locksmith",
+            "Other",
+            "english",
+            "v3",
+            "cv3-85a5347391b233d094554611176f483e"
+          ],
+          "pilot": "Transport"
+        },
+        {
+          "index": 19,
+          "row": [
+            "دفعت على fruit 150 thousand lira",
+            "Food",
+            "mixed",
+            "v3",
+            "cv3-18753b6259170aff3b86e5371afced4c"
+          ],
+          "pilot": "Other"
+        },
+        {
+          "index": 21,
+          "row": [
+            "I was charged 6 bucks for the laundry service",
+            "Other",
+            "english",
+            "v3",
+            "cv3-ab6b9eeec3c4fc6d9e5d1ac2c1e064f4"
+          ],
+          "pilot": "Bills"
+        },
+        {
+          "index": 29,
+          "row": [
+            "دفعت على جينز أزرق من يومين على دفعتين",
+            "Shopping",
+            "arabic",
+            "v2",
+            "lb2-4dc5110aea3a4e8a46e275196f5237c0"
+          ],
+          "pilot": "Transport"
+        },
+        {
+          "index": 33,
+          "row": [
+            "two days ago my part of the cost of credit for amusement machines in dollars",
+            "Entertainment",
+            "english",
+            "v2",
+            "lb2-8d4dba87e70ca944fbec250dab523d39"
+          ],
+          "pilot": "Other"
+        },
+        {
+          "index": 49,
+          "row": [
+            "um I split the cost of the household communal heating payment with my own money",
+            "Bills",
+            "english",
+            "v2",
+            "lb2-98e49de8039b65fdab44b16036751eb9"
+          ],
+          "pilot": "Other"
+        },
+        {
+          "index": 55,
+          "row": [
+            "دفعت حق اشتراك الأفلام ١٥ دولار",
+            "Entertainment",
+            "arabic",
+            "v3",
+            "cv3-87849668c2819b8945729df9482c5b5c"
+          ],
+          "pilot": "Bills"
+        },
+        {
+          "index": 59,
+          "row": [
+            "I spent 35 bucks on patrol in cash",
+            "Transport",
+            "english",
+            "v3",
+            "cv3-3e61ff22ef93ed93d3ff7a2d7684568a"
+          ],
+          "pilot": "Food"
+        },
+        {
+          "index": 63,
+          "row": [
+            "دفعت 1000 thousand lira على new cookware",
+            "Shopping",
+            "mixed",
+            "v3",
+            "cv3-7aee786f7f5501c2bb323240a78f8d10"
+          ],
+          "pilot": "Other"
+        },
+        {
+          "index": 68,
+          "row": [
+            "دفعت 150000 Lebanese pounds عفوا 350 thousand lira على fruit",
+            "Food",
+            "mixed",
+            "v3",
+            "cv3-ab273749d7ddc2171505233e18fee4bc"
+          ],
+          "pilot": "Other"
+        }
+      ],
+      "breaks": [
+        {
+          "index": 6,
+          "row": [
+            "دفعت حصتي من كلفة مقعد بعرض فكاهي الخميس كاش",
+            "Entertainment",
+            "arabic",
+            "v2",
+            "lb2-7a567aee7a318ea33589e0dc82248260"
+          ],
+          "model": "Shopping"
+        },
+        {
+          "index": 8,
+          "row": [
+            "professional clothes washing الخميس",
+            "Other",
+            "mixed",
+            "v2",
+            "lb2-b502e73b18def22cc928a24d791719a9"
+          ],
+          "model": "Shopping"
+        },
+        {
+          "index": 10,
+          "row": [
+            "تنظيف جاف ب 400,000 ليرة",
+            "Other",
+            "arabic",
+            "v3",
+            "cv3-5973b7803a1919f31fc1d9e498bd552c"
+          ],
+          "model": "Health"
+        },
+        {
+          "index": 22,
+          "row": [
+            "I covered the cost of نسخ مفتاح من يومين with my debit card",
+            "Other",
+            "mixed",
+            "v2",
+            "lb2-b72132263a206b30e5d291dd8db09986"
+          ],
+          "model": "Bills"
+        },
+        {
+          "index": 31,
+          "row": [
+            "this payment was for zoo admission in two payments on my way home",
+            "Entertainment",
+            "english",
+            "v2",
+            "lb2-160babc41d3624ef3623584fa40121fb"
+          ],
+          "model": "Transport"
+        },
+        {
+          "index": 36,
+          "row": [
+            "I was charged 40 dollars for توصيلة عالبلد",
+            "Transport",
+            "mixed",
+            "v3",
+            "cv3-fce824763f80473e287cad0cd64e367c"
+          ],
+          "model": "Other"
+        },
+        {
+          "index": 41,
+          "row": [
+            "دفعت 7 dollars على fruit بالبطاقة",
+            "Food",
+            "mixed",
+            "v3",
+            "cv3-54c770ffec4bfc3b6633f810e02e8096"
+          ],
+          "model": "Transport"
+        },
+        {
+          "index": 44,
+          "row": [
+            "دفعت مصاري مقابل ضمادات طبية من جيبتي مبارح بآخر الليل",
+            "Health",
+            "arabic",
+            "v2",
+            "lb2-3466c510ebbc3af2fff6daa210e0283e"
+          ],
+          "model": "Shopping"
+        },
+        {
+          "index": 45,
+          "row": [
+            "غرفة فندق ب 60$",
+            "Other",
+            "arabic",
+            "v3",
+            "cv3-aeb049bed47078f98e1c393e8e7adfb6"
+          ],
+          "model": "Entertainment"
+        },
+        {
+          "index": 46,
+          "row": [
+            "خمسين دولار حق ليلة بالفندق",
+            "Other",
+            "arabic",
+            "v3",
+            "cv3-7aadb302489d6ce6c0b128d21a1a46fc"
+          ],
+          "model": "Entertainment"
+        }
+      ]
+    },
+    "changed_counts": {
+      "fixes": 316,
+      "breaks": 349
+    }
+  }
+}

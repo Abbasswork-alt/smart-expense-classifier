@@ -1,0 +1,43 @@
+{
+  "repository": "distilbert/distilbert-base-multilingual-cased",
+  "revision": "45c032ab32cc946ad88a166f7cb282f58c753c2e",
+  "seed": 525,
+  "training_rows": 10000,
+  "batch_size": 16,
+  "labels": [
+    "Bills",
+    "Entertainment",
+    "Food",
+    "Health",
+    "Other",
+    "Shopping",
+    "Transport"
+  ],
+  "inputs": {
+    "train.json": "08f86e70a30fdb446560a53ddf915f60571f8f2488578d9e6ae7029154f7aba9",
+    "validation.json": "9737e1249753ae0e73f6c75decb3200ade1dc3bc64d32aa06893b7da371eeacb",
+    "pilot_predictions.json": "3a4e1ca544ff70d096520b127ebc74f2dd307d447fd5bd7803d22b85768b1830"
+  },
+  "block_lr": 2e-05,
+  "head_lr": 0.001,
+  "clip_norm": 1.0,
+  "pooling": "attention-masked mean",
+  "precision": "fp32",
+  "tokenizer": {
+    "class": "PreTrainedTokenizerFast",
+    "max_length": 64,
+    "padding": "longest",
+    "truncation": true,
+    "return_token_type_ids": false,
+    "add_special_tokens": true,
+    "padding_side": "right",
+    "truncation_side": "right"
+  },
+  "versions": {
+    "python": "3.13.17",
+    "torch": "2.8.0+cpu",
+    "transformers": "4.56.2",
+    "cuda": null
+  },
+  "gpu": "cpu"
+}

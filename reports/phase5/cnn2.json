@@ -1,0 +1,444 @@
+{
+  "accuracy": 0.55,
+  "macro_f1": 0.528736599646461,
+  "seconds": 0.013832599972374737,
+  "labels": [
+    "Bills",
+    "Entertainment",
+    "Food",
+    "Health",
+    "Other",
+    "Shopping",
+    "Transport"
+  ],
+  "confusion": [
+    [
+      257,
+      8,
+      13,
+      1,
+      15,
+      3,
+      3
+    ],
+    [
+      19,
+      204,
+      25,
+      8,
+      33,
+      7,
+      4
+    ],
+    [
+      15,
+      27,
+      176,
+      49,
+      15,
+      16,
+      2
+    ],
+    [
+      3,
+      13,
+      44,
+      214,
+      16,
+      9,
+      1
+    ],
+    [
+      24,
+      61,
+      35,
+      51,
+      113,
+      12,
+      4
+    ],
+    [
+      10,
+      49,
+      100,
+      62,
+      48,
+      31,
+      0
+    ],
+    [
+      28,
+      62,
+      13,
+      20,
+      6,
+      11,
+      160
+    ]
+  ],
+  "class_report": {
+    "Bills": {
+      "precision": 0.7219101123595506,
+      "recall": 0.8566666666666667,
+      "f1-score": 0.7835365853658537,
+      "support": 300.0
+    },
+    "Entertainment": {
+      "precision": 0.4811320754716981,
+      "recall": 0.68,
+      "f1-score": 0.56353591160221,
+      "support": 300.0
+    },
+    "Food": {
+      "precision": 0.43349753694581283,
+      "recall": 0.5866666666666667,
+      "f1-score": 0.4985835694050991,
+      "support": 300.0
+    },
+    "Health": {
+      "precision": 0.528395061728395,
+      "recall": 0.7133333333333334,
+      "f1-score": 0.6070921985815603,
+      "support": 300.0
+    },
+    "Other": {
+      "precision": 0.45934959349593496,
+      "recall": 0.37666666666666665,
+      "f1-score": 0.4139194139194139,
+      "support": 300.0
+    },
+    "Shopping": {
+      "precision": 0.34831460674157305,
+      "recall": 0.10333333333333333,
+      "f1-score": 0.15938303341902313,
+      "support": 300.0
+    },
+    "Transport": {
+      "precision": 0.9195402298850575,
+      "recall": 0.5333333333333333,
+      "f1-score": 0.6751054852320675,
+      "support": 300.0
+    },
+    "accuracy": 0.55,
+    "macro avg": {
+      "precision": 0.5560198880897175,
+      "recall": 0.5499999999999999,
+      "f1-score": 0.528736599646461,
+      "support": 2100.0
+    },
+    "weighted avg": {
+      "precision": 0.5560198880897174,
+      "recall": 0.55,
+      "f1-score": 0.528736599646461,
+      "support": 2100.0
+    }
+  },
+  "arabic": 0.5145413057829739,
+  "english": 0.5180993059864554,
+  "mixed": 0.5510374097245554,
+  "v2": 0.553407542442213,
+  "v3": 0.5063454190184534,
+  "ece_10_bins": 0.17394524812698364,
+  "high_confidence_errors": [
+    [
+      "إيه وكمان الخميس طلع علي حق حجز غرفة ضيوف لمبيت بالدولار",
+      "Other",
+      "Entertainment",
+      0.9999401569366455
+    ],
+    [
+      "من يومين ساهمت بـ ٥ دولار كرمال حجز غرفة ضيوف لمبيت",
+      "Other",
+      "Entertainment",
+      0.9997381567955017
+    ],
+    [
+      "دفعت حق حجز غرفة ضيوف لمبيت مبارح بآخر الليل",
+      "Other",
+      "Entertainment",
+      0.9997316002845764
+    ],
+    [
+      "two days ago spent money on a new computer game in dollars",
+      "Entertainment",
+      "Shopping",
+      0.9996180534362793
+    ],
+    [
+      "okay so I paid for a new computer game during the holidays",
+      "Entertainment",
+      "Shopping",
+      0.999357283115387
+    ],
+    [
+      "I mean بالأعياد I paid for دفعة تدفئة البيت الجماعية",
+      "Bills",
+      "Other",
+      0.999037504196167
+    ],
+    [
+      "آه تذكرت سجل دفعة تدفئة البيت الجماعية من حسابي",
+      "Bills",
+      "Other",
+      0.9989081621170044
+    ],
+    [
+      "وقت الغدا نزللي دفعة تدفئة البيت الجماعية",
+      "Bills",
+      "Other",
+      0.9987708926200867
+    ],
+    [
+      "uh yeah من شي تلات أيام this payment was for دفعة خدمة الغاز للسكن",
+      "Bills",
+      "Other",
+      0.9987576007843018
+    ],
+    [
+      "اكتب عندك دفعة تدفئة البيت الجماعية على دفعتين هالمسا",
+      "Bills",
+      "Other",
+      0.9987217783927917
+    ],
+    [
+      "بصراحة بطريقي عالبيت صرفت على دفعة تدفئة البيت الجماعية",
+      "Bills",
+      "Other",
+      0.9985005855560303
+    ],
+    [
+      "إيه وكمان a few days ago دفعت حصتي من كلفة an overnight guest room booking",
+      "Other",
+      "Entertainment",
+      0.998375654220581
+    ],
+    [
+      "مبارح بآخر الليل spent money on دفعة تدفئة البيت الجماعية by card",
+      "Bills",
+      "Other",
+      0.9979652166366577
+    ],
+    [
+      "السبت صرفت على دفعة خدمة الغاز للسكن",
+      "Bills",
+      "Other",
+      0.9975772500038147
+    ],
+    [
+      "spent money on دفعة تدفئة البيت الجماعية وقت الغدا in Lebanese pounds",
+      "Bills",
+      "Other",
+      0.9962497353553772
+    ],
+    [
+      "إبريق غلي مي صغير بالكارت",
+      "Shopping",
+      "Food",
+      0.9947682619094849
+    ],
+    [
+      "during the holidays an electric kettle",
+      "Shopping",
+      "Health",
+      0.9943749904632568
+    ],
+    [
+      "لحظة نسيت من يومين اكتب عندك دفعة خدمة الغاز للسكن بالكارت",
+      "Bills",
+      "Other",
+      0.994178295135498
+    ],
+    [
+      "oh and I split the cost of كرت لعب مسبق الدفع للاركيد قبل دوامي",
+      "Entertainment",
+      "Bills",
+      0.9915696978569031
+    ],
+    [
+      "دفعت مصاري مقابل an electric kettle على دفعتين",
+      "Shopping",
+      "Health",
+      0.9901565313339233
+    ],
+    [
+      "طلع علي حق كرت لعب مسبق الدفع للأركيد من مصرياتي هالمسا",
+      "Entertainment",
+      "Bills",
+      0.990053653717041
+    ],
+    [
+      "my part of the cost of كرت لعب مسبق الدفع للأركيد بطريقي عالبيت in Lebanese pounds",
+      "Entertainment",
+      "Bills",
+      0.989980161190033
+    ],
+    [
+      "I got charged for a childcare session in two payments before my shift",
+      "Other",
+      "Health",
+      0.9899348616600037
+    ],
+    [
+      "bel lel أنا اللي دفعت حق a childcare session بالبطاقة",
+      "Other",
+      "Health",
+      0.9895003437995911
+    ],
+    [
+      "I paid twelve dollars for gas in cash",
+      "Transport",
+      "Bills",
+      0.9883865714073181
+    ],
+    [
+      "yeah I had to pay for a contribution to the flat's broadband charge in Lebanese pounds",
+      "Bills",
+      "Other",
+      0.9873567819595337
+    ],
+    [
+      "الخميس حسبلي تذكرة عبارة من مكتب تذاكر المرفأ",
+      "Transport",
+      "Entertainment",
+      0.9866718649864197
+    ],
+    [
+      "من يومين ساهمت بـ ٥٠٠ ألف ليرة كرمال إبريق غلي مي صغير",
+      "Shopping",
+      "Food",
+      0.9851905703544617
+    ],
+    [
+      "دفعت حصتي من كلفة كرت لعب مسبق الدفع للأركيد من حسابي",
+      "Entertainment",
+      "Bills",
+      0.9850273132324219
+    ],
+    [
+      "uh yeah I chipped in for a ferry ticket two days ago",
+      "Transport",
+      "Entertainment",
+      0.9840223789215088
+    ],
+    [
+      "paid for plsatic storage boxes in dollars",
+      "Shopping",
+      "Other",
+      0.9832403063774109
+    ],
+    [
+      "سجل إبريق غلي مي صغير بالكارت بالأعياد",
+      "Shopping",
+      "Food",
+      0.9830142259597778
+    ],
+    [
+      "خليني اتذكر هالمسا دفعت حصتي من كلفة كرت لعب مسبق الدفع للأركيد بالدولار",
+      "Entertainment",
+      "Bills",
+      0.9829584956169128
+    ],
+    [
+      "دفعت 450,000 ليرة حق غسيل التياب كاش",
+      "Other",
+      "Shopping",
+      0.9829127788543701
+    ],
+    [
+      "دفعت 18 USD على gas",
+      "Transport",
+      "Bills",
+      0.9819085597991943
+    ],
+    [
+      "دفعت 900,000 ليرة على gas",
+      "Transport",
+      "Bills",
+      0.9818535447120667
+    ],
+    [
+      "a few days ago spent money on a locksmith visit by card",
+      "Other",
+      "Health",
+      0.9812090396881104
+    ],
+    [
+      "a small water boiling kettle هالمسا",
+      "Shopping",
+      "Food",
+      0.980222761631012
+    ],
+    [
+      "صرفت على a contribution to the flat's broadband charge over lunch نقدي",
+      "Bills",
+      "Other",
+      0.9796563386917114
+    ],
+    [
+      "uh yeah log a locksmith visit during the holidays",
+      "Other",
+      "Health",
+      0.9792004823684692
+    ],
+    [
+      "اكتب عندك a small water boilnig kettle بالدولار late last night",
+      "Shopping",
+      "Food",
+      0.9791373014450073
+    ],
+    [
+      "دفعت 9$ حق غسيل التياب لا مش هيك قصدي عشرة دولار",
+      "Other",
+      "Shopping",
+      0.9786005616188049
+    ],
+    [
+      "wait I forgot paid for إبريق غلي مي صغير هالمسا",
+      "Shopping",
+      "Food",
+      0.975793182849884
+    ],
+    [
+      "I spent twelve dollars on gas",
+      "Transport",
+      "Bills",
+      0.9757397174835205
+    ],
+    [
+      "I paid 20 USD for gas in cash",
+      "Transport",
+      "Bills",
+      0.974918782711029
+    ],
+    [
+      "آه صح طلع علي حق بطاقة عبور بعبارة المرفأ بالأعياد",
+      "Transport",
+      "Entertainment",
+      0.9747843146324158
+    ],
+    [
+      "غرفة فندق ب 60$",
+      "Other",
+      "Entertainment",
+      0.9724819660186768
+    ],
+    [
+      "wait I forgot on Saturday paid my share for stackable storage bins in dollars",
+      "Shopping",
+      "Other",
+      0.9723384380340576
+    ],
+    [
+      "حسبلي غرفة فندق لليلة بالأعياد نقدي",
+      "Other",
+      "Entertainment",
+      0.9714035987854004
+    ],
+    [
+      "paid my share for a locksimth visit a few days ago with my debit card",
+      "Other",
+      "Health",
+      0.9711899757385254
+    ]
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "train_english": {
+    "rows": 800000,
+    "purchases": 1040000,
+    "singles": 640000
+  },
+  "validation_english": {
+    "rows": 100000,
+    "purchases": 130000,
+    "singles": 80000
+  },
+  "train_arabic": {
+    "rows": 800000,
+    "purchases": 1040000,
+    "singles": 640000
+  },
+  "validation_arabic": {
+    "rows": 100000,
+    "purchases": 130000,
+    "singles": 80000
+  },
+  "train_mixed": {
+    "rows": 800000,
+    "purchases": 1040000,
+    "singles": 640000
+  },
+  "validation_mixed": {
+    "rows": 100000,
+    "purchases": 130000,
+    "singles": 80000
+  }
+}

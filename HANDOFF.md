@@ -1,64 +1,438 @@
-# Smart Expense Classifier handoff — 26 November 2026
+# Smart Expense Classifier / Violet — complete project handoff
 
-## Resume here
+**Snapshot: 9 December 2026, Asia/Beirut.** This is the current handoff for another device or developer. It covers the original assignment, each development phase, current models and interfaces, data, experiments, Android, verification, unresolved issues, and how to continue. Use [DEVICE_SETUP.md](DEVICE_SETUP.md) for the installation sequence.
 
-The main model for future data and training work is `models/unified.joblib`. It takes a description directly and predicts one of the seven categories for English, Arabic, or mixed text. Android 1.1.0 bundles the unified classifier for offline use. Streamlit opens on the Unified page and also offers the previous language-specific models. Restart Streamlit after replacing the saved model.
+Repository: [Abbasswork-alt/smart-expense-classifier](https://github.com/Abbasswork-alt/smart-expense-classifier), branch `main`. The requested **“mix model update”** is published as commit `effe59c4348656aa4889e8956ecc32dd03d565e3`, verified against GitHub on 9 December. The user chose to **keep this new handoff local**: the subsequent documentation commit and transfer inventory are not published. Copy the full device ZIP to bring them across. A Git-only clone contains the project update and its earlier documentation. Verify the remote revision with `git ls-remote origin refs/heads/main`.
 
-Edit `data/unified_expenses.csv` to add examples. Its starting rows come from the cleaned, labeled bank data, English everyday notes, Arabic notes, mixed notes, and both languages of the 56-pair training supplement. The original fixed splits and normalized bank groups are preserved. Known translations and paraphrases share a family. Bank transactions can repeat within a split.
+The chronology was reconstructed from Git, saved notebooks/reports, previous handoffs, and the project's earlier chats. Some intermediate work is grouped into phases because it was not committed separately. Dates on Git commits and dated reports are evidence; historical scores are identified by their actual model and data. A dated report can contain an old next-step statement that later work superseded.
 
-For a new training note, append its description, category, source (`bank`, `everyday` for English notes, `arabic`, or `mixed`), and split (`train`). Leave `family` empty for a standalone note. For a translation or paraphrase, copy its parent's family and split. Reserve independently collected notes for future evaluation. From the root run `.venv/Scripts/python.exe experiments/train_unified.py` to refit and save the model and `reports/unified_metrics.json`. The script rejects normalized descriptions and known families crossing partitions or labels. It chooses the regularization setting using the mean of the four sources' validation macro-F1 scores and then evaluates the selected model on the test partition.
+## 1. Current state before changing anything
 
-## Unified mobile release
+The task is expense text classification into **Bills, Entertainment, Food, Health, Other, Shopping, Transport**. Inputs can be English, Arabic, or mixed Arabic–English. Violet also offers an experimental pipeline for splitting a message into purchases and classifying each purchase.
 
-After retraining, run the export command below from the repository root. It writes the matching `mobile/assets/unified.tflite` and `mobile/assets/unified_features.json`. The exporter requires `ai-edge-litert==2.4.0`. Rebuild and install the APK to deliver new weights and vocabulary to the device.
+| Interface / mode | Actual model and behavior | Main code / artifact |
+|---|---|---|
+| Violet Multiple Unified | Rule/connector splitter, then existing standalone Unified on each segment in order | `src/violet_v3_models.py`, `models/unified.joblib` |
+| Violet Unified, Streamlit Unified, basic prediction API | Word/character TF-IDF + Logistic Regression | `src/language_predict.py`, `src/unified_review.py`, `models/unified.joblib` |
+| Violet Top 3, comparison chat | Expanded-data Linear SVM, Logistic Regression, Voting (Hard), in validation rank order | `src/model_comparison.py`, `models/comparison_top3.joblib` |
+| Violet All 12 models | Twelve saved candidates and shared fitted features | `models/scaled_v1_candidates/` |
+| English specialist | Classical calibrated SVM; ordinary notes blend classical and frozen MiniLM semantic probabilities | `src/predict.py`, `src/semantic_encoder.py` |
+| Arabic specialist | Calibrated Linear SVM, word/character features | `models/arabic.joblib` |
+| Mixed specialist | Word/character TF-IDF + Logistic Regression | `models/mixed.joblib` |
+| Flutter Android 1.1.0+2 | Standalone Unified exported to TFLite, with Dart text features; offline and one label per input | `mobile/assets/unified.tflite`, `mobile/assets/unified_features.json` |
 
-The exported scorer matched Python on all 7,728 held-out descriptions and one extra bill example (maximum absolute probability difference 0.000000775). The Pixel 7 Android 16 emulator ran the Flutter integration tests offline. The form and Streamlit both returned Bills at 86.7% for “paid the electricity bill”, Bills at 99.9% for “دفعت فاتورة الإنترنت”, and Food at 88.2% for “طلبت pizza للبيت”. The release APK was installed and cold-launched separately.
+**Multiple Unified and Android do not automatically use the top-ranked comparison SVM.** The 1 December deployment replaced the comparison bundle; it preserved standalone Unified and Android. Ranking measured validation classification quality, not latency, RAM, size, or mobile compatibility. Reusing Unified for the splitter was an implementation choice, not evidence that it is the best possible segment classifier.
 
-From the mobile directory, run:
+The latest audits generated diagnostic copies and recommendations without repairing production code or replacing production weights. This delivery task documents and packages the state; it does not retrain or implement the audit backlog.
+
+## 2. Development history, in order
+
+### Step 1 — Understand the internship assignment
+
+The brief asked for a seven-category supervised expense classifier: exploratory analysis, preprocessing, TF-IDF/Logistic Regression baseline, at least two additional models, tuning, accuracy/precision/recall/F1, confusion matrix, saved model, prediction function, and Streamlit demonstration. Submission also included a 2–4 page report and a 5–10 minute presentation. Explanation, multilingual support, and a transformer comparison were pursued as additional work. The preserved brief summary does not specify a numerical passing accuracy.
+
+The original PDF was referenced on an earlier device as `C:\Users\user\Downloads\AI & machineLearning-internTask.pdf`; that external file is not supplied in this repository. Keep it separately if the exact assignment is needed. The user's later aspiration of 90–95% on everyday expenses is not a verified production score.
+
+### Step 2 — Create the environment and Git repository, 13–14 November
+
+Created `data/`, `notebooks/`, `src/`, `models/`, `app/`, and `.venv`. Installed pandas, NumPy, scikit-learn, Matplotlib, Seaborn, JupyterLab, Streamlit, and joblib. Retried an initial package-download timeout with longer timeout/retries. Checked imports and dependencies, then recorded versions in `requirements.txt`.
+
+Initialized Git and `.gitignore` to exclude environments, caches, editor files, and local secrets. An ownership warning caused by different Windows accounts was resolved by trusting the specific checkout path. That machine-specific exception should not normally be needed for a new clone owned by the new user. First commit: `afa0020`, **Set up project environment and dependencies**, 14 November.
+
+### Step 3 — Define categories and labeling policy, 14 November
+
+Recorded [labeling_rules.md](labeling_rules.md), commit `787f555`, **Define expense categories and labeling rules**. Classify what was purchased rather than the store/location: airport parking → Transport, airport meal → Food, appliance → Shopping, Netflix → Entertainment, internet subscription → Bills, unspecified payment → Other.
+
+The original whole-message rule for several categories without a main purpose was Other. The later extraction task returns several purchases. Audit A20 identifies this policy conflict; whole-message labels and per-purchase labels need an explicit distinction.
+
+### Step 4 — Inspect and prepare synthetic bank data
+
+Loaded **68,000 synthetic transactions** from `data/raw/transactions-synthetic.csv` in `01_data_inspection.ipynb`. Inspected schema, missing values, duplicates, category counts, description lengths, and common words. Excluded income, transfers, and non-debit records. Mapped source categories and applied purpose rules to Travel and Subscription descriptions.
+
+Preparation produced **38,314 labeled expenses** in `data/raw/processed/expenses_labeled_v1.csv`. An early 12-label taxonomy was reduced to the required seven labels by folding extra labels into Other. Later normalized-description conflict removal left **38,215 usable bank rows** in the common training workflow. These are different filtering stages. Preserve the raw CSV.
+
+### Step 5 — Train the original English models
+
+Built the English pipeline in `notebooks/02_final_project.ipynb.ipynb` — the doubled extension is intentional historical naming. Compared Logistic Regression, Naive Bayes, and Linear SVM on TF-IDF text. Selected/tuned SVM with GridSearchCV, calibrated confidence, and evaluated accuracy, precision, recall, F1, and a confusion matrix.
+
+Saved `models/expense_classifier.joblib` and `models/expense_classifier_final.joblib`; added reusable prediction and a Streamlit demo. Commit `ad34a55`, **Add expense classifier models, notebooks, and Streamlit demo**, dated 21 November, records the initial delivery. Earlier summaries quote about **99.18% test accuracy / 0.990 macro-F1** on synthetic bank data. Those historical results do not describe today's entire served application.
+
+### Step 6 — Clean notebooks, improve the demo, and connect GitHub
+
+Around 19–21 November, removed repeated notebook cells and separated model loading into `notebooks/03_model_recovery.ipynb`. Added violet/yellow/blue styling and 20 selectable examples across the categories. Checked interface interactions and data splits; styling work did not retrain the model.
+
+Connected `origin` to `https://github.com/Abbasswork-alt/smart-expense-classifier.git`. An early repository-not-found error required checking URL, repository existence, and account access. Old references to notebook backups describe earlier local work; a separate backup directory is not present in this snapshot.
+
+### Step 7 — Diagnose everyday failures and repair labels, around 23–24 November
+
+The original diagnostic got only **12/28 newly authored everyday probes** correct despite the high bank score. All **47 airport-parking** examples were labeled Other. The original cleaner discarded Arabic letters, and punctuation alone could receive a normal category. Evidence: `reports/classifier_audit.pdf`.
+
+A demo screenshot also exposed an example-selector mismatch: “Uber ride to airport” was selected while “ride” remained in the input box. The complete phrase itself also failed in the original model. Both interface state and model quality required attention.
+
+Fixed the Travel labeling rule, regenerated the processed bank CSV, and preserved raw input. Added **343 authored English everyday notes: 252 train / 35 validation / 56 test**. `src/dataset.py` groups bank rows by normalized description, excludes label conflicts, and preserves authored partitions. Known related notes must stay in one partition.
+
+### Step 8 — Add semantic understanding to the English path
+
+Compared a frozen multilingual MiniLM encoder plus fitted classifier with classical features. A head trained on everyday training notes performed better for those notes than one trained on bank-dominated examples. The English serving path now averages semantic/classical probabilities on ordinary notes; marked debit/credit statements use the classical path.
+
+Encoder: quantized ONNX `Xenova/paraphrase-multilingual-MiniLM-L12-v2`. Fitted head: `models/semantic_encoder/english_notes_head.joblib`. The two large assets are Git-ignored; `models/semantic_encoder/restore.ps1` downloads them and validates expected SHA-256 hashes. Their current exact copies are in the transfer ZIP.
+
+Word-removal score changes explain the blended result. A no-recognized-classical-feature guard remains. See `src/predict.py`, `src/semantic_encoder.py`, `experiments/semantic_comparison.py`. Classical notebook metrics omit the served blend; audit A27 remains open.
+
+### Step 9 — Add Unicode preprocessing, Arabic, and mixed text
+
+Changed cleaning to retain Unicode letters, normalize NFC, and remove optional Arabic vowel marks and elongation. Arabic data: **2,128 rows = 2,016 train + 56 validation + 56 test**. Training includes 315 authored scenario families with variants; `data/arabic_expense_sources.csv` tracks translations/terminology provenance. Word plus character TF-IDF outperformed the initial word-only alternative.
+
+Arabic specialist: calibrated Linear SVM, word weight 0.5, character weight 1, C=2. The tested Arabic transformer alternative performed worse on validation. Mixed specialist: **126 rows = 84 / 21 / 21**, word/character TF-IDF + LR. It was selected after earlier test inspection; reserve a fresh holdout before a final mixed benchmark claim.
+
+Added English, العربية, and Arabic + English demo pages, examples, confidence, and explanation. `src/language_predict.py` routes modes. All 26 suggestions were exercised after the update. Stale Streamlit imports previously produced import and no-feature errors, establishing the need to restart the real server after updates.
+
+`experiments/train_language_models.py` overwrites **both** Arabic and mixed models. Running the app/mobile does not require rerunning it. Commit `c073f90`, **Update smart expense classifier model**, 24 November, records this period. The previously edited 26 November handoff is archived at [docs/history/HANDOFF_20261126.md](docs/history/HANDOFF_20261126.md).
+
+### Step 10 — Train standalone Unified, by 26 November
+
+Combined usable bank data, English everyday, Arabic, mixed, and both languages of the 56-pair training supplement into `data/unified_expenses.csv`: **40,924 rows**, split **25,152 train / 8,044 validation / 7,728 test**. Preserved partitions, normalized bank groups, and known translation/paraphrase families. Same-split bank repeats remain and affect weighting.
+
+`experiments/train_unified.py` builds word 1–2-gram and `char_wb` 3–5-gram TF-IDF features, then LR with SAGA. Tried C=2 and C=8, selecting **C=8** by mean validation macro-F1 across bank, English everyday, Arabic, and mixed, giving each source equal weight. Fit features on train, select on validation, report selected test results.
+
+Saved `models/unified.joblib` and `reports/unified_metrics.json`. This became default Streamlit and mobile inference. One multilingual classifier accepts all supported languages without a separate language detector.
+
+### Step 11 — Export and test offline Android, by 26 November
+
+Early mobile work used the Arabic specialist. Android **1.1.0+2** switched to Unified. The export script still has its historical name `mobile/export_arabic.py`; use `--model unified`. Dart's `ArabicFeatures` class also retains its name while encoding current multilingual features.
+
+Export creates paired `unified.tflite` and `unified_features.json` containing the vocabulary/IDF settings and class order. Dart reproduces features; TFLite scores float32 input. The loader verifies tensor shapes/types; blank or unrecognized descriptions are rejected. Mobile inference runs locally and does not call the Python backend.
+
+The original scorer-export check covered **7,728 held-out descriptions plus a bill example** with maximum probability difference approximately **0.000000775**. Offline emulator integration and a release cold launch passed. Known outputs: “paid the electricity bill” → Bills 86.7%; “دفعت فاتورة الإنترنت” → Bills 99.9%; “طلبت pizza للبيت” → Food 88.2%.
+
+Verified tooling: Flutter **3.29.2**, Dart **3.7.2**; minimum Android **API 26 / Android 8.0**. Current source pins AGP 8.9.1, Gradle 8.13, Kotlin plugin 1.8.22, `tflite_flutter` 0.11.0. Added TensorFlow Lite GPU Java API because the plugin bundled its delegate without that API. Release signing remains debug/development signing.
+
+An earlier build moved to `D:\ExpenseMobileBuild-20261126` for space and used SDK/NDK on D:. Those are machine-specific workarounds, not required paths. Recreate local SDK/Flutter configuration on the new device. Later Unicode probes qualify the original ordinary-input parity result; see Step 17/A04.
+
+### Step 12 — Build the original 12-model comparison, late November
+
+Created notebook 04, shared comparison scoring, and a separate web frontend. Trained Logistic Regression, Naive Bayes, calibrated Linear SVM, Random Forest, Gradient Boosting, AdaBoost, Bagging, Soft Voting, Hard Voting, XGBoost, LightGBM, and CatBoost on legacy unified data.
+
+Ranked by unweighted mean source validation macro-F1. Saved a top-three bundle with `features`, decoded `classes`, and `models` in rank order. Integer classifier IDs index `classes`; model-specific reducers belong inside fitted pipelines.
+
+`app/comparison.py` and `app/comparison_web/` display three replies and seven-category score graphs. Hard Voting displays **vote share**, not calibrated probability. Supporting words measure predicted-score reduction after removing a word; some models have no individually positive word. `COMPARISON_HANDOFF.md` contains historical intermediate assignments; notebook 04 preserves the original experiment. Later root metrics/bundle describe the expanded run.
+
+### Step 13 — Generate 300,000 multilingual scenarios, 1 December
+
+Built a procedural release from **168 curated purchase meanings**, synonyms, narratives, contexts/payment notes, spelling variation, and controlled typos. Generated **100,000 Arabic + 100,000 English + 100,000 mixed** descriptions, each exceeding five whitespace-separated words. All are synthetic, not collected social-media posts or verified real purchases.
+
+There are **240,000 single-category** records and **60,000 multi-purchase** records with two to four distinct categories. Canonical JSONL preserves event category, subcategory, concept, original/canonical text, and exact spans. Offsets use zero-based Unicode code points, end-exclusive: `description[start:end] == event.text`. Future JavaScript consumers must account for UTF-16 offsets when needed.
+
+Each language uses **80,000 train / 10,000 validation / 10,000 test**. Concepts, translations/synonyms, context families, and narrative frames stay within a partition. `parallel_id` links languages of a latent purchase plan. Seed **20261201**; 11,818 duplicate renderings rejected. Shared generator/language structure still limits semantic independence.
+
+`data/scaled/v1/` holds canonical JSONL, three language CSVs, single-category CSV, training export, preview, catalog snapshot, schema, references, manifest, card, and quality report. `training_unified.csv` combines 240,000 generated single-category rows with 40,924 legacy rows: **280,924 total**. Multi-category `target_category` is intentionally blank; do not relabel those rows Other or feed them to the one-label trainer.
+
+Created full-release and three-CSV-only ZIPs under `data/scaled/`. Git preserves code/catalog/metadata; large generated files remain ignored and are supplied in the device archive. Research references informed broad spending/language coverage; they are not provenance for fictional events or independently reviewed labels.
+
+### Step 14 — Retrain and deploy the expanded comparison, 1 December
+
+Executed notebook 05 using **217,152 train / 32,044 validation / 31,728 test** rows. Excluded the 60,000 multi-category scenarios. TF-IDF caps: 60,000 word / 90,000 character features; actual fitted total **128,173**. Tree candidates retain 1,500 training-selected features; Gradient Boosting uses 400 features and 60 depth-2 stages. This compares specified configurations, not exhaustive tuning.
+
+Selection: mean source validation macro-F1; ties by overall macro-F1, then model name. Saved 12 checkpoints/shared features in `models/scaled_v1_candidates/`, selected bundle in `models/comparison_top3_scaled_v1.joblib`, and detailed metrics in `reports/scaled_v1_comparison/`.
+
+| Rank | Candidate | Mean source validation macro-F1 |
+|---:|---|---:|
+| 1 | Linear SVM | 92.88% |
+| 2 | Logistic Regression | 92.75% |
+| 3 | Voting (Hard) | 92.74% |
+| 4 | Voting (Soft) | 88.53% |
+| 5 | Naive Bayes | 80.38% |
+| 6 | Random Forest | 67.97% |
+| 7 | LightGBM | 67.94% |
+| 8 | XGBoost | 66.45% |
+| 9 | CatBoost | 54.29% |
+| 10 | Gradient Boosting | 49.72% |
+| 11 | Bagging | 40.87% |
+| 12 | AdaBoost | 34.88% |
+
+Verified checkpoints/reload and atomically deployed the new top-three bundle to `models/comparison_top3.joblib`. Backups remain in `models/archive/pre_scaled_v1/`. Live port 8520 passed multilingual predictions, score/supporting-word parity, invalid-input recovery, and reload verification. Candidate preview supports port 8521.
+
+New SVM improved expanded validation mean source macro-F1 from the old best's **83.27% to 92.88%**, about **9.60 percentage points**. It regressed on original English test notes: **51/56** versus old **53/56**. Expanded LR/Hard Voting retained 53/56. SVM still called an English ceramic plate bought in a supermarket Food; Arabic/mixed versions were Shopping. These limitations are recorded in the deployment review and probe files.
+
+Standalone Unified and Android were preserved. A discussed command for a separate expanded Unified candidate was not evidence of deploying it. `deployment_review.json` records both standalone/mobile replacement flags as false.
+
+### Step 15 — Complete five audit workflows, 6 December
+
+1. **Batch CSV:** upload UTF-8 CSV, select any description column, preview/classify/download. Preserve values and order, including leading-zero IDs, literal `NA`, whitespace, quoted commas. Append category/confidence/review columns; collision suffixes include `confidence_2`. Browser verification exercised six rows, third-column selection, multilingual examples, blank/punctuation, actual download, and a low-confidence single prediction.
+2. **Needs review:** chose **0.60**, the lowest tested threshold reaching at least 95% accepted everyday validation accuracy while flagging no more than half. Validation: 37/112 flagged, 13/15 errors captured, 73/75 accepted correctly. Blank/unrecognized inputs always need review. Recorded the model hash in the policy; runtime hash enforcement is still missing.
+3. **Authentic benchmark:** built collection/import, normalized duplicate/overlap screening, digest freezing, and evaluation. Disposable synthetic workflow checks passed; their scores were discarded rather than described as authentic results. **Zero verified authentic notes**. Proposed pilot: 60 consented/redacted single-purchase notes from at least five contributors, ideally 25 Lebanese Arabic, 25 naturally mixed, 10 English, with two reviewers and bilingual overlap review.
+4. **Error analysis:** compared Unified and three winners on bank, original everyday, and generated everyday. Saved figures, per-category metrics, descriptions of actual errors, and interpretations; reproduced nine numeric/figure hashes. **4,591 model disagreements**. Focused examples include tram/cinema tickets, airport meals/rides, and household objects/groceries.
+5. **Offline Android benchmark:** drove the actual release UI with separate instrumentation in airplane mode, Wi-Fi/mobile data off and no active default network. Six inputs passed once cold and six times warm: **6 cold + 36 warm = 42**. Fixed device-name metadata failure and saved raw runs before metadata so completed measurements survive reporting failures.
+
+Evidence: [reports/expense_audit/STATUS.md](reports/expense_audit/STATUS.md), verification/review JSON, validation/test CSVs, `analysis.md`, `interpretation.md`, `errors.csv`, `android.json`, `android_runs.json`, and instrumentation text.
+
+Review test results: everyday **26/133 flagged**, **7/12 errors captured**, accepted **102/107 = 95.33%**; bank **52/7,595 flagged**, **19/28 errors captured**, accepted **7,534/7,543 = 99.88%**. Accepted is not a correctness guarantee.
+
+Pixel_7 emulator, Android 16, x86_64: cold median/p95 **7,942.31 / 10,196.55 ms**, warm **101.36 / 201.91 ms**. Cold includes app/model load, clipboard setup plus 450 ms wait, text entry, activation, and result observation. Warm starts at activation after entry and includes rendering/accessibility polling. These are emulator UI measurements, not isolated inference or physical-phone performance. p95 uses nearest rank; six cold runs make it the maximum.
+
+### Step 16 — Build Violet v3 and Multiple Unified, 7 December
+
+Built `app/violet_v3.py` and `app/violet_v3_web/`, unifying specialist/Unified selection, Top 3, All 12, model guide, conversations, and CSV. Chrome checks covered comparison/ranking, history, mobile navigation, and download. Scores/explanations expand on demand; history disappears on reload.
+
+After user acceptance, implemented **Multiple Unified**, now the frontend default. The API's missing-mode default remains `unified`; callers must explicitly send `mode=multiple` for splitting.
+
+`purchase_boundary()` loads `data/multiple_unified_connectors.json`: recurring training inter-event gaps seen at least ten times, excluding bare `also`. Combines connectors with English/Arabic purchase-verb patterns and semicolon/newline separators. A comma/conjunction can split before a purchase verb. Periods alone are not general boundaries. `purchase_segments()` cleans fragments; `analyze()` sends each segment to the unchanged Unified LR and returns ordered results with text, category, scores, supporting words, and review state.
+
+Added Delete message and confirmed Clear current chat, preserving other conversations. Fixed the demonstrated “payed for Netflix” boundary and a specific pasted trailing `Scores` fragment. “Bought groceries, took a taxi, and purchased headphones” now produces **Food, Transport, Shopping**. “Bought bread and milk” should remain one purchase; “Bought bread and took a taxi” has two.
+
+On fixed synthetic test notes, correct count: **5,595/6,000 multi-purchase = 93.25%**, **23,195/24,000 single-purchase = 96.65%**. These are count measurements, not correct boundaries/categories. Later audits show much lower complete category sequence accuracy. Shared-verb lists such as “paid for Netflix and coffee” remain problematic.
+
+The mobile app, basic `/predict`, and CSV classification do not implement this splitter, detail extraction, or learning from corrections.
+
+### Step 17 — Perform model-health diagnostics, 7 December
+
+Created `model_health/` scripts and saved a separate run at `model_health/run-20261207T131419867806Z/`. Examined 21 diagnostic areas without replacing production artifacts. Scanned all 300k canonical and 280,924 export rows: no invalid spans, conflicting labels, duplicate record IDs, or checked-key split crossings; **14,756 repeated normalized bank descriptions** remained within source/split groups.
+
+Bounded balanced smoke data: **3,080 train / 1,120 validation**. Tiny fit 56/56; smoke macro-F1 about **0.821**, Naive Bayes **0.752**, shuffled-label controls **0.123–0.184**. SAGA converged in **56/500 iterations**; three seeds varied by **0.00234 macro-F1**; weakest Shopping recall **52.5%**. Finite-difference gradient error approximately **7.81e-12**; checkpoint reload scores/labels matched.
+
+Classifier fit after features took **2.27 seconds CPU**; solver process memory peaked about **732 MiB**. This did not establish full-scale time/RAM. All 21 authored probes matched HTTP/direct scores; 20/21 labels correct. These are diagnostic probes, not independent authentic evaluation.
+
+On **300 synthetic validation multi-purchase messages**, count correct **293/300 = 97.7%**, but complete ordered categories correct **178/300 = 59.3%**, below the audit's 90% engineering gate. Verdict: conditional go for bounded single-expense experiments; hold full-scale training aimed at fixing Multiple Unified. More single-label data cannot train a boundary detector.
+
+Read [model-health REPORT.md](model_health/run-20261207T131419867806Z/REPORT.md), training/inference/stress JSON and diagnostics figure. Smoke, CLI smoke, and production checkpoints are separate models.
+
+### Step 18 — Complete the technical audit, 7–8 December
+
+Generated [AUDIT_REPORT.html](reports/technical_audit_20261207/AUDIT_REPORT.html), text version, findings JSON, probes, and fixtures. Found **28 issues: 4 High, 22 Medium, 2 Low**. All 12 validation results and three test-winner results reproduced exactly. Seven unit tests and bounded training/reload checks passed. Another **180-message validation reservoir** got count right **174/180**, but ordered categories **112/180 = 62.2%**. This differs from the 300-example audit's sample.
+
+The audit verified **313 original files** remained unchanged. Recommendations were proposed, not implemented. Main risks include incomplete validation, stale caches, policy/model binding, resumed feature identity, and mobile normalization. Full finding register below.
+
+On 97 mobile probes there were no label mismatches, but `İSTANBUL coffee` exposed different Dart/Python Unified feature indices: max feature delta **0.2906**, probability delta with Dart vectors **0.0171**. Python-vector TFLite delta stayed below **3.6e-7**. Existing APK assets matched checkout. No Android device run or rebuild occurred in that audit.
+
+### Step 19 — Clarify backend and API/mobile tests, 8 December
+
+Confirmed backend **Python + Starlette + Uvicorn**, scikit-learn joblib inference. Mobile uses **Flutter/Dart/TFLite offline**, without backend calls. Exercised the basic API on English/Arabic/mixed notes, blank input, punctuation, and invalid JSON.
+
+Clarified Postman tests Python, while a phone/emulator tests actual Dart/mobile behavior. Discussed why Multiple Unified retained LR and why validation rank does not establish efficiency. No migration to the comparison winner was made.
+
+### Step 20 — Package and document for transfer, 9 December
+
+Reviewed Git/history/remote, latest code, artifacts, previous chats, and reports. Included all **12 candidate checkpoints plus shared features** in Git because All 12 mode needs them. Excluded local transfer ZIPs, temporary logs, and unrelated personal resume outputs. The staged-payload scan found no common credential-pattern matches or sensitive key filenames; this describes the performed scan, not a universal security guarantee.
+
+Created and successfully pushed **`effe59c` — `mix model update`**, 239 changed files. Automatic review initially required exact repository/payload approval; the user explicitly approved it. GitHub's `main` was verified at that commit. When approval was separately requested for publishing the new handoff, the user selected **Keep handoff local**. Its local documentation commit therefore remains unpublished; use the full transfer ZIP to move it to the new device.
+
+Re-ran seven unit tests, `pip check`, and saved-model/in-process API checks. All 12 checkpoints were available; multilingual basic predictions, invalid inputs, all Violet model modes, top-three names, multiple-expense example, and CSV value preservation passed. Evidence: `reports/device_handoff_20261209/verification.json`. These are not fresh browser or Android-device tests.
+
+Archived the old handoff, wrote this chronology and setup guide, and prepared an exact-file transfer manifest and full ZIP. No production retraining or audit repair was performed.
+
+## 3. Current measured results and how to interpret them
+
+### Standalone Unified — used by Multiple Unified and Android
+
+Source: `reports/unified_metrics.json`, original 40,924-row data.
+
+| Source | Validation accuracy | Test correct / total | Test accuracy |
+|---|---:|---:|---:|
+| Bank | 97.81% | 7,567 / 7,595 | 99.63% |
+| English everyday | 91.43% | 53 / 56 | 94.64% |
+| Arabic | 82.14% | 50 / 56 | 89.29% |
+| Mixed | 90.48% | 18 / 21 | 85.71% |
+| Overall | 97.65% | 7,688 / 7,728 | 99.48% |
+
+Combined everyday groups: **121/133 = 90.98%**. Overall is dominated by synthetic bank rows. Authored cohorts are small and were explored during development. Independent authentic accuracy remains unmeasured.
+
+### Expanded comparison winners
+
+Source: `reports/scaled_v1_comparison/comparison_metrics.json` and README.
+
+| Model | Overall test | English everyday | Arabic | Mixed |
+|---|---:|---:|---:|---:|
+| Linear SVM | 93.94% | 93.82% | 91.47% | 91.19% |
+| Logistic Regression | 93.68% | 93.28% | 91.72% | 90.45% |
+| Voting (Hard) | 93.90% | 93.71% | 91.97% | 90.67% |
+
+These language cohorts include expanded synthetic scenarios. The standalone 99.48% and expanded SVM 93.94% use different test sets and cannot be directly ranked. Historical specialist test results were English bank 99.13%, served English notes 53/56, Arabic 50/56, mixed specialist 12/21. Mixed specialist 57.1% and Unified mixed 85.7% belong to different models.
+
+## 4. Project file and responsibility map
+
+| Location | Purpose |
+|---|---|
+| `01_data_inspection.ipynb` | Raw-bank EDA, filtering, mapping and prepared-data generation |
+| `notebooks/02_final_project.ipynb.ipynb` | Original English comparison, tuning, evaluation |
+| `notebooks/03_model_recovery.ipynb` | Loading and recovery |
+| `notebooks/04_unified_model_comparison.ipynb` | Original legacy-data 12-model experiment |
+| `notebooks/05_scaled_unified_model_comparison.ipynb` | Executed expanded-data 12-model experiment |
+| `src/text_processing.py`, `src/dataset.py` | Cleaning, category constants, grouped legacy data |
+| `src/predict.py`, `src/semantic_encoder.py` | English classical/semantic prediction and explanation |
+| `src/language_predict.py` | Language specialist/Unified loading and explanation |
+| `src/unified_review.py` | Review policy, CSV parsing, value-preserving batch output |
+| `src/model_comparison.py` | Bundle loading, probabilities/votes, word-removal explanation |
+| `src/scenario_generation.py` | Scenario generation machinery |
+| `src/violet_v3_models.py` | Mode catalog, checkpoints, purchase boundaries/segments, ordered analysis |
+| `app/main.py` | Streamlit single and batch interface |
+| `app/api.py` | Basic single-description prediction API |
+| `app/comparison.py`, `app/comparison_web/` | Top-three API and frontend |
+| `app/violet_v3.py`, `app/violet_v3_web/` | Latest studio, model modes, CSV endpoints, frontend |
+| `data/raw/`, language CSVs, `data/unified_expenses.csv` | Raw synthetic bank, authored data, editable unified legacy data |
+| `data/scenario_catalog.tsv`, `scenario_schema.json`, `scenario_sources.json` | Purchase meanings, schema, source/reference registry |
+| `data/multiple_unified_connectors.json` | Saved training-derived splitter connectors |
+| `data/scaled/v1/` | Complete 300k release and 280,924-row training export |
+| `data/benchmark/` | Authentic collection/review guide and empty import template |
+| `models/*.joblib` | Saved production/specialist/baseline models and top-three bundles |
+| `models/scaled_v1_candidates/` | Twelve estimators, shared features and metadata |
+| `models/archive/pre_scaled_v1/` | Previous deployment backup; in transfer ZIP |
+| `models/semantic_encoder/` | English head, restore script, optional large encoder assets |
+| `mobile/lib/`, `mobile/assets/` | Flutter UI, Dart feature/score code, paired model assets |
+| `mobile/integration_test/arabic_expense_test.dart` | Current Unified mobile integration despite historical filename |
+| `mobile/benchmark/` | Separate release UI instrumentation |
+| `reports/expense_audit/` | Five workflows, policy, figures, errors, Android benchmark |
+| `reports/scaled_v1_comparison/` | Ranking, deployment review, parity checks, ambiguity probes |
+| `reports/technical_audit_20261207/` | Full audit report/findings/probes/fixtures |
+| `model_health/` | Reusable bounded training/learning/stability diagnostics and saved run |
+| `reports/device_handoff_20261209/` | Current delivery verification |
+| `reports/Weekly Report Abbass Hamadi 27 November 2026.docx` | Dated weekly report; not a current final submission report |
+| `reports/weekly_report_work/` | Historical document scripts/QA; rebuilding may need the external original Word template |
+| `expense-classifier-updates.zip`, `reports/classifier_audit.pdf` | Historical artifacts predating latest work |
+| `tests/` | Seven current unit tests plus historical classifier/UI audit |
+
+### Training, generation, and checking scripts
+
+All paths below are under `experiments/` unless otherwise stated.
+
+| Script | Use and side effects |
+|---|---|
+| `train_unified.py` | Validate/refit LR; default outputs overwrite active Unified/metrics |
+| `train_language_models.py` | Overwrites both Arabic and mixed specialists |
+| `arabic_features.py`, `semantic_comparison.py` | Specialist feature/semantic alternatives |
+| `build_comparison_notebook.py`, `build_scaled_comparison_notebook.py` | Generate experiment notebooks; unnecessary for startup |
+| `build_scaled_dataset.py` | Generate a new release directory; refuses existing output |
+| `validate_scaled_dataset.py` | Structural and optional sampled similarity audit |
+| `package_scaled_dataset.py` | Package a release; validate current files first (A12) |
+| `compare_expansion_baseline.py` | Old comparison bundle on expanded validation |
+| `run_scaled_comparison.py` | Execute/resume expanded comparison; heed A07 feature-identity risk |
+| `serve_scaled_comparison.py` | Candidate preview, default port 8521 |
+| `verify_scaled_comparison.py` | Verify artifacts; `--publish` also replaces active comparison files |
+| `verify_comparison.py` | Live port-8520 score/reload checks; writes evidence |
+| `expense_audit.py` | Reproduce errors/figures and review selection/results |
+| `authentic_benchmark.py` | Screen import, then digest-approved evaluation |
+| `verify_authentic_benchmark.py` | Disposable synthetic workflow checks |
+| `benchmark_android.py` | Install/drive release, modify emulator connectivity, record UI timing |
+| `verify_streamlit_batch.cjs`, `verify_violet_v3.cjs` | Chrome/Playwright checks against running apps |
+| `verify_device_transfer.py` | Standard-library file-size/hash checks on the transfer snapshot |
+| `package_device_transfer.py` | Generate the reviewed file inventory; `--archive` packages it and verifies every archived file hash |
+| `mobile/export_arabic.py`, `mobile/verify_dart.py` | Mobile model export and historical Dart feature parity |
+
+## 5. Device transfer and local startup
+
+Follow [DEVICE_SETUP.md](DEVICE_SETUP.md) in order. Recommended: clone GitHub for history, then extract the full device ZIP over that clone to restore large ignored assets exactly. A ZIP-only extraction also provides runnable files but has no `.git` history. Recreate Python/Flutter/Android tooling locally.
+
+The archive includes the generated data and its two ZIP distributions, English encoder, previous model backup, APK, current source/models/reports, and documentation. It excludes `.venv`, `.git`, SDK/build caches, credentials/signing keys, temporary logs, and unrelated personal resume output. `DEVICE_TRANSFER_MANIFEST.json` records payload files, sizes and SHA-256 hashes. The verifier supports core binary checks for a Git-only checkout and complete byte checks after ZIP extraction. `transfer/` is ignored to prevent recursive inclusion.
+
+Run each desired service in a separate PowerShell terminal at the project root:
 
 ```powershell
-flutter pub get
-flutter analyze --no-pub
-flutter test --no-pub --timeout 30m integration_test/arabic_expense_test.dart -d emulator-5554 --reporter expanded
-flutter build apk --release --no-pub
+.\.venv\Scripts\python.exe -m uvicorn app.violet_v3:app --host 127.0.0.1 --port 8543
+.\.venv\Scripts\python.exe -m streamlit run app/main.py --server.address=127.0.0.1 --server.port=8517
+.\.venv\Scripts\python.exe -m uvicorn app.comparison:app --host 127.0.0.1 --port 8520
+.\.venv\Scripts\python.exe -m uvicorn app.api:app --host 127.0.0.1 --port 8000
 ```
 
-Use the device ID from `flutter devices`. The installable APK is `mobile/build/app/outputs/flutter-apk/app-release.apk`. The release APK was installed separately and cold-launched offline. The Arabic input field and classify button were enabled. Minimum Android version is 8.0 (API 26). This APK uses the project's development signing key for local installation.
+These are local development services. No production authentication, durable user storage, public hosting, or automatic background startup is supplied. In-memory browser conversations disappear on reload. The old device's running servers do not transfer.
 
-On the build machine the clean mobile build ran under `D:\ExpenseMobileBuild-20261126\mobile` for disk space. For this Flutter installation, set `ANDROID_HOME` and `ANDROID_SDK_ROOT` to `D:\ExpenseMobileBuild-20261126\android-sdk` to select the working Android 35 build tools. The NDK installed for this build is stored on D: and linked from its original SDK path. Flutter reported an NDK 27 preference from the plugin. The build and device checks above used NDK 26.3.11579264.
+## 6. Safe future training and model promotion
 
-From the project root in PowerShell:
+Saved models already run; installation does not require retraining. Future training should write explicit candidate files, preserve production artifacts, preserve frozen families/partitions, and reserve a new independent final holdout.
+
+Legacy Unified training rows need `description`, `target_category`, source (`bank`, `everyday`, `arabic`, `mixed`), `split`, and `family`. For a translation/paraphrase, copy the parent's family and partition. A standalone note may leave family empty. Do not add independent evaluation notes into training. Current checks catch normalized/family conflicts but do not fully enforce per-split class/source coverage (A03).
 
 ```powershell
-# Recheck the historical Arabic model’s Dart features. Run flutter pub get inside mobile first on a fresh checkout.
-& '.venv/Scripts/python.exe' -X utf8 mobile/verify_dart.py --dart 'C:/Flutter/src/flutter/bin/cache/dart-sdk/bin/dart.exe'
-# Rebuild and verify the unified mobile assets after retraining.
-& '.venv/Scripts/python.exe' -X utf8 mobile/export_arabic.py --model unified
-# Run the desktop/web demo.
-& '.venv/Scripts/python.exe' -m streamlit run app/main.py --server.address=127.0.0.1 --server.port=8517
+.\.venv\Scripts\python.exe -X utf8 experiments/train_unified.py --validate-only
+.\.venv\Scripts\python.exe -X utf8 experiments/train_unified.py --output-model models/unified_candidate.joblib --output-metrics reports/unified_candidate_metrics.json
+# Separate expanded candidate; this does not promote it:
+.\.venv\Scripts\python.exe -X utf8 experiments/train_unified.py --dataset data/scaled/v1/training_unified.csv --output-model models/unified_scaled_candidate.joblib --output-metrics reports/unified_scaled_candidate_metrics.json --max-word-features 100000 --max-char-features 150000
 ```
 
-## Project history and model decisions
+For new scenarios, edit the catalog and generate into a new directory. Adding concepts can alter ranked deterministic assignments. Preserve old concept/family partitions when extending a release rather than re-splitting held-out data.
 
-- **Brief.** The assignment PDF is at `C:\Users\user\Downloads\AI & machineLearning-internTask.pdf`. Seven labels: Food, Transport, Bills, Shopping, Health, Entertainment, Other. Core work includes EDA, preprocessing, TF-IDF/logistic regression baseline, two additional models, tuning, accuracy/precision/recall/F1, confusion matrix, saved model, prediction function and Streamlit demo. No numerical passing accuracy is specified.
-- **Original diagnosis.** The shipped project did well on synthetic statements but got only 12/28 newly authored everyday probes correct. All 47 airport-parking expenses were labeled Other. The original English cleaner removed Arabic letters, and the original classifier could assign Food to punctuation alone. The original 3-page diagnostic is `reports/classifier_audit.pdf`.
-- **English data repair.** Fixed the Travel labeling rule in `01_data_inspection.ipynb` and regenerated the processed CSV. The raw bank file is preserved. There are 38,215 usable bank records after removing label conflicts. Added 343 everyday notes (252 train, 35 validation, 56 test). `src/dataset.py` groups bank splits by normalized text and keeps the authored partitions fixed. Final notebook is literally named `notebooks/02_final_project.ipynb.ipynb`. It compares logistic regression, Naive Bayes and Linear SVM, tunes and calibrates the SVM, and saves the classical English model. Notebook 03 is for loading/recovery.
-- **English transformer bonus.** A frozen multilingual MiniLM encoder with a classifier trained on everyday training notes performed better for notes than one trained on bank-dominated data. The live English notes prediction averages the semantic and classical probabilities. Marked debit/credit statements use the classical path. Word-removal effects explain the combined prediction. English remarks with no recognized classical features still trigger the insufficient-detail guard. See `src/predict.py`, `src/semantic_encoder.py`, and `experiments/semantic_comparison.py`. On a fresh checkout, run `models/semantic_encoder/restore.ps1` for the two git-ignored encoder assets. The fitted everyday head is in that folder; the comparison script writes candidate heads into its supplied encoder directory.
-- **Arabic.** The cleaner now retains Unicode letters, normalizes NFC, and strips optional Arabic vowel marks and elongation. `data/arabic_expenses.csv` has 2,128 notes: 2,016 train, 56 validation, 56 test. Training includes 315 authored scenario families with variants. `data/arabic_expense_sources.csv` tracks translations, source-informed terminology and paraphrases. Word plus character TF-IDF beat words alone in the initial comparison. The deployed model uses a calibrated Linear SVM with word weight 0.5, character weight 1 and C=2. The tested Arabic transformer candidate performed worse on validation.
-- **Mixed.** A separate Arabic–English code-switching dataset contains 126 notes (84/21/21). Its saved model uses word and character features with logistic regression. This was selected after an earlier test inspection, so reserve a fresh independent set before claiming a final mixed benchmark. `experiments/train_language_models.py` presently rebuilds and overwrites **both** Arabic and mixed artifacts. Mobile integration requires neither retraining nor running this script.
-- **Demo.** `app/main.py` provides sidebar choices English, العربية and Arabic + English, each with separate examples, confidence and a “Why this category?” section. `src/language_predict.py` routes requests. All 26 suggestions were exercised after the model update. Stale Streamlit imports previously caused an import error and an Arabic no-features warning. When code or artifacts change, restart the actual local server and verify the user’s phrase through the live app.
+```powershell
+.\.venv\Scripts\python.exe -X utf8 experiments/build_scaled_dataset.py --output data/scaled/v2
+.\.venv\Scripts\python.exe -X utf8 experiments/validate_scaled_dataset.py --dataset data/scaled/v2 --similarity
+```
 
-## Latest recorded scores
+Comparison retraining uses notebook 05 or `run_scaled_comparison.py`. Existing output locations are tied to the saved run, so archive/version them first. Mitigate A07 before trusting resume after changing features. Freeze validation-selected winners before test. `verify_scaled_comparison.py --publish` is a deployment action; individual replacements are atomic but the whole model/report publication is not one transaction (A23).
 
-| Active prediction path | Validation accuracy | Test accuracy |
-|---|---:|---:|
-| English bank statements | 96.91% (7,932 rows) | 99.13% (7,595 rows) |
-| English everyday notes, via serving code | 32/35 · 91.4% | 53/56 · 94.6% |
-| Arabic | 50/56 · 89.3% | 50/56 · 89.3% |
-| Mixed | 13/21 · 61.9% | 12/21 · 57.1% |
+A later approved Unified promotion must bind model and review policy, restart all relevant servers, verify each serving path, export matching mobile assets, rebuild/retest Android, and record hashes. Caches do not automatically reload every standalone checkpoint (A06). Promoting the comparison bundle does not promote Unified/mobile.
 
-The user’s aspiration is 90–95% on everyday expenses. These are small, authored benchmarks explored during development. Keep bank and everyday scores separate. Fresh independent English, Arabic and mixed samples would support stronger accuracy claims. Use `tests/audit_classifier.py`, `tests/test_text_processing.py`, and `experiments/arabic_features.py` for their respective checks; the historical audit alone does not measure every current serving path.
+Authentic benchmark collection, screening, and digest-approved evaluation are documented in `data/benchmark/README.md`. Labels should precede seeing predictions, reviewers must be distinct, and bilingual overlap candidates need human review. Explicit disagreement adjudication needs strengthening (A18). Store sensitive imports/outputs deliberately outside the published repository.
 
-## After mobile
+## 7. All 28 latest audit findings — still open
 
-The explanation, multilingual interface and transformer-comparison bonuses have been implemented. The outstanding submission work is a setup README, a current 2–4 page report with the deployed-model results and limitations, a final Git commit/push, and the 5–10 minute presentation. The historical PDF and ZIP predate the latest work. Check the final contents before delivery. No remote submission or presentation has been verified.
+Full problem, exact evidence/location, cause, impact, recommendation, proposed code where supplied, and verification tests: `reports/technical_audit_20261207/findings.json`, HTML report and text report. These are **findings/recommendations, not completed repairs**.
+
+| ID | Severity | Finding / next action |
+|---|---|---|
+| A01 | High | Authentic generalization unverified; collect permissioned independent contributor/event-grouped holdout. |
+| A02 | High | Multiple Unified misses purchases/ordered labels; evaluate boundaries, gold-span classification and integrated output separately. |
+| A03 | High | Training preflight accepts invalid class/source coverage; validate schema and every split's required coverage before fitting. |
+| A04 | Medium | Dart/Python Unicode lowercasing differs; define one contract and expand parity fixtures. |
+| A05 | Medium | Legacy UI audit fails on current default; update its page/selector intent. |
+| A06 | Medium | Standalone cache stays stale after artifact replacement; bind to identity or clear/restart explicitly. |
+| A07 | High | Resume checkpoints lack feature identity binding; verify feature/configuration hashes, not only dimensions/data hash. |
+| A08 | Medium | Review policy does not verify recorded model hash; enforce artifact/policy pairing. |
+| A09 | Medium | Review semantics differ across interfaces; specify and test the intended web/API/mobile contract. |
+| A10 | Medium | SVM calibration fold sees held-out TF-IDF statistics; refit features inside calibration folds. |
+| A11 | Medium | Dataset audit can skip mismatched legacy lineage; fail clearly instead of silently omitting a check. |
+| A12 | Medium | Packaging trusts potentially stale quality report; recheck current content/hashes. |
+| A13 | Medium | Synthetic volume overstates semantic diversity; report 168 meanings and add independent coverage. |
+| A14 | Medium | Repeated bank descriptions affect weighting/headline metrics; report grouped results and explicit weights. |
+| A15 | Medium | Legacy tests were exposed during development; freeze a new final holdout. |
+| A16 | Medium | Calibration/accepted-error rates need stronger evidence on independent data. |
+| A17 | Medium | Small cohorts need counts, intervals and cluster-aware paired comparisons. |
+| A18 | Medium | Reviewer disagreement can lack explicit adjudication; require a recorded resolved state. |
+| A19 | Medium | Multi-purchase generation excludes repeated categories; add same-category purchases and separate count/set measures. |
+| A20 | Medium | Multi-category policy conflicts with extraction; define whole-message versus per-purchase labels. |
+| A21 | Medium | Historical provenance incomplete; record sources, permission, versions, configuration, lineage and hashes. |
+| A22 | Medium | Input/resource budgets differ and are unmeasured at scale; define and benchmark limits per interface. |
+| A23 | Medium | Training defaults overwrite active files; publication is not one transaction; use versioned candidate/release artifacts. |
+| A24 | Low | Android uses development signing; configure a private release key/application ID before wider distribution. |
+| A25 | Medium | Recognized character features do not prove a valid expense; evaluate invalid/OOD inputs. |
+| A26 | Low | CSV preserves formula-capable cells; decide raw-preserving versus separately spreadsheet-safe export. |
+| A27 | Medium | English notebook scores omit the served blend; evaluate the actual serving path. |
+| A28 | Medium | Basic API lacks controlled missing-artifact handling; test missing/corrupt models and return unavailable responses. |
+
+Verdict: conditional readiness for controlled single-label experiments; not ready for unattended deployment. Do not describe audits passing selected checks as closure of this register.
+
+## 8. Finished work, remaining work, and continuation preferences
+
+Finished: original ML pipeline/demo; data repairs; English semantic route; Arabic/mixed specialists; Unified; offline Android export/release; both 12-model comparisons and expanded comparison deployment; 300k data; CSV/review workflows; authentic benchmark tooling; error analysis; emulator timing; Violet; experimental Multiple Unified and chat deletion; model-health/technical audits; this handoff and transfer preparation.
+
+Open: independent authentic performance; robust event extraction; audit remediation; extracting amount/currency/date/merchant per purchase; capturing/reviewing corrections for retraining; clarification dialogue; broader contextual understanding; choosing a better segment classifier; synchronized standalone/mobile promotion; production storage/security/hosting/signing; physical-phone benchmarks. A current final internship report/presentation/submission is not verified; the historical PDF and weekly report are not substitutes for a current comprehensive submission.
+
+Previous workflow preference: implement future suggestions **one accepted item at a time**. Multiple Unified was later accepted and implemented, superseding the 6 December note that it had not started. Do not restart that same initial demo as if absent. Explain its limitations and let the user choose the next feature/remediation task. The current push/handoff request does not authorize the entire backlog.
+
+Suggested technical discussion before expensive retraining: A03/A07/A08, a bounded event-extraction pilot, and a newly frozen independent evaluation set. Increasing single-label volume cannot teach the rule splitter.
+
+## 9. Troubleshooting and operational memory
+
+| Symptom | Check / recovery |
+|---|---|
+| Import/version errors | Use the new local `.venv` interpreter and matching requirements; joblib depends on compatible package versions. |
+| `No module named src` | Run at repository root and use documented module commands. |
+| All 12 unavailable | Check 12 estimators, `features.joblib`, metadata, XGBoost/LightGBM/CatBoost libraries. Checkpoints are now in Git. |
+| English encoder absent | Extract ZIP or run `models/semantic_encoder/restore.ps1`; bank routing may still work separately. |
+| Missing large dataset after clone | Restore transfer ZIP or rebuild into a new directory; small metadata is not the full release. |
+| Stale predictions after model replacement | Restart all actual servers and verify correct process/port; A06 remains open. |
+| Wrong/old UI | Check app and port, reload, then exercise the exact phrase through the live service. |
+| One result for several purchases | Explicitly choose mode `multiple`; inspect missed boundaries/shared verbs. Semicolons/newlines help but cannot guarantee labels. |
+| Postman/mobile differ | Compare exact model/feature hashes and Unicode behavior; Python and Dart are different runtimes. |
+| SDK path points to old device | Regenerate `local.properties` and SDK settings; run `flutter doctor`. |
+| Android build fills C: | Use a larger build/SDK location with correctly recreated paths; old D: paths are historical. |
+| APK update signing mismatch | Manage existing installation/data and consistent signing deliberately; development keys differ by machine. |
+| Git ownership error | If needed, trust only the actual known checkout path, never a wildcard. |
+| Browser checks cannot find Playwright | Install `playwright-core` in a local ignored tools directory, set `NODE_PATH`, and install Chrome. Old Codex cache paths are not portable. |
+| Accuracy numbers conflict | Match model, source cohort, split and date; standalone, specialist, expanded and smoke results are different experiments. |
+
+## 10. Message to paste into a new chat on the new device
+
+> Continue Smart Expense Classifier / Violet from this checkout. Read HANDOFF.md and DEVICE_SETUP.md first, inspect Git status, and run experiments/verify_device_transfer.py against DEVICE_TRANSFER_MANIFEST.json. The project update is “mix model update.” Multiple Unified and Android use models/unified.joblib, word/character TF-IDF + Logistic Regression; comparison modes use separate expanded winners. All 12 checkpoints are supplied. The full synthetic data, encoder, backup models and APK are in the transfer ZIP. Do not retrain or overwrite deployed artifacts just to open the app. Read the 28-finding technical audit; its recommendations have not been implemented. Authentic independent accuracy is unmeasured. Recreate the environment, verify saved-model startup, report the checks, and wait for my next chosen improvement.
+
+## 11. Evidence and older documents
+
+Use this handoff for current state/sequence, DEVICE_SETUP for setup, exact JSON/reports for metrics, and README for the shorter user guide. `docs/history/HANDOFF_20261126.md`, `COMPARISON_HANDOFF.md`, and `CONTINUE_EXPENSE_AUDIT.md` retain prior assignments and can contain stale next steps.
+
+Earlier chats consulted: “Break down PDF into learning steps (Phase 1),” “Project step summaries,” “Read HANDOFF.md,” “Read comparison handoff,” “Generate 300K multilingual records,” “Read expense audit handoff (6/121/2026),” “Checking progeam Classification (8/12/2026),” and “Explain mobile setup and API testing.” Those are historical titles; actual files and execution evidence take precedence over title dates and short summaries.

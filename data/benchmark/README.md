@@ -28,3 +28,26 @@ Only workflow pass/fail evidence is saved to
 `reports/expense_audit/benchmark_workflow_check.json`; this does not measure
 authentic accuracy.
 
+
+## Lebanese conversation benchmark
+
+Use this separate workflow for whole conversations. Recruit Lebanese contributors prospectively with explicit permission for private evaluation. Keep consent evidence outside Git. Redact before intake and preserve natural spelling. Include Lebanese Arabic, Arabizi, English and natural code-switching (mixed), all seven categories, single and multiple purchases, corrections, and conversations with no purchases. Assign entire contributors to validation or test before tuning. Keep each event in one conversation only. Have two independent bilingual reviewers mark spans and fields blind to predictions, adjudicate discrepancies and retain both annotations privately. Manually check training and development overlap including paraphrases and translations. The script checks attestations and duplicates within this file. It cannot verify consent, authenticity or external overlap.
+
+Create data/benchmark/private/reviewed.jsonl with one UTF-8 object per line. This invented schema example deliberately fails intake. Replace all placeholders and attest only after review.
+
+```json
+{"record_id":"example","origin":"synthetic","author_group":"anon1","event_group":"event1","source_ref":"batch","permission_ref":"ref","consented":false,"redaction_checked":false,"reviewer_a":"r1","reviewer_b":"r2","adjudicated":false,"overlap_checked":false,"split":"validation","language":"english","scenario":"single","description":"coffee $3","expenses":[{"start":0,"end":9,"item_span":[0,6],"category":"Food","amount":3,"currency":"USD"}]}
+```
+
+Use authentic for verified origin. Both validation and test must include lebanese_arabic, arabizi, english and mixed. Use zero-based Unicode character offsets with exclusive ends, ordered non-overlapping purchase spans, and the smallest item phrase inside each. Use numbers for amounts, USD or LBP for currency and null for unstated fields. Use [] for no purchases.
+
+```powershell
+.venv/Scripts/python.exe -m experiments.lebanese_eval freeze
+.venv/Scripts/python.exe -m experiments.lebanese_eval validation
+# Only after model and evaluation choices are final
+.venv/Scripts/python.exe -m experiments.lebanese_eval test
+```
+
+Archive the printed digest separately. The lock detects changes to either split. Restrict test access to the evaluator. Archive each private JSON report and JSONL error log with the model version before rerunning. Each issue lists its type and zero-based gold and predicted indices. Inspect merges and splits manually before changing the model. Each predicted segment can cover one gold item. Exact match requires every item covered, no extra predictions and matching amounts, currencies and categories. Field errors can co-occur. Unified predicts independently on the annotated purchase text for macro-F1 over gold-supported categories. Category slices include whole conversations containing that gold category and can overlap. Use the corresponding per-class F1 for that category alone.
+
+Run the synthetic command in place of freeze for a separate validation-only diagnostic under reports/synthetic_validation.*. It has no dedicated Arabizi cohort.
