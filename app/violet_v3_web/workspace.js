@@ -7,7 +7,7 @@
   const percent = new Intl.NumberFormat("en", {style: "percent", maximumFractionDigits: 1});
   const names = {
     unified: "Unified", english: "English", arabic: "Arabic", mixed: "Arabic + English",
-    semantic: "Encoder + NN + Unified", learned: "Learned bilingual", phase5: "Phase 5 pilot", bilingual: "Bilingual pilot", multiple: "Multiple Unified", top3: "Top 3", all: "All 12",
+    purchases: "Purchase ensemble", semantic: "Encoder + NN + Unified", learned: "Learned bilingual", phase5: "Phase 5 pilot", bilingual: "Bilingual pilot", multiple: "Multiple Unified", top3: "Top 3", all: "All 12",
   };
   const chats = [];
   let current;
@@ -74,7 +74,7 @@
     get("language").value = current.language;
     setText("mode-label", names[effectiveMode()]);
     setText("thread-title", current.title || "New chat");
-    get("description").placeholder = ["multiple","phase5","bilingual","learned","semantic"].includes(effectiveMode()) ? "Try “دفعت 10 دولار عالبنزين و5 دولار عالقهوة”" : "What did you buy or pay for?";
+    get("description").placeholder = ["multiple","phase5","bilingual","learned","semantic","purchases"].includes(effectiveMode()) ? "Try “دفعت 10 دولار عالبنزين و5 دولار عالقهوة”" : "What did you buy or pay for?";
     syncComposer();
   }
 
@@ -123,11 +123,11 @@
 
   function newChat() {
     if (current && !current.turns.length && !current.draft.trim()) {
-      current.mode = "multiple";
+      current.mode = "purchases";
       current.language = "unified";
       activateChat(current);
     } else {
-      const chat = {mode: "multiple", language: "unified", title: "", draft: "", busy: false, turns: []};
+      const chat = {mode: "purchases", language: "unified", title: "", draft: "", busy: false, turns: []};
       chats.push(chat);
       activateChat(chat);
     }
@@ -236,7 +236,7 @@
       amount.dir = "ltr";
       amount.textContent = result.amount == null ? "—" :
         result.amount.toLocaleString("en-US", {maximumFractionDigits: 6}) + " " + (result.currency || "");
-      const note = {correction: "Corrected amount", personal_share: "Your share"}[result.resolution];
+      const note = {correction: "Corrected amount", personal_share: "Your share", total: "Receipt total"}[result.resolution];
       if (note) amount.append(element("small", "amount-note", note));
       if (result.amount != null && !result.currency) {
         amount.append(element("small", "purchase-review", "Confirm currency"));
@@ -294,13 +294,13 @@
     } else if (!turn.results) {
       reply.setAttribute("aria-busy", "true");
       reply.append(element("p", "pending", turn.mode === "all" ? "Running the 12 classifiers…" : "Classifying expense…"));
-    } else if (["multiple","phase5","bilingual","learned","semantic"].includes(turn.mode) && !turn.results.length) {
+    } else if (["multiple","phase5","bilingual","learned","semantic","purchases"].includes(turn.mode) && !turn.results.length) {
       reply.append(element("p", "reply-summary", turn.message || "No completed purchase detected."));
     } else {
-      reply.append(element("h3", "reply-summary", ["multiple","phase5","bilingual","learned","semantic"].includes(turn.mode) ? turn.results.length + (turn.results.length === 1 ? " purchase" : " purchases") : resultSummary(turn.results)));
+      reply.append(element("h3", "reply-summary", ["multiple","phase5","bilingual","learned","semantic","purchases"].includes(turn.mode) ? turn.results.length + (turn.results.length === 1 ? " purchase" : " purchases") : resultSummary(turn.results)));
       const cards = element("div", "result-list");
       cards.append(...turn.results.map(result => modelCard(result, turn)));
-      if (["multiple","phase5","bilingual","learned","semantic"].includes(turn.mode)) {
+      if (["multiple","phase5","bilingual","learned","semantic","purchases"].includes(turn.mode)) {
         reply.append(purchaseTable(turn.results));
         const details = element("details", "purchase-evidence");
         details.append(element("summary", null, "Scores and review status"), cards);
@@ -438,7 +438,7 @@
     csvBusy = true;
     updateBatchControls();
     clearDownload();
-    status("csv-status", "Classifying expenses with Unified…");
+    status("csv-status", "Classifying expenses with the Purchase ensemble…");
     try {
       const column = encodeURIComponent(get("csv-column").value);
       const data = await request(`/api/batch?column=${column}`, {method: "POST", body: csvFile});

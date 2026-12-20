@@ -1,0 +1,346 @@
+[
+  {
+    "group": "negative",
+    "note": "ع بالي هالأسبوع جيب غسالة للبيت",
+    "expected": [],
+    "actual": [],
+    "intent": "planned"
+  },
+  {
+    "group": "negative",
+    "note": "عشانا بالمرفأ كان على حساب رفيقتي",
+    "expected": [],
+    "actual": [
+      [
+        "Bills",
+        null,
+        null
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "negative",
+    "note": "بفكر احجز فندق لليلة العيد",
+    "expected": [],
+    "actual": [],
+    "intent": "planned"
+  },
+  {
+    "group": "negative",
+    "note": "توصيلة المطار ع حساب الشركة",
+    "expected": [],
+    "actual": [],
+    "intent": "no_spend"
+  },
+  {
+    "group": "negative",
+    "note": "حابة بعد الشغل اشتري شنتة سودا",
+    "expected": [],
+    "actual": [],
+    "intent": "planned"
+  },
+  {
+    "group": "negative",
+    "note": "الفطور كان عحساب أختي هالمرة",
+    "expected": [],
+    "actual": [],
+    "intent": "no_spend"
+  },
+  {
+    "group": "negative",
+    "note": "نفسي اطلب بيتزا عالساعة تمانية",
+    "expected": [],
+    "actual": [],
+    "intent": "planned"
+  },
+  {
+    "group": "negative",
+    "note": "فنجان اللاتيه على حساب المحل بمناسبة الافتتاح",
+    "expected": [],
+    "actual": [
+      [
+        "Food",
+        null,
+        null
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "negative",
+    "note": "رح بكرا ادفع للنجار أجرتو",
+    "expected": [],
+    "actual": [],
+    "intent": "planned"
+  },
+  {
+    "group": "negative",
+    "note": "دفعة العشا عحساب صاحبي اللي دعانا",
+    "expected": [],
+    "actual": [],
+    "intent": "no_spend"
+  },
+  {
+    "group": "negative",
+    "note": "The lunch order went on my friend's tab",
+    "expected": [],
+    "actual": [],
+    "intent": "no_spend"
+  },
+  {
+    "group": "negative",
+    "note": "I intend to get a new fridge after payday",
+    "expected": [],
+    "actual": [],
+    "intent": "planned"
+  },
+  {
+    "group": "single",
+    "note": "ترويقة الشباب عحسابي بحدعش دولار",
+    "expected": [
+      [
+        "Food",
+        11.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        11,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "دفعت عن رفيقتي أجرة الباص بأربعة دولار",
+    "expected": [
+      [
+        "Transport",
+        4.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Transport",
+        4,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "جبت دوا لإختي بسبعة دولار عحسابي",
+    "expected": [
+      [
+        "Health",
+        7.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Health",
+        7,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "اشتريت كفوف لبيي بتلتعش دولار عالبطاقة",
+    "expected": [
+      [
+        "Shopping",
+        13.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Shopping",
+        13,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "فاتورة خط الشركة دفعتها من جيبتي بستة وتلاتين دولار",
+    "expected": [
+      [
+        "Bills",
+        36.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Bills",
+        36,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "جبت لرفيقي تذكرة سينما بتسعة دولار عحسابي",
+    "expected": [
+      [
+        "Entertainment",
+        9.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Entertainment",
+        9,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "My brother's coffee order was on me for $6",
+    "expected": [
+      [
+        "Food",
+        6.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        6,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "I covered my friend's haircut for $15 before graduation",
+    "expected": [
+      [
+        "Other",
+        15.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Other",
+        15,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "multi",
+    "note": "عصير لرفيقي بأربعة دولار؛ سرفيس للبيت بستة دولار",
+    "expected": [
+      [
+        "Food",
+        4.0,
+        "USD"
+      ],
+      [
+        "Transport",
+        6.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Other",
+        4,
+        "USD"
+      ],
+      [
+        "Transport",
+        6,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "Six pastries for my sister at $2 each, total $12",
+    "expected": [
+      [
+        "Food",
+        12.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        12,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "Cab ride to the library $8; Cab ride to the library $8",
+    "expected": [
+      [
+        "Transport",
+        8.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Transport",
+        8,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "Morning espresso $3; evening espresso $3",
+    "expected": [
+      [
+        "Food",
+        3.0,
+        "USD"
+      ],
+      [
+        "Food",
+        3.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        3,
+        "USD"
+      ],
+      [
+        "Food",
+        3,
+        "USD"
+      ]
+    ],
+    "intent": null
+  }
+]

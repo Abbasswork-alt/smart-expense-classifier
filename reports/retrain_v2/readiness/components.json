@@ -1,0 +1,816 @@
+{
+  "checkpoint": "b4965f57ae7244fe177ccdab482e2e579ff62bbe7adf1cc261898089a8a170e8",
+  "n": 559,
+  "scores": {
+    "raw": {
+      "lr": 473,
+      "nb": 453,
+      "nn": 475,
+      "lr_nb": 466,
+      "lr_nn": 475,
+      "ensemble": 475
+    },
+    "focused": {
+      "lr": 472,
+      "nb": 451,
+      "nn": 475,
+      "lr_nb": 468,
+      "lr_nn": 475,
+      "ensemble": 474
+    }
+  },
+  "plain": [
+    13,
+    14
+  ],
+  "context": [
+    68,
+    84
+  ],
+  "probes": [
+    {
+      "language": "english",
+      "expected": "Bills",
+      "item": "electricity invoice",
+      "distractor": "",
+      "note": "electricity invoice",
+      "result": "Bills"
+    },
+    {
+      "language": "english",
+      "expected": "Bills",
+      "item": "electricity invoice",
+      "distractor": "Entertainment",
+      "note": "electricity invoice after a concert",
+      "result": "Bills"
+    },
+    {
+      "language": "english",
+      "expected": "Bills",
+      "item": "electricity invoice",
+      "distractor": "Food",
+      "note": "electricity invoice near the bakery",
+      "result": "Bills"
+    },
+    {
+      "language": "english",
+      "expected": "Bills",
+      "item": "electricity invoice",
+      "distractor": "Health",
+      "note": "electricity invoice outside the hospital",
+      "result": "Bills"
+    },
+    {
+      "language": "english",
+      "expected": "Bills",
+      "item": "electricity invoice",
+      "distractor": "Other",
+      "note": "electricity invoice at the hotel",
+      "result": "Bills"
+    },
+    {
+      "language": "english",
+      "expected": "Bills",
+      "item": "electricity invoice",
+      "distractor": "Shopping",
+      "note": "electricity invoice near the clothing shop",
+      "result": "Bills"
+    },
+    {
+      "language": "english",
+      "expected": "Bills",
+      "item": "electricity invoice",
+      "distractor": "Transport",
+      "note": "electricity invoice at the bus station",
+      "result": "Bills"
+    },
+    {
+      "language": "english",
+      "expected": "Entertainment",
+      "item": "movie night tickets",
+      "distractor": "",
+      "note": "movie night tickets",
+      "result": "Entertainment"
+    },
+    {
+      "language": "english",
+      "expected": "Entertainment",
+      "item": "movie night tickets",
+      "distractor": "Bills",
+      "note": "movie night tickets before paying the power bill",
+      "result": "Entertainment"
+    },
+    {
+      "language": "english",
+      "expected": "Entertainment",
+      "item": "movie night tickets",
+      "distractor": "Food",
+      "note": "movie night tickets near the bakery",
+      "result": "Entertainment"
+    },
+    {
+      "language": "english",
+      "expected": "Entertainment",
+      "item": "movie night tickets",
+      "distractor": "Health",
+      "note": "movie night tickets outside the hospital",
+      "result": "Health"
+    },
+    {
+      "language": "english",
+      "expected": "Entertainment",
+      "item": "movie night tickets",
+      "distractor": "Other",
+      "note": "movie night tickets at the hotel",
+      "result": "Entertainment"
+    },
+    {
+      "language": "english",
+      "expected": "Entertainment",
+      "item": "movie night tickets",
+      "distractor": "Shopping",
+      "note": "movie night tickets near the clothing shop",
+      "result": "Entertainment"
+    },
+    {
+      "language": "english",
+      "expected": "Entertainment",
+      "item": "movie night tickets",
+      "distractor": "Transport",
+      "note": "movie night tickets at the bus station",
+      "result": "Entertainment"
+    },
+    {
+      "language": "english",
+      "expected": "Food",
+      "item": "grilled halloumi sandwich",
+      "distractor": "",
+      "note": "grilled halloumi sandwich",
+      "result": "Food"
+    },
+    {
+      "language": "english",
+      "expected": "Food",
+      "item": "grilled halloumi sandwich",
+      "distractor": "Bills",
+      "note": "grilled halloumi sandwich before paying the power bill",
+      "result": "Food"
+    },
+    {
+      "language": "english",
+      "expected": "Food",
+      "item": "grilled halloumi sandwich",
+      "distractor": "Entertainment",
+      "note": "grilled halloumi sandwich after a concert",
+      "result": "Food"
+    },
+    {
+      "language": "english",
+      "expected": "Food",
+      "item": "grilled halloumi sandwich",
+      "distractor": "Health",
+      "note": "grilled halloumi sandwich outside the hospital",
+      "result": "Food"
+    },
+    {
+      "language": "english",
+      "expected": "Food",
+      "item": "grilled halloumi sandwich",
+      "distractor": "Other",
+      "note": "grilled halloumi sandwich at the hotel",
+      "result": "Food"
+    },
+    {
+      "language": "english",
+      "expected": "Food",
+      "item": "grilled halloumi sandwich",
+      "distractor": "Shopping",
+      "note": "grilled halloumi sandwich near the clothing shop",
+      "result": "Food"
+    },
+    {
+      "language": "english",
+      "expected": "Food",
+      "item": "grilled halloumi sandwich",
+      "distractor": "Transport",
+      "note": "grilled halloumi sandwich at the bus station",
+      "result": "Food"
+    },
+    {
+      "language": "english",
+      "expected": "Health",
+      "item": "antibiotic syrup",
+      "distractor": "",
+      "note": "antibiotic syrup",
+      "result": "Health"
+    },
+    {
+      "language": "english",
+      "expected": "Health",
+      "item": "antibiotic syrup",
+      "distractor": "Bills",
+      "note": "antibiotic syrup before paying the power bill",
+      "result": "Health"
+    },
+    {
+      "language": "english",
+      "expected": "Health",
+      "item": "antibiotic syrup",
+      "distractor": "Entertainment",
+      "note": "antibiotic syrup after a concert",
+      "result": "Health"
+    },
+    {
+      "language": "english",
+      "expected": "Health",
+      "item": "antibiotic syrup",
+      "distractor": "Food",
+      "note": "antibiotic syrup near the bakery",
+      "result": "Health"
+    },
+    {
+      "language": "english",
+      "expected": "Health",
+      "item": "antibiotic syrup",
+      "distractor": "Other",
+      "note": "antibiotic syrup at the hotel",
+      "result": "Health"
+    },
+    {
+      "language": "english",
+      "expected": "Health",
+      "item": "antibiotic syrup",
+      "distractor": "Shopping",
+      "note": "antibiotic syrup near the clothing shop",
+      "result": "Health"
+    },
+    {
+      "language": "english",
+      "expected": "Health",
+      "item": "antibiotic syrup",
+      "distractor": "Transport",
+      "note": "antibiotic syrup at the bus station",
+      "result": "Health"
+    },
+    {
+      "language": "english",
+      "expected": "Other",
+      "item": "apartment lease payment",
+      "distractor": "",
+      "note": "apartment lease payment",
+      "result": "Other"
+    },
+    {
+      "language": "english",
+      "expected": "Other",
+      "item": "apartment lease payment",
+      "distractor": "Bills",
+      "note": "apartment lease payment before paying the power bill",
+      "result": "Bills"
+    },
+    {
+      "language": "english",
+      "expected": "Other",
+      "item": "apartment lease payment",
+      "distractor": "Entertainment",
+      "note": "apartment lease payment after a concert",
+      "result": "Other"
+    },
+    {
+      "language": "english",
+      "expected": "Other",
+      "item": "apartment lease payment",
+      "distractor": "Food",
+      "note": "apartment lease payment near the bakery",
+      "result": "Other"
+    },
+    {
+      "language": "english",
+      "expected": "Other",
+      "item": "apartment lease payment",
+      "distractor": "Health",
+      "note": "apartment lease payment outside the hospital",
+      "result": "Health"
+    },
+    {
+      "language": "english",
+      "expected": "Other",
+      "item": "apartment lease payment",
+      "distractor": "Shopping",
+      "note": "apartment lease payment near the clothing shop",
+      "result": "Other"
+    },
+    {
+      "language": "english",
+      "expected": "Other",
+      "item": "apartment lease payment",
+      "distractor": "Transport",
+      "note": "apartment lease payment at the bus station",
+      "result": "Other"
+    },
+    {
+      "language": "english",
+      "expected": "Shopping",
+      "item": "wireless keyboard",
+      "distractor": "",
+      "note": "wireless keyboard",
+      "result": "Shopping"
+    },
+    {
+      "language": "english",
+      "expected": "Shopping",
+      "item": "wireless keyboard",
+      "distractor": "Bills",
+      "note": "wireless keyboard before paying the power bill",
+      "result": "Shopping"
+    },
+    {
+      "language": "english",
+      "expected": "Shopping",
+      "item": "wireless keyboard",
+      "distractor": "Entertainment",
+      "note": "wireless keyboard after a concert",
+      "result": "Shopping"
+    },
+    {
+      "language": "english",
+      "expected": "Shopping",
+      "item": "wireless keyboard",
+      "distractor": "Food",
+      "note": "wireless keyboard near the bakery",
+      "result": "Shopping"
+    },
+    {
+      "language": "english",
+      "expected": "Shopping",
+      "item": "wireless keyboard",
+      "distractor": "Health",
+      "note": "wireless keyboard outside the hospital",
+      "result": "Shopping"
+    },
+    {
+      "language": "english",
+      "expected": "Shopping",
+      "item": "wireless keyboard",
+      "distractor": "Other",
+      "note": "wireless keyboard at the hotel",
+      "result": "Shopping"
+    },
+    {
+      "language": "english",
+      "expected": "Shopping",
+      "item": "wireless keyboard",
+      "distractor": "Transport",
+      "note": "wireless keyboard at the bus station",
+      "result": "Shopping"
+    },
+    {
+      "language": "english",
+      "expected": "Transport",
+      "item": "private taxi",
+      "distractor": "",
+      "note": "private taxi",
+      "result": "Other"
+    },
+    {
+      "language": "english",
+      "expected": "Transport",
+      "item": "private taxi",
+      "distractor": "Bills",
+      "note": "private taxi before paying the power bill",
+      "result": "Bills"
+    },
+    {
+      "language": "english",
+      "expected": "Transport",
+      "item": "private taxi",
+      "distractor": "Entertainment",
+      "note": "private taxi after a concert",
+      "result": "Other"
+    },
+    {
+      "language": "english",
+      "expected": "Transport",
+      "item": "private taxi",
+      "distractor": "Food",
+      "note": "private taxi near the bakery",
+      "result": "Other"
+    },
+    {
+      "language": "english",
+      "expected": "Transport",
+      "item": "private taxi",
+      "distractor": "Health",
+      "note": "private taxi outside the hospital",
+      "result": "Transport"
+    },
+    {
+      "language": "english",
+      "expected": "Transport",
+      "item": "private taxi",
+      "distractor": "Other",
+      "note": "private taxi at the hotel",
+      "result": "Other"
+    },
+    {
+      "language": "english",
+      "expected": "Transport",
+      "item": "private taxi",
+      "distractor": "Shopping",
+      "note": "private taxi near the clothing shop",
+      "result": "Other"
+    },
+    {
+      "language": "arabic",
+      "expected": "Bills",
+      "item": "فاتورة خط التلفون",
+      "distractor": "",
+      "note": "فاتورة خط التلفون",
+      "result": "Bills"
+    },
+    {
+      "language": "arabic",
+      "expected": "Bills",
+      "item": "فاتورة خط التلفون",
+      "distractor": "Entertainment",
+      "note": "فاتورة خط التلفون بعد حفلة غنا",
+      "result": "Bills"
+    },
+    {
+      "language": "arabic",
+      "expected": "Bills",
+      "item": "فاتورة خط التلفون",
+      "distractor": "Food",
+      "note": "فاتورة خط التلفون حد الفرن",
+      "result": "Bills"
+    },
+    {
+      "language": "arabic",
+      "expected": "Bills",
+      "item": "فاتورة خط التلفون",
+      "distractor": "Health",
+      "note": "فاتورة خط التلفون جنب المستشفى",
+      "result": "Bills"
+    },
+    {
+      "language": "arabic",
+      "expected": "Bills",
+      "item": "فاتورة خط التلفون",
+      "distractor": "Other",
+      "note": "فاتورة خط التلفون بالفندق",
+      "result": "Bills"
+    },
+    {
+      "language": "arabic",
+      "expected": "Bills",
+      "item": "فاتورة خط التلفون",
+      "distractor": "Shopping",
+      "note": "فاتورة خط التلفون حد محل التياب",
+      "result": "Bills"
+    },
+    {
+      "language": "arabic",
+      "expected": "Bills",
+      "item": "فاتورة خط التلفون",
+      "distractor": "Transport",
+      "note": "فاتورة خط التلفون عند موقف الباص",
+      "result": "Bills"
+    },
+    {
+      "language": "arabic",
+      "expected": "Entertainment",
+      "item": "بطاقة حفلة غنائية",
+      "distractor": "",
+      "note": "بطاقة حفلة غنائية",
+      "result": "Entertainment"
+    },
+    {
+      "language": "arabic",
+      "expected": "Entertainment",
+      "item": "بطاقة حفلة غنائية",
+      "distractor": "Bills",
+      "note": "بطاقة حفلة غنائية قبل دفع فاتورة الكهربا",
+      "result": "Bills"
+    },
+    {
+      "language": "arabic",
+      "expected": "Entertainment",
+      "item": "بطاقة حفلة غنائية",
+      "distractor": "Food",
+      "note": "بطاقة حفلة غنائية حد الفرن",
+      "result": "Entertainment"
+    },
+    {
+      "language": "arabic",
+      "expected": "Entertainment",
+      "item": "بطاقة حفلة غنائية",
+      "distractor": "Health",
+      "note": "بطاقة حفلة غنائية جنب المستشفى",
+      "result": "Entertainment"
+    },
+    {
+      "language": "arabic",
+      "expected": "Entertainment",
+      "item": "بطاقة حفلة غنائية",
+      "distractor": "Other",
+      "note": "بطاقة حفلة غنائية بالفندق",
+      "result": "Entertainment"
+    },
+    {
+      "language": "arabic",
+      "expected": "Entertainment",
+      "item": "بطاقة حفلة غنائية",
+      "distractor": "Shopping",
+      "note": "بطاقة حفلة غنائية حد محل التياب",
+      "result": "Entertainment"
+    },
+    {
+      "language": "arabic",
+      "expected": "Entertainment",
+      "item": "بطاقة حفلة غنائية",
+      "distractor": "Transport",
+      "note": "بطاقة حفلة غنائية عند موقف الباص",
+      "result": "Entertainment"
+    },
+    {
+      "language": "arabic",
+      "expected": "Food",
+      "item": "سندويشة فلافل",
+      "distractor": "",
+      "note": "سندويشة فلافل",
+      "result": "Food"
+    },
+    {
+      "language": "arabic",
+      "expected": "Food",
+      "item": "سندويشة فلافل",
+      "distractor": "Bills",
+      "note": "سندويشة فلافل قبل دفع فاتورة الكهربا",
+      "result": "Bills"
+    },
+    {
+      "language": "arabic",
+      "expected": "Food",
+      "item": "سندويشة فلافل",
+      "distractor": "Entertainment",
+      "note": "سندويشة فلافل بعد حفلة غنا",
+      "result": "Food"
+    },
+    {
+      "language": "arabic",
+      "expected": "Food",
+      "item": "سندويشة فلافل",
+      "distractor": "Health",
+      "note": "سندويشة فلافل جنب المستشفى",
+      "result": "Food"
+    },
+    {
+      "language": "arabic",
+      "expected": "Food",
+      "item": "سندويشة فلافل",
+      "distractor": "Other",
+      "note": "سندويشة فلافل بالفندق",
+      "result": "Food"
+    },
+    {
+      "language": "arabic",
+      "expected": "Food",
+      "item": "سندويشة فلافل",
+      "distractor": "Shopping",
+      "note": "سندويشة فلافل حد محل التياب",
+      "result": "Food"
+    },
+    {
+      "language": "arabic",
+      "expected": "Food",
+      "item": "سندويشة فلافل",
+      "distractor": "Transport",
+      "note": "سندويشة فلافل عند موقف الباص",
+      "result": "Food"
+    },
+    {
+      "language": "arabic",
+      "expected": "Health",
+      "item": "فحص طبي",
+      "distractor": "",
+      "note": "فحص طبي",
+      "result": "Health"
+    },
+    {
+      "language": "arabic",
+      "expected": "Health",
+      "item": "فحص طبي",
+      "distractor": "Bills",
+      "note": "فحص طبي قبل دفع فاتورة الكهربا",
+      "result": "Bills"
+    },
+    {
+      "language": "arabic",
+      "expected": "Health",
+      "item": "فحص طبي",
+      "distractor": "Entertainment",
+      "note": "فحص طبي بعد حفلة غنا",
+      "result": "Health"
+    },
+    {
+      "language": "arabic",
+      "expected": "Health",
+      "item": "فحص طبي",
+      "distractor": "Food",
+      "note": "فحص طبي حد الفرن",
+      "result": "Health"
+    },
+    {
+      "language": "arabic",
+      "expected": "Health",
+      "item": "فحص طبي",
+      "distractor": "Other",
+      "note": "فحص طبي بالفندق",
+      "result": "Health"
+    },
+    {
+      "language": "arabic",
+      "expected": "Health",
+      "item": "فحص طبي",
+      "distractor": "Shopping",
+      "note": "فحص طبي حد محل التياب",
+      "result": "Health"
+    },
+    {
+      "language": "arabic",
+      "expected": "Health",
+      "item": "فحص طبي",
+      "distractor": "Transport",
+      "note": "فحص طبي عند موقف الباص",
+      "result": "Health"
+    },
+    {
+      "language": "arabic",
+      "expected": "Other",
+      "item": "أجرة الحلاق",
+      "distractor": "",
+      "note": "أجرة الحلاق",
+      "result": "Other"
+    },
+    {
+      "language": "arabic",
+      "expected": "Other",
+      "item": "أجرة الحلاق",
+      "distractor": "Bills",
+      "note": "أجرة الحلاق قبل دفع فاتورة الكهربا",
+      "result": "Bills"
+    },
+    {
+      "language": "arabic",
+      "expected": "Other",
+      "item": "أجرة الحلاق",
+      "distractor": "Entertainment",
+      "note": "أجرة الحلاق بعد حفلة غنا",
+      "result": "Other"
+    },
+    {
+      "language": "arabic",
+      "expected": "Other",
+      "item": "أجرة الحلاق",
+      "distractor": "Food",
+      "note": "أجرة الحلاق حد الفرن",
+      "result": "Other"
+    },
+    {
+      "language": "arabic",
+      "expected": "Other",
+      "item": "أجرة الحلاق",
+      "distractor": "Health",
+      "note": "أجرة الحلاق جنب المستشفى",
+      "result": "Other"
+    },
+    {
+      "language": "arabic",
+      "expected": "Other",
+      "item": "أجرة الحلاق",
+      "distractor": "Shopping",
+      "note": "أجرة الحلاق حد محل التياب",
+      "result": "Other"
+    },
+    {
+      "language": "arabic",
+      "expected": "Other",
+      "item": "أجرة الحلاق",
+      "distractor": "Transport",
+      "note": "أجرة الحلاق عند موقف الباص",
+      "result": "Other"
+    },
+    {
+      "language": "arabic",
+      "expected": "Shopping",
+      "item": "جاكيت جلد",
+      "distractor": "",
+      "note": "جاكيت جلد",
+      "result": "Shopping"
+    },
+    {
+      "language": "arabic",
+      "expected": "Shopping",
+      "item": "جاكيت جلد",
+      "distractor": "Bills",
+      "note": "جاكيت جلد قبل دفع فاتورة الكهربا",
+      "result": "Bills"
+    },
+    {
+      "language": "arabic",
+      "expected": "Shopping",
+      "item": "جاكيت جلد",
+      "distractor": "Entertainment",
+      "note": "جاكيت جلد بعد حفلة غنا",
+      "result": "Shopping"
+    },
+    {
+      "language": "arabic",
+      "expected": "Shopping",
+      "item": "جاكيت جلد",
+      "distractor": "Food",
+      "note": "جاكيت جلد حد الفرن",
+      "result": "Shopping"
+    },
+    {
+      "language": "arabic",
+      "expected": "Shopping",
+      "item": "جاكيت جلد",
+      "distractor": "Health",
+      "note": "جاكيت جلد جنب المستشفى",
+      "result": "Shopping"
+    },
+    {
+      "language": "arabic",
+      "expected": "Shopping",
+      "item": "جاكيت جلد",
+      "distractor": "Other",
+      "note": "جاكيت جلد بالفندق",
+      "result": "Shopping"
+    },
+    {
+      "language": "arabic",
+      "expected": "Shopping",
+      "item": "جاكيت جلد",
+      "distractor": "Transport",
+      "note": "جاكيت جلد عند موقف الباص",
+      "result": "Shopping"
+    },
+    {
+      "language": "arabic",
+      "expected": "Transport",
+      "item": "أجرة السرفيس",
+      "distractor": "",
+      "note": "أجرة السرفيس",
+      "result": "Transport"
+    },
+    {
+      "language": "arabic",
+      "expected": "Transport",
+      "item": "أجرة السرفيس",
+      "distractor": "Bills",
+      "note": "أجرة السرفيس قبل دفع فاتورة الكهربا",
+      "result": "Bills"
+    },
+    {
+      "language": "arabic",
+      "expected": "Transport",
+      "item": "أجرة السرفيس",
+      "distractor": "Entertainment",
+      "note": "أجرة السرفيس بعد حفلة غنا",
+      "result": "Entertainment"
+    },
+    {
+      "language": "arabic",
+      "expected": "Transport",
+      "item": "أجرة السرفيس",
+      "distractor": "Food",
+      "note": "أجرة السرفيس حد الفرن",
+      "result": "Transport"
+    },
+    {
+      "language": "arabic",
+      "expected": "Transport",
+      "item": "أجرة السرفيس",
+      "distractor": "Health",
+      "note": "أجرة السرفيس جنب المستشفى",
+      "result": "Transport"
+    },
+    {
+      "language": "arabic",
+      "expected": "Transport",
+      "item": "أجرة السرفيس",
+      "distractor": "Other",
+      "note": "أجرة السرفيس بالفندق",
+      "result": "Transport"
+    },
+    {
+      "language": "arabic",
+      "expected": "Transport",
+      "item": "أجرة السرفيس",
+      "distractor": "Shopping",
+      "note": "أجرة السرفيس حد محل التياب",
+      "result": "Other"
+    }
+  ]
+}

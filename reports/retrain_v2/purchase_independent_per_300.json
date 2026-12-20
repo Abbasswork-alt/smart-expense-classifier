@@ -1,0 +1,20 @@
+{
+  "english": {
+    "Bills": 298,
+    "Entertainment": 298,
+    "Food": 289,
+    "Health": 299,
+    "Other": 295,
+    "Shopping": 286,
+    "Transport": 288
+  },
+  "arabic": {
+    "Bills": 300,
+    "Entertainment": 273,
+    "Food": 300,
+    "Health": 300,
+    "Other": 300,
+    "Shopping": 287,
+    "Transport": 295
+  }
+}

@@ -1,0 +1,100 @@
+negative||My bookstore processed a refund of $16 yesterday
+negative||I want to buy a red umbrella for my niece
+negative||Did the airport shuttle cost $14?
+negative||The concert passes were complimentary this evening
+negative||My paycheck arrived before the weekend
+negative||I paid zero for the tram during the strike
+negative||They reimbursed my overnight stay in Tyre
+negative||Remind me on Monday to pay the mechanic
+negative||We cancelled the pottery class before paying
+negative||How much is a kilo of hazelnuts at that store
+negative||My sister paid for our train tickets this afternoon
+negative||I'm planning to book a room for New Year
+negative||Got paid for editing a friend's video
+negative||The driver gave me my money back after the delay
+negative||ردولي حق الحفلة لأنو اتأجلت
+negative||قديش بيطلع تنظيف الجاكيت هونيك؟
+negative||عبالي بكرا اشتري تياب للمدرسة
+negative||قبضت معاشي من المكتب هالصبح
+negative||السندويش اليوم كان ببلاش عالجامعة
+negative||رفيقي دفع عني حق الطريق مبارح
+negative||ناوية اطلب طاولة للمطبخ آخر الشهر
+negative||استرجعت مبلغ التسجيل تبع دورة الرسم
+negative||ما حاسبت اليوم بالمطعم
+negative||بدي ادفع حق المي بس ينزل المعاش
+negative||رجعولي تمن السماعات عالبطاقة
+negative||هيدي قهوة عحساب خيي
+negative||كم سعر هالجاكيت بالدولار
+negative||لغيت رحلة الجبل قبل الحجز
+single|Bills:34:USD|I settled the shared fiber internet invoice for $34 at noon
+single|Bills:16:USD|Mobile data renewal for my work number was 16 dollars
+single|Bills:550000:LBP|دفعت ٥٥٠ ألف ليرة حق اشتراك المي بالضيعة
+single|Bills:29:USD|انخصم تسعة وعشرين دولار لحساب الواي فاي عنا
+single|Bills:65:USD|This month's power company charge for the workshop was $65
+single|Bills:13:USD|شرجت خط الوالد بتلتعش دولار من السوبرماركت
+single|Entertainment:14:USD|Got a balcony ticket to the comedy festival for $14
+single|Entertainment:9:USD|I spent nine bucks on downloadable content for my puzzle game
+single|Entertainment:21:USD|تذكرة حفلة عود بطرابلس بواحد وعشرين دولار
+single|Entertainment:6:USD|دفعت ستة دولار دخول معرض الرسم مع رفقاتي
+single|Entertainment:8:USD|The midnight movie screening by the sea set me back $8
+single|Entertainment:11:USD|اشتراك مشاهدة المسلسلات تجدد بحدعش دولار
+single|Food:4:USD|Got a warm cheese baguette on my way to the lab for $4
+single|Food:7.25:USD|A chicken salad from the corner deli cost $7.25
+single|Food:185000:LBP|أخدت فطيرة جبنة من الفرن بمبلغ 185000 ليرة
+single|Food:12:USD|حاسبت عالغدا بالاستراحة باتنعش دولار
+single|Food:6:USD|Bought a carton of strawberry yogurt at the station for $6
+single|Food:9:USD|طلبت صحن معكرونة عالبيت بتسعة دولار
+single|Health:32:USD|The dentist charged $32 for fixing a chipped tooth
+single|Health:5:USD|Picked up medicated ear drops for $5 after work
+single|Health:17:USD|دفعت سبعتعش دولار عالمختبر لتحليل الحديد
+single|Health:8:USD|جبت دوا لالتهاب الحلق بتمانية دولار من الصيدلية
+single|Health:45:USD|My follow-up appointment at the skin clinic came to $45
+single|Health:24:USD|حاسبت عجلسة علاج فيزيائي لظهري بأربعة وعشرين دولار
+single|Shopping:19:USD|Ordered a canvas backpack for my ferry commute for $19
+single|Shopping:28:USD|My new cordless mouse from the campus store cost $28
+single|Shopping:14:USD|اشتريت شاحن موبايل إضافي للسيارة بأربعتعش دولار
+single|Shopping:22:USD|جبت طقم صحون للبيت الجديد بتنين وعشرين دولار
+single|Shopping:12:USD|Bought a striped scarf at the airport for $12
+single|Shopping:650000:LBP|اشتريت كنزة لابن عمي بستمية وخمسين ألف ليرة
+single|Transport:7:USD|A taxi from the pastry shop to the harbor cost $7
+single|Transport:11:USD|The hotel shuttle to the terminal came to $11
+single|Transport:250000:LBP|دفعت ميتين وخمسين ألف ليرة أجرة فان عالشغل
+single|Transport:3:USD|حاسبت عالباركينغ حد الصيدلية بتلاتة دولار
+single|Transport:18:USD|I put $18 of petrol in the family van before dinner
+single|Transport:4:USD|رجعت بتكسي من قدام المسرح بأربعة دولار
+single|Other:115:USD|My portion of the studio rent worked out to $115
+single|Other:13:USD|I paid $13 to the tailor for a jacket alteration
+single|Other:25:USD|دفعت خمسة وعشرين دولار لتصديق شهادة عند كاتب العدل
+single|Other:20:USD|تبرعت بعشرين دولار لمكتبة الحي الجديدة
+single|Other:48:USD|We paid the hotel $48 for an extra night after the flight delay
+single|Other:10:USD|قصيت شعري عند حلاق جديد بعشرة دولار
+multi|Food:6:USD,Transport:8:USD|Lunch at the port $6; taxi to the office $8
+multi|Health:13:USD,Food:5:USD|Prescription pills $13 and a chicken wrap $5
+multi|Bills:32:USD,Shopping:19:USD|Home internet $32; a new USB keyboard $19
+multi|Food:3:USD,Food:7:USD|Coffee before class $3 and lunch after class $7
+multi|Transport:9:USD,Entertainment:11:USD|Cab to the theater $9; movie ticket $11
+multi|Food:130000:LBP,Transport:200000:LBP|منقوشة زعتر من فرن حارتنا ١٣٠ ألف ليرة وسرفيس عالحدت ٢٠٠ ألف ليرة
+multi|Health:5:USD,Bills:42:USD|دوا رشح لجدتي بخمسة دولار؛ اشتراك موتور البناية الجديدة بتنين وأربعين دولار
+multi|Shopping:16:USD,Food:4:USD|سماعات تلفون بستعش دولار وقهوة بأربعة دولار
+multi|Transport:2:USD,Food:3:USD|دفعت دولارين عالباص وتلاتة دولار عالكعكة
+multi|Other:14:USD,Food:6:USD|Haircut downtown $14; coffee and cake $6
+multi|Food:6:USD,Transport:3:USD,Bills:23:USD|Breakfast $6; parking downtown $3; wifi renewal $23
+multi|Transport:4:USD,Food:150000:LBP|Taxi back from work $4; سندويش فلافل 150000 ليرة
+receipt|Food:12:USD|Four bagels at $3 each, total $12
+receipt|Entertainment:36:USD|Three movie passes at $12 per ticket, grand total $36
+receipt|Food:8:USD|عصير بأربعة دولار للواحد، المجموع تمانية دولار
+receipt|Food:5:USD,Transport:8:USD|Dinner $5 and cab $8, total $13
+receipt|Transport:4:USD,Health:19:USD|Parking $4; doctor visit $19; total $23
+receipt|Shopping:20:USD|Two bath towels at $10 each, total cost $20
+receipt|Food:7:USD|Coffee for the team $7; Coffee for the team $7
+receipt|Transport:5:USD|تكسي عالجامعة بخمسة دولار؛ تكسي عالجامعة بخمسة دولار
+receipt|Food:4:USD,Food:4:USD|Coffee before work $4; coffee after work $4
+receipt|Food:8:USD,Transport:8:USD|A pizza $8; a cab $8
+receipt|Other:15:USD|Haircut $15 and paid $15 in cash
+receipt|Food:10:USD|We spent $52 on burgers but my portion was $10
+receipt|Food:9:USD|I covered my $9 share of a $36 pizza order
+receipt|Transport:14:USD|Airport taxi $41 sorry I meant $14
+receipt|Bills:1250000:LBP|فاتورة كهربا المكتب مليون وميتين وخمسين ألف ليرة
+receipt|Food:2:USD|جبت كاسة شاي بالنعنع بدولارين
+receipt|Shopping:30:USD|3 school shirts for $30 at the outlet
+receipt|Health:18:USD|دفعت تمنطعش دولار ثمن دوا الحساسية لإمي

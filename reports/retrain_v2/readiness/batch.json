@@ -1,0 +1,13 @@
+{
+  "rows": 560,
+  "policy": {
+    "threshold": 0.6,
+    "model": "models/unified.joblib",
+    "sha256": "b483ffe1ce49fcc3354e51971e8566d74a27e5a9c839c3d4238a8cbc1a1e9f4d",
+    "criterion": "Lowest candidate with at least 95% accepted validation everyday accuracy and at most half flagged; fallback maximizes error capture within that workload."
+  },
+  "accepted": 257,
+  "accepted_wrong": 43,
+  "correct": 354,
+  "matches_single": 560
+}

@@ -1,0 +1,281 @@
+﻿language,expected,note,predicted,correct,count,model_text
+english,Shopping,Picked up hiking socks for our drive north,Transport,0,1,Picked up hiking socks for our drive north
+arabic,Shopping,جبت جرابات صوف لمشوار الأرز,Shopping,1,1,جرابات صوف
+english,Shopping,A small fan for my desk cost nine bucks,Shopping,1,1,A small fan for my desk
+arabic,Shopping,اشتريت مروحة صغيرة حطها عالمكتب,Food,0,1,مروحة صغيرة حطها عالمكتب
+english,Shopping,Found a leather belt at the flea market,Shopping,1,1,Found a leather belt at the flea market
+arabic,Shopping,لقيت زنار جلد بسوق الأحد ودفعت كاش,Shopping,1,1,لقيت زنار جلد بسوق الأحد
+english,Shopping,Replaced the kettle in our flat,Shopping,1,1,Replaced the kettle in our flat
+arabic,Shopping,بدلت إبريق المي الكهربا بالبيت,Bills,0,1,بدلت إبريق المي الكهربا بالبيت
+english,Shopping,Got my nephew a denim jacket,Shopping,1,1,my nephew a denim jacket
+arabic,Shopping,جبت لابن أختي جاكيت جينز,Shopping,1,1,لابن أختي جاكيت جينز
+english,Shopping,My new earbuds came to $31,Shopping,1,1,My new earbuds came to
+arabic,Shopping,السماعات البلوتوث طلعوا عليي ٣١ دولار,Shopping,1,1,السماعات البلوتوث طلعوا عليي
+english,Shopping,Bought a suitcase before flying out,Shopping,1,1,a suitcase before flying out
+arabic,Shopping,اشتريت شنطة سفر قبل الطيارة,Transport,0,1,شنطة سفر قبل الطيارة
+english,Shopping,Two pillowcases from the linen shop,Shopping,1,1,Two pillowcases from the linen shop
+arabic,Shopping,كيسين مخدات من محل البياضات,Shopping,1,1,كيسين مخدات من محل البياضات
+english,Shopping,Paid extra for a longer USB cable,Shopping,1,1,extra for a longer USB cable
+arabic,Shopping,دفعت زيادة عوصلة يو اس بي أطول,Shopping,1,1,زيادة عوصلة يو اس بي أطول
+english,Shopping,Grabbed a notebook on campus,Shopping,1,1,Grabbed a notebook on campus
+arabic,Shopping,أخدت دفتر مسطر من مكتبة الجامعة,Shopping,1,1,دفتر مسطر من مكتبة الجامعة
+english,Shopping,Ordered a bamboo cutting board,Shopping,1,1,a bamboo cutting board
+arabic,Shopping,طلبت لوح تقطيع خشب للمطبخ,Shopping,1,1,لوح تقطيع خشب للمطبخ
+english,Shopping,My winter boots were finally on sale so I got them,Entertainment,0,1,them
+arabic,Shopping,اشتريت جزمة للشتوية بالتنزيلات,Shopping,1,1,جزمة للشتوية بالتنزيلات
+english,Shopping,A phone cover from the kiosk by the bus stop,Shopping,1,1,A phone cover from the kiosk by the bus stop
+arabic,Shopping,كفر تلفون من حد موقف الباص,Transport,0,1,كفر تلفون من حد موقف الباص
+english,Shopping,Picked out curtains for the nursery,Other,0,1,Picked out curtains for the nursery
+arabic,Shopping,شريت بردايات لأوضة البيبي,Other,0,1,بردايات لأوضة البيبي
+english,Shopping,Paid the courier for my new keyboard,Shopping,1,1,the courier for my new keyboard
+arabic,Shopping,حاسبت الدليفري عالكيبورد الجديدة,Food,0,1,الدليفري عالكيبورد الجديدة
+english,Shopping,Got a spare towel for swimming,Shopping,1,1,a spare towel for swimming
+arabic,Shopping,جبت منشفة زيادة للمسبح,Shopping,1,1,منشفة زيادة للمسبح
+english,Shopping,I bought glasses for serving juice,Health,0,1,glasses for serving juice
+arabic,Shopping,اشتريت كاسات للعصير,Shopping,1,1,كاسات للعصير
+english,Shopping,A navy hoodie to wear on the plane,Transport,0,1,A navy hoodie to wear on the plane
+arabic,Shopping,هودي كحلي لالبسو بالطيارة,Transport,0,1,هودي كحلي لالبسو بالطيارة
+english,Shopping,My sister's birthday scarf cost $14,Food,0,1,My sister's birthday scarf
+arabic,Shopping,شال لعيد ميلاد أختي بأربعتعش دولار,Shopping,1,1,شال لعيد ميلاد أختي
+english,Shopping,Bought a bedside lamp secondhand,Shopping,1,1,a bedside lamp secondhand
+arabic,Shopping,شريت أباجورة مستعملة حد التخت,Shopping,1,1,أباجورة مستعملة حد التخت
+english,Bills,Cleared the overdue water invoice at noon,Bills,1,1,Cleared the overdue water invoice at noon
+arabic,Bills,سددت فاتورة المي المتأخرة عالضهر,Bills,1,1,فاتورة المي المتأخرة عالضهر
+english,Bills,Our rooftop antenna internet renewal,Bills,1,1,Our rooftop antenna internet renewal
+arabic,Bills,جددت اشتراك الانترنت تبع السطح,Bills,1,1,جددت اشتراك الانترنت تبع السطح
+english,Bills,Loaded five bucks onto my prepaid SIM,Other,0,1,Loaded onto my prepaid SIM
+arabic,Bills,شرجت خطي بخمسة قبل ما يقطع,Bills,1,1,شرجت خطي ب قبل ما يقطع
+english,Bills,Paid the building generator guy in full,Bills,1,1,the building generator guy in full
+arabic,Bills,حاسبت تبع الموتور عالمبلغ كلو,Bills,1,1,تبع الموتور عالمبلغ كلو
+english,Bills,Settled last month's landline charges,Bills,1,1,Settled last month's landline charges
+arabic,Bills,دفعت حساب الأرضي عن الشهر اللي راح,Bills,1,1,حساب الأرضي عن الشهر اللي راح
+english,Bills,My portion of the apartment electricity bill,Bills,1,1,My portion of the apartment electricity bill
+arabic,Bills,حولت لزميلي حصتي من فاتورة كهربا الشقة عن تشرين,Bills,1,1,حولت لزميلي حصتي من فاتورة كهربا الشقة عن تشرين
+english,Bills,Another month of fiber at home,Bills,1,1,month of fiber at home
+arabic,Bills,دفعت شهر فايبر للبيت,Bills,1,1,شهر فايبر للبيت
+english,Bills,Topped up data for the weekend,Bills,1,1,Topped up data for the weekend
+arabic,Bills,جددت باقة داتا للويك اند,Bills,1,1,جددت باقة داتا للويك اند
+english,Bills,The power company took its monthly payment,Entertainment,0,1,its monthly payment
+arabic,Bills,انسحب اشتراك الكهربا هالشهر,Bills,1,1,انسحب اشتراك الكهربا هالشهر
+english,Bills,Paid my mother's mobile invoice,Bills,1,1,my mother's mobile invoice
+arabic,Bills,سددت فاتورة الخليوي لإمي,Bills,1,1,فاتورة الخليوي لإمي
+english,Bills,Broadband for the studio came to $24,Bills,1,1,Broadband for the studio came to
+arabic,Bills,نت الاستديو طلع بأربعة وعشرين دولار,Bills,1,1,نت الاستديو طلع
+english,Bills,Paid for extra generator amps this summer,Bills,1,1,extra generator amps this summer
+arabic,Bills,دفعت حق أمبيرات زيادة للمولد هالصيف,Bills,1,1,أمبيرات زيادة للمولد هالصيف
+english,Bills,My roommate collected my half of the wifi,Entertainment,0,1,My roommate collected my half of the wifi
+arabic,Bills,شريكي أخد مني نص اشتراك الواي فاي,Bills,1,1,شريكي أخد مني نص اشتراك الواي فاي
+english,Bills,Caught up on two water bills,Bills,1,1,Caught up on two water bills
+arabic,Bills,دفعت فاتورتين مي سوا,Bills,1,1,فاتورتين مي سوا
+english,Bills,The phone plan renewed overnight,Bills,1,1,The phone plan renewed overnight
+arabic,Bills,تجدد اشتراك الخط بالليل,Bills,1,1,تجدد اشتراك الخط بالليل
+english,Bills,Sent the electricity money through the app,Bills,1,1,Sent the electricity money through the app
+arabic,Bills,بعتت مصاري الكهربا عالتطبيق,Entertainment,0,1,بعتت مصاري الكهربا عالتطبيق
+english,Bills,Paid the DSL balance by card,Bills,1,1,the DSL balance
+arabic,Bills,دفعت باقي حساب الدي اس ال بالبطاقة,Bills,1,1,باقي حساب الدي اس ال
+english,Bills,Added credit to my daughter's phone,Bills,1,1,Added credit to my daughter's phone
+arabic,Bills,شرجت تلفون بنتي عالماشي,Bills,1,1,شرجت تلفون بنتي عالماشي
+english,Bills,Covered backup power for the shop,Bills,1,1,backup power for the shop
+arabic,Bills,دفعت اشتراك مولد الدكان,Bills,1,1,اشتراك مولد الدكان
+english,Bills,Home internet installation bill paid today,Food,0,1,today
+arabic,Bills,حاسبت عفاتورة تركيب نت البيت اليوم,Bills,1,1,عفاتورة تركيب نت البيت اليوم
+english,Food,Grabbed a spinach pie before class,Food,1,1,Grabbed a spinach pie before class
+arabic,Food,أخدت فطيرة سبانخ قبل الصف,Food,1,1,فطيرة سبانخ قبل الصف
+english,Food,Lunch was lentil soup at the corner cafe,Food,1,1,Lunch was lentil soup at the corner cafe
+arabic,Food,تغديت شوربة عدس بالمطعم عالزاوية,Food,1,1,تغديت شوربة عدس بالمطعم عالزاوية
+english,Food,A bag of peaches from the roadside stand,Food,1,1,A bag of peaches from the roadside stand
+arabic,Food,كيس دراق من بسطة عالطريق,Food,1,1,كيس دراق من بسطة عالطريق
+english,Food,Paid for four hot falafel wraps,Food,1,1,hot falafel wraps
+arabic,Food,دفعت حق أربع سندويشات فلافل سخنين,Food,1,1,سندويشات فلافل سخنين
+english,Food,Ordered sushi to the office for once,Other,0,1,sushi to the office for once
+arabic,Food,طلبت سوشي عالمكتب للتغيير,Other,0,1,سوشي عالمكتب للتغيير
+english,Food,Bought labneh for tomorrow's breakfast,Food,1,1,labneh for tomorrow's breakfast
+arabic,Food,اشتريت لبنة لترويقة بكرا,Food,1,1,لبنة لترويقة بكرا
+english,Food,My iced latte came to six dollars,Food,1,1,My iced latte came to
+arabic,Food,اللاتيه البارد طلع بستة دولار,Other,0,1,اللاتيه البارد طلع
+english,Food,Dinner for two after the film,Entertainment,0,1,Dinner for after the film
+arabic,Food,عشا لشخصين بعد الفيلم,Other,0,1,عشا لشخصين بعد الفيلم
+english,Food,Picked up fresh bread on the way home,Food,1,1,Picked up fresh bread on the way home
+arabic,Food,جبت خبز سخن بطريقي عالبيت,Food,1,1,خبز سخن بطريقي عالبيت
+english,Food,Treated my cousin to ice cream,Food,1,1,Treated my cousin to ice cream
+arabic,Food,عزمت ابن عمي عبوظة,Food,1,1,عزمت ابن عمي عبوظة
+english,Food,A family pizza delivered to the beach,Food,1,1,A family pizza delivered to the beach
+arabic,Food,بيتزا عائلية وصلونا ياها عالبحر,Food,1,1,بيتزا عائلية وصلونا ياها عالبحر
+english,Food,Bought olive oil from our neighbor,Bills,0,1,olive oil from our neighbor
+arabic,Food,شريت زيت زيتون من جارتنا,Food,1,1,زيت زيتون من جارتنا
+english,Food,Got a box of dates at the airport,Transport,0,1,a box of dates at the airport
+arabic,Food,جبت علبة تمر من المطار,Food,1,1,علبة تمر من المطار
+english,Food,The kids shared a chicken sandwich I bought,Food,1,1,The kids shared a chicken sandwich I bought
+arabic,Food,اشتريت سندويش دجاج للولاد يتقاسموه,Food,1,1,سندويش دجاج للولاد يتقاسموه
+english,Food,Paid cash for a dozen eggs,Food,1,1,cash for a dozen eggs
+arabic,Food,حاسبت كاش عدرزن بيض,Food,1,1,كاش عدرزن بيض
+english,Food,Two lemonades while waiting for the taxi,Food,1,1,Two lemonades while waiting for the taxi
+arabic,Food,كاستين ليموناضة عبين ما يجي التاكسي,Food,1,1,كاستين ليموناضة عبين ما يجي التاكسي
+english,Food,Bought rice for the week,Food,1,1,rice for the week
+arabic,Food,جبت رز لطبخات هالأسبوع,Food,1,1,رز لطبخات هالأسبوع
+english,Food,Coffee from the hospital cafeteria,Transport,0,1,Coffee from the hospital cafeteria
+arabic,Food,قهوة من كافيتيريا المستشفى,Shopping,0,1,قهوة من كافيتيريا المستشفى
+english,Food,I covered brunch for the team,Food,1,1,brunch for the team
+arabic,Food,دفعت ترويقة الشباب بالشغل,Food,1,1,ترويقة الشباب بالشغل
+english,Food,Got some walnuts at the market,Shopping,0,1,some walnuts at the market
+arabic,Food,شريت شوية جوز من السوق,Food,1,1,شوية جوز من السوق
+english,Health,Paid my dentist to replace a filling,Health,1,1,my dentist to replace a filling
+arabic,Health,دفعت لدكتور السنان عتغيير حشوة,Health,1,1,لدكتور السنان عتغيير حشوة
+english,Health,The lab charged me for an iron test,Health,1,1,The lab charged me for an iron test
+arabic,Health,حاسبوني بالمختبر عفحص الحديد,Health,1,1,حاسبوني بالمختبر عفحص الحديد
+english,Health,Picked up cough syrup for dad,Transport,0,1,Picked up cough syrup for dad
+arabic,Health,جبت شراب سعال لبيي,Food,0,1,شراب سعال لبيي
+english,Health,Booked and paid for an eye exam,Health,1,1,and paid for an eye exam
+arabic,Health,حجزت فحص نظر ودفعت سلف,Health,1,1,فحص نظر ودفعت سلف
+english,Health,My knee physiotherapy session was $28,Health,1,1,My knee physiotherapy session
+arabic,Health,جلسة علاج فيزيائي لركبتي بتمانية وعشرين,Health,1,1,جلسة علاج فيزيائي لركبتي
+english,Health,Bought allergy tablets before traveling,Entertainment,0,1,allergy tablets before traveling
+arabic,Health,اشتريت حبوب حساسية قبل السفر,Health,1,1,حبوب حساسية قبل السفر
+english,Health,Paid the clinic for a flu shot,Health,1,1,the clinic for a flu shot
+arabic,Health,دفعت بالعيادة حق طعم الرشح,Health,1,1,بالعيادة حق طعم الرشح
+english,Health,Got a chest x-ray this morning,Health,1,1,a chest x-ray this morning
+arabic,Health,عملت صورة أشعة للصدر الصبح,Health,1,1,عملت صورة أشعة للصدر الصبح
+english,Health,Prescription refill for my blood pressure,Health,1,1,Prescription refill for my blood pressure
+arabic,Health,جددت دوا الضغط من الصيدلية,Health,1,1,جددت دوا الضغط من الصيدلية
+english,Health,Paid for a consultation about my rash,Health,1,1,a consultation about my rash
+arabic,Health,دفعت كشفية عند دكتور الجلد عالطفح,Health,1,1,كشفية عند دكتور الجلد عالطفح
+english,Health,My part of the hospital bill for surgery,Health,1,1,My part of the hospital bill for surgery
+arabic,Health,حصتي من فاتورة المستشفى عالعملية,Bills,0,1,حصتي من فاتورة المستشفى عالعملية
+english,Health,Bought sterile bandages for my hand,Health,1,1,sterile bandages for my hand
+arabic,Health,جبت شاش معقم لإيدي من الصيدلية,Health,1,1,شاش معقم لإيدي من الصيدلية
+english,Health,A follow up visit to the cardiologist,Health,1,1,A follow up visit to the cardiologist
+arabic,Health,مراجعة عند حكيم القلب,Health,1,1,مراجعة عند حكيم القلب
+english,Health,Paid for antibiotics after the extraction,Health,1,1,antibiotics after the extraction
+arabic,Health,دفعت حق مضاد حيوي بعد القلع,Health,1,1,مضاد حيوي بعد القلع
+english,Health,The pediatrician charged thirty for the baby,Health,1,1,The pediatrician charged for the baby
+arabic,Health,حكيم الأطفال أخد تلاتين عمعاينة البيبي,Health,1,1,حكيم الأطفال أخد تلاتين عمعاينة البيبي
+english,Health,Paid out of pocket for an MRI,Health,1,1,of pocket for an MRI
+arabic,Health,دفعت من جيبتي عالرنين المغناطيسي,Health,1,1,من جيبتي عالرنين المغناطيسي
+english,Health,Got painkillers at the night pharmacy,Shopping,0,1,painkillers at the night pharmacy
+arabic,Health,أخدت مسكن وجع من صيدلية المناوبة,Health,1,1,مسكن وجع من صيدلية المناوبة
+english,Health,My therapy appointment after work cost $40,Health,1,1,My therapy appointment after work
+arabic,Health,جلسة العلاج النفسي بعد الشغل بأربعين دولار,Health,1,1,جلسة العلاج النفسي بعد الشغل
+english,Health,Paid to have my stitches removed,Other,0,1,to have my stitches removed
+arabic,Health,دفعت لفك القطب بالعيادة,Health,1,1,لفك القطب بالعيادة
+english,Health,Bought insulin for grandma yesterday,Health,1,1,insulin for grandma yesterday
+arabic,Health,اشتريت إنسولين لستي مبارح,Entertainment,0,1,إنسولين لستي مبارح
+english,Entertainment,Two cinema seats for the midnight show,Entertainment,1,1,Two cinema seats for the midnight show
+arabic,Entertainment,تذكرتين سينما لعرض نص الليل,Entertainment,1,1,تذكرتين سينما لعرض نص الليل
+english,Entertainment,Bought entry to a comedy night,Entertainment,1,1,entry to a comedy night
+arabic,Entertainment,دفعت دخلة سهرة ستاند اب,Entertainment,1,1,دخلة سهرة ستاند اب
+english,Entertainment,Spent an hour at the arcade for $8,Entertainment,1,1,an hour at the arcade
+arabic,Entertainment,لعبت ساعة بالأركيد بتمانية دولار,Entertainment,1,1,لعبت ساعة بالأركيد
+english,Entertainment,Renewed my music streaming plan,Entertainment,1,1,Renewed my music streaming plan
+arabic,Entertainment,جددت اشتراك تطبيق الموسيقى,Entertainment,1,1,جددت اشتراك تطبيق الموسيقى
+english,Entertainment,Paid for the kids to ride the carousel,Transport,0,1,the kids to ride the carousel
+arabic,Entertainment,دفعت للولاد يلعبوا عالمراجيح بالملاهي,Entertainment,1,1,الولاد يلعبوا عالمراجيح بالملاهي
+english,Entertainment,Tickets to a local basketball game,Entertainment,1,1,Tickets to a local basketball game
+arabic,Entertainment,تيكتات لماتش باسكت محلي,Entertainment,1,1,تيكتات لماتش باسكت محلي
+english,Entertainment,Got a pass for the summer festival,Entertainment,1,1,a pass for the summer festival
+arabic,Entertainment,اشتريت بطاقة لمهرجان الصيف,Entertainment,1,1,بطاقة لمهرجان الصيف
+english,Entertainment,Paid for bowling with my coworkers,Shopping,0,1,bowling with my coworkers
+arabic,Entertainment,حاسبت عالبولينغ مع جماعة الشغل,Entertainment,1,1,البولينغ مع جماعة الشغل
+english,Entertainment,Bought a puzzle game on Steam,Entertainment,1,1,a puzzle game on Steam
+arabic,Entertainment,شريت لعبة ألغاز عستيم,Entertainment,1,1,لعبة ألغاز عستيم
+english,Entertainment,Netflix took its fee this morning,Other,0,1,its fee this morning
+arabic,Entertainment,نتفلكس سحب الاشتراك الصبح,Entertainment,1,1,نتفلكس سحب الاشتراك الصبح
+english,Entertainment,Paid cover at the live music venue,Entertainment,1,1,cover at the live music venue
+arabic,Entertainment,دفعت دخول عسهرة موسيقى لايف,Entertainment,1,1,دخول عسهرة موسيقى لايف
+english,Entertainment,Took the twins to a puppet show,Other,0,1,the twins to a puppet show
+arabic,Entertainment,أخدت التوأم عمسرح دمى ودفعت عالباب,Entertainment,1,1,التوأم عمسرح دمى ودفعت عالباب
+english,Entertainment,One round of mini golf by the sea,Entertainment,1,1,One round of mini golf by the sea
+arabic,Entertainment,دور ميني غولف حد البحر,Entertainment,1,1,دور ميني غولف حد البحر
+english,Entertainment,Paid for museum admission on holiday,Entertainment,1,1,museum admission on holiday
+arabic,Entertainment,دفعت رسم دخول المتحف بالعطلة,Entertainment,1,1,رسم دخول المتحف بالعطلة
+english,Entertainment,Rented a movie to watch at home,Entertainment,1,1,Rented a movie to watch at home
+arabic,Entertainment,استأجرت فيلم نحضرو بالبيت,Entertainment,1,1,استأجرت فيلم نحضرو بالبيت
+english,Entertainment,My share of the escape room booking,Entertainment,1,1,the escape room booking
+arabic,Entertainment,حصتي من حجز غرفة الهروب,Entertainment,1,1,حصتي من حجز غرفة الهروب
+english,Entertainment,Paid for a karaoke booth on Friday,Entertainment,1,1,a karaoke booth on Friday
+arabic,Entertainment,دفعت لغرفة كاريوكي نهار الجمعة,Entertainment,1,1,لغرفة كاريوكي نهار الجمعة
+english,Entertainment,Got tickets for a piano concert,Entertainment,1,1,tickets for a piano concert
+arabic,Entertainment,جبت بطاقات لحفلة بيانو,Entertainment,1,1,بطاقات لحفلة بيانو
+english,Entertainment,Paid for an afternoon at the water park,Bills,0,1,an afternoon at the water park
+arabic,Entertainment,دفعت دخلة مدينة الألعاب المائية,Entertainment,1,1,دخلة مدينة الألعاب المائية
+english,Entertainment,Bought coins in my mobile game,Entertainment,1,1,coins in my mobile game
+arabic,Entertainment,شريت عملات بلعبة عالتلفون,Entertainment,1,1,عملات بلعبة عالتلفون
+english,Transport,Paid the cabbie outside the clinic,Health,0,1,the cabbie outside the clinic
+arabic,Transport,حاسبت سواق التاكسي برا العيادة,Health,0,1,سواق التاكسي برا العيادة
+english,Transport,Bus fare to my aunt's village,Transport,1,1,Bus fare to my aunt's village
+arabic,Transport,أجرة الباص عضيعة عمتي,Transport,1,1,أجرة الباص عضيعة عمتي
+english,Transport,Filled the scooter tank before work,Transport,1,1,Filled the scooter tank before work
+arabic,Transport,عبيت بنزين للموتو قبل الدوام,Transport,1,1,بنزين للموتو قبل الدوام
+english,Transport,Paid for parking behind the bakery,Transport,1,1,parking behind the bakery
+arabic,Transport,دفعت باركينغ ورا الفرن,Transport,1,1,باركينغ ورا الفرن
+english,Transport,My flight back from Athens cost $170,Shopping,0,1,My flight back from Athens
+arabic,Transport,تذكرة رجعة بالطيارة من أثينا بمية وسبعين دولار,Transport,1,1,تذكرة رجعة بالطيارة من أثينا
+english,Transport,Uber home after the concert,Entertainment,0,1,Uber home after the concert
+arabic,Transport,أوبر عالبيت بعد الحفلة,Entertainment,0,1,أوبر عالبيت بعد الحفلة
+english,Transport,Bought a train ticket at the station,Transport,1,1,a train ticket at the station
+arabic,Transport,اشتريت تذكرة قطار بالمحطة,Transport,1,1,تذكرة قطار بالمحطة
+english,Transport,Shared taxi from Hamra to Cola,Transport,1,1,Shared taxi from Hamra to Cola
+arabic,Transport,سرفيس من الحمرا للكولا الصبح,Transport,1,1,سرفيس من الحمرا للكولا الصبح
+english,Transport,Paid the highway toll with coins,Transport,1,1,the highway toll with coins
+arabic,Transport,دفعت رسم مرور الأوتوستراد فراطة,Other,0,1,رسم مرور الأوتوستراد فراطة
+english,Transport,My ride to the airport was prepaid,Transport,1,1,My ride to the airport was prepaid
+arabic,Transport,دفعت سلف أجرة مشوار المطار,Transport,1,1,سلف أجرة مشوار المطار
+english,Transport,Put ten dollars of petrol in the rental,Transport,1,1,Put of petrol in the rental
+arabic,Transport,حطيت بعشرة دولار بنزين بسيارة الأجار,Transport,1,1,حطيت ب بنزين بسيارة الأجار
+english,Transport,Paid for a van ride down the coast,Transport,1,1,a van ride down the coast
+arabic,Transport,دفعت أجرة الفان عالخط الساحلي,Transport,1,1,أجرة الفان عالخط الساحلي
+english,Transport,Monthly bus pass for university,Transport,1,1,Monthly bus pass for university
+arabic,Transport,اشتراك باص الجامعة الشهري,Transport,1,1,اشتراك باص الجامعة الشهري
+english,Transport,Paid the valet after dinner,Transport,1,1,the valet after dinner
+arabic,Transport,حاسبت الفاليه بعد العشا,Other,0,1,الفاليه بعد العشا
+english,Transport,Bought ferry tickets to the island,Transport,1,1,ferry tickets to the island
+arabic,Transport,جبت تذاكر العبارة عالجزيرة,Entertainment,0,1,تذاكر العبارة عالجزيرة
+english,Transport,Taxi to pick up my shopping,Transport,1,1,Taxi to pick up my shopping
+arabic,Transport,تكسي لروح جيب أغراضي من المول,Other,0,1,تكسي لروح جيب أغراضي من المول
+english,Transport,Paid the driver for the return journey,Transport,1,1,the driver for the return journey
+arabic,Transport,دفعت للشوفير أجرة طريق الرجعة,Transport,1,1,الشوفير أجرة طريق الرجعة
+english,Transport,Hired a car for three days in Cyprus,Transport,1,1,Hired a car for three days in Cyprus
+arabic,Transport,استأجرت سيارة تلات أيام بقبرص,Transport,1,1,استأجرت سيارة تلات أيام بقبرص
+english,Transport,Paid extra for overnight airport parking,Transport,1,1,extra for overnight airport parking
+arabic,Transport,دفعت زيادة عالموقف بالمطار لليلة,Transport,1,1,زيادة عالموقف بالمطار لليلة
+english,Transport,A bike rental to get across town,Transport,1,1,A bike rental to get across town
+arabic,Transport,أجار بسكليت لوصل عطرف المدينة,Transport,1,1,أجار بسكليت لوصل عطرف المدينة
+english,Other,Paid the locksmith to open my flat,Other,1,1,the locksmith to open my flat
+arabic,Other,دفعت لمصلح الأقفال ليفتحلي الشقة,Other,1,1,لمصلح الأقفال ليفتحلي الشقة
+english,Other,Got a trim at the neighborhood barber,Other,1,1,a trim at the neighborhood barber
+arabic,Other,قصيت شعري عند حلاق الحي,Other,1,1,قصيت شعري عند حلاق الحي
+english,Other,Paid my share of February rent,Other,1,1,February rent
+arabic,Other,دفعت حصتي من إيجار شباط,Other,1,1,حصتي من إيجار شباط
+english,Other,Left a donation at the shelter,Other,1,1,Left a donation at the shelter
+arabic,Other,تبرعت بشوية مصاري للملجأ,Other,1,1,تبرعت بشوية مصاري للملجأ
+english,Other,Paid for translation of a certificate,Other,1,1,translation of a certificate
+arabic,Other,حاسبت عترجمة إفادة رسمية,Other,1,1,عترجمة إفادة رسمية
+english,Other,Two nights at a guesthouse up north,Other,1,1,Two nights at a guesthouse up north
+arabic,Other,ليلتين ببيت ضيافة بالشمال,Other,1,1,ليلتين ببيت ضيافة بالشمال
+english,Other,Settled the plumber's labor charge,Other,1,1,Settled the plumber's labor charge
+arabic,Other,دفعت أجرة إيد السنكري,Transport,0,1,أجرة إيد السنكري
+english,Other,Paid tuition for evening classes,Other,1,1,tuition for evening classes
+arabic,Other,سددت قسط الدروس المسائية,Other,1,1,قسط الدروس المسائية
+english,Other,Sent a parcel to my brother by post,Other,1,1,Sent a parcel to my brother by post
+arabic,Other,بعتت طرد لخيي بالبريد ودفعت الشحن,Shopping,0,1,الشحن
+english,Other,Got my trousers hemmed at the tailor,Other,1,1,my trousers hemmed at the tailor
+arabic,Other,قصرت بنطلوني عند الخياط,Other,1,1,قصرت بنطلوني عند الخياط
+english,Other,Paid for a passport renewal downtown,Other,1,1,a passport renewal downtown
+arabic,Other,دفعت تجديد جواز السفر بالمدينة,Other,1,1,تجديد جواز السفر بالمدينة
+english,Other,Left cash as a wedding gift,Other,1,1,Left cash as a wedding gift
+arabic,Other,حطيت مصاري بنقوط العرس,Shopping,0,1,حطيت مصاري بنقوط العرس
+english,Other,Paid a cleaner for three hours,Other,1,1,a cleaner for three hours
+arabic,Other,دفعت للشغالة حق تلات ساعات تنظيف,Other,1,1,الشغالة حق تلات ساعات تنظيف
+english,Other,My visa application fee went through,Other,1,1,My visa application fee went through
+arabic,Other,انسحب رسم طلب الفيزا,Other,1,1,انسحب رسم طلب الفيزا
+english,Other,Paid for printing my thesis,Other,1,1,printing my thesis
+arabic,Other,حاسبت عالمطبعة لطباعة رسالتي,Other,1,1,المطبعة لطباعة رسالتي
+english,Other,The electrician charged me for rewiring,Bills,0,1,The electrician charged me for rewiring
+arabic,Other,الكهربجي أخد أجرة تمديد أسلاك,Other,1,1,الكهربجي أخد أجرة تمديد أسلاك
+english,Other,Got my coat dry cleaned for winter,Shopping,0,1,my coat dry cleaned for winter
+arabic,Other,وديت المعطف عالدراي كلين للشتوية,Shopping,0,1,وديت المعطف عالدراي كلين للشتوية
+english,Other,Paid the notary for a signature,Other,1,1,the notary for a signature
+arabic,Other,دفعت للكاتب العدل عتصديق إمضا,Other,1,1,الكاتب العدل عتصديق إمضا
+english,Other,Booked a hotel room for the conference,Other,1,1,a hotel room for the conference
+arabic,Other,حجزت غرفة فندق للمؤتمر,Other,1,1,غرفة فندق للمؤتمر
+english,Other,Paid a tutor for a math lesson,Shopping,0,1,a tutor for a math lesson
+arabic,Other,دفعت لأستاذ خصوصي عحصة رياضيات,Entertainment,0,1,لأستاذ خصوصي عحصة رياضيات

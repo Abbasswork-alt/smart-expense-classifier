@@ -12,6 +12,7 @@ async function main() {
     page.on("response", r => { if (r.status() >= 400) errors.push(r.status() + " " + r.url()); });
     await page.goto(process.env.VIOLET_URL || "http://127.0.0.1:8543");
     await page.locator("#send:disabled").waitFor();
+    assert.equal(await page.locator('[data-mode="purchases"]').getAttribute("aria-pressed"), "true");
     if (process.env.VIOLET_SCREENSHOT) await page.screenshot({path: process.env.VIOLET_SCREENSHOT});
     await page.getByRole("button", {name:"Model guide"}).click();
     await page.getByText("View the model ranking").click();
@@ -60,7 +61,7 @@ async function main() {
     const [download] = await Promise.all([page.waitForEvent("download"),page.locator("#csv-download").click()]);
     const csv = await fs.readFile(await download.path(),"utf8");
     assert.match(csv,/001,طلبت pizza للبيت,Food,/);
-    assert.match(csv,/002,!!!,,,Needs review,No recognized words/);
+    assert.match(csv,/002,!!!,,,Needs review,No completed purchase detected/);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth));
     await page.locator(".menu-btn").click();
     await page.locator("[data-new-chat]").click();

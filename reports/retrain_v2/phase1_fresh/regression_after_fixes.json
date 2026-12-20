@@ -1,0 +1,100 @@
+{
+  "phase1_fresh": {
+    "negative": {
+      "n": 28,
+      "exact": 28,
+      "money": 28
+    },
+    "single": {
+      "n": 42,
+      "exact": 37,
+      "money": 42
+    },
+    "multi": {
+      "n": 12,
+      "exact": 11,
+      "money": 12
+    },
+    "receipt": {
+      "n": 18,
+      "exact": 16,
+      "money": 18
+    }
+  },
+  "phase1_followup": {
+    "negative": {
+      "n": 12,
+      "exact": 12,
+      "money": 12
+    },
+    "single": {
+      "n": 8,
+      "exact": 8,
+      "money": 8
+    },
+    "multi": {
+      "n": 1,
+      "exact": 0,
+      "money": 1
+    },
+    "receipt": {
+      "n": 3,
+      "exact": 3,
+      "money": 3
+    }
+  },
+  "v4": {
+    "single": 560,
+    "correct": 475
+  },
+  "http": {
+    "home": [
+      200,
+      true
+    ],
+    "catalog": [
+      200,
+      true
+    ],
+    "invalid_json": [
+      400,
+      true
+    ],
+    "empty": [
+      422,
+      true
+    ],
+    "bad_mode": [
+      422,
+      true
+    ],
+    "wrong_type": [
+      422,
+      true
+    ],
+    "too_long": [
+      422,
+      true
+    ],
+    "oversized": [
+      413,
+      true
+    ],
+    "preview": [
+      200,
+      true
+    ],
+    "batch": [
+      200,
+      true
+    ],
+    "column": [
+      422,
+      true
+    ],
+    "encoding": [
+      422,
+      true
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "mode": "purchases",
+  "notes_sha256": "f7eef1068c212f5ca4d94e78acb08e92214a697f7e14f0084ca22dd2eb8d3c25",
+  "model_sha256": "637730af25419624f5be412cde43e13c5d06bbaf218ebf61c8e1aaa72e00c75d",
+  "checked_rows": {
+    "train_english.csv": 1040000,
+    "validation_english.csv": 130000,
+    "train_arabic.csv": 1040000,
+    "validation_arabic.csv": 130000,
+    "train_mixed.csv": 1040000,
+    "validation_mixed.csv": 130000,
+    "generated purchases": 2892,
+    "domain.json": 84,
+    "descriptions.json": 112,
+    "contrast.txt": 154,
+    "lebanese.txt": 70,
+    "novel.txt": 164
+  },
+  "normalized_matches": 0,
+  "per_group": 40,
+  "minimum_correct": 34,
+  "results": {
+    "english": {
+      "Bills": 26,
+      "Entertainment": 30,
+      "Food": 31,
+      "Health": 30,
+      "Other": 23,
+      "Shopping": 25,
+      "Transport": 34
+    },
+    "arabic": {
+      "Bills": 33,
+      "Entertainment": 33,
+      "Food": 25,
+      "Health": 30,
+      "Other": 30,
+      "Shopping": 27,
+      "Transport": 32
+    }
+  }
+}

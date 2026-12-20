@@ -2,6 +2,12 @@
 
 ## Violet v3 expense studio
 
+**Purchase ensemble** is the default for new chats, `POST /api/analyze` without a mode, and `POST /api/batch`. It requires `models/retrain_v2/purchases.joblib`. Scores are averages of three model outputs. Review the predictions before recording expenses. To retain the previous behavior, select Multiple Unified for chat, specify `"mode": "unified"` for single-note API calls, or append `&mode=unified` to the batch URL after the column parameter.
+
+The purchase modes check each clause for signs of a refund, income, a plan or a question. A rejected note may have zero results. Adjacent identical priced clauses in one message count once with a review warning. If two transactions really occurred, distinguish them with timing or wording. No deduplication runs across chat messages or CSV rows. A receipt total is checked against the listed amounts. Unit prices without a clear total require confirmation. CSV retains the source row and leaves the predicted label empty for rejected or multi-purchase rows.
+
+Run `.venv/Scripts/python.exe -m unittest tests.test_phase1 tests.test_conversation` for regression tests. To repeat the [held-out check](data/benchmark/phase1_fresh.txt), run `.venv/Scripts/python.exe -X utf8 -m experiments.retrain_v2.phase1_check` with the prepared training and validation CSVs under `tmp/retrain_v2`. This checks the frozen model, notifies you of overlap before scoring, and writes reports under `reports/retrain_v2/phase1_fresh`.
+
 **Multiple Unified** extracts ordered purchases from a note and runs the existing Unified classifier on each purchase phrase. Try “دفعت عشرة عالبنزين وخمسة عالقهوة وعشرين عالنت” or “We paid $30 for dinner but my share was $10”. The table shows each original clause, detected amount and predicted category. Expand the scores to see the text used by the classifier. Check missing currencies and ambiguous amounts. Separate purchases with a semicolon or new line if the rules miss a boundary. A message with only a recognized cancellation or no spend can return zero purchases.
 
 The [conversation dataset and evaluation](data/scaled/conversations_v3/README.md) describe 600,000 synthetic notes, annotation offsets, limitations and validation results. This change applies to the Violet v3 web chat and the `multiple` mode of `POST /api/analyze`. Single model and CSV batch analysis still expect one expense per note. **Delete message** removes one turn and its results. **Clear current chat** clears all turns in that conversation after confirmation.
@@ -12,7 +18,7 @@ Run the third demo from the project root with the project virtual environment an
 .venv/Scripts/python.exe -m uvicorn app.violet_v3:app --host 127.0.0.1 --port 8543
 ```
 
-Open [Violet v3](http://127.0.0.1:8543). Enter one purchase in English, Arabic, or a mix. **Single model** offers Unified and three language specialists. **Top 3** compares the deployed winners on the same text. **All 12 models** runs the saved experiment candidates in validation rank order. Open any result to inspect available category scores and supporting words. Hard Voting displays vote share. Chat history lasts until the page reloads. **Batch CSV** uses Unified to classify a selected column and download the original rows with predictions and review status.
+Open [Violet v3](http://127.0.0.1:8543). Enter purchases in English, Arabic, or a mix. **Single model** offers Unified and three language specialists. **Top 3** compares the deployed winners on the same text. **All 12 models** runs the saved experiment candidates in validation rank order. Open any result to inspect available category scores and supporting words. Hard Voting displays vote share. Chat history lasts until the page reloads. **Batch CSV** classifies a selected column and downloads the original rows with predictions and review status.
 
 Editable examples follow the conversation-starter pattern in [IBM watsonx Assistant](https://cloud.ibm.com/docs/watson-assistant?topic=watson-assistant-web-chat-architecture). The category appears first and score details expand on demand, following [Google PAIR’s explainability guidance](https://pair.withgoogle.com/guidebook-v2/chapter/explainability-trust/). Aligned results for a single input draw on [MLflow’s evaluation interface](https://www.mlflow.org/genai/evaluations/).
 

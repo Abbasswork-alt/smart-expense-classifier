@@ -1,0 +1,98 @@
+mixed|Bills|دفعت حق الـ broadband تبع بيت الجبل
+mixed|Bills|My share من فاتورة المولد هالشهر
+mixed|Bills|عملت recharge لخط خيي قبل الويكند
+mixed|Bills|The فاتورة مي arrived so I settled it
+mixed|Bills|جددت ال mobile plan لإبني مبارح
+mixed|Bills|Paid the صاحب النت عن شهرين
+mixed|Entertainment|دفعت admission لمعرض صور ببيروت
+mixed|Entertainment|Got تذاكر مسرحية for the whole class
+mixed|Entertainment|حجزنا seats للـ comedy show الليلة
+mixed|Entertainment|Spotify خصم مني حق الباقة العائلية
+mixed|Entertainment|جولة go karts مع الشباب عحسابي
+mixed|Entertainment|Bought a تذكرة لحفلة روك بالجامعة
+mixed|Food|طلبت chicken wrap بعد الدوام
+mixed|Food|Fresh عصير جزر من ضيعتي
+mixed|Food|أخدت blueberry muffin من الكافيه
+mixed|Food|I bought مناقيش للصبيان عالترويقة
+mixed|Food|دفعت عالـ groceries لبيت إمّي
+mixed|Food|Lunch كان فتوش مع دجاج
+mixed|Health|عملت blood test عند المختبر الجديد
+mixed|Health|Paid for دوا الحساسية at the mall
+mixed|Health|الدكتور طلب مني MRI ودفعت بالمركز
+mixed|Health|My موعد عند طبيب الجلد cost $22
+mixed|Health|جبت antibiotic من صيدلية الحي
+mixed|Health|Dental checkup عند حكيمنا بجبيل
+mixed|Other|دفعت rent تبع الاستديو عن آذار
+mixed|Other|A haircut عند حلاق جنب الشركة
+mixed|Other|حابب ساعد فعملت donation للمدرسة
+mixed|Other|Paid the خياط to fix a sleeve
+mixed|Other|دفعت shipping لوثائق الشغل
+mixed|Other|One ليلة بفندق عالبحر before flying
+mixed|Shopping|اشتريت hoodie لإبني من التخفيضات
+mixed|Shopping|New جزدان جلد for my wife
+mixed|Shopping|طلبت laptop stand من محل بالحمرا
+mixed|Shopping|I paid for طنجرة ضغط عالغاز
+mixed|Shopping|شريت headphones كرمال آخدن عالسفر
+mixed|Shopping|Bought some كراسي للبلكون on sale
+mixed|Transport|طلبت Uber عالمدرسة بعد الضهر
+mixed|Transport|Paid سرفيس from Dora to Hamra
+mixed|Transport|دفعت parking حد مكتب التأمين
+mixed|Transport|Cab ride من المستشفى لبيتنا
+mixed|Transport|شريت train ticket عالمدينة القديمة
+mixed|Transport|Filled بنزين before the road trip
+negative||I am thinking of buying a bike
+negative||I didn't buy the sandwich
+negative||My friend paid for the whole meal
+negative||I paid nothing for the taxi
+negative||Coffee was free today
+negative||The pharmacy refunded me $12
+negative||I cancelled my hotel reservation
+negative||How much would an MRI cost?
+negative||Remind me to pay rent tomorrow
+negative||My salary arrived today
+negative||No expenses today
+negative||I owe the driver $10 but haven't paid yet
+negative||ما اشتريت شي من المحل
+negative||بكرا رح ادفع فاتورة الكهرباء
+negative||قديش حق الكندرة؟
+negative||صاحبي عزمني عالغدا
+negative||القهوة كانت ببلاش
+negative||رجعولي مصاري الحجز
+negative||بعدني ما دفعت للمعلم
+negative||ناوي اشتري دراجة
+negative||Hey there
+negative||???
+negative||12345
+negative||😀
+multi|Food:4:USD,Transport:7:USD|I paid $4 for breakfast and $7 for a taxi
+multi|Food:3:USD,Health:8:USD|coffee $3; medicine $8
+multi|Transport:20:USD,Food:5:USD|gas $20 and lunch $5
+multi|Shopping:12:USD,Entertainment:8:USD|shirt $12; cinema $8
+multi|Bills:40:USD,Other:220:USD|internet bill $40; rent $220
+multi|Food:2:USD,Food:4:USD|tea $2 and cake $4
+multi|Food:3:USD,Transport:6:USD|coffee $3 taxi $6
+multi|Health:24:USD,Transport:4:USD|doctor $24, parking $4
+multi|Food:3:USD,Transport:5:USD|دفعت ٣ دولار عالقهوة و٥ دولار عالتكسي
+multi|Transport:12:USD,Bills:22:USD|بنزين 12 دولار ونت 22 دولار
+multi|Shopping:30:USD,Health:8:USD|قميص 30 دولار؛ دواء 8 دولار
+multi|Food:150000:LBP,Transport:250000:LBP|منقوشة 150 ألف ليرة وسرفيس 250 ألف ليرة
+multi|Food:4:USD,Bills:10:USD|coffee بأربعة دولار واشتراك النت بعشرة دولار
+multi|Transport:6:USD,Food:190000:LBP|Uber $6; غدا 190000 ليرة
+multi|Food:8:USD,Shopping:14:USD,Transport:2:USD|lunch $8, headphones $14 and parking $2
+multi|Food:2:USD,Transport:3:USD,Health:9:USD|قهوة بدولارين وتكسي بتلاتة دولار ودوا بتسعة دولار
+price|Food:9:USD|We spent $45 on dinner but my share was $9
+price|Transport:15:USD|Taxi $50 sorry I mean $15
+price|Food:3.75:USD|Breakfast was USD 3.75
+price|Bills:1250000:LBP|دفعت مليون وميتين وخمسين ألف ليرة للموتور
+price|Transport:250000:LBP|سرفيس ٢٥٠٬٠٠٠ ليرة
+price|Shopping:35:USD|Got 2 shirts for $35
+price|Food:6:USD|Two sandwiches at $3 each, total $6
+price|Other:320:USD|Rent for May was 320 USD
+price|Food:5:USD|Paying my $5 share of a $25 lunch
+price|Health:18:USD|دفعت تمنطعش دولار عالدوا
+price|Food:10:USD|العشا كلف 30 دولار وحصتي 10 دولار
+price|Food:2:USD|القهوة بدولارين
+price|Transport:450000:LBP|أجرة تاكسي 450k LBP
+price|Health:12.5:USD|Prescription refill 12.50 dollars
+price|Entertainment:20:USD|2 cinema tickets for $20
+price|Bills:60:USD|Paid $60 for 3 months of internet

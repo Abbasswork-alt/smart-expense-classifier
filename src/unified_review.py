@@ -49,7 +49,7 @@ def read_csv(data):
     return header, rows
 
 
-def classify_csv(header, rows, column):
+def classify_csv(header, rows, column, *, predictor=None):
     names = list(header)
     for base in ("predicted_category", "confidence", "review_status", "review_reason"):
         name = base
@@ -62,7 +62,9 @@ def classify_csv(header, rows, column):
     writer = csv.writer(stream)
     writer.writerow(names)
     preview = []
-    for row, result in zip(rows, decisions([r[column] for r in rows], serving_threshold())):
+    texts = [r[column] for r in rows]
+    predictions = predictor(texts) if predictor else decisions(texts, serving_threshold())
+    for row, result in zip(rows, predictions, strict=True):
         full = [*row, *result]
         writer.writerow(full)
         if len(preview) < 50:

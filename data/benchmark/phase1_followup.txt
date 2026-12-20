@@ -1,0 +1,24 @@
+negative||ع بالي هالأسبوع جيب غسالة للبيت
+negative||عشانا بالمرفأ كان على حساب رفيقتي
+negative||بفكر احجز فندق لليلة العيد
+negative||توصيلة المطار ع حساب الشركة
+negative||حابة بعد الشغل اشتري شنتة سودا
+negative||الفطور كان عحساب أختي هالمرة
+negative||نفسي اطلب بيتزا عالساعة تمانية
+negative||فنجان اللاتيه على حساب المحل بمناسبة الافتتاح
+negative||رح بكرا ادفع للنجار أجرتو
+negative||دفعة العشا عحساب صاحبي اللي دعانا
+negative||The lunch order went on my friend's tab
+negative||I intend to get a new fridge after payday
+single|Food:11:USD|ترويقة الشباب عحسابي بحدعش دولار
+single|Transport:4:USD|دفعت عن رفيقتي أجرة الباص بأربعة دولار
+single|Health:7:USD|جبت دوا لإختي بسبعة دولار عحسابي
+single|Shopping:13:USD|اشتريت كفوف لبيي بتلتعش دولار عالبطاقة
+single|Bills:36:USD|فاتورة خط الشركة دفعتها من جيبتي بستة وتلاتين دولار
+single|Entertainment:9:USD|جبت لرفيقي تذكرة سينما بتسعة دولار عحسابي
+single|Food:6:USD|My brother's coffee order was on me for $6
+single|Other:15:USD|I covered my friend's haircut for $15 before graduation
+multi|Food:4:USD,Transport:6:USD|عصير لرفيقي بأربعة دولار؛ سرفيس للبيت بستة دولار
+receipt|Food:12:USD|Six pastries for my sister at $2 each, total $12
+receipt|Transport:8:USD|Cab ride to the library $8; Cab ride to the library $8
+receipt|Food:3:USD,Food:3:USD|Morning espresso $3; evening espresso $3

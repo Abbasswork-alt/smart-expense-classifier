@@ -1,0 +1,147 @@
+[Shopping]
+Picked up hiking socks for our drive north|جبت جرابات صوف لمشوار الأرز
+A small fan for my desk cost nine bucks|اشتريت مروحة صغيرة حطها عالمكتب
+Found a leather belt at the flea market|لقيت زنار جلد بسوق الأحد ودفعت كاش
+Replaced the kettle in our flat|بدلت إبريق المي الكهربا بالبيت
+Got my nephew a denim jacket|جبت لابن أختي جاكيت جينز
+My new earbuds came to $31|السماعات البلوتوث طلعوا عليي ٣١ دولار
+Bought a suitcase before flying out|اشتريت شنطة سفر قبل الطيارة
+Two pillowcases from the linen shop|كيسين مخدات من محل البياضات
+Paid extra for a longer USB cable|دفعت زيادة عوصلة يو اس بي أطول
+Grabbed a notebook on campus|أخدت دفتر مسطر من مكتبة الجامعة
+Ordered a bamboo cutting board|طلبت لوح تقطيع خشب للمطبخ
+My winter boots were finally on sale so I got them|اشتريت جزمة للشتوية بالتنزيلات
+A phone cover from the kiosk by the bus stop|كفر تلفون من حد موقف الباص
+Picked out curtains for the nursery|شريت بردايات لأوضة البيبي
+Paid the courier for my new keyboard|حاسبت الدليفري عالكيبورد الجديدة
+Got a spare towel for swimming|جبت منشفة زيادة للمسبح
+I bought glasses for serving juice|اشتريت كاسات للعصير
+A navy hoodie to wear on the plane|هودي كحلي لالبسو بالطيارة
+My sister's birthday scarf cost $14|شال لعيد ميلاد أختي بأربعتعش دولار
+Bought a bedside lamp secondhand|شريت أباجورة مستعملة حد التخت
+[Bills]
+Cleared the overdue water invoice at noon|سددت فاتورة المي المتأخرة عالضهر
+Our rooftop antenna internet renewal|جددت اشتراك الانترنت تبع السطح
+Loaded five bucks onto my prepaid SIM|شرجت خطي بخمسة قبل ما يقطع
+Paid the building generator guy in full|حاسبت تبع الموتور عالمبلغ كلو
+Settled last month's landline charges|دفعت حساب الأرضي عن الشهر اللي راح
+My portion of the apartment electricity bill|حولت لزميلي حصتي من فاتورة كهربا الشقة عن تشرين
+Another month of fiber at home|دفعت شهر فايبر للبيت
+Topped up data for the weekend|جددت باقة داتا للويك اند
+The power company took its monthly payment|انسحب اشتراك الكهربا هالشهر
+Paid my mother's mobile invoice|سددت فاتورة الخليوي لإمي
+Broadband for the studio came to $24|نت الاستديو طلع بأربعة وعشرين دولار
+Paid for extra generator amps this summer|دفعت حق أمبيرات زيادة للمولد هالصيف
+My roommate collected my half of the wifi|شريكي أخد مني نص اشتراك الواي فاي
+Caught up on two water bills|دفعت فاتورتين مي سوا
+The phone plan renewed overnight|تجدد اشتراك الخط بالليل
+Sent the electricity money through the app|بعتت مصاري الكهربا عالتطبيق
+Paid the DSL balance by card|دفعت باقي حساب الدي اس ال بالبطاقة
+Added credit to my daughter's phone|شرجت تلفون بنتي عالماشي
+Covered backup power for the shop|دفعت اشتراك مولد الدكان
+Home internet installation bill paid today|حاسبت عفاتورة تركيب نت البيت اليوم
+[Food]
+Grabbed a spinach pie before class|أخدت فطيرة سبانخ قبل الصف
+Lunch was lentil soup at the corner cafe|تغديت شوربة عدس بالمطعم عالزاوية
+A bag of peaches from the roadside stand|كيس دراق من بسطة عالطريق
+Paid for four hot falafel wraps|دفعت حق أربع سندويشات فلافل سخنين
+Ordered sushi to the office for once|طلبت سوشي عالمكتب للتغيير
+Bought labneh for tomorrow's breakfast|اشتريت لبنة لترويقة بكرا
+My iced latte came to six dollars|اللاتيه البارد طلع بستة دولار
+Dinner for two after the film|عشا لشخصين بعد الفيلم
+Picked up fresh bread on the way home|جبت خبز سخن بطريقي عالبيت
+Treated my cousin to ice cream|عزمت ابن عمي عبوظة
+A family pizza delivered to the beach|بيتزا عائلية وصلونا ياها عالبحر
+Bought olive oil from our neighbor|شريت زيت زيتون من جارتنا
+Got a box of dates at the airport|جبت علبة تمر من المطار
+The kids shared a chicken sandwich I bought|اشتريت سندويش دجاج للولاد يتقاسموه
+Paid cash for a dozen eggs|حاسبت كاش عدرزن بيض
+Two lemonades while waiting for the taxi|كاستين ليموناضة عبين ما يجي التاكسي
+Bought rice for the week|جبت رز لطبخات هالأسبوع
+Coffee from the hospital cafeteria|قهوة من كافيتيريا المستشفى
+I covered brunch for the team|دفعت ترويقة الشباب بالشغل
+Got some walnuts at the market|شريت شوية جوز من السوق
+[Health]
+Paid my dentist to replace a filling|دفعت لدكتور السنان عتغيير حشوة
+The lab charged me for an iron test|حاسبوني بالمختبر عفحص الحديد
+Picked up cough syrup for dad|جبت شراب سعال لبيي
+Booked and paid for an eye exam|حجزت فحص نظر ودفعت سلف
+My knee physiotherapy session was $28|جلسة علاج فيزيائي لركبتي بتمانية وعشرين
+Bought allergy tablets before traveling|اشتريت حبوب حساسية قبل السفر
+Paid the clinic for a flu shot|دفعت بالعيادة حق طعم الرشح
+Got a chest x-ray this morning|عملت صورة أشعة للصدر الصبح
+Prescription refill for my blood pressure|جددت دوا الضغط من الصيدلية
+Paid for a consultation about my rash|دفعت كشفية عند دكتور الجلد عالطفح
+My part of the hospital bill for surgery|حصتي من فاتورة المستشفى عالعملية
+Bought sterile bandages for my hand|جبت شاش معقم لإيدي من الصيدلية
+A follow up visit to the cardiologist|مراجعة عند حكيم القلب
+Paid for antibiotics after the extraction|دفعت حق مضاد حيوي بعد القلع
+The pediatrician charged thirty for the baby|حكيم الأطفال أخد تلاتين عمعاينة البيبي
+Paid out of pocket for an MRI|دفعت من جيبتي عالرنين المغناطيسي
+Got painkillers at the night pharmacy|أخدت مسكن وجع من صيدلية المناوبة
+My therapy appointment after work cost $40|جلسة العلاج النفسي بعد الشغل بأربعين دولار
+Paid to have my stitches removed|دفعت لفك القطب بالعيادة
+Bought insulin for grandma yesterday|اشتريت إنسولين لستي مبارح
+[Entertainment]
+Two cinema seats for the midnight show|تذكرتين سينما لعرض نص الليل
+Bought entry to a comedy night|دفعت دخلة سهرة ستاند اب
+Spent an hour at the arcade for $8|لعبت ساعة بالأركيد بتمانية دولار
+Renewed my music streaming plan|جددت اشتراك تطبيق الموسيقى
+Paid for the kids to ride the carousel|دفعت للولاد يلعبوا عالمراجيح بالملاهي
+Tickets to a local basketball game|تيكتات لماتش باسكت محلي
+Got a pass for the summer festival|اشتريت بطاقة لمهرجان الصيف
+Paid for bowling with my coworkers|حاسبت عالبولينغ مع جماعة الشغل
+Bought a puzzle game on Steam|شريت لعبة ألغاز عستيم
+Netflix took its fee this morning|نتفلكس سحب الاشتراك الصبح
+Paid cover at the live music venue|دفعت دخول عسهرة موسيقى لايف
+Took the twins to a puppet show|أخدت التوأم عمسرح دمى ودفعت عالباب
+One round of mini golf by the sea|دور ميني غولف حد البحر
+Paid for museum admission on holiday|دفعت رسم دخول المتحف بالعطلة
+Rented a movie to watch at home|استأجرت فيلم نحضرو بالبيت
+My share of the escape room booking|حصتي من حجز غرفة الهروب
+Paid for a karaoke booth on Friday|دفعت لغرفة كاريوكي نهار الجمعة
+Got tickets for a piano concert|جبت بطاقات لحفلة بيانو
+Paid for an afternoon at the water park|دفعت دخلة مدينة الألعاب المائية
+Bought coins in my mobile game|شريت عملات بلعبة عالتلفون
+[Transport]
+Paid the cabbie outside the clinic|حاسبت سواق التاكسي برا العيادة
+Bus fare to my aunt's village|أجرة الباص عضيعة عمتي
+Filled the scooter tank before work|عبيت بنزين للموتو قبل الدوام
+Paid for parking behind the bakery|دفعت باركينغ ورا الفرن
+My flight back from Athens cost $170|تذكرة رجعة بالطيارة من أثينا بمية وسبعين دولار
+Uber home after the concert|أوبر عالبيت بعد الحفلة
+Bought a train ticket at the station|اشتريت تذكرة قطار بالمحطة
+Shared taxi from Hamra to Cola|سرفيس من الحمرا للكولا الصبح
+Paid the highway toll with coins|دفعت رسم مرور الأوتوستراد فراطة
+My ride to the airport was prepaid|دفعت سلف أجرة مشوار المطار
+Put ten dollars of petrol in the rental|حطيت بعشرة دولار بنزين بسيارة الأجار
+Paid for a van ride down the coast|دفعت أجرة الفان عالخط الساحلي
+Monthly bus pass for university|اشتراك باص الجامعة الشهري
+Paid the valet after dinner|حاسبت الفاليه بعد العشا
+Bought ferry tickets to the island|جبت تذاكر العبارة عالجزيرة
+Taxi to pick up my shopping|تكسي لروح جيب أغراضي من المول
+Paid the driver for the return journey|دفعت للشوفير أجرة طريق الرجعة
+Hired a car for three days in Cyprus|استأجرت سيارة تلات أيام بقبرص
+Paid extra for overnight airport parking|دفعت زيادة عالموقف بالمطار لليلة
+A bike rental to get across town|أجار بسكليت لوصل عطرف المدينة
+[Other]
+Paid the locksmith to open my flat|دفعت لمصلح الأقفال ليفتحلي الشقة
+Got a trim at the neighborhood barber|قصيت شعري عند حلاق الحي
+Paid my share of February rent|دفعت حصتي من إيجار شباط
+Left a donation at the shelter|تبرعت بشوية مصاري للملجأ
+Paid for translation of a certificate|حاسبت عترجمة إفادة رسمية
+Two nights at a guesthouse up north|ليلتين ببيت ضيافة بالشمال
+Settled the plumber's labor charge|دفعت أجرة إيد السنكري
+Paid tuition for evening classes|سددت قسط الدروس المسائية
+Sent a parcel to my brother by post|بعتت طرد لخيي بالبريد ودفعت الشحن
+Got my trousers hemmed at the tailor|قصرت بنطلوني عند الخياط
+Paid for a passport renewal downtown|دفعت تجديد جواز السفر بالمدينة
+Left cash as a wedding gift|حطيت مصاري بنقوط العرس
+Paid a cleaner for three hours|دفعت للشغالة حق تلات ساعات تنظيف
+My visa application fee went through|انسحب رسم طلب الفيزا
+Paid for printing my thesis|حاسبت عالمطبعة لطباعة رسالتي
+The electrician charged me for rewiring|الكهربجي أخد أجرة تمديد أسلاك
+Got my coat dry cleaned for winter|وديت المعطف عالدراي كلين للشتوية
+Paid the notary for a signature|دفعت للكاتب العدل عتصديق إمضا
+Booked a hotel room for the conference|حجزت غرفة فندق للمؤتمر
+Paid a tutor for a math lesson|دفعت لأستاذ خصوصي عحصة رياضيات

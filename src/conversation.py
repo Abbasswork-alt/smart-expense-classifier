@@ -3,7 +3,7 @@
 Match on a length-preserving view. Store spans in Unicode code points into the
 original input. No dataset, account information or model is required here.
 """
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from decimal import Decimal
 import re
 
@@ -25,7 +25,7 @@ for number, forms in enumerate((
     "eight ثمان ثمانية تمن تماني تمانية", "nine تسع تسعة", "ten عشر عشرة",
     "eleven حدعش حداش", "twelve تنعش اتنعش تناش", "thirteen تلتعش تلتاش",
     "fourteen اربعتعش", "fifteen خمسطعش خمستعش خمستاش", "sixteen ستعش",
-    "seventeen سبعتعش", "eighteen تمنتعش", "nineteen تسعتعش",
+    "seventeen سبعتعش سبعطعش", "eighteen تمنتعش تمنطعش تمنتاش", "nineteen تسعتعش تسعطعش",
 )):
     WORDS.update(dict.fromkeys(forms.split(), number))
 for number, forms in enumerate(("twenty عشرين", "thirty ثلاثين تلاتين", "forty اربعين",
@@ -41,16 +41,22 @@ for number, forms in enumerate(("twenty عشرين", "thirty ثلاثين تلا
 WORDS.update({"مية":100,"مئة":100,"ميتين":200,"ميتان":200,"تلتمية":300,"تلاتمية":300,
               "خمسمية":500,"a hundred":100,"one hundred":100,"مية وخمسين":150,
               "مليون ونص":1500000,"مليون":1000000,"a million":1000000,"الفين":2000})
+WORDS.update({"اربعمية":400,"ستمية":600,"سبعمية":700,"تمنمية":800,"تسعمية":900})
+WORDS.update({base+" و"+word:hundreds+n for base,hundreds in WORDS.items()
+              if 100 <= hundreds <= 900 and hundreds%100==0 and not base.isascii()
+              for word,n in WORDS.items() if 10 <= n < 100 and not word.isascii() and " " not in word})
+WORDS.update({"دولارين":2, "دولار":1, "ليرتين":2})
 USD = r"usd\b|dollars?\b|bucks?\b|دولار(?:ات|ين)?\b|\$"
 LBP = r"lbp\b|lira[s]?\b|lebanese pounds?\b|لير(?:ة|ه|ات)\b|ل\s*\.?\s*ل\b\.?"
 PRICE = re.compile(
     r"(?:(?<!\w)|(?<=\b[وب])|(?<=\bوب)|(?<=بـ))"
     rf"(?:(?P<before>\$|usd\b|lbp\b)\s*)?"
+    r"(?:(?P<millions>مليونين|مليون)\s+و\s*(?=[^,;]{1,24}\s+الف\b))?"
     rf"(?P<number>\d{{1,3}}(?:,\d{{3}})+(?:\.\d+)?|\d+(?:\.\d+)?|{alternatives(WORDS)})"
     r"(?:\s*(?P<scale>thousand|million|الف|الاف|مليون|ملايين|k)\b)?"
     rf"(?:\s*(?P<unit>{USD}|{LBP}))?(?!\w)", re.I)
 BARE_BEFORE = re.compile(
-    r"(?:\b(?:paid|spent|for|at|cost|was|mean|actually|دفعت|صرفت|حق|بـ?|قصدي|عفوا|سجل|و)|[+,،$])\s*$",re.I)
+    r"(?:\b(?:paid|spent|for|at|cost|was|mean|actually|و?دفعت|صرفت|حق|بـ?|قصدي|عفوا|سجل|و)|[+,،$])\s*$",re.I)
 BARE_AFTER = re.compile(r"^\s*(?:on\b|for\b|toward|ع(?:ال|لى|لي)|حق\b|كرمال\b|دولار|ليرة)",re.I)
 QUANTITY = re.compile(r"^\s*(?:days?|hours?|months?|weeks?|nights?|tickets?|pairs?|kg|km|minutes?|اشهر|ايام|ساعات|سنين|اشخاص)\b",re.I)
 
@@ -69,10 +75,18 @@ def prices(s):
         value = Decimal(WORDS[num]) if num in WORDS else Decimal(num.replace(",",""))
         if m["scale"]:
             value *= 1000000 if m["scale"].lower() in ("million","مليون","ملايين") else 1000
+        if m["millions"]:
+            value += 2000000 if m["millions"]=="مليونين" else 1000000
         unit = m["unit"] or m["before"]
+        if num in ("دولار","دولارين","ليرتين"):
+            unit = "ليرة" if num=="ليرتين" else "دولار"
         currency = ("USD" if re.fullmatch(USD,unit,re.I) else "LBP") if unit else None
         if not unit and not m["scale"]:
             left, right = s[:m.start()], s[m.end():]
+            # A leading count in "3 movie tickets for $24" is not a price.
+            if not left.strip() and re.match(r"\s+[^\W\d_]",right) and not BARE_AFTER.match(right):
+                if re.search(r"[$]|\d+\s*(?:usd|lbp|dollars?|دولار|ليرة)|\bfor\b", right, re.I):
+                    continue
             if (QUANTITY.match(right) or right.startswith(("/",":")) or left.endswith(("/",":")) or
                     not (BARE_AFTER.match(right) or BARE_BEFORE.search(left) or
                          (num[0].isdigit() and (not right.strip() or not left.strip())))):
@@ -93,8 +107,8 @@ START = re.compile(rf"^(?:(?:I|we|انا)\s+)?(?:{VERB}|add|log|record|put down|
                    r"هيدي الدفعة|هيدا المبلغ|طلع علي|راحوا المصاري|حق|ما دفعت|didn't (?:buy|pay|spend)|did not (?:pay|buy|spend))\b",re.I)
 HARD = re.compile(r"(?:[;؛\n]+[ \t]*(?:(?:then|also|وبعدين|وكمان)\s+)?|"
                   r"\.\s+(?:I also recorded this:|separately,?|also,?|وبشكل منفصل،?|وعندي كمان هالدفعة:?)\s+|"
-                  r"\s+(?:i also recorded this|separately|وبشكل منفصل|وعندي كمان هالدفعة)\s+|"
-                  r"(?<!\bايه)[،,]?\s+(?:and then|and also|then|plus|as well as|وبعدين|وكمان|وبعدها|وفوقها|وغير هيك|ثم)\s+|"
+                  r"\s+(?:i also recorded this|separately(?!\s+for\b)|وبشكل منفصل|وعندي كمان هالدفعة)\s+|"
+                  r"(?<!\bايه)[،,]?\s+(?:and then|and also|then|(?<!playstation )plus|as well as|وبعدين|وكمان|وبعدها|وفوقها|وغير هيك|ثم)\s+|"
                   r"\s+[+&]\s+)",re.I)
 SOFT = re.compile(r"(?:[,،](?!\d{3}\b)\s*(?:and\s+|ثم\s+|و\s*)?|"
                   r"\.(?!\d)\s+|\s+(?:and\s+|/\s+|و\s*))",re.I)
@@ -146,6 +160,15 @@ def distinct_items(left,right):
             re.fullmatch(r"(?:(?:a|the|حق|على|علي|اشتراك|فاتورة)\s+)?",right[:second.start()],re.I))
 
 
+TOTAL = re.compile(r"^(?:and\s+)?(?:the\s+)?(?:grand total|total(?: cost)?|altogether|in total|"
+                   r"و?المجموع|و?التوتال|و?الاجمالي|بالمجموع)(?:\s+(?:is|was|of|صار|طلع))?\s*[:=]?\s*",re.I)
+EACH = re.compile(r"\b(?:each|apiece|per (?:item|person|ticket)|للوحدة|للواحد|الواحدة|الواحد)\b",re.I)
+PAYMENT_DETAIL = re.compile(
+    r"^(?:(?:already |i |we )?paid|دفعت|دفعنا|حاسبت)(?:\s+"
+    r"(?:cash|upfront|in cash|by card|online|on pickup|the balance|in full|كاش|اونلاين|سلف|عالباب|"
+    r"عالموقع|عربون|نص المبلغ|الفرق|انا|عن الكل|قبل ما|للسائق|حقها|الرسوم|اول قسط)\b.*)?[. ]*$", re.I)
+
+
 def list_boundaries(s, amounts):
     """Choose a separator between price anchors, protecting compound nouns."""
     occupied = [(p.start,p.end) for p in amounts]
@@ -160,6 +183,22 @@ def list_boundaries(s, amounts):
             continue
         before = [p for p in amounts if prev<=p.start and p.end<=m.start()]
         after = [p for p in amounts if p.start>=m.end()]
+        if before and after and TOTAL.fullmatch(s[m.end():after[0].start]):
+            continue
+        if after and re.fullmatch(r"(?:(?:i |we )?paid|دفعت|حاسبت)\s*",s[m.end():after[0].start],re.I):
+            tail = s[after[0].end:].strip(STRIP)
+            if (not tail or re.fullmatch(r"(?:in )?cash|by card|كاش|سلف",tail,re.I)) and (
+                    ITEM.search(left) or PAY.search(left)) and not NEG.search(left):
+                continue
+        if not (before and after) and not NEG.search(left):
+            if PAYMENT_DETAIL.match(right) or re.fullmatch("booked|ordered", left.strip(), re.I):
+                continue
+            if re.match(r"^(?:دفعت|حاسبت|دفعنا|اشتريت)\b",right) and re.match(
+                    r"^(?:مرقت|نزلنا|بدّ?لت|ضل|خربت|بعتت|وصلتني|عملت|سجّ?لت)\b",left) and not (
+                    before or ITEM.search(left) or PAY.search(left) or ACTION.search(left)):
+                continue
+            if re.fullmatch(r"(?:دفعت|حاسبت|دفعنا)\s+\S+",right) and after:
+                continue
         # "Yesterday, I paid ..." is a single clause. Commas after a location,
         # hesitation or backstory should not produce fictitious purchases.
         plain_pause = m[0].strip() in {",","."}
@@ -202,7 +241,8 @@ def transcript_spans(s,start,end):
     """Recover lists like 'coffee $3 taxi $5' only if each price has an item."""
     chunk=s[start:end]
     amounts=list(prices(chunk)) if len(chunk)>3 else []
-    if len(amounts)>1 and not (SHARE.search(chunk) or REVISE.search(chunk) or NEG.search(chunk)):
+    if len(amounts)>1 and not (SHARE.search(chunk) or REVISE.search(chunk) or NEG.search(chunk)
+                               or TOTAL.match(chunk[amounts[-2].end:].lstrip(STRIP))):
         first=bool(ITEM.search(chunk,0,amounts[0].start))
         cuts=([p.end for p in amounts[:-1]] if first else [p.start for p in amounts[1:]])
         ranges=list(zip([0]+cuts,cuts+[len(chunk)]))
@@ -265,10 +305,53 @@ class Purchase:
     warning: str | None
 
 
+INTENTS = {
+    "refund": r"refund(?:ed|s)?|reimbursed|cashback|money back|returned .{0,45} for credit|"
+              r"رجعولي|ردولي|رجعوا لي|استرديت|استرجعت|استرجاع|رجعتلي المصاري",
+    "income": r"(?:salary|paycheck|paycheque|wages) (?:came|arrived|deposited|credited|hit|received)|"
+              r"received (?:my |a )?(?:salary|wages|paycheck|payment|cash|money)|"
+              r"earned|got paid|i was paid|paid me|sent me (?:money|cash)|(?:قبضت|نزل|وصلني|استلمت) (?:معاشي|الراتب|راتبي|المعاش)",
+    "question": r"how (?:much|many)|what (?:is|was|would|does|did) .{0,40}(?:cost|price)|"
+                r"should i|can i|قديش|اديش|كم سعر|شو سعر",
+    "planned": r"remind me|thinking (?:of|about)|i(?:'ll| will| plan to| intend to| want to| need to| might| may) "
+               r"(?:get|buy|pay|order|book|spend)|i owe|haven't paid|not yet paid|"
+               r"ذكرني|ناوي|ناوية|(?:عبالي|ع بالي|ببالي|بفكر|نفسي|بدي|رح|حابب|حابة)"
+               r"(?:\s+\w+){0,3}\s+(?:اشتري|ادفع|اطلب|احجز|جيب|اخد)",
+    "no_spend": r"(?:paid|pay|cost|spent) (?:me )?(?:nothing|zero)|(?:was|is|for|got it|came) free|"
+                r"free of charge|on the house|no payment|no purchase|complimentary|treated me to|"
+                r"ببلاش|مجانا|مجاني|عزمني|عزمتني|ما كلفني|ما صرفت|ما دفعت|"
+                r"ع(?:لي)?\s*حساب (?:خيي|اخي|اختي|بيي|امي|رفيقي|رفيقتي|صاحبي|صاحبتي|الشركة|المحل|البيت|حدا تاني)|"
+                r"on (?:my (?:brother|sister|friend|dad|mom)'s|the company['’]s) tab",
+}
+INTENTS = {name:re.compile(r"\b(?:"+pattern+r")\b",re.I) for name,pattern in INTENTS.items()}
+GREETING = re.compile(r"(?:hey(?: there)?|hi|hello|good morning|thanks?|thank you|مرحبا|اهلا|صباح الخير|شكرا)[\W_]*",re.I)
+
+
+def non_expense(s):
+    """Describe strong evidence against recording an expense, per clause."""
+    s=folded(s).strip(STRIP)
+    if not re.search(r"[^\W\d_]",s) or GREETING.fullmatch(s) or re.fullmatch(r"(.)\1{3,}",s):
+        return "unknown"
+    if s.endswith(("?","؟")):
+        return "question"
+    for name,pattern in INTENTS.items():
+        if pattern.search(s):
+            return name
+    if NEG.search(s):
+        return "no_spend"
+    return None
+
+
 def positive_range(s):
     """Discard explicitly unspent clauses, including another person's payment."""
     neg=NEG.search(s)
     if not neg:
+        if non_expense(s):
+            for pivot in PIVOT.finditer(s):
+                tail=s[pivot.end():]
+                if PAY.search(tail) and not non_expense(tail):
+                    return pivot.end(),len(s)
+            return 0,0
         return 0,len(s)
     left=s[:neg.start()].rstrip(STRIP)
     if PAY.search(left):
@@ -293,6 +376,15 @@ def focus(raw,amounts,decision):
     begin=0
     if lead and (not amounts or lead.start()<amounts[0].start):
         begin=lead.end()
+        # In "my provider took its fee" or "boots ... I got them" the
+        # purchase is before the verb. A pronoun alone loses the category.
+        if lead.start() and (re.fullmatch(
+                             r"\s*(?:(?:its|their) (?:fee|payment|monthly payment)\b.*|"
+                             r"it|them|today|yesterday|this morning)[. ]*", s[begin:end], re.I) or
+                             PAYMENT_DETAIL.fullmatch(s[lead.start():].lstrip("و")) or
+                             (amounts and not s[lead.end():amounts[0].start].strip()
+                              and not s[amounts[0].end:].strip(STRIP))):
+            begin,end=0,lead.start()
     if decision and len(amounts)>=2 and not s[begin:amounts[0].start].strip(STRIP):
         if not s[amounts[0].end:decision.start()].strip(STRIP):
             begin,end=amounts[-1].end,len(s)
@@ -304,6 +396,9 @@ def focus(raw,amounts,decision):
     chunk=re.sub(r"\s+(?:بس|but|and|لا|بالمجموع|altogether|ورجعت عالبيت)$","",chunk,flags=re.I)
     chunk=LEAD.sub("",chunk).strip(STRIP)
     chunk=TAIL.sub("",chunk).strip(STRIP)
+    # Keep the product when a trailing purpose describes an outing.
+    chunk=re.sub(r"\s+(?:for (?:my |our |a |the )?(?:\w+ ){0,2}(?:trip|commute|vacation)|"
+                 r"لمشوار|كرمال (?:الطلعة|السفرة))\b.*$", "", chunk, flags=re.I)
     if re.match(r"^(?:عال|لل)ـ?\s+",chunk):
         chunk=chunk.split(maxsplit=1)[-1]
     elif chunk.startswith("عال"):
@@ -313,9 +408,25 @@ def focus(raw,amounts,decision):
     return ALIASES.get(folded(chunk).lower(),chunk) or raw
 
 
+def total_suffix(view):
+    """Separate a final receipt total from item prices, preserving original offsets."""
+    amounts=list(prices(view))
+    if len(amounts)<2 or view[amounts[-1].end:].strip(STRIP):
+        return None
+    previous,last=amounts[-2:]
+    between=view[previous.end:last.start]
+    for boundary in re.finditer(r"(?:^|[\s,;؛]+)",between):
+        if TOTAL.fullmatch(between[boundary.end():]):
+            return previous.end+boundary.start(),last
+    return None
+
+
 def extract(description):
     text=TRAILING_RESULT.sub("",description)
     view=folded(text)
+    summary=total_suffix(view)
+    if summary:
+        view=view[:summary[0]]
     items=[]
     for a,b in clause_spans(view):
         lo,hi=positive_range(view[a:b])
@@ -329,6 +440,10 @@ def extract(description):
         raw=text[start:end]
         s=view[start:end]
         amounts=list(prices(s))
+        if amounts and all(p.value==0 for p in amounts):
+            continue
+        if len(amounts)==1 and not re.search(r"[^\W\d_]",s[:amounts[0].start]+s[amounts[0].end:]):
+            continue
         decision=resolution=warning=price=None
         if len(amounts)>1:
             decision=REVISE.search(s,amounts[0].end,amounts[-1].start)
@@ -338,14 +453,37 @@ def extract(description):
                 decision=SHARE.search(s,amounts[0].end,amounts[-1].start)
                 if decision:
                     resolution="personal_share"
-        if amounts and (len(amounts)==1 or decision):
-            p=amounts[-1]
+        first_share=(len(amounts)==2 and re.search(r"\bmy\s*$",s[:amounts[0].start],re.I)
+                     and re.match(r"\s*(?:share|portion|part)\b",s[amounts[0].end:],re.I))
+        if first_share:
+            resolution="personal_share"
+        restated=(len(amounts)==2 and amounts[0].value==amounts[1].value
+                  and amounts[0].currency==amounts[1].currency and re.fullmatch(
+                      r"\s*[, ]*\s*(?:and |و)?(?:i |we )?(?:paid|دفعت|حاسبت)\s*",
+                      s[amounts[0].end:amounts[1].start],re.I))
+        if amounts and (len(amounts)==1 or decision or first_share or restated):
+            p=amounts[0] if first_share else amounts[-1]
             price=Price(start+p.start,start+p.end,p.value,p.currency)
-            if not price.currency:
+            if len(amounts)==1 and EACH.search(s) and not summary:
+                price=None
+                warning="Unit price only. Confirm the total."
+            if price and not price.currency:
                 warning="Currency not stated. Confirm the amount and currency."
         elif amounts:
             warning="Several amounts found. Confirm the purchases separately."
         model_text=focus(raw,amounts,decision)
+        if items and price and items[-1].price and raw.casefold()==items[-1].description.casefold():
+            items[-1]=replace(items[-1],warning="Repeated identical entry counted once. Confirm the number of purchases.")
+            continue
         items.append(Purchase(raw,model_text,start,end,price,resolution,warning))
+    if summary and items:
+        total=summary[1]
+        if len(items)==1 and EACH.search(view) and not items[0].resolution:
+            item=items[0]
+            items[0]=replace(item,description=text[item.start:total.end],end=total.end,price=total,
+                             resolution="total",warning=None if total.currency else "Confirm currency.")
+        elif not all(i.price and i.price.currency==total.currency for i in items) or (
+                sum(Decimal(str(i.price.value)) for i in items)!=Decimal(str(total.value))):
+            items=[replace(i,warning="Receipt total differs or cannot be verified. Confirm amounts.") for i in items]
     return items
 

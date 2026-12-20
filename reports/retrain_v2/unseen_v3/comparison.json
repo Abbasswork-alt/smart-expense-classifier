@@ -1,0 +1,67 @@
+{
+  "previous_sha256": "637730af25419624f5be412cde43e13c5d06bbaf218ebf61c8e1aaa72e00c75d",
+  "current_sha256": "3d13e2311025c7612ffe28e772fdcb0344e9888b46fc6ba1959ac0d2890f9264",
+  "single_results": 277,
+  "total": 280,
+  "per_group": 20,
+  "english": {
+    "Bills": {
+      "previous": 15,
+      "current": 19
+    },
+    "Entertainment": {
+      "previous": 16,
+      "current": 14
+    },
+    "Food": {
+      "previous": 14,
+      "current": 16
+    },
+    "Health": {
+      "previous": 12,
+      "current": 14
+    },
+    "Other": {
+      "previous": 14,
+      "current": 16
+    },
+    "Shopping": {
+      "previous": 16,
+      "current": 16
+    },
+    "Transport": {
+      "previous": 14,
+      "current": 15
+    }
+  },
+  "arabic": {
+    "Bills": {
+      "previous": 16,
+      "current": 16
+    },
+    "Entertainment": {
+      "previous": 17,
+      "current": 17
+    },
+    "Food": {
+      "previous": 15,
+      "current": 18
+    },
+    "Health": {
+      "previous": 16,
+      "current": 17
+    },
+    "Other": {
+      "previous": 14,
+      "current": 15
+    },
+    "Shopping": {
+      "previous": 15,
+      "current": 18
+    },
+    "Transport": {
+      "previous": 14,
+      "current": 16
+    }
+  }
+}

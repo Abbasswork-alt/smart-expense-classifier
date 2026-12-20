@@ -5,7 +5,7 @@ from pathlib import Path
 
 import joblib
 
-from src.conversation import extract
+from src.conversation import extract, non_expense
 from src.category_cues import cue
 from src import predict as english_predict
 from src.language_predict import explain_language, load_language
@@ -19,6 +19,7 @@ MODELS = ROOT / "models"
 CHECKPOINTS = MODELS / "scaled_v1_candidates"
 REPORT = ROOT / "reports/scaled_v1_comparison/comparison_metrics.json"
 MODE_NAMES = {
+    "purchases": "Purchase ensemble",
     "semantic": "Encoder + NN + Unified", "learned": "Learned bilingual", "phase5": "Phase 5 pilot", "bilingual": "Bilingual pilot",
     "multiple": "Multiple Unified", "unified": "Unified", "top3": "Top 3 models", "all": "All 12 models",
     "english": "English", "arabic": "Arabic", "mixed": "Arabic + English",
@@ -55,6 +56,7 @@ def metadata():
     availability["phase5"] = availability["unified"] and all((MODELS / path).is_file() for path in (
         "phase5/blend.json", "phase5/encoder64.joblib", "semantic_encoder/tokenizer.json",
         "semantic_encoder/model_quantized.onnx"))
+    availability["purchases"] = (MODELS / "retrain_v2/purchases.joblib").is_file()
     availability["learned"] = availability["unified"] and all((MODELS / "phase5" / name).is_file() for name in ("typo_ann.joblib", "typo_stack.joblib"))
     availability["semantic"] = availability["learned"] and availability["phase5"] and (MODELS / "phase5/semantic_stack.joblib").is_file()
     availability["bilingual"] = availability["phase5"]
@@ -194,23 +196,67 @@ def bilingual_result(text):
     return result
 
 
+def purchase_predictions(texts):
+    """Use the same checkpoint and abstention rule for chat and CSV."""
+    vector, heads = checkpoint(MODELS / "retrain_v2/purchases.joblib")
+    x = vector.transform(texts)
+    probabilities = sum(head.predict_proba(x) for head in heads) / len(heads)
+    for size,row in zip(x.getnnz(axis=1), probabilities):
+        yield dict(zip(heads[0].classes_, map(float, row))) if size else {}
+
+
+def purchase_csv_decisions(texts):
+    for offset in range(0,len(texts),256):
+        batch=texts[offset:offset+256]
+        notes=[extract(t) if len(t)<=MAX_DESCRIPTION_LENGTH else [] for t in batch]
+        valid=[parts[0].model_text for parts in notes if len(parts)==1]
+        predictions=purchase_predictions(valid) if valid else iter(())
+        for text,parts in zip(batch,notes):
+            if len(text)>MAX_DESCRIPTION_LENGTH:
+                yield "",None,"Needs review","Description too long"
+            elif not parts:
+                yield "",None,"Needs review","No completed purchase detected"
+            elif len(parts)>1:
+                yield "",None,"Needs review","Separate the purchases into individual rows"
+            else:
+                scores=next(predictions)
+                label=max(scores,key=scores.get,default="")
+                reason=parts[0].warning or ("Confirm the purchase category" if label else "No recognized words")
+                yield label,scores.get(label),"Needs review",reason
+
+
+def purchase_result(text):
+    scores = next(purchase_predictions([text]))
+    if not scores:
+        return empty_result("Purchase ensemble",review_status={"status":"Needs review","reason":"No recognized words"})
+    label = max(scores, key=scores.get)
+    result = empty_result("Purchase ensemble", review_status={
+        "status": "Needs review", "reason": "Experimental model. Confirm the purchase category."})
+    return dict(result, category=label, scores=scores, score=scores[label], score_kind="Mean model score")
+
+
 def analyze(description, mode):
     if not isinstance(mode, str) or mode not in MODE_NAMES:
         raise ValueError("Choose one of the available model modes.")
     if not isinstance(description, str) or len(description) > MAX_DESCRIPTION_LENGTH:
         raise ValueError(f"Enter an expense description up to {MAX_DESCRIPTION_LENGTH} characters long.")
-    if mode in ("multiple", "phase5", "bilingual", "learned", "semantic"):
+    if mode in ("purchases", "multiple", "phase5", "bilingual", "learned", "semantic"):
         if not description.strip():
             raise ValueError("Describe at least one purchase.")
         purchases = extract(description)
         if not purchases:
-            return {"mode": mode, "results": [], "message": "No completed purchase detected. Check the wording before recording an expense."}
+            intent=non_expense(description) or "unknown"
+            return {"mode": mode, "results": [], "intent":intent,
+                    "message": f"No completed purchase detected ({intent.replace('_',' ')}). Check the wording before recording an expense."}
         results = []
         for index, purchase in enumerate(purchases, 1):
-            result = (learned_result(purchase.model_text, semantic=mode == "semantic") if mode in ("learned", "semantic")
+            result = (purchase_result(purchase.model_text) if mode == "purchases"
+                      else learned_result(purchase.model_text, semantic=mode == "semantic") if mode in ("learned", "semantic")
                       else bilingual_result(purchase.model_text) if mode == "bilingual"
                       else pilot_result(purchase.model_text) if mode == "phase5"
                       else standalone_result(purchase.model_text, "unified"))
+            if mode=="purchases" and not result["category"]:
+                continue
             price = purchase.price
             result.update(name=f"Purchase {index}", description=purchase.description,
                           start=purchase.start, end=purchase.end, model_text=purchase.model_text,

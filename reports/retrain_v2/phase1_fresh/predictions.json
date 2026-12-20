@@ -1,0 +1,1748 @@
+[
+  {
+    "group": "negative",
+    "note": "My bookstore processed a refund of $16 yesterday",
+    "expected": [],
+    "actual": [],
+    "intent": "refund"
+  },
+  {
+    "group": "negative",
+    "note": "I want to buy a red umbrella for my niece",
+    "expected": [],
+    "actual": [],
+    "intent": "planned"
+  },
+  {
+    "group": "negative",
+    "note": "Did the airport shuttle cost $14?",
+    "expected": [],
+    "actual": [],
+    "intent": "question"
+  },
+  {
+    "group": "negative",
+    "note": "The concert passes were complimentary this evening",
+    "expected": [],
+    "actual": [],
+    "intent": "no_spend"
+  },
+  {
+    "group": "negative",
+    "note": "My paycheck arrived before the weekend",
+    "expected": [],
+    "actual": [],
+    "intent": "income"
+  },
+  {
+    "group": "negative",
+    "note": "I paid zero for the tram during the strike",
+    "expected": [],
+    "actual": [],
+    "intent": "no_spend"
+  },
+  {
+    "group": "negative",
+    "note": "They reimbursed my overnight stay in Tyre",
+    "expected": [],
+    "actual": [],
+    "intent": "refund"
+  },
+  {
+    "group": "negative",
+    "note": "Remind me on Monday to pay the mechanic",
+    "expected": [],
+    "actual": [],
+    "intent": "planned"
+  },
+  {
+    "group": "negative",
+    "note": "We cancelled the pottery class before paying",
+    "expected": [],
+    "actual": [],
+    "intent": "no_spend"
+  },
+  {
+    "group": "negative",
+    "note": "How much is a kilo of hazelnuts at that store",
+    "expected": [],
+    "actual": [],
+    "intent": "question"
+  },
+  {
+    "group": "negative",
+    "note": "My sister paid for our train tickets this afternoon",
+    "expected": [],
+    "actual": [],
+    "intent": "no_spend"
+  },
+  {
+    "group": "negative",
+    "note": "I'm planning to book a room for New Year",
+    "expected": [],
+    "actual": [],
+    "intent": "no_spend"
+  },
+  {
+    "group": "negative",
+    "note": "Got paid for editing a friend's video",
+    "expected": [],
+    "actual": [],
+    "intent": "income"
+  },
+  {
+    "group": "negative",
+    "note": "The driver gave me my money back after the delay",
+    "expected": [],
+    "actual": [],
+    "intent": "refund"
+  },
+  {
+    "group": "negative",
+    "note": "ردولي حق الحفلة لأنو اتأجلت",
+    "expected": [],
+    "actual": [],
+    "intent": "refund"
+  },
+  {
+    "group": "negative",
+    "note": "قديش بيطلع تنظيف الجاكيت هونيك؟",
+    "expected": [],
+    "actual": [],
+    "intent": "question"
+  },
+  {
+    "group": "negative",
+    "note": "عبالي بكرا اشتري تياب للمدرسة",
+    "expected": [],
+    "actual": [
+      [
+        "Shopping",
+        null,
+        null
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "negative",
+    "note": "قبضت معاشي من المكتب هالصبح",
+    "expected": [],
+    "actual": [],
+    "intent": "income"
+  },
+  {
+    "group": "negative",
+    "note": "السندويش اليوم كان ببلاش عالجامعة",
+    "expected": [],
+    "actual": [],
+    "intent": "no_spend"
+  },
+  {
+    "group": "negative",
+    "note": "رفيقي دفع عني حق الطريق مبارح",
+    "expected": [],
+    "actual": [],
+    "intent": "no_spend"
+  },
+  {
+    "group": "negative",
+    "note": "ناوية اطلب طاولة للمطبخ آخر الشهر",
+    "expected": [],
+    "actual": [],
+    "intent": "planned"
+  },
+  {
+    "group": "negative",
+    "note": "استرجعت مبلغ التسجيل تبع دورة الرسم",
+    "expected": [],
+    "actual": [],
+    "intent": "refund"
+  },
+  {
+    "group": "negative",
+    "note": "ما حاسبت اليوم بالمطعم",
+    "expected": [],
+    "actual": [],
+    "intent": "no_spend"
+  },
+  {
+    "group": "negative",
+    "note": "بدي ادفع حق المي بس ينزل المعاش",
+    "expected": [],
+    "actual": [],
+    "intent": "planned"
+  },
+  {
+    "group": "negative",
+    "note": "رجعولي تمن السماعات عالبطاقة",
+    "expected": [],
+    "actual": [],
+    "intent": "refund"
+  },
+  {
+    "group": "negative",
+    "note": "هيدي قهوة عحساب خيي",
+    "expected": [],
+    "actual": [
+      [
+        "Shopping",
+        null,
+        null
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "negative",
+    "note": "كم سعر هالجاكيت بالدولار",
+    "expected": [],
+    "actual": [],
+    "intent": "question"
+  },
+  {
+    "group": "negative",
+    "note": "لغيت رحلة الجبل قبل الحجز",
+    "expected": [],
+    "actual": [],
+    "intent": "no_spend"
+  },
+  {
+    "group": "single",
+    "note": "I settled the shared fiber internet invoice for $34 at noon",
+    "expected": [
+      [
+        "Bills",
+        34.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Bills",
+        34,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "Mobile data renewal for my work number was 16 dollars",
+    "expected": [
+      [
+        "Bills",
+        16.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Bills",
+        16,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "دفعت ٥٥٠ ألف ليرة حق اشتراك المي بالضيعة",
+    "expected": [
+      [
+        "Bills",
+        550000.0,
+        "LBP"
+      ]
+    ],
+    "actual": [
+      [
+        "Bills",
+        550000,
+        "LBP"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "انخصم تسعة وعشرين دولار لحساب الواي فاي عنا",
+    "expected": [
+      [
+        "Bills",
+        29.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Bills",
+        29,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "This month's power company charge for the workshop was $65",
+    "expected": [
+      [
+        "Bills",
+        65.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Bills",
+        65,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "شرجت خط الوالد بتلتعش دولار من السوبرماركت",
+    "expected": [
+      [
+        "Bills",
+        13.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        13,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "Got a balcony ticket to the comedy festival for $14",
+    "expected": [
+      [
+        "Entertainment",
+        14.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Entertainment",
+        14,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "I spent nine bucks on downloadable content for my puzzle game",
+    "expected": [
+      [
+        "Entertainment",
+        9.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Entertainment",
+        9,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "تذكرة حفلة عود بطرابلس بواحد وعشرين دولار",
+    "expected": [
+      [
+        "Entertainment",
+        21.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Entertainment",
+        21,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "دفعت ستة دولار دخول معرض الرسم مع رفقاتي",
+    "expected": [
+      [
+        "Entertainment",
+        6.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Entertainment",
+        6,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "The midnight movie screening by the sea set me back $8",
+    "expected": [
+      [
+        "Entertainment",
+        8.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Entertainment",
+        8,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "اشتراك مشاهدة المسلسلات تجدد بحدعش دولار",
+    "expected": [
+      [
+        "Entertainment",
+        11.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Entertainment",
+        11,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "Got a warm cheese baguette on my way to the lab for $4",
+    "expected": [
+      [
+        "Food",
+        4.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        4,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "A chicken salad from the corner deli cost $7.25",
+    "expected": [
+      [
+        "Food",
+        7.25,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        7.25,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "أخدت فطيرة جبنة من الفرن بمبلغ 185000 ليرة",
+    "expected": [
+      [
+        "Food",
+        185000.0,
+        "LBP"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        185000,
+        "LBP"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "حاسبت عالغدا بالاستراحة باتنعش دولار",
+    "expected": [
+      [
+        "Food",
+        12.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Other",
+        12,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "Bought a carton of strawberry yogurt at the station for $6",
+    "expected": [
+      [
+        "Food",
+        6.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        6,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "طلبت صحن معكرونة عالبيت بتسعة دولار",
+    "expected": [
+      [
+        "Food",
+        9.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        9,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "The dentist charged $32 for fixing a chipped tooth",
+    "expected": [
+      [
+        "Health",
+        32.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Health",
+        32,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "Picked up medicated ear drops for $5 after work",
+    "expected": [
+      [
+        "Health",
+        5.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Health",
+        5,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "دفعت سبعتعش دولار عالمختبر لتحليل الحديد",
+    "expected": [
+      [
+        "Health",
+        17.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Health",
+        17,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "جبت دوا لالتهاب الحلق بتمانية دولار من الصيدلية",
+    "expected": [
+      [
+        "Health",
+        8.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Health",
+        8,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "My follow-up appointment at the skin clinic came to $45",
+    "expected": [
+      [
+        "Health",
+        45.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Health",
+        45,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "حاسبت عجلسة علاج فيزيائي لظهري بأربعة وعشرين دولار",
+    "expected": [
+      [
+        "Health",
+        24.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Health",
+        24,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "Ordered a canvas backpack for my ferry commute for $19",
+    "expected": [
+      [
+        "Shopping",
+        19.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Shopping",
+        19,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "My new cordless mouse from the campus store cost $28",
+    "expected": [
+      [
+        "Shopping",
+        28.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Shopping",
+        28,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "اشتريت شاحن موبايل إضافي للسيارة بأربعتعش دولار",
+    "expected": [
+      [
+        "Shopping",
+        14.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Shopping",
+        14,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "جبت طقم صحون للبيت الجديد بتنين وعشرين دولار",
+    "expected": [
+      [
+        "Shopping",
+        22.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Shopping",
+        22,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "Bought a striped scarf at the airport for $12",
+    "expected": [
+      [
+        "Shopping",
+        12.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Shopping",
+        12,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "اشتريت كنزة لابن عمي بستمية وخمسين ألف ليرة",
+    "expected": [
+      [
+        "Shopping",
+        650000.0,
+        "LBP"
+      ]
+    ],
+    "actual": [
+      [
+        "Shopping",
+        650000,
+        "LBP"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "A taxi from the pastry shop to the harbor cost $7",
+    "expected": [
+      [
+        "Transport",
+        7.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Transport",
+        7,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "The hotel shuttle to the terminal came to $11",
+    "expected": [
+      [
+        "Transport",
+        11.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Transport",
+        11,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "دفعت ميتين وخمسين ألف ليرة أجرة فان عالشغل",
+    "expected": [
+      [
+        "Transport",
+        250000.0,
+        "LBP"
+      ]
+    ],
+    "actual": [
+      [
+        "Transport",
+        250000,
+        "LBP"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "حاسبت عالباركينغ حد الصيدلية بتلاتة دولار",
+    "expected": [
+      [
+        "Transport",
+        3.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Health",
+        3,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "I put $18 of petrol in the family van before dinner",
+    "expected": [
+      [
+        "Transport",
+        18.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Transport",
+        18,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "رجعت بتكسي من قدام المسرح بأربعة دولار",
+    "expected": [
+      [
+        "Transport",
+        4.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Entertainment",
+        4,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "My portion of the studio rent worked out to $115",
+    "expected": [
+      [
+        "Other",
+        115.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Other",
+        115,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "I paid $13 to the tailor for a jacket alteration",
+    "expected": [
+      [
+        "Other",
+        13.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Other",
+        13,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "دفعت خمسة وعشرين دولار لتصديق شهادة عند كاتب العدل",
+    "expected": [
+      [
+        "Other",
+        25.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Other",
+        25,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "تبرعت بعشرين دولار لمكتبة الحي الجديدة",
+    "expected": [
+      [
+        "Other",
+        20.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Other",
+        20,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "We paid the hotel $48 for an extra night after the flight delay",
+    "expected": [
+      [
+        "Other",
+        48.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Other",
+        48,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "single",
+    "note": "قصيت شعري عند حلاق جديد بعشرة دولار",
+    "expected": [
+      [
+        "Other",
+        10.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Shopping",
+        10,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "multi",
+    "note": "Lunch at the port $6; taxi to the office $8",
+    "expected": [
+      [
+        "Food",
+        6.0,
+        "USD"
+      ],
+      [
+        "Transport",
+        8.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        6,
+        "USD"
+      ],
+      [
+        "Transport",
+        8,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "multi",
+    "note": "Prescription pills $13 and a chicken wrap $5",
+    "expected": [
+      [
+        "Health",
+        13.0,
+        "USD"
+      ],
+      [
+        "Food",
+        5.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Health",
+        13,
+        "USD"
+      ],
+      [
+        "Food",
+        5,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "multi",
+    "note": "Home internet $32; a new USB keyboard $19",
+    "expected": [
+      [
+        "Bills",
+        32.0,
+        "USD"
+      ],
+      [
+        "Shopping",
+        19.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Bills",
+        32,
+        "USD"
+      ],
+      [
+        "Shopping",
+        19,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "multi",
+    "note": "Coffee before class $3 and lunch after class $7",
+    "expected": [
+      [
+        "Food",
+        3.0,
+        "USD"
+      ],
+      [
+        "Food",
+        7.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Shopping",
+        3,
+        "USD"
+      ],
+      [
+        "Shopping",
+        7,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "multi",
+    "note": "Cab to the theater $9; movie ticket $11",
+    "expected": [
+      [
+        "Transport",
+        9.0,
+        "USD"
+      ],
+      [
+        "Entertainment",
+        11.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Transport",
+        9,
+        "USD"
+      ],
+      [
+        "Entertainment",
+        11,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "multi",
+    "note": "منقوشة زعتر من فرن حارتنا ١٣٠ ألف ليرة وسرفيس عالحدت ٢٠٠ ألف ليرة",
+    "expected": [
+      [
+        "Food",
+        130000.0,
+        "LBP"
+      ],
+      [
+        "Transport",
+        200000.0,
+        "LBP"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        130000,
+        "LBP"
+      ],
+      [
+        "Transport",
+        200000,
+        "LBP"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "multi",
+    "note": "دوا رشح لجدتي بخمسة دولار؛ اشتراك موتور البناية الجديدة بتنين وأربعين دولار",
+    "expected": [
+      [
+        "Health",
+        5.0,
+        "USD"
+      ],
+      [
+        "Bills",
+        42.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Health",
+        5,
+        "USD"
+      ],
+      [
+        "Bills",
+        42,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "multi",
+    "note": "سماعات تلفون بستعش دولار وقهوة بأربعة دولار",
+    "expected": [
+      [
+        "Shopping",
+        16.0,
+        "USD"
+      ],
+      [
+        "Food",
+        4.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Shopping",
+        16,
+        "USD"
+      ],
+      [
+        "Food",
+        4,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "multi",
+    "note": "دفعت دولارين عالباص وتلاتة دولار عالكعكة",
+    "expected": [
+      [
+        "Transport",
+        2.0,
+        "USD"
+      ],
+      [
+        "Food",
+        3.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Transport",
+        2,
+        "USD"
+      ],
+      [
+        "Food",
+        3,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "multi",
+    "note": "Haircut downtown $14; coffee and cake $6",
+    "expected": [
+      [
+        "Other",
+        14.0,
+        "USD"
+      ],
+      [
+        "Food",
+        6.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Other",
+        14,
+        "USD"
+      ],
+      [
+        "Food",
+        6,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "multi",
+    "note": "Breakfast $6; parking downtown $3; wifi renewal $23",
+    "expected": [
+      [
+        "Food",
+        6.0,
+        "USD"
+      ],
+      [
+        "Transport",
+        3.0,
+        "USD"
+      ],
+      [
+        "Bills",
+        23.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        6,
+        "USD"
+      ],
+      [
+        "Transport",
+        3,
+        "USD"
+      ],
+      [
+        "Bills",
+        23,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "multi",
+    "note": "Taxi back from work $4; سندويش فلافل 150000 ليرة",
+    "expected": [
+      [
+        "Transport",
+        4.0,
+        "USD"
+      ],
+      [
+        "Food",
+        150000.0,
+        "LBP"
+      ]
+    ],
+    "actual": [
+      [
+        "Transport",
+        4,
+        "USD"
+      ],
+      [
+        "Food",
+        150000,
+        "LBP"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "Four bagels at $3 each, total $12",
+    "expected": [
+      [
+        "Food",
+        12.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Entertainment",
+        12,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "Three movie passes at $12 per ticket, grand total $36",
+    "expected": [
+      [
+        "Entertainment",
+        36.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Entertainment",
+        36,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "عصير بأربعة دولار للواحد، المجموع تمانية دولار",
+    "expected": [
+      [
+        "Food",
+        8.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        8,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "Dinner $5 and cab $8, total $13",
+    "expected": [
+      [
+        "Food",
+        5.0,
+        "USD"
+      ],
+      [
+        "Transport",
+        8.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        5,
+        "USD"
+      ],
+      [
+        "Transport",
+        8,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "Parking $4; doctor visit $19; total $23",
+    "expected": [
+      [
+        "Transport",
+        4.0,
+        "USD"
+      ],
+      [
+        "Health",
+        19.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Transport",
+        4,
+        "USD"
+      ],
+      [
+        "Health",
+        19,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "Two bath towels at $10 each, total cost $20",
+    "expected": [
+      [
+        "Shopping",
+        20.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Shopping",
+        20,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "Coffee for the team $7; Coffee for the team $7",
+    "expected": [
+      [
+        "Food",
+        7.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        7,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "تكسي عالجامعة بخمسة دولار؛ تكسي عالجامعة بخمسة دولار",
+    "expected": [
+      [
+        "Transport",
+        5.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Transport",
+        5,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "Coffee before work $4; coffee after work $4",
+    "expected": [
+      [
+        "Food",
+        4.0,
+        "USD"
+      ],
+      [
+        "Food",
+        4.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        4,
+        "USD"
+      ],
+      [
+        "Food",
+        4,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "A pizza $8; a cab $8",
+    "expected": [
+      [
+        "Food",
+        8.0,
+        "USD"
+      ],
+      [
+        "Transport",
+        8.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        8,
+        "USD"
+      ],
+      [
+        "Transport",
+        8,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "Haircut $15 and paid $15 in cash",
+    "expected": [
+      [
+        "Other",
+        15.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Other",
+        15,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "We spent $52 on burgers but my portion was $10",
+    "expected": [
+      [
+        "Food",
+        10.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        10,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "I covered my $9 share of a $36 pizza order",
+    "expected": [
+      [
+        "Food",
+        9.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        9,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "Airport taxi $41 sorry I meant $14",
+    "expected": [
+      [
+        "Transport",
+        14.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Transport",
+        14,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "فاتورة كهربا المكتب مليون وميتين وخمسين ألف ليرة",
+    "expected": [
+      [
+        "Bills",
+        1250000.0,
+        "LBP"
+      ]
+    ],
+    "actual": [
+      [
+        "Bills",
+        1250000,
+        "LBP"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "جبت كاسة شاي بالنعنع بدولارين",
+    "expected": [
+      [
+        "Food",
+        2.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Food",
+        2,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "3 school shirts for $30 at the outlet",
+    "expected": [
+      [
+        "Shopping",
+        30.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Other",
+        30,
+        "USD"
+      ]
+    ],
+    "intent": null
+  },
+  {
+    "group": "receipt",
+    "note": "دفعت تمنطعش دولار ثمن دوا الحساسية لإمي",
+    "expected": [
+      [
+        "Health",
+        18.0,
+        "USD"
+      ]
+    ],
+    "actual": [
+      [
+        "Health",
+        18,
+        "USD"
+      ]
+    ],
+    "intent": null
+  }
+]

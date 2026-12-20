@@ -9,6 +9,22 @@ from src.violet_v3_models import purchase_segments
 
 
 class ConversationTests(unittest.TestCase):
+    def test_subject_before_payment(self):
+        self.assertEqual(extract("Streaming service took its fee yesterday")[0].model_text,
+                         "Streaming service")
+        self.assertIn("gloves", extract("Found gloves so I bought them")[0].model_text)
+        self.assertEqual(extract("Yesterday I bought bread")[0].model_text, "bread")
+
+    def test_payment_details_and_context(self):
+        for note in ("Ordered lunch and paid by card", "طلبت شاي ودفعت كاش",
+                     "They charged separately for water", "Renewed PlayStation Plus today"):
+            self.assertEqual(purchase_segments(note), [note])
+        self.check_amounts("سندويشة بمية وثلاثين", [(130, None)])
+        self.check_amounts("ركبت باص ودفعت ميتين", [(200, None)])
+        self.assertEqual(extract("Bought a rain jacket for a mountain trip")[0].model_text,
+                         "a rain jacket")
+        self.assertEqual(len(extract("اشتريت تياب ودفعت فاتورة النت")), 2)
+
     def check_amounts(self, text, expected):
         rows = extract(text)
         self.assertEqual([(p.price.value, p.price.currency) if p.price else None for p in rows], expected)

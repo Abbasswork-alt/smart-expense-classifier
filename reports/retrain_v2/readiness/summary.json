@@ -1,0 +1,434 @@
+{
+  "model": "b4965f57ae7244fe177ccdab482e2e579ff62bbe7adf1cc261898089a8a170e8",
+  "contracts": {
+    "home": [
+      200,
+      true
+    ],
+    "catalog": [
+      200,
+      true
+    ],
+    "invalid_json": [
+      400,
+      true
+    ],
+    "empty": [
+      422,
+      true
+    ],
+    "bad_mode": [
+      422,
+      true
+    ],
+    "wrong_type": [
+      422,
+      true
+    ],
+    "too_long": [
+      422,
+      true
+    ],
+    "oversized": [
+      413,
+      true
+    ],
+    "preview": [
+      200,
+      true
+    ],
+    "batch": [
+      200,
+      true
+    ],
+    "column": [
+      422,
+      true
+    ],
+    "encoding": [
+      422,
+      true
+    ]
+  },
+  "purchases": {
+    "arabic": {
+      "n": 280,
+      "correct": 241,
+      "count_ok": 280,
+      "status": {
+        "200": 280
+      }
+    },
+    "english": {
+      "n": 280,
+      "correct": 233,
+      "count_ok": 279,
+      "status": {
+        "200": 280
+      }
+    },
+    "mixed": {
+      "n": 42,
+      "correct": 40,
+      "count_ok": 41,
+      "status": {
+        "200": 42
+      }
+    },
+    "multi": {
+      "n": 16,
+      "correct": 14,
+      "count_ok": 15,
+      "status": {
+        "200": 16
+      },
+      "price_ok": 15,
+      "category_ok": 14
+    },
+    "negative": {
+      "n": 24,
+      "correct": 9,
+      "count_ok": 9,
+      "status": {
+        "200": 24
+      }
+    },
+    "price": {
+      "n": 16,
+      "correct": 9,
+      "count_ok": 14,
+      "status": {
+        "200": 16
+      },
+      "price_ok": 10,
+      "category_ok": 11
+    },
+    "typo_arabic": {
+      "n": 280,
+      "correct": 229,
+      "count_ok": 280,
+      "status": {
+        "200": 280
+      }
+    },
+    "typo_english": {
+      "n": 280,
+      "correct": 219,
+      "count_ok": 279,
+      "status": {
+        "200": 280
+      }
+    },
+    "v4": {
+      "n": 560,
+      "correct": 474,
+      "count_ok": 559,
+      "status": {
+        "200": 560
+      },
+      "review": {
+        "Needs review": 561
+      },
+      "metrics": {
+        "Bills": {
+          "precision": 0.9135802469135802,
+          "recall": 0.925,
+          "f1-score": 0.9192546583850931,
+          "support": 80.0
+        },
+        "Entertainment": {
+          "precision": 0.8533333333333334,
+          "recall": 0.8,
+          "f1-score": 0.8258064516129032,
+          "support": 80.0
+        },
+        "Food": {
+          "precision": 0.8292682926829268,
+          "recall": 0.85,
+          "f1-score": 0.8395061728395061,
+          "support": 80.0
+        },
+        "Health": {
+          "precision": 0.8809523809523809,
+          "recall": 0.925,
+          "f1-score": 0.9024390243902439,
+          "support": 80.0
+        },
+        "Other": {
+          "precision": 0.825,
+          "recall": 0.825,
+          "f1-score": 0.825,
+          "support": 80.0
+        },
+        "Shopping": {
+          "precision": 0.7721518987341772,
+          "recall": 0.7625,
+          "f1-score": 0.7672955974842768,
+          "support": 80.0
+        },
+        "Transport": {
+          "precision": 0.8589743589743589,
+          "recall": 0.8375,
+          "f1-score": 0.8481012658227848,
+          "support": 80.0
+        },
+        "micro avg": {
+          "precision": 0.8479427549194991,
+          "recall": 0.8464285714285714,
+          "f1-score": 0.8471849865951743,
+          "support": 560.0
+        },
+        "macro avg": {
+          "precision": 0.8476086445129652,
+          "recall": 0.8464285714285715,
+          "f1-score": 0.8467718815049726,
+          "support": 560.0
+        },
+        "weighted avg": {
+          "precision": 0.8476086445129654,
+          "recall": 0.8464285714285714,
+          "f1-score": 0.8467718815049725,
+          "support": 560.0
+        }
+      },
+      "warm_p95_ms": 12.67,
+      "score_ge_90": [
+        352,
+        16
+      ]
+    }
+  },
+  "multiple": {
+    "arabic": {
+      "n": 280,
+      "correct": 200,
+      "count_ok": 280,
+      "status": {
+        "200": 280
+      }
+    },
+    "english": {
+      "n": 280,
+      "correct": 152,
+      "count_ok": 279,
+      "status": {
+        "200": 280
+      }
+    },
+    "mixed": {
+      "n": 42,
+      "correct": 37,
+      "count_ok": 41,
+      "status": {
+        "200": 42
+      }
+    },
+    "multi": {
+      "n": 16,
+      "correct": 15,
+      "count_ok": 15,
+      "status": {
+        "200": 16
+      },
+      "price_ok": 15,
+      "category_ok": 15
+    },
+    "negative": {
+      "n": 24,
+      "correct": 9,
+      "count_ok": 9,
+      "status": {
+        "200": 24
+      }
+    },
+    "price": {
+      "n": 16,
+      "correct": 8,
+      "count_ok": 14,
+      "status": {
+        "200": 16
+      },
+      "price_ok": 10,
+      "category_ok": 11
+    },
+    "v4": {
+      "n": 560,
+      "correct": 352,
+      "count_ok": 559,
+      "status": {
+        "200": 560
+      },
+      "review": {
+        "Needs review": 292,
+        "Accepted": 269
+      },
+      "metrics": {
+        "Bills": {
+          "precision": 0.8852459016393442,
+          "recall": 0.675,
+          "f1-score": 0.7659574468085106,
+          "support": 80.0
+        },
+        "Entertainment": {
+          "precision": 0.8888888888888888,
+          "recall": 0.6,
+          "f1-score": 0.7164179104477612,
+          "support": 80.0
+        },
+        "Food": {
+          "precision": 0.5263157894736842,
+          "recall": 0.75,
+          "f1-score": 0.6185567010309279,
+          "support": 80.0
+        },
+        "Health": {
+          "precision": 0.8181818181818182,
+          "recall": 0.675,
+          "f1-score": 0.7397260273972602,
+          "support": 80.0
+        },
+        "Other": {
+          "precision": 0.5,
+          "recall": 0.6125,
+          "f1-score": 0.550561797752809,
+          "support": 80.0
+        },
+        "Shopping": {
+          "precision": 0.46153846153846156,
+          "recall": 0.375,
+          "f1-score": 0.41379310344827586,
+          "support": 80.0
+        },
+        "Transport": {
+          "precision": 0.5643564356435643,
+          "recall": 0.7125,
+          "f1-score": 0.6298342541436464,
+          "support": 80.0
+        },
+        "micro avg": {
+          "precision": 0.629695885509839,
+          "recall": 0.6285714285714286,
+          "f1-score": 0.6291331546023236,
+          "support": 560.0
+        },
+        "macro avg": {
+          "precision": 0.6635038993379659,
+          "recall": 0.6285714285714287,
+          "f1-score": 0.6335496058613129,
+          "support": 560.0
+        },
+        "weighted avg": {
+          "precision": 0.6635038993379658,
+          "recall": 0.6285714285714286,
+          "f1-score": 0.633549605861313,
+          "support": 560.0
+        }
+      },
+      "warm_p95_ms": 117.64,
+      "score_ge_90": [
+        60,
+        5
+      ]
+    }
+  },
+  "unified": {
+    "arabic": {
+      "n": 280,
+      "correct": 202,
+      "count_ok": 280,
+      "status": {
+        "200": 280
+      }
+    },
+    "english": {
+      "n": 280,
+      "correct": 152,
+      "count_ok": 280,
+      "status": {
+        "200": 280
+      }
+    },
+    "mixed": {
+      "n": 42,
+      "correct": 37,
+      "count_ok": 42,
+      "status": {
+        "200": 42
+      }
+    },
+    "v4": {
+      "n": 560,
+      "correct": 354,
+      "count_ok": 560,
+      "status": {
+        "200": 560
+      },
+      "review": {
+        "Needs review": 303,
+        "Accepted": 257
+      },
+      "metrics": {
+        "Bills": {
+          "precision": 0.8983050847457628,
+          "recall": 0.6625,
+          "f1-score": 0.762589928057554,
+          "support": 80.0
+        },
+        "Entertainment": {
+          "precision": 0.8823529411764706,
+          "recall": 0.5625,
+          "f1-score": 0.6870229007633588,
+          "support": 80.0
+        },
+        "Food": {
+          "precision": 0.5588235294117647,
+          "recall": 0.7125,
+          "f1-score": 0.6263736263736264,
+          "support": 80.0
+        },
+        "Health": {
+          "precision": 0.8,
+          "recall": 0.65,
+          "f1-score": 0.7172413793103448,
+          "support": 80.0
+        },
+        "Other": {
+          "precision": 0.5473684210526316,
+          "recall": 0.65,
+          "f1-score": 0.5942857142857143,
+          "support": 80.0
+        },
+        "Shopping": {
+          "precision": 0.42857142857142855,
+          "recall": 0.45,
+          "f1-score": 0.43902439024390244,
+          "support": 80.0
+        },
+        "Transport": {
+          "precision": 0.5673076923076923,
+          "recall": 0.7375,
+          "f1-score": 0.6413043478260869,
+          "support": 80.0
+        },
+        "accuracy": 0.6321428571428571,
+        "macro avg": {
+          "precision": 0.668961299609393,
+          "recall": 0.6321428571428571,
+          "f1-score": 0.6382631838372268,
+          "support": 560.0
+        },
+        "weighted avg": {
+          "precision": 0.668961299609393,
+          "recall": 0.6321428571428571,
+          "f1-score": 0.6382631838372267,
+          "support": 560.0
+        }
+      },
+      "warm_p95_ms": 21.96,
+      "score_ge_90": [
+        50,
+        5
+      ]
+    }
+  }
+}

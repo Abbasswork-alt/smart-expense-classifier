@@ -1,0 +1,48 @@
+{
+  "test": "3888ebd60f9e8d06ad9aaa33ab62c6579abe5d08682fc8fe10dbd40c27e63425",
+  "checkpoint": "b4965f57ae7244fe177ccdab482e2e579ff62bbe7adf1cc261898089a8a170e8",
+  "checked": {
+    "train_english.csv": 1040000,
+    "validation_english.csv": 130000,
+    "train_arabic.csv": 1040000,
+    "validation_arabic.csv": 130000,
+    "train_mixed.csv": 1040000,
+    "validation_mixed.csv": 130000,
+    "generated purchases": 10116,
+    "domain.json": 84,
+    "descriptions.json": 112,
+    "contrast.txt": 154,
+    "lebanese.txt": 70,
+    "novel.txt": 164
+  },
+  "groups": {
+    "negative": {
+      "n": 28,
+      "count": 26,
+      "categories": 26,
+      "money": 26,
+      "exact": 26
+    },
+    "single": {
+      "n": 42,
+      "count": 42,
+      "categories": 37,
+      "money": 42,
+      "exact": 37
+    },
+    "multi": {
+      "n": 12,
+      "count": 12,
+      "categories": 11,
+      "money": 12,
+      "exact": 11
+    },
+    "receipt": {
+      "n": 18,
+      "count": 18,
+      "categories": 16,
+      "money": 18,
+      "exact": 16
+    }
+  }
+}

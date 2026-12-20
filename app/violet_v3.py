@@ -12,7 +12,7 @@ from starlette.routing import Mount, Route
 from starlette.staticfiles import StaticFiles
 
 from src.unified_review import classify_csv, read_csv
-from src.violet_v3_models import analyze, metadata
+from src.violet_v3_models import analyze, metadata, purchase_csv_decisions
 
 
 WEB = Path(__file__).resolve().parent / "violet_v3_web"
@@ -55,7 +55,7 @@ async def classify_note(request: Request):
         return error("Send a JSON object with a description and mode.", 400)
     if not isinstance(body, dict):
         return error("Send a JSON object with a description and mode.", 400)
-    mode = body.get("mode", "unified")
+    mode = body.get("mode", "purchases")
     try:
         async with inference_slot:
             result = await run_in_threadpool(analyze, body.get("description"), mode)
@@ -66,7 +66,7 @@ async def classify_note(request: Request):
     return JSONResponse(result)
 
 
-def process_batch(raw, preview_only, column_value):
+def process_batch(raw, preview_only, column_value, mode="purchases"):
     header, rows = read_csv(raw)
     if preview_only:
         return {"header": header, "rows": rows[:50], "row_count": len(rows)}
@@ -76,7 +76,10 @@ def process_batch(raw, preview_only, column_value):
         raise ValueError("Select a description column.") from None
     if not 0 <= column < len(header):
         raise ValueError("Choose a description column from the uploaded CSV.")
-    payload, names, preview = classify_csv(header, rows, column)
+    if mode not in ("purchases", "unified"):
+        raise ValueError("Choose purchases or unified for CSV analysis.")
+    payload, names, preview = classify_csv(header, rows, column,
+        predictor=purchase_csv_decisions if mode=="purchases" else None)
     return {"header": names, "rows": preview, "row_count": len(rows), "csv": payload.decode("utf-8")}
 
 
@@ -87,13 +90,13 @@ async def batch(request):
     try:
         async with inference_slot:
             result = await run_in_threadpool(process_batch, raw, request.url.path.endswith("/preview"),
-                                             request.query_params.get("column"))
+                                             request.query_params.get("column"), request.query_params.get("mode","purchases"))
     except UnicodeDecodeError:
         return error("Save the CSV as UTF-8 and upload it again.", 422)
     except (csv.Error, ValueError) as exc:
         return error(str(exc), 422)
     except (FileNotFoundError, ImportError):
-        return error("The Unified model or review policy is unavailable.", 503)
+        return error("The selected model or review policy is unavailable.", 503)
     return JSONResponse(result)
 
 
