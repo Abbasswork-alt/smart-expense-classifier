@@ -1,0 +1,15 @@
+{"id":1,"language":"en","note":"I bought earplugs for $7 before the gig; entry to the gig was another $18.","expected":[["Shopping",7,"USD"],["Entertainment",18,"USD"]]}
+{"id":2,"language":"en","note":"The lab quoted $40 for the test, but I only paid $28 after the discount.","expected":[["Health",28,"USD"]]}
+{"id":3,"language":"en","note":"My flatmate covered the snacks; I paid $9 for parking outside the arcade.","expected":[["Transport",9,"USD"]]}
+{"id":4,"language":"en","note":"Three falafel wraps at $4 each for our table, and the mint tea was on the house.","expected":[["Food",12,"USD"]]}
+{"id":5,"language":"en","note":"The cinema refunded my booking. I'll buy new seats on Friday.","expected":[]}
+{"id":6,"language":"ar","note":"دفعت ٤٥٠ ألف ليرة حق شاحن للموبايل، وبعدين عبّيت الخط بـ ٥ دولار.","expected":[["Shopping",450000,"LBP"],["Bills",5,"USD"]]}
+{"id":7,"language":"ar","note":"حسبلي الصيدلي الدوا بـ ١٨ دولار، بس بعد الحسم دفعت ١٤ دولار.","expected":[["Health",14,"USD"]]}
+{"id":8,"language":"ar","note":"أخدت سرفيس عالمسرح بـ ١٥٠ ألف ليرة، والدخلة كانت ببلاش.","expected":[["Transport",150000,"LBP"]]}
+{"id":9,"language":"ar","note":"أخدت تلات مناقيش للبيت، الوحدة بـ ٨٠ ألف ليرة.","expected":[["Food",240000,"LBP"]]}
+{"id":10,"language":"ar","note":"سألت قديش حق السماعات وقالولي ٢٥ دولار، تركتن بالمحل وما اشتريتن.","expected":[]}
+{"id":11,"language":"mixed","note":"اشتريت keyboard بـ 22 دولار من محل حدّ السينما، والـ movie ticket كانت هدية.","expected":[["Shopping",22,"USD"]]}
+{"id":12,"language":"mixed","note":"Paid $11 for my mobile data، وبعدها دفعت ٢٠٠ ألف ليرة عالتاكسي.","expected":[["Bills",11,"USD"],["Transport",200000,"LBP"]]}
+{"id":13,"language":"mixed","note":"The escape room كان بـ 60 دولار للمجموعة، حصتي اللي دفعتها كانت 15 دولار.","expected":[["Entertainment",15,"USD"]]}
+{"id":14,"language":"mixed","note":"عملت blood test بـ ١٢ دولار وبطريقي أخدت iced coffee بـ ٣ دولار.","expected":[["Health",12,"USD"],["Food",3,"USD"]]}
+{"id":15,"language":"mixed","note":"كان عندي reservation للـ bowling بس cancelled before paying، ما انسحب شي.","expected":[]}

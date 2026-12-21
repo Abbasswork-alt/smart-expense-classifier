@@ -1,0 +1,488 @@
+[
+  {
+    "language": "en",
+    "expected_paid": [
+      [
+        "Food",
+        12,
+        "USD"
+      ]
+    ],
+    "variants": {
+      "paid": {
+        "note": "Three falafel wraps at $4 each for our table.",
+        "rows": [
+          [
+            "Food",
+            null,
+            null
+          ]
+        ],
+        "model_texts": [
+          "Three falafel wraps at each for our table"
+        ],
+        "clause_trace": [
+          {
+            "clause": "Three falafel wraps at $4 each for our table.",
+            "intent": null,
+            "retained": "Three falafel wraps at $4 each for our table."
+          }
+        ]
+      },
+      "natural": {
+        "note": "Three falafel wraps at $4 each for our table, and the mint tea was on the house.",
+        "rows": [],
+        "model_texts": [],
+        "clause_trace": [
+          {
+            "clause": "Three falafel wraps at $4 each for our table, and the mint tea was on the house.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      },
+      "semicolon": {
+        "note": "Three falafel wraps at $4 each for our table; the mint tea was on the house.",
+        "rows": [
+          [
+            "Food",
+            null,
+            null
+          ]
+        ],
+        "model_texts": [
+          "Three falafel wraps at each for our table"
+        ],
+        "clause_trace": [
+          {
+            "clause": "Three falafel wraps at $4 each for our table",
+            "intent": null,
+            "retained": "Three falafel wraps at $4 each for our table"
+          },
+          {
+            "clause": "the mint tea was on the house.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      },
+      "free": {
+        "note": "the mint tea was on the house.",
+        "rows": [],
+        "model_texts": [],
+        "clause_trace": [
+          {
+            "clause": "the mint tea was on the house.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      }
+    }
+  },
+  {
+    "language": "ar",
+    "expected_paid": [
+      [
+        "Transport",
+        150000,
+        "LBP"
+      ]
+    ],
+    "variants": {
+      "paid": {
+        "note": "أخدت سرفيس عالمسرح بـ ١٥٠ ألف ليرة.",
+        "rows": [
+          [
+            "Transport",
+            150000,
+            "LBP"
+          ]
+        ],
+        "model_texts": [
+          "سرفيس عالمسرح"
+        ],
+        "clause_trace": [
+          {
+            "clause": "اخدت سرفيس عالمسرح بـ 150 الف ليرة.",
+            "intent": null,
+            "retained": "اخدت سرفيس عالمسرح بـ 150 الف ليرة."
+          }
+        ]
+      },
+      "natural": {
+        "note": "أخدت سرفيس عالمسرح بـ ١٥٠ ألف ليرة، والدخلة كانت ببلاش.",
+        "rows": [],
+        "model_texts": [],
+        "clause_trace": [
+          {
+            "clause": "اخدت سرفيس عالمسرح بـ 150 الف ليرة, والدخلة كانت ببلاش.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      },
+      "semicolon": {
+        "note": "أخدت سرفيس عالمسرح بـ ١٥٠ ألف ليرة; الدخلة كانت ببلاش.",
+        "rows": [
+          [
+            "Transport",
+            150000,
+            "LBP"
+          ]
+        ],
+        "model_texts": [
+          "سرفيس عالمسرح"
+        ],
+        "clause_trace": [
+          {
+            "clause": "اخدت سرفيس عالمسرح بـ 150 الف ليرة",
+            "intent": null,
+            "retained": "اخدت سرفيس عالمسرح بـ 150 الف ليرة"
+          },
+          {
+            "clause": "الدخلة كانت ببلاش.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      },
+      "free": {
+        "note": "الدخلة كانت ببلاش.",
+        "rows": [],
+        "model_texts": [],
+        "clause_trace": [
+          {
+            "clause": "الدخلة كانت ببلاش.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      }
+    }
+  },
+  {
+    "language": "en",
+    "expected_paid": [
+      [
+        "Transport",
+        8,
+        "USD"
+      ]
+    ],
+    "variants": {
+      "paid": {
+        "note": "I paid $8 for parking.",
+        "rows": [
+          [
+            "Transport",
+            8,
+            "USD"
+          ]
+        ],
+        "model_texts": [
+          "parking"
+        ],
+        "clause_trace": [
+          {
+            "clause": "I paid $8 for parking.",
+            "intent": null,
+            "retained": "I paid $8 for parking."
+          }
+        ]
+      },
+      "natural": {
+        "note": "I paid $8 for parking and the shuttle was free.",
+        "rows": [],
+        "model_texts": [],
+        "clause_trace": [
+          {
+            "clause": "I paid $8 for parking and the shuttle was free.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      },
+      "semicolon": {
+        "note": "I paid $8 for parking; the shuttle was free.",
+        "rows": [
+          [
+            "Transport",
+            8,
+            "USD"
+          ]
+        ],
+        "model_texts": [
+          "parking"
+        ],
+        "clause_trace": [
+          {
+            "clause": "I paid $8 for parking",
+            "intent": null,
+            "retained": "I paid $8 for parking"
+          },
+          {
+            "clause": "the shuttle was free.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      },
+      "free": {
+        "note": "the shuttle was free.",
+        "rows": [],
+        "model_texts": [],
+        "clause_trace": [
+          {
+            "clause": "the shuttle was free.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      }
+    }
+  },
+  {
+    "language": "ar",
+    "expected_paid": [
+      [
+        "Food",
+        6,
+        "USD"
+      ]
+    ],
+    "variants": {
+      "paid": {
+        "note": "دفعت ٦ دولار عالقهوة.",
+        "rows": [
+          [
+            "Food",
+            6,
+            "USD"
+          ]
+        ],
+        "model_texts": [
+          "coffee"
+        ],
+        "clause_trace": [
+          {
+            "clause": "دفعت 6 دولار عالقهوة.",
+            "intent": null,
+            "retained": "دفعت 6 دولار عالقهوة."
+          }
+        ]
+      },
+      "natural": {
+        "note": "دفعت ٦ دولار عالقهوة والمي كانت ببلاش.",
+        "rows": [],
+        "model_texts": [],
+        "clause_trace": [
+          {
+            "clause": "دفعت 6 دولار عالقهوة والمي كانت ببلاش.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      },
+      "semicolon": {
+        "note": "دفعت ٦ دولار عالقهوة; المي كانت ببلاش.",
+        "rows": [
+          [
+            "Food",
+            6,
+            "USD"
+          ]
+        ],
+        "model_texts": [
+          "coffee"
+        ],
+        "clause_trace": [
+          {
+            "clause": "دفعت 6 دولار عالقهوة",
+            "intent": null,
+            "retained": "دفعت 6 دولار عالقهوة"
+          },
+          {
+            "clause": "المي كانت ببلاش.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      },
+      "free": {
+        "note": "المي كانت ببلاش.",
+        "rows": [],
+        "model_texts": [],
+        "clause_trace": [
+          {
+            "clause": "المي كانت ببلاش.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      }
+    }
+  },
+  {
+    "language": "mixed",
+    "expected_paid": [
+      [
+        "Transport",
+        9,
+        "USD"
+      ]
+    ],
+    "variants": {
+      "paid": {
+        "note": "دفعت 9 دولار عالـ taxi.",
+        "rows": [
+          [
+            "Transport",
+            9,
+            "USD"
+          ]
+        ],
+        "model_texts": [
+          "taxi"
+        ],
+        "clause_trace": [
+          {
+            "clause": "دفعت 9 دولار عالـ taxi.",
+            "intent": null,
+            "retained": "دفعت 9 دولار عالـ taxi."
+          }
+        ]
+      },
+      "natural": {
+        "note": "دفعت 9 دولار عالـ taxi and the return shuttle was free.",
+        "rows": [],
+        "model_texts": [],
+        "clause_trace": [
+          {
+            "clause": "دفعت 9 دولار عالـ taxi and the return shuttle was free.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      },
+      "semicolon": {
+        "note": "دفعت 9 دولار عالـ taxi; the return shuttle was free.",
+        "rows": [
+          [
+            "Transport",
+            9,
+            "USD"
+          ]
+        ],
+        "model_texts": [
+          "taxi"
+        ],
+        "clause_trace": [
+          {
+            "clause": "دفعت 9 دولار عالـ taxi",
+            "intent": null,
+            "retained": "دفعت 9 دولار عالـ taxi"
+          },
+          {
+            "clause": "the return shuttle was free.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      },
+      "free": {
+        "note": "the return shuttle was free.",
+        "rows": [],
+        "model_texts": [],
+        "clause_trace": [
+          {
+            "clause": "the return shuttle was free.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      }
+    }
+  },
+  {
+    "language": "mixed",
+    "expected_paid": [
+      [
+        "Bills",
+        14,
+        "USD"
+      ]
+    ],
+    "variants": {
+      "paid": {
+        "note": "I paid $14 for my phone plan.",
+        "rows": [
+          [
+            "Bills",
+            14,
+            "USD"
+          ]
+        ],
+        "model_texts": [
+          "my phone plan"
+        ],
+        "clause_trace": [
+          {
+            "clause": "I paid $14 for my phone plan.",
+            "intent": null,
+            "retained": "I paid $14 for my phone plan."
+          }
+        ]
+      },
+      "natural": {
+        "note": "I paid $14 for my phone plan، والتركيب كان ببلاش.",
+        "rows": [],
+        "model_texts": [],
+        "clause_trace": [
+          {
+            "clause": "I paid $14 for my phone plan, والتركيب كان ببلاش.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      },
+      "semicolon": {
+        "note": "I paid $14 for my phone plan; التركيب كان ببلاش.",
+        "rows": [
+          [
+            "Bills",
+            14,
+            "USD"
+          ]
+        ],
+        "model_texts": [
+          "my phone plan"
+        ],
+        "clause_trace": [
+          {
+            "clause": "I paid $14 for my phone plan",
+            "intent": null,
+            "retained": "I paid $14 for my phone plan"
+          },
+          {
+            "clause": "التركيب كان ببلاش.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      },
+      "free": {
+        "note": "التركيب كان ببلاش.",
+        "rows": [],
+        "model_texts": [],
+        "clause_trace": [
+          {
+            "clause": "التركيب كان ببلاش.",
+            "intent": "no_spend",
+            "retained": ""
+          }
+        ]
+      }
+    }
+  }
+]

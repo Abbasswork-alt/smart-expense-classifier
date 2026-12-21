@@ -1,0 +1,27 @@
+Shopping|silicone_lid|A silicone lid for my soup pot|جبت غطا سيليكون للطنجرة|اشتريت silicone lid لطنجرة الشوربة
+Shopping|reflective_vest|Bought a reflective vest for cycling|اشتريت جيليه عاكس ضو للبسكليت|دفعت حق reflective vest للدراجة
+Shopping|lens_cloth|Bought a cloth for cleaning my camera lens|فوطة ناعمة لمسح عدسة الكاميرا|جبت lens cloth من حد المسرح
+Shopping|plant_pot|Bought a clay planter at the garden show|اشتريت أصيص فخار بالمعرض|دفعت حق clay pot للشتلة
+Shopping|laundry_pegs|New clothes pegs from the corner grocery|ملاقط غسيل من عند السمان|جبت clothes pegs من الدكان
+Shopping|foam_roller|A foam roller from the sports counter|رول فوم للتمارين بالبيت|اشتريت foam roller من النادي
+Shopping|doorstop|Paid for a rubber doorstop for the kitchen door|اشتريت قطعة مطاط تثبت باب المطبخ|دفعت حق doorstop للمطبخ
+Shopping|stitch_markers|Bought knitting stitch markers at the craft fair|جبت علامات للقطب وأنا عم حيك|اشتريت stitch markers بمعرض الأشغال
+Shopping|shower_caddy|A rack to keep soap in the shower|رف للصابون جوّا الدوش|جبت shower rack من المحل
+Entertainment|shadow_play|Paid admission to a shadow puppet play|دفعت دخلة لمسرحية خيال الظل|حجزت seat لمسرحية خيال الظل
+Entertainment|stargazing|Paid to join the observatory's stargazing night|دخلة سهرة رصد نجوم بالمرصد|دفعت entry لليلة رصد النجوم
+Entertainment|soundwalk|Ticket for a guided sound walk at the festival|دفعت لأشارك بجولة الأصوات بالمهرجان|حجزت sound walk بالمهرجان
+Entertainment|lantern_parade|Bought spectator admission for the lantern parade|قصيت بطاقة تفرّج عموكب الفوانيس|دفعت entry لموكب الفوانيس
+Entertainment|boardgame_night|Table fee for board game night at the bakery|دفعت قعدة ألعاب طاولة بالفرن|حجزت board game night بالفرن
+Entertainment|drum_circle|Entry to the drum circle by the market|دفعت كرمال شارك بحلقة إيقاع حد السوق|دفعت entry للـ drum circle
+Entertainment|light_installation|Paid to see the light installation in the old station|دفعت فوت ععرض الأضواء بالمحطة القديمة|جبت pass لعرض الأضواء بالمحطة
+Entertainment|virtual_maze|Admission to the virtual maze at the shopping centre|دفعت لدخول متاهة افتراضية بالمول|حجزت virtual maze بالمول
+Entertainment|silent_disco|Entry for a silent disco inside the skating rink|دخلة حفلة سماعات بصالة التزلج|دفعت للـ silent disco بالصالة
+Food|mulberry|Fresh mulberry juice outside the theatre|عصير توت طازة حد المسرح|جبت mulberry juice من جنب المسرح
+Food|roasted_corn|Bought roasted corn at the craft fair|اشتريت عرنوس مشوي من المعرض|دفعت حق grilled corn بالمعرض
+Food|rice_pudding|Rice pudding to eat on the bus|جبت رز بحليب آكلو بالباص|جبت rice pudding للطريق
+Transport|water_taxi|Water taxi fare to the night market|أجرة تكسي بحري لسوق الليل|دفعت water taxi لسوق الليل
+Other|key_cut|Paid a locksmith to cut a copy of my key|دفعت للحداد ينسخلي مفتاحي|دفعت key cutting عند الحداد
+Health|orthotic_adjustment|Paid the orthotist to adjust the brace for my ankle|دفعت للأخصائي يضبّط دعامة كاحلي|حاسبت عالـ ankle brace adjustment بالعيادة
+Health|patch_test|Paid the dermatologist to do an allergy patch test|دفعت عند طبيبة الجلد لفحص الحساسية باللصقات|عملت patch test للحساسية عند دكتورة الجلد
+Bills|watch_line|Paid the cellular plan for my smartwatch|سدّدت اشتراك خط ساعتي الذكية|دفعت cellular plan تبع ساعتي
+Bills|static_ip|My internet provider charged its monthly fee for a fixed IP address|دفعت الزيادة الشهرية لشركة النت كرمال عنوان آي بي ثابت|دفعت monthly static IP fee لشركة النت

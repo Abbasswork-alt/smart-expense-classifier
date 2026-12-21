@@ -1,0 +1,112 @@
+{
+  "hashes": {
+    "models\\retrain_v2\\purchases.joblib": "b4965f57ae7244fe177ccdab482e2e579ff62bbe7adf1cc261898089a8a170e8",
+    "models\\pe_item_pilot\\purchases.joblib": "061ffccf3781b8102c849c5b3bf486a16b9d6ff97d8c80eec93c591e8be61391",
+    "data\\pe_item_pilot\\train.txt": "c94ede31a957093c5e533a6acc5105d228c5d9d7617c8cdf906515027fe4ef18",
+    "data\\pe_item_pilot\\development.txt": "bd8b9fc992ab70851f2dcd3b16958de0577eacac9c81f98ba9ff90f687ec4598"
+  },
+  "train_notes": 81,
+  "train_families": 27,
+  "near_matches": [
+    [
+      "دفعت حق doorstop للمطبخ",
+      "دفعت حق مروحة أرضية للمطبخ",
+      0.571
+    ]
+  ],
+  "scores": {
+    "development": {
+      "n": 48,
+      "baseline": 42,
+      "candidate": 42,
+      "gains": 0,
+      "losses": 0,
+      "baseline_f1": 0.8771561771561772,
+      "candidate_f1": 0.8771561771561772
+    },
+    "en": {
+      "n": 16,
+      "baseline": 14,
+      "candidate": 14,
+      "gains": 0,
+      "losses": 0
+    },
+    "ar": {
+      "n": 16,
+      "baseline": 15,
+      "candidate": 15,
+      "gains": 0,
+      "losses": 0
+    },
+    "mixed": {
+      "n": 16,
+      "baseline": 13,
+      "candidate": 13,
+      "gains": 0,
+      "losses": 0
+    },
+    "Bills": {
+      "n": 6,
+      "baseline": 6,
+      "candidate": 6,
+      "gains": 0,
+      "losses": 0
+    },
+    "Entertainment": {
+      "n": 9,
+      "baseline": 9,
+      "candidate": 9,
+      "gains": 0,
+      "losses": 0
+    },
+    "Food": {
+      "n": 6,
+      "baseline": 6,
+      "candidate": 6,
+      "gains": 0,
+      "losses": 0
+    },
+    "Health": {
+      "n": 6,
+      "baseline": 6,
+      "candidate": 6,
+      "gains": 0,
+      "losses": 0
+    },
+    "Other": {
+      "n": 6,
+      "baseline": 4,
+      "candidate": 4,
+      "gains": 0,
+      "losses": 0
+    },
+    "Shopping": {
+      "n": 9,
+      "baseline": 5,
+      "candidate": 5,
+      "gains": 0,
+      "losses": 0
+    },
+    "Transport": {
+      "n": 6,
+      "baseline": 6,
+      "candidate": 6,
+      "gains": 0,
+      "losses": 0
+    },
+    "v4": {
+      "n": 560,
+      "baseline": 475,
+      "candidate": 477,
+      "gains": 2,
+      "losses": 0
+    },
+    "complete": {
+      "n": 124,
+      "baseline": 115,
+      "candidate": 115,
+      "gains": 0,
+      "losses": 0
+    }
+  }
+}

@@ -1,0 +1,86 @@
+﻿id,language,expected,predicted,note,model_text,raw_note_prediction,reviewed_span,span_prediction,primary_cause
+4-en,en,Entertainment,Other,I spent $16 at the batting cages with the boys,at the batting cages with the boys,Other,batting cages,Other,Weak item classification
+8-en,en,Entertainment,Other,Paid at the door for an improv show,at the door for an improv show,Other,improv show,Entertainment,Misleading surrounding wording
+10-en,en,Entertainment,Food,Paid to watch the cup final from the stands,to watch the cup final from the stands,Food,watch the cup final,Food,Weak item classification
+11-en,en,Entertainment,Other,I rented a cartoon for the little ones on TV,I rented a cartoon for the little ones on TV,Other,rented a cartoon,Other,Weak item classification
+13-en,en,Entertainment,Food,Took my godson to the zoo on his birthday,my godson to the zoo on his birthday,Food,zoo,Entertainment,Misleading surrounding wording
+23-en,en,Entertainment,Other,I paid for the haunted house at the fair,the haunted house at the fair,Other,haunted house at the fair,Other,Weak item classification
+24-en,en,Entertainment,Food,Bought my avatar a second outfit with real money,my avatar a second outfit with real money,Food,my avatar a second outfit,Food,Weak item classification
+26-en,en,Entertainment,Shopping,We saw a new thriller at the multiplex for $14,We saw a new thriller at the multiplex,Shopping,thriller at the multiplex,Entertainment,Misleading surrounding wording
+28-en,en,Entertainment,Other,Paid to enter the old fort while sightseeing,to enter the old fort while sightseeing,Other,enter the old fort,Entertainment,Misleading surrounding wording
+28-ar,ar,Entertainment,Transport,دفعت رسم زيارة القلعة القديمة بالسياحة,رسم زيارة القلعة القديمة بالسياحة,Transport,زيارة القلعة القديمة,Health,Weak item classification
+29-ar,ar,Entertainment,Transport,مقعد أول صف لحفلة الأوبرا,مقعد أول صف لحفلة الأوبرا,Transport,لحفلة الأوبرا,Entertainment,Misleading surrounding wording
+35-ar,ar,Entertainment,Transport,دفعت رسم مشاركة بسهرة أسئلة وأجوبة,رسم مشاركة بسهرة أسئلة وأجوبة,Transport,بسهرة أسئلة وأجوبة,Shopping,Weak item classification
+36-ar,ar,Entertainment,Transport,لحقت تذكرة لنص نهائي الكرة الطائرة,لحقت تذكرة لنص نهائي الكرة الطائرة,Transport,تذكرة لنص نهائي الكرة الطائرة,Transport,Weak item classification
+38-en,en,Entertainment,Transport,We paid for the Ferris wheel by the waterfront,the Ferris wheel by the waterfront,Transport,Ferris wheel,Other,Weak item classification
+38-ar,ar,Entertainment,Transport,دفعنا نركب الدولاب عالواجهة البحرية,نركب الدولاب عالواجهة البحرية,Transport,نركب الدولاب,Other,Weak item classification
+39-ar,ar,Entertainment,Other,حصتي من الباينتبول الأحد الصبح,حصتي من الباينتبول الأحد الصبح,Other,الباينتبول,Entertainment,Misleading surrounding wording
+44-en,en,Health,Food,A tube of eczema cream for my daughter,A tube of eczema cream for my daughter,Food,eczema cream,Food,Weak item classification
+44-ar,ar,Health,Shopping,تيوب كريم للإكزيما لبنتي,تيوب كريم للإكزيما لبنتي,Shopping,كريم للإكزيما,Shopping,Weak item classification
+55-ar,ar,Health,Shopping,طعّمت ابني ضد الحصبة بخمسة وعشرين دولار,طعّمت ابني ضد الحصبة,Shopping,طعّمت ابني ضد الحصبة,Shopping,Weak item classification
+60-en,en,Health,Food,A packet of throat lozenges on my way to work,A packet of throat lozenges on my way to work,Food,throat lozenges,Health,Misleading surrounding wording
+74-ar,ar,Health,Shopping,جبت جرابات ضغط من محل المعدات الطبية,جرابات ضغط من محل المعدات الطبية,Shopping,جرابات ضغط,Shopping,Weak item classification
+81-ar,ar,Health,Shopping,اشتريت ميزان حرارة للبيبي من الصيدلية,ميزان حرارة للبيبي من الصيدلية,Shopping,ميزان حرارة,Shopping,Weak item classification
+84-en,en,Food,Entertainment,Picked up a round of manakish for the builders,Picked up a round of manakish for the builders,Entertainment,manakish,Food,Misleading surrounding wording
+88-ar,ar,Food,Shopping,دفعت سبعة دولار حق أناناسة من العرباية,أناناسة من العرباية,Shopping,أناناسة,Food,Misleading surrounding wording
+89-ar,ar,Food,Shopping,علبة أكياس شاي لأوضة الموظفين,علبة أكياس شاي لأوضة الموظفين,Shopping,أكياس شاي,Shopping,Weak item classification
+94-ar,ar,Food,Entertainment,درزن علب غازية لنحضر الماتش,درزن علب غازية لنحضر الماتش,Entertainment,علب غازية,Shopping,Weak item classification
+96-en,en,Food,Shopping,The set lunch at the hotel ran to $24,The set lunch at the hotel ran to,Shopping,set lunch,Shopping,Weak item classification
+100-en,en,Food,Health,Treated my daughter to waffles after the dentist,Treated my daughter to waffles after the dentist,Health,waffles,Food,Misleading surrounding wording
+100-ar,ar,Food,Health,عزمت بنتي عوافل بعد طبيب السنان,عزمت بنتي عوافل بعد طبيب السنان,Health,عوافل,Food,Misleading surrounding wording
+104-ar,ar,Food,Shopping,اشتريت علبة كورن فليكس الكبيرة عالعرض,علبة كورن فليكس الكبيرة عالعرض,Entertainment,كورن فليكس,Entertainment,Weak item classification
+108-en,en,Food,Shopping,A small tray of stuffed grape leaves for mum,A small tray of stuffed grape leaves for mum,Shopping,stuffed grape leaves,Shopping,Weak item classification
+108-ar,ar,Food,Shopping,صينية ورق عنب صغيرة لإمي,صينية ورق عنب صغيرة لإمي,Shopping,ورق عنب,Shopping,Weak item classification
+119-ar,ar,Food,Transport,تعشيت رامن بحري بالمدينة,تعشيت رامن بحري بالمدينة,Transport,رامن بحري,Transport,Weak item classification
+120-ar,ar,Food,Shopping,بطيخة كبيرة لنهار البحر,بطيخة كبيرة لنهار البحر,Shopping,بطيخة,Food,Misleading surrounding wording
+125-ar,ar,Shopping,Food,خربت الشنطة فاشتريت وحدة صغيرة ع دواليب,خربت الشنطة فاشتريت وحدة صغيرة ع دواليب,Food,الشنطة,Other,Weak item classification
+128-ar,ar,Shopping,Other,أخدت ست مجات من الأوتلت,ست مجات من الأوتلت,Other,مجات,Bills,Weak item classification
+129-ar,ar,Shopping,Other,وصل المكتب الجديد حقو خمسة وستين دولار,وصل المكتب الجديد حقو,Bills,المكتب الجديد,Other,Weak item classification
+131-ar,ar,Shopping,Food,قنينة بلسم للشعر من السوبرماركت,قنينة بلسم للشعر من السوبرماركت,Food,بلسم للشعر,Shopping,Misleading surrounding wording
+132-en,en,Shopping,Entertainment,Picked up a spare volleyball for practice,Picked up a spare volleyball for practice,Entertainment,spare volleyball,Entertainment,Weak item classification
+136-en,en,Shopping,Entertainment,Got a narrow bookcase for the hall,a narrow bookcase for the hall,Entertainment,bookcase,Shopping,Misleading surrounding wording
+140-ar,ar,Shopping,Health,لقيت سبردين ع قياسي بسوق السبت وشريتو,لقيت سبردين ع قياسي بسوق السبت وشريتو,Health,سبردين,Shopping,Misleading surrounding wording
+143-ar,ar,Shopping,Health,جبت كرت معايدة من المكتبة,كرت معايدة من المكتبة,Health,كرت معايدة,Health,Weak item classification
+145-ar,ar,Shopping,Food,دفعت لقنينة مي معدن للمشي بالجبل,لقنينة مي معدن للمشي بالجبل,Food,قنينة مي معدن,Food,Ambiguous label
+146-en,en,Shopping,Entertainment,Bought a rain poncho before the outdoor concert,a rain poncho before the outdoor concert,Entertainment,rain poncho,Shopping,Misleading surrounding wording
+148-en,en,Shopping,Food,A pack of plain white undershirts,A pack of plain white undershirts,Food,plain white undershirts,Food,Weak item classification
+148-ar,ar,Shopping,Food,باكيت فانيلات بيض سادة,باكيت فانيلات بيض سادة,Food,فانيلات بيض,Food,Weak item classification
+151-en,en,Shopping,Bills,I paid for an electric razor at duty free,an electric razor at duty free,Bills,electric razor,Bills,Weak item classification
+152-en,en,Shopping,Food,Picked up some fabric softener after lunch,Picked up some fabric softener after lunch,Food,fabric softener,Shopping,Misleading surrounding wording
+156-en,en,Shopping,Other,A folding stool to take fishing,A folding stool to take fishing,Other,folding stool,Other,Weak item classification
+158-ar,ar,Shopping,Food,جبت جاط كبير لعجن الكاتو,جاط كبير لعجن الكاتو,Food,جاط كبير,Shopping,Misleading surrounding wording
+159-ar,ar,Shopping,Transport,اشتريت لعبة قطار من محل الهدايا بالمحطة,لعبة قطار من محل الهدايا بالمحطة,Transport,لعبة قطار,Entertainment,Weak item classification
+161-en,en,Shopping,Bills,Ordered a clip on microphone for calls,a clip on microphone for calls,Bills,clip on microphone,Shopping,Misleading surrounding wording
+164-en,en,Shopping,Food,Picked up a pair of gold hoops for my birthday,Picked up a pair of gold hoops for my birthday,Food,pair of gold hoops,Shopping,Misleading surrounding wording
+166-ar,ar,Transport,Bills,الفان المشترك عالتلج كلفني سبعة دولار,الفان المشترك عالتلج كلفني,Transport,الفان المشترك,Bills,Weak item classification
+169-ar,ar,Transport,Entertainment,عبيت بيك أب مازوت قبل الفجر,بيك أب مازوت قبل الفجر,Entertainment,مازوت,Transport,Misleading surrounding wording
+175-en,en,Transport,Health,I paid the meter opposite the pharmacy,the meter opposite the pharmacy,Health,meter,Bills,Weak item classification
+179-en,en,Transport,Shopping,The airport bus took cash only so I paid in notes,cash only so I paid in notes,Shopping,airport bus,Transport,Lost purchase wording
+180-en,en,Transport,Other,My share of the cab to our dinner reservation,the cab to our dinner reservation,Other,cab,Transport,Misleading surrounding wording
+182-en,en,Transport,Health,Parking for my dentist visit came to $3,Parking for my dentist visit came to,Health,Parking,Transport,Misleading surrounding wording
+182-ar,ar,Transport,Health,موقف السيارة وقت معاينة الأسنان بتلاتة دولار,موقف السيارة وقت معاينة الأسنان,Health,موقف السيارة,Transport,Misleading surrounding wording
+183-ar,ar,Transport,Entertainment,دفعت لسواق يجيب أهلي من صالة الوصول,لسواق يجيب أهلي من صالة الوصول,Entertainment,لسواق يجيب أهلي,Transport,Misleading surrounding wording
+186-en,en,Transport,Other,Rideshare back to campus after my shift,Rideshare back to campus after my shift,Other,Rideshare,Transport,Misleading surrounding wording
+193-en,en,Transport,Entertainment,Bought two subway rides to visit the museum,two subway rides to visit the museum,Entertainment,subway rides,Transport,Misleading surrounding wording
+195-en,en,Transport,Other,Paid the valet with change outside the wedding hall,the valet with change outside the wedding hall,Other,valet,Transport,Misleading surrounding wording
+204-en,en,Transport,Bills,I booked a connecting flight through Istanbul,a connecting flight through Istanbul,Transport,connecting flight,Bills,Weak item classification
+205-en,en,Transport,Health,Paid the taxi by card on the way to buy medicine,the taxi by card on the way to buy medicine,Health,taxi,Transport,Misleading surrounding wording
+208-en,en,Bills,Entertainment,Added two gigs to my phone before a video call,Added two gigs to my phone before a video call,Entertainment,two gigs to my phone,Shopping,Weak item classification
+208-ar,ar,Bills,Entertainment,زدت غيغتين عخط التلفون قبل مكالمة فيديو,زدت غيغتين عخط التلفون قبل مكالمة فيديو,Entertainment,غيغتين عخط التلفون,Bills,Misleading surrounding wording
+212-en,en,Bills,Other,Our electricity bill doubled so I paid my half early,my half early,Bills,electricity bill,Bills,Lost purchase wording
+221-en,en,Bills,Health,The broadband provider took the first payment today,the first payment today,Bills,broadband provider,Bills,Lost purchase wording
+224-en,en,Bills,Other,Sent the household wifi money before leaving town,Sent the household wifi money before leaving town,Other,household wifi,Bills,Misleading surrounding wording
+243-ar,ar,Bills,Shopping,جددت نت لاسلكي لبيت الضيعة,جددت نت لاسلكي لبيت الضيعة,Shopping,نت لاسلكي,Shopping,Weak item classification
+248-en,en,Other,Shopping,Paid a seamstress to shorten my curtains,a seamstress to shorten my curtains,Shopping,seamstress to shorten my curtains,Shopping,Weak item classification
+251-en,en,Other,Transport,Booked a mountain cabin for one night,a mountain cabin for one night,Transport,mountain cabin for one night,Transport,Weak item classification
+252-en,en,Other,Health,Gave my nephew cash for passing his exams,Gave my nephew cash for passing his exams,Health,Gave my nephew cash,Other,Misleading surrounding wording
+256-en,en,Other,Shopping,A deep clean of the sofa before our guests came,A deep clean of the sofa before our guests came,Shopping,deep clean of the sofa,Shopping,Weak item classification
+264-ar,ar,Other,Entertainment,دفعت ضبط وقوف بمحل ممنوع,ضبط وقوف بمحل ممنوع,Entertainment,ضبط وقوف,Transport,Weak item classification
+265-en,en,Other,Food,We left the dog at a kennel for the weekend,We left the dog at a kennel for the weekend,Food,kennel,Entertainment,Weak item classification
+266-en,en,Other,Transport,A local guide translated my documents for a fee,A local guide translated my documents for a fee,Transport,translated my documents for a fee,Other,Misleading surrounding wording
+268-ar,ar,Other,Transport,الفندق حد المطار أخد فرق تسليم الغرفة متأخر,الفندق حد المطار أخد فرق تسليم الغرفة متأخر,Transport,فرق تسليم الغرفة متأخر,Other,Misleading surrounding wording
+279-en,en,Other,Bills,Gave the building caretaker his monthly wages,Gave the building caretaker his monthly wages,Bills,building caretaker his monthly wages,Bills,Weak item classification
+279-ar,ar,Other,Bills,عطيت الناطور معاش الشهر,عطيت الناطور معاش الشهر,Bills,الناطور معاش الشهر,Bills,Weak item classification
+283-ar,ar,Other,Shopping,دفعت ساعة زيادة للتنظيف قبل العيد,ساعة زيادة للتنظيف قبل العيد,Shopping,ساعة زيادة للتنظيف,Shopping,Weak item classification
+285-ar,ar,Other,Shopping,دفعت اتناش دولار لرسالة مضمونة للمدرسة,اتناش لرسالة مضمونة للمدرسة,Shopping,لرسالة مضمونة,Food,Weak item classification
+287-en,en,Other,Bills,Left some cash in the collection box for flood relief,Left some cash in the collection box for flood relief,Bills,collection box for flood relief,Bills,Weak item classification

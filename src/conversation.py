@@ -106,12 +106,19 @@ START = re.compile(rf"^(?:(?:I|we|انا)\s+)?(?:{VERB}|add|log|record|put down|
                    r"this payment|the charge|my part|سجل|سجلي|حط عندك|زيد|حسبلي|نزللي|اكتب|"
                    r"هيدي الدفعة|هيدا المبلغ|طلع علي|راحوا المصاري|حق|ما دفعت|didn't (?:buy|pay|spend)|did not (?:pay|buy|spend))\b",re.I)
 HARD = re.compile(r"(?:[;؛\n]+[ \t]*(?:(?:then|also|وبعدين|وكمان)\s+)?|"
+                  r"\.\s+(?=(?:\w+\s+){1,3}(?:كان(?:ت)?|was|were)\s+(?:free|ببلاش)\b)|"
                   r"\.\s+(?:I also recorded this:|separately,?|also,?|وبشكل منفصل،?|وعندي كمان هالدفعة:?)\s+|"
                   r"\s+(?:i also recorded this|separately(?!\s+for\b)|وبشكل منفصل|وعندي كمان هالدفعة)\s+|"
                   r"(?<!\bايه)[،,]?\s+(?:and then|and also|then|(?<!playstation )plus|as well as|وبعدين|وكمان|وبعدها|وفوقها|وغير هيك|ثم)\s+|"
                   r"\s+[+&]\s+)",re.I)
 SOFT = re.compile(r"(?:[,،](?!\d{3}\b)\s*(?:and\s+|ثم\s+|و\s*)?|"
                   r"\.(?!\d)\s+|\s+(?:and\s+|/\s+|و\s*))",re.I)
+# A separate item with its own free-price predicate, e.g. "the tea was
+# on the house". A pronoun such as "it" can refer back to the priced item.
+FREE_ITEM = re.compile(
+    r"^(?!(?:it|that|this|they|both|everything|all|هو|هي|هيدا|هيدي|الكل)\b)"
+    r"(?:[^\W\d_]+\s+){1,5}(?:was|is|كان|كانت)\s+"
+    r"(?:free|complimentary|on the house|ببلاش|مجانا|مجاني(?:ة)?)\b", re.I)
 REVISE = re.compile(r"\b(?:sorry|i mean|actually it was|actually(?=\s*(?:[$\d]|$))|wait no|no sorry|scratch that|make that|"
                     r"correction|قصدي|عفوا|لا لحظة|يعني قصدي|لا مش هيك|صحح)\b",re.I)
 SHARE = re.compile(r"\b(?:my (?:own )?(?:part|share|portion)|i (?:only paid|chipped in)|"
@@ -162,7 +169,16 @@ def distinct_items(left,right):
 
 TOTAL = re.compile(r"^(?:and\s+)?(?:the\s+)?(?:grand total|total(?: cost)?|altogether|in total|"
                    r"و?المجموع|و?التوتال|و?الاجمالي|بالمجموع)(?:\s+(?:is|was|of|صار|طلع))?\s*[:=]?\s*",re.I)
-EACH = re.compile(r"\b(?:each|apiece|per (?:item|person|ticket)|للوحدة|للواحد|الواحدة|الواحد)\b",re.I)
+EACH = re.compile(r"\b(?:each|apiece|per (?:item|person|ticket)|كل (?:فيلم|تذكرة)|للوحدة|للواحد|الواحدة|الواحد)\b",re.I)
+ARABIC_CINEMA_COUNT = re.compile(
+    r"(?<![\w.\-])(?:(?P<count>[1-9]\d{0,3})\s+(?:افلام|تذاكر)|فيلمين|تذكرتين)\b"
+    r"(?:\s+(?:بالسينما|سينما))?\s*,?\s*(?:كل\s+(?:فيلم|تذكرة)\s*)?(?:بـ?\s*)?$")
+DRIVER_PAYMENT = re.compile(r"(?:دفعت|دفعنا|حاسبت)\s+(?:للسواق|للسائق)\s*$|(?:i |we )?paid the driver\s*$", re.I)
+RIDE = re.compile(r"\b(?:taxi|cab|uber|تاكسي|تكسي|سرفيس)\b", re.I)
+COUNTED_UNIT = re.compile(
+    r"(?<![\w.\-])(?P<count>[1-9]\d{0,3}|one|two|three|four|five|six|seven|eight|nine|ten)\s+"
+    r"(?P<item>movie ticket|ticket|movie|sandwich|coffee|book|meal)(?:es|s)?\b"
+    r"\s*[,;:]?\s*(?:(?:at|for)\s+|each\s+(?:(?P=item)(?:es|s)?\s+)?(?:was\s+|cost\s+|is\s+)?)?$", re.I)
 PAYMENT_DETAIL = re.compile(
     r"^(?:(?:already |i |we )?paid|دفعت|دفعنا|حاسبت)(?:\s+"
     r"(?:cash|upfront|in cash|by card|online|on pickup|the balance|in full|كاش|اونلاين|سلف|عالباب|"
@@ -183,10 +199,15 @@ def list_boundaries(s, amounts):
             continue
         before = [p for p in amounts if prev<=p.start and p.end<=m.start()]
         after = [p for p in amounts if p.start>=m.end()]
+        if not before and after and RIDE.search(left) and DRIVER_PAYMENT.fullmatch(s[m.end():after[0].start]):
+            if not re.match(r"\s+(?:for\b|ع(?:ال|لى)|حق\b)", s[after[0].end:], re.I):
+                continue
         if before and after and TOTAL.fullmatch(s[m.end():after[0].start]):
             continue
         if after and re.fullmatch(r"(?:(?:i |we )?paid|دفعت|حاسبت)\s*",s[m.end():after[0].start],re.I):
             tail = s[after[0].end:].strip(STRIP)
+            if not before and not non_expense(left) and re.match(r"^بالمجموع(?:$|[.,;]|\s+و)",tail):
+                continue
             if (not tail or re.fullmatch(r"(?:in )?cash|by card|كاش|سلف",tail,re.I)) and (
                     ITEM.search(left) or PAY.search(left)) and not NEG.search(left):
                 continue
@@ -206,6 +227,11 @@ def list_boundaries(s, amounts):
                 before or PAY.search(left) or ACTION.search(left) or ITEM.match(left)):
             continue
         if NEG.search(left) and not before and not START.match(right):
+            continue
+        if ((before or PAY.search(left)) and FREE_ITEM.match(right)
+                and not s.rstrip().endswith(("?", "؟"))):
+            yield m.span()
+            prev = m.end()
             continue
         starts = START.match(right) or (
             (PAY.search(left) or ACTION.search(left)) and
@@ -319,7 +345,7 @@ INTENTS = {
                r"(?:\s+\w+){0,3}\s+(?:اشتري|ادفع|اطلب|احجز|جيب|اخد)",
     "no_spend": r"(?:paid|pay|cost|spent) (?:me )?(?:nothing|zero)|(?:was|is|for|got it|came) free|"
                 r"free of charge|on the house|no payment|no purchase|complimentary|treated me to|"
-                r"ببلاش|مجانا|مجاني|عزمني|عزمتني|ما كلفني|ما صرفت|ما دفعت|"
+              r"كان(?:ت)? free|ببلاش|مجانا|مجاني|عزمني|عزمتني|ما كلفني|ما صرفت|ما دفعت|"
                 r"ع(?:لي)?\s*حساب (?:خيي|اخي|اختي|بيي|امي|رفيقي|رفيقتي|صاحبي|صاحبتي|الشركة|المحل|البيت|حدا تاني)|"
                 r"on (?:my (?:brother|sister|friend|dad|mom)'s|the company['’]s) tab",
 }
@@ -383,7 +409,7 @@ def focus(raw,amounts,decision):
                              r"it|them|today|yesterday|this morning)[. ]*", s[begin:end], re.I) or
                              PAYMENT_DETAIL.fullmatch(s[lead.start():].lstrip("و")) or
                              (amounts and not s[lead.end():amounts[0].start].strip()
-                              and not s[amounts[0].end:].strip(STRIP))):
+                              and s[amounts[0].end:].strip(STRIP) in ("", "بالمجموع"))):
             begin,end=0,lead.start()
     if decision and len(amounts)>=2 and not s[begin:amounts[0].start].strip(STRIP):
         if not s[amounts[0].end:decision.start()].strip(STRIP):
@@ -465,8 +491,19 @@ def extract(description):
             p=amounts[0] if first_share else amounts[-1]
             price=Price(start+p.start,start+p.end,p.value,p.currency)
             if len(amounts)==1 and EACH.search(s) and not summary:
-                price=None
-                warning="Unit price only. Confirm the total."
+                counted = COUNTED_UNIT.search(re.sub(r"\bmoveis\b", "movies", s[:p.start], flags=re.I))
+                if not counted:
+                    counted = ARABIC_CINEMA_COUNT.search(s[:p.start])
+                if (counted and p.currency and EACH.search(s, counted.start())
+                        and re.fullmatch(r"\s*(?:each|apiece|per ticket|للوحدة|للواحد|الواحدة|الواحد)?\s*", s[p.end:], re.I)):
+                    count = (counted["count"] or "2").lower()
+                    quantity = int(count) if count.isdigit() else WORDS[count]
+                    total = Decimal(str(p.value)) * quantity
+                    price = Price(start+counted.start(),start+p.end,int(total) if total==int(total) else float(total),p.currency)
+                    resolution = "quantity_times_unit_price"
+                else:
+                    price=None
+                    warning="Unit price only. Confirm the total."
             if price and not price.currency:
                 warning="Currency not stated. Confirm the amount and currency."
         elif amounts:

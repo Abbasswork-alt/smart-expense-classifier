@@ -1,0 +1,211 @@
+{
+  "sha256": {
+    "models\\retrain_v2\\purchases.joblib": "b4965f57ae7244fe177ccdab482e2e579ff62bbe7adf1cc261898089a8a170e8",
+    "data\\benchmark\\purchase_unseen_v4.txt": "1261cc6ea5705c04801cf117e3a61be0baf93eaf3b476dfef5dbe15765f72082",
+    "data\\benchmark\\phase1_fresh.txt": "83d9a0c31764b2c247ec60750079708f42e8419cf6a47edec60b628778516a5c",
+    "data\\benchmark\\phase1_followup.txt": "20a67a6338e05a5b2f4559c6c6832e7c14831dd5a92dc8a2c235bdf7ab075408"
+  },
+  "category": {
+    "en_total": 280,
+    "one_row": 560,
+    "en_correct": 234,
+    "ar_total": 280,
+    "ar_correct": 241
+  },
+  "complete": {
+    "phase1_fresh.txt": {
+      "total": 100,
+      "correct": 92,
+      "errors": [
+        {
+          "group": "single",
+          "note": "شرجت خط الوالد بتلتعش دولار من السوبرماركت",
+          "expected": [
+            [
+              "Bills",
+              13.0,
+              "USD"
+            ]
+          ],
+          "actual": [
+            [
+              "Food",
+              13,
+              "USD"
+            ]
+          ]
+        },
+        {
+          "group": "single",
+          "note": "حاسبت عالغدا بالاستراحة باتنعش دولار",
+          "expected": [
+            [
+              "Food",
+              12.0,
+              "USD"
+            ]
+          ],
+          "actual": [
+            [
+              "Other",
+              12,
+              "USD"
+            ]
+          ]
+        },
+        {
+          "group": "single",
+          "note": "حاسبت عالباركينغ حد الصيدلية بتلاتة دولار",
+          "expected": [
+            [
+              "Transport",
+              3.0,
+              "USD"
+            ]
+          ],
+          "actual": [
+            [
+              "Health",
+              3,
+              "USD"
+            ]
+          ]
+        },
+        {
+          "group": "single",
+          "note": "رجعت بتكسي من قدام المسرح بأربعة دولار",
+          "expected": [
+            [
+              "Transport",
+              4.0,
+              "USD"
+            ]
+          ],
+          "actual": [
+            [
+              "Entertainment",
+              4,
+              "USD"
+            ]
+          ]
+        },
+        {
+          "group": "single",
+          "note": "قصيت شعري عند حلاق جديد بعشرة دولار",
+          "expected": [
+            [
+              "Other",
+              10.0,
+              "USD"
+            ]
+          ],
+          "actual": [
+            [
+              "Shopping",
+              10,
+              "USD"
+            ]
+          ]
+        },
+        {
+          "group": "multi",
+          "note": "Coffee before class $3 and lunch after class $7",
+          "expected": [
+            [
+              "Food",
+              3.0,
+              "USD"
+            ],
+            [
+              "Food",
+              7.0,
+              "USD"
+            ]
+          ],
+          "actual": [
+            [
+              "Shopping",
+              3,
+              "USD"
+            ],
+            [
+              "Shopping",
+              7,
+              "USD"
+            ]
+          ]
+        },
+        {
+          "group": "receipt",
+          "note": "Four bagels at $3 each, total $12",
+          "expected": [
+            [
+              "Food",
+              12.0,
+              "USD"
+            ]
+          ],
+          "actual": [
+            [
+              "Entertainment",
+              12,
+              "USD"
+            ]
+          ]
+        },
+        {
+          "group": "receipt",
+          "note": "3 school shirts for $30 at the outlet",
+          "expected": [
+            [
+              "Shopping",
+              30.0,
+              "USD"
+            ]
+          ],
+          "actual": [
+            [
+              "Other",
+              30,
+              "USD"
+            ]
+          ]
+        }
+      ]
+    },
+    "phase1_followup.txt": {
+      "total": 24,
+      "correct": 23,
+      "errors": [
+        {
+          "group": "multi",
+          "note": "عصير لرفيقي بأربعة دولار؛ سرفيس للبيت بستة دولار",
+          "expected": [
+            [
+              "Food",
+              4.0,
+              "USD"
+            ],
+            [
+              "Transport",
+              6.0,
+              "USD"
+            ]
+          ],
+          "actual": [
+            [
+              "Other",
+              4,
+              "USD"
+            ],
+            [
+              "Transport",
+              6,
+              "USD"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

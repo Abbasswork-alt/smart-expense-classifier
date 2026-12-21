@@ -1,0 +1,16 @@
+Shopping|cookie_stamp|A stamp for pressing patterns into biscuits|قالب بختم فيه رسمة عالبسكوت|جبت cookie stamp للمطبخ
+Shopping|headlamp|Paid for a headlamp to wear during the night hike|اشتريت ضو بيتلبس عالراس للمشي بالليل|جبت headlamp للمشوار الليلي
+Shopping|music_stand|Bought a folding music stand before orchestra practice|جبت حامل نوتة بيتطبّق قبل التمرين|دفعت حق music stand للبروفة
+Entertainment|sand_sculpture|Admission to see the sand sculpture exhibition|دفعت فوت شوف معرض منحوتات الرمل|حجزت entry لمعرض منحوتات الرمل
+Entertainment|dance_battle|Paid to watch the street dance finals at the garage|دفعت تفرّج ع نهائيات رقص الشارع بالكراج|حجزت seat لنهائي street dance
+Entertainment|immsound|Booked a seat in the immersive listening room|حجزت قعدة بعرض صوت محيطي|دفعت لعرض surround sound بالقاعة
+Food|date_bread|A loaf of date bread for breakfast at rehearsal|جبت خبز بالتمر للترويقة قبل البروفة|دفعت حق date bread للترويقة
+Food|bean_salad|Bought bean salad by the ferry dock|سلطة فاصوليا من حد المرفأ|طلبت bean salad عالمرفأ
+Health|vision_test|A vision screening at the optician next to the pool|دفعت كشف نظر عند النظاراتي حد المسبح|عملت vision check حد المسبح
+Health|tetanus|Paid for my tetanus booster before the hike|دفعت ثمن جرعة كزاز قبل الطلعة|حاسبت عالـ tetanus booster قبل المشوار
+Transport|funicular|Paid my fare on the hillside funicular to work|دفعت أجرة القطار المعلّق تا وصل عالشغل|دفعت funicular fare بطريقي عالشغل
+Transport|station_lot|Paid to leave the van in the station lot overnight|دفعت صفّ الفان لليلة بموقف المحطة|دفعت overnight parking للفان
+Bills|sim_bundle|Renewed my monthly SIM bundle from the kiosk in the lobby|جدّدت باقة خطّي الشهرية من الكشك بالمدخل|جدّدت monthly SIM bundle عند الكشك
+Bills|electric_meter|Topped up my prepaid electricity meter before guests arrived|شحنت عدّاد الكهربا قبل ما يوصلوا الضيوف|عملت top up لعدّاد الكهربا
+Other|curb_number|Paid a painter to mark my house number on the curb|دفعت لدهّان يكتب رقم بيتي عالرصيف|حاسبت عالـ painting لرقم البيت عالرصيف
+Other|bag_storage|Left my suitcase at a luggage storage service for a fee|دفعت أمانات ليحفظولي الشنطة للضهر|دفعت luggage storage كرمال شنطتي

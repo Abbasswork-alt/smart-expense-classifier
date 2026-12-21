@@ -65,7 +65,10 @@
   }
 
   function renderControls() {
+    const standbyEnabled = get("enable-standby").checked;
+    if (!standbyEnabled) current.mode = "purchases";
     for (const button of all("[data-mode]")) {
+      button.hidden = !standbyEnabled && button.dataset.mode !== "purchases";
       const selected = button.dataset.mode === current.mode;
       button.setAttribute("aria-pressed", String(selected));
       button.classList.toggle("active", selected);
@@ -463,6 +466,7 @@
       renderControls();
     });
   }
+  get("enable-standby").addEventListener("change", renderControls);
   get("language").addEventListener("change", event => {
     current.language = event.target.value;
     renderControls();

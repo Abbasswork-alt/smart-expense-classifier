@@ -1,0 +1,85 @@
+4-en|batting cages
+8-en|improv show
+10-en|watch the cup final
+11-en|rented a cartoon
+13-en|zoo
+23-en|haunted house at the fair
+24-en|my avatar a second outfit
+26-en|thriller at the multiplex
+28-en|enter the old fort
+28-ar|زيارة القلعة القديمة
+29-ar|لحفلة الأوبرا
+35-ar|بسهرة أسئلة وأجوبة
+36-ar|تذكرة لنص نهائي الكرة الطائرة
+38-en|Ferris wheel
+38-ar|نركب الدولاب
+39-ar|الباينتبول
+44-en|eczema cream
+44-ar|كريم للإكزيما
+55-ar|طعّمت ابني ضد الحصبة
+60-en|throat lozenges
+74-ar|جرابات ضغط
+81-ar|ميزان حرارة
+84-en|manakish
+88-ar|أناناسة
+89-ar|أكياس شاي
+94-ar|علب غازية
+96-en|set lunch
+100-en|waffles
+100-ar|عوافل
+104-ar|كورن فليكس
+108-en|stuffed grape leaves
+108-ar|ورق عنب
+119-ar|رامن بحري
+120-ar|بطيخة
+125-ar|الشنطة
+128-ar|مجات
+129-ar|المكتب الجديد
+131-ar|بلسم للشعر
+132-en|spare volleyball
+136-en|bookcase
+140-ar|سبردين
+143-ar|كرت معايدة
+145-ar|قنينة مي معدن
+146-en|rain poncho
+148-en|plain white undershirts
+148-ar|فانيلات بيض
+151-en|electric razor
+152-en|fabric softener
+156-en|folding stool
+158-ar|جاط كبير
+159-ar|لعبة قطار
+161-en|clip on microphone
+164-en|pair of gold hoops
+166-ar|الفان المشترك
+169-ar|مازوت
+175-en|meter
+179-en|airport bus
+180-en|cab
+182-en|Parking
+182-ar|موقف السيارة
+183-ar|لسواق يجيب أهلي
+186-en|Rideshare
+193-en|subway rides
+195-en|valet
+204-en|connecting flight
+205-en|taxi
+208-en|two gigs to my phone
+208-ar|غيغتين عخط التلفون
+212-en|electricity bill
+221-en|broadband provider
+224-en|household wifi
+243-ar|نت لاسلكي
+248-en|seamstress to shorten my curtains
+251-en|mountain cabin for one night
+252-en|Gave my nephew cash
+256-en|deep clean of the sofa
+264-ar|ضبط وقوف
+265-en|kennel
+266-en|translated my documents for a fee
+268-ar|فرق تسليم الغرفة متأخر
+279-en|building caretaker his monthly wages
+279-ar|الناطور معاش الشهر
+283-ar|ساعة زيادة للتنظيف
+285-ar|لرسالة مضمونة
+287-en|collection box for flood relief

@@ -1,0 +1,438 @@
+{
+  "summary": {
+    "cases_sha256": "9943389100735dccec1bd35ca9043d382bee92a00c085b3a7356473ae91673b4",
+    "model_sha256": "b4965f57ae7244fe177ccdab482e2e579ff62bbe7adf1cc261898089a8a170e8",
+    "mode": "purchases",
+    "math_threads": 1,
+    "warm_repeats": 5,
+    "first_request_ms": 1074.5379000145476,
+    "warm_median_ms": 6.609100004425272,
+    "warm_p95_nearest_rank_ms": 13.175200001569465,
+    "correct": 9,
+    "total": 15
+  },
+  "cases": [
+    {
+      "id": 1,
+      "language": "en",
+      "note": "I bought earplugs for $7 before the gig; entry to the gig was another $18.",
+      "expected": [
+        [
+          "Shopping",
+          7,
+          "USD"
+        ],
+        [
+          "Entertainment",
+          18,
+          "USD"
+        ]
+      ],
+      "actual": [
+        [
+          "Entertainment",
+          7,
+          "USD"
+        ],
+        [
+          "Entertainment",
+          18,
+          "USD"
+        ]
+      ],
+      "first_pass_ms": 1074.5379000145476,
+      "exact": false,
+      "warm_samples_ms": [
+        12.916,
+        11.798,
+        13.417,
+        11.519,
+        13.075
+      ]
+    },
+    {
+      "id": 2,
+      "language": "en",
+      "note": "The lab quoted $40 for the test, but I only paid $28 after the discount.",
+      "expected": [
+        [
+          "Health",
+          28,
+          "USD"
+        ]
+      ],
+      "actual": [
+        [
+          "Health",
+          28,
+          "USD"
+        ]
+      ],
+      "first_pass_ms": 6.0656999994535,
+      "exact": true,
+      "warm_samples_ms": [
+        6.464,
+        7.686,
+        6.877,
+        6.609,
+        6.447
+      ]
+    },
+    {
+      "id": 3,
+      "language": "en",
+      "note": "My flatmate covered the snacks; I paid $9 for parking outside the arcade.",
+      "expected": [
+        [
+          "Transport",
+          9,
+          "USD"
+        ]
+      ],
+      "actual": [
+        [
+          "Food",
+          null,
+          null
+        ],
+        [
+          "Entertainment",
+          9,
+          "USD"
+        ]
+      ],
+      "first_pass_ms": 11.76699998904951,
+      "exact": false,
+      "warm_samples_ms": [
+        12.032,
+        10.365,
+        13.052,
+        12.186,
+        11.615
+      ]
+    },
+    {
+      "id": 4,
+      "language": "en",
+      "note": "Three falafel wraps at $4 each for our table, and the mint tea was on the house.",
+      "expected": [
+        [
+          "Food",
+          12,
+          "USD"
+        ]
+      ],
+      "actual": [],
+      "first_pass_ms": 1.3974999892525375,
+      "exact": false,
+      "warm_samples_ms": [
+        0.516,
+        0.686,
+        0.699,
+        0.576,
+        0.683
+      ]
+    },
+    {
+      "id": 5,
+      "language": "en",
+      "note": "The cinema refunded my booking. I'll buy new seats on Friday.",
+      "expected": [],
+      "actual": [],
+      "first_pass_ms": 0.308899994706735,
+      "exact": true,
+      "warm_samples_ms": [
+        0.462,
+        0.398,
+        0.388,
+        0.293,
+        0.363
+      ]
+    },
+    {
+      "id": 6,
+      "language": "ar",
+      "note": "دفعت ٤٥٠ ألف ليرة حق شاحن للموبايل، وبعدين عبّيت الخط بـ ٥ دولار.",
+      "expected": [
+        [
+          "Shopping",
+          450000,
+          "LBP"
+        ],
+        [
+          "Bills",
+          5,
+          "USD"
+        ]
+      ],
+      "actual": [
+        [
+          "Shopping",
+          450000,
+          "LBP"
+        ],
+        [
+          "Bills",
+          5,
+          "USD"
+        ]
+      ],
+      "first_pass_ms": 12.842199997976422,
+      "exact": true,
+      "warm_samples_ms": [
+        11.357,
+        11.205,
+        14.66,
+        12.821,
+        12.037
+      ]
+    },
+    {
+      "id": 7,
+      "language": "ar",
+      "note": "حسبلي الصيدلي الدوا بـ ١٨ دولار، بس بعد الحسم دفعت ١٤ دولار.",
+      "expected": [
+        [
+          "Health",
+          14,
+          "USD"
+        ]
+      ],
+      "actual": [
+        [
+          "Health",
+          18,
+          "USD"
+        ],
+        [
+          "Other",
+          14,
+          "USD"
+        ]
+      ],
+      "first_pass_ms": 12.78029999230057,
+      "exact": false,
+      "warm_samples_ms": [
+        11.471,
+        12.32,
+        13.146,
+        11.51,
+        11.927
+      ]
+    },
+    {
+      "id": 8,
+      "language": "ar",
+      "note": "أخدت سرفيس عالمسرح بـ ١٥٠ ألف ليرة، والدخلة كانت ببلاش.",
+      "expected": [
+        [
+          "Transport",
+          150000,
+          "LBP"
+        ]
+      ],
+      "actual": [],
+      "first_pass_ms": 0.5432000034488738,
+      "exact": false,
+      "warm_samples_ms": [
+        0.577,
+        0.52,
+        0.838,
+        0.649,
+        0.572
+      ]
+    },
+    {
+      "id": 9,
+      "language": "ar",
+      "note": "أخدت تلات مناقيش للبيت، الوحدة بـ ٨٠ ألف ليرة.",
+      "expected": [
+        [
+          "Food",
+          240000,
+          "LBP"
+        ]
+      ],
+      "actual": [
+        [
+          "Food",
+          80000,
+          "LBP"
+        ]
+      ],
+      "first_pass_ms": 6.7362999834585935,
+      "exact": false,
+      "warm_samples_ms": [
+        6.143,
+        6.087,
+        7.552,
+        6.753,
+        6.594
+      ]
+    },
+    {
+      "id": 10,
+      "language": "ar",
+      "note": "سألت قديش حق السماعات وقالولي ٢٥ دولار، تركتن بالمحل وما اشتريتن.",
+      "expected": [],
+      "actual": [],
+      "first_pass_ms": 0.7786999922245741,
+      "exact": true,
+      "warm_samples_ms": [
+        0.529,
+        0.57,
+        0.633,
+        0.589,
+        0.736
+      ]
+    },
+    {
+      "id": 11,
+      "language": "mixed",
+      "note": "اشتريت keyboard بـ 22 دولار من محل حدّ السينما، والـ movie ticket كانت هدية.",
+      "expected": [
+        [
+          "Shopping",
+          22,
+          "USD"
+        ]
+      ],
+      "actual": [
+        [
+          "Shopping",
+          22,
+          "USD"
+        ]
+      ],
+      "first_pass_ms": 6.333199999062344,
+      "exact": true,
+      "warm_samples_ms": [
+        6.154,
+        6.463,
+        6.483,
+        6.515,
+        6.727
+      ]
+    },
+    {
+      "id": 12,
+      "language": "mixed",
+      "note": "Paid $11 for my mobile data، وبعدها دفعت ٢٠٠ ألف ليرة عالتاكسي.",
+      "expected": [
+        [
+          "Bills",
+          11,
+          "USD"
+        ],
+        [
+          "Transport",
+          200000,
+          "LBP"
+        ]
+      ],
+      "actual": [
+        [
+          "Bills",
+          11,
+          "USD"
+        ],
+        [
+          "Transport",
+          200000,
+          "LBP"
+        ]
+      ],
+      "first_pass_ms": 11.361199984094128,
+      "exact": true,
+      "warm_samples_ms": [
+        10.937,
+        11.128,
+        13.175,
+        11.515,
+        12.103
+      ]
+    },
+    {
+      "id": 13,
+      "language": "mixed",
+      "note": "The escape room كان بـ 60 دولار للمجموعة، حصتي اللي دفعتها كانت 15 دولار.",
+      "expected": [
+        [
+          "Entertainment",
+          15,
+          "USD"
+        ]
+      ],
+      "actual": [
+        [
+          "Entertainment",
+          15,
+          "USD"
+        ]
+      ],
+      "first_pass_ms": 6.371099996613339,
+      "exact": true,
+      "warm_samples_ms": [
+        6.504,
+        6.4,
+        5.553,
+        6.897,
+        6.686
+      ]
+    },
+    {
+      "id": 14,
+      "language": "mixed",
+      "note": "عملت blood test بـ ١٢ دولار وبطريقي أخدت iced coffee بـ ٣ دولار.",
+      "expected": [
+        [
+          "Health",
+          12,
+          "USD"
+        ],
+        [
+          "Food",
+          3,
+          "USD"
+        ]
+      ],
+      "actual": [
+        [
+          "Health",
+          12,
+          "USD"
+        ],
+        [
+          "Food",
+          3,
+          "USD"
+        ]
+      ],
+      "first_pass_ms": 11.604899977101013,
+      "exact": true,
+      "warm_samples_ms": [
+        11.637,
+        12.379,
+        13.974,
+        12.701,
+        11.302
+      ]
+    },
+    {
+      "id": 15,
+      "language": "mixed",
+      "note": "كان عندي reservation للـ bowling بس cancelled before paying، ما انسحب شي.",
+      "expected": [],
+      "actual": [],
+      "first_pass_ms": 0.4862000059802085,
+      "exact": true,
+      "warm_samples_ms": [
+        0.429,
+        0.356,
+        0.525,
+        0.513,
+        0.449
+      ]
+    }
+  ]
+}
