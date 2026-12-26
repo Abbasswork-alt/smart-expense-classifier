@@ -41,3 +41,4 @@ data/scaled/phase5/*.json
 
 /data/benchmark/private/
 /reports/phase6/snapshot/
+/models/speech/

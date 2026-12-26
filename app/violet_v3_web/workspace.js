@@ -7,7 +7,7 @@
   const percent = new Intl.NumberFormat("en", {style: "percent", maximumFractionDigits: 1});
   const names = {
     unified: "Unified", english: "English", arabic: "Arabic", mixed: "Arabic + English",
-    purchases: "Purchase ensemble", semantic: "Encoder + NN + Unified", learned: "Learned bilingual", phase5: "Phase 5 pilot", bilingual: "Bilingual pilot", multiple: "Multiple Unified", top3: "Top 3", all: "All 12",
+    purchases: "Purchase ensemble", plus: "Violet Plus", semantic: "Encoder + NN + Unified", learned: "Learned bilingual", phase5: "Phase 5 pilot", bilingual: "Bilingual pilot", multiple: "Multiple Unified", top3: "Top 3", all: "All 12",
   };
   const chats = [];
   let current;
@@ -57,9 +57,105 @@
     return current.mode === "unified" ? current.language : current.mode;
   }
 
+  const mic = get("mic");
+  const speechLanguage = get("voice-language");
+  const browserRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const localLanguages = (document.body?.dataset.localLanguages || "").split(" ");
+  const hint = mic.title;
+  let recognition = null;
+  if (navigator.language.startsWith("ar")) speechLanguage.value = "ar-LB";
+
+  function finishVoice(message = "") {
+    recognition = null;
+    mic.setAttribute("aria-pressed", "false");
+    mic.setAttribute("aria-label", "Start dictation");
+    mic.title = hint;
+    speechLanguage.disabled = false;
+    get("voice-input").disabled = false;
+    setText("voice-status", message);
+    syncComposer();
+  }
+
+  function cancelVoice() {
+    const session = recognition;
+    recognition = null;
+    session?.abort();
+    finishVoice();
+  }
+
+  mic.addEventListener("click", () => {
+    const localRecording = localLanguages.includes(speechLanguage.value.split("-")[0]) &&
+      window.VioletRecorder && navigator.mediaDevices?.getUserMedia && window.MediaRecorder && window.OfflineAudioContext;
+    const Recognition = localRecording ? window.VioletRecorder : browserRecognition;
+    if (!Recognition || !window.isSecureContext) {
+      setText("voice-status", "Dictation needs a supported browser on HTTPS or localhost. You can still type.");
+      return;
+    }
+    if (recognition) {
+      setText("voice-status", "Finishing dictation…");
+      recognition.stop();
+      return;
+    }
+    const field = get("description");
+    let message = localRecording
+      ? "No speech detected in the recording. Check the selected microphone and try again."
+      : "No speech detected. Try again.";
+    try {
+      const session = new Recognition();
+      recognition = session;
+      session.lang = speechLanguage.value;
+      speechLanguage.disabled = true;
+      get("voice-input").disabled = true;
+      mic.setAttribute("aria-pressed", "true");
+      mic.setAttribute("aria-label", "Stop dictation");
+      mic.title = "Stop dictation";
+      syncComposer();
+      setText("voice-status", "Starting microphone…");
+      session.onstart = () => {
+        if (recognition === session) setText("voice-status", localRecording ? "Recording… Tap the mic again to transcribe (30 seconds maximum)." : "Listening… Pause or tap the mic to finish.");
+      };
+      session.onprocessing = () => {
+        if (recognition === session) setText("voice-status", "Transcribing on the Violet server…");
+      };
+      session.onresult = event => {
+        if (recognition !== session) return;
+        const text = event.results[0][0].transcript.trim();
+        if (!text) return;
+        const draft = [field.value.trimEnd(), text].filter(Boolean).join(" ");
+        if (draft.length > field.maxLength) {
+          message = "Dictation exceeds the character limit. Shorten your draft and try again.";
+          return;
+        }
+        field.value = draft;
+        syncComposer();
+        message = "";
+        field.focus();
+      };
+      session.onerror = event => {
+        if (recognition !== session) return;
+        const errors = {
+          "not-allowed": "Allow microphone access in your browser and try again.",
+          "service-not-allowed": "Your browser has blocked speech recognition.",
+          "audio-capture": "Check that your microphone is connected and available.",
+          "network": "Couldn’t reach the speech service. Check your connection.",
+          "no-speech": "No speech detected. Try again.",
+          "language-not-supported": "Try another dictation language."
+        };
+        finishVoice(event.message || errors[event.error] || "Dictation failed. Try again or type your expense.");
+      };
+      session.onend = () => {
+        if (recognition === session) finishVoice(message);
+      };
+      session.start();
+    } catch {
+      finishVoice("Couldn’t start dictation. Check your microphone permissions.");
+    }
+  });
+  window.addEventListener("pagehide", cancelVoice);
+
   function syncComposer() {
     const field = get("description");
-    get("send").disabled = current.busy || !field.value.trim();
+    get("send").disabled = current.busy || !!recognition || !field.value.trim();
     get("composer").setAttribute("aria-busy", String(current.busy));
     current.draft = field.value;
   }
@@ -75,16 +171,20 @@
     }
     get("language-wrap").hidden = current.mode !== "unified";
     get("language").value = current.language;
+    get("grok-review").disabled = effectiveMode() === "plus";
     setText("mode-label", names[effectiveMode()]);
     setText("thread-title", current.title || "New chat");
-    get("description").placeholder = ["multiple","phase5","bilingual","learned","semantic","purchases"].includes(effectiveMode()) ? "Try “دفعت 10 دولار عالبنزين و5 دولار عالقهوة”" : "What did you buy or pay for?";
+    get("description").placeholder = ["multiple","phase5","bilingual","learned","semantic","purchases","plus"].includes(effectiveMode()) ? "Try “دفعت 10 دولار عالبنزين و5 دولار عالقهوة”" : "What did you buy or pay for?";
     syncComposer();
   }
 
   function showView(view) {
+    if (view !== "chat") cancelVoice();
     workspace = view;
     get("chat-view").hidden = view !== "chat";
     get("batch-view").hidden = view !== "batch";
+    get("sum-view").hidden = view !== "sum";
+    renderTotals();
     for (const button of all("[data-view]")) {
       const selected = button.dataset.view === view;
       button.classList.toggle("active", selected);
@@ -92,7 +192,7 @@
       else button.removeAttribute("aria-current");
     }
     setText("thread-title", view === "batch" ? "Batch CSV" : current.title || "New chat");
-    setText("page-label", view === "batch" ? "Batch CSV" : "Expense chat");
+    setText("page-label", {batch: "Batch CSV", chat: "Expense chat", sum: "Sum expenses"}[view]);
   }
 
   function renderHistory() {
@@ -112,9 +212,51 @@
     if (empty) empty.hidden = !!container.childElementCount;
   }
 
+  function renderTotals() {
+    if (workspace !== "sum") return;
+    const groups = new Map();
+    let missing = 0;
+    for (const turn of current.turns) {
+      if (!["purchases","plus"].includes(turn.mode)) continue;
+      for (const item of turn.results || []) {
+        if (!Number.isFinite(item.amount)) {
+          missing++;
+          continue;
+        }
+        const currency = item.currency || "Currency unspecified";
+        if (!groups.has(currency)) groups.set(currency, new Map());
+        const categories = groups.get(currency);
+        const category = item.confirmedCategory || item.category || "Unclassified";
+        categories.set(category, (categories.get(category) || 0) + item.amount);
+      }
+    }
+    const output = get("expense-totals");
+    output.replaceChildren();
+    const format = value => value.toLocaleString("en-US", {maximumFractionDigits: 6});
+    for (const [currency, categories] of groups) {
+      const card = element("div", "batch-card");
+      const table = element("table", "batch-table");
+      table.setAttribute("aria-label", currency + " expenses");
+      const header = table.createTHead().insertRow();
+      header.append(element("th", "", "Category"), element("th", "", "Amount"));
+      const body = table.createTBody();
+      let total = 0;
+      for (const [category, amount] of categories) {
+        body.insertRow().append(element("td", "", category), element("td", "", format(amount)));
+        total += amount;
+      }
+      table.createTFoot().insertRow().append(element("td", "", "Total"), element("td", "", format(total)));
+      card.append(element("h2", "", currency), table);
+      output.append(card);
+    }
+    if (!groups.size) output.append("No purchase amounts in this chat yet.");
+    if (missing) output.append(element("p", "", "Purchases excluded because the amount is missing: " + missing));
+  }
+
   function activateChat(chat) {
     current = chat;
     get("description").value = chat.draft;
+    cancelVoice();
     showView("chat");
     renderControls();
     renderHistory();
@@ -176,7 +318,8 @@
     const card = element(hasDetails ? "details" : "div", "model-result");
     const header = element(hasDetails ? "summary" : "div", "result-header");
     header.append(element("span", "result-model", result.description ? result.name + " · " + result.description : result.name));
-    header.append(element("span", "result-category", result.category || (result.error ? "Unavailable" : "Unclassified")));
+    header.append(element("span", "result-category", result.confirmedCategory || result.category ||
+      (result.clarification ? "Awaiting clarification" : result.error ? "Unavailable" : "Unclassified")));
     if (Number.isFinite(result.score)) {
       const score = element("span", "result-score", percent.format(result.score));
       score.append(element("small", "score-kind", result.score_kind === "Vote share" ? " vote share" : result.score_kind === "Pilot score" ? " pilot score" : " confidence"));
@@ -220,7 +363,7 @@
     return missing ? `${summary} · ${missing} unavailable` : summary;
   }
 
-  function purchaseTable(results) {
+  function purchaseTable(results, refresh, useGrok) {
     const table = element("table", "purchase-table");
     table.setAttribute("aria-label", "Purchases, amounts and categories");
     const head = table.createTHead().insertRow();
@@ -248,6 +391,61 @@
       category.textContent = result.confirmedCategory || result.category || "Unclassified";
       if (result.confirmedCategory) {
         category.append(element("small", "purchase-review", "Confirmed by you"));
+      } else if (result.clarification) {
+        category.textContent = result.clarification.question;
+        const confirm = (label, reason) => {
+          if (result.confirmedCategory) return;
+          result.confirmedCategory = label;
+          result.review = {status: "Confirmed by you", reason};
+          renderTotals();
+          refresh();
+        };
+        for (const [meaning, label] of Object.entries(result.clarification.options)) {
+          const button = element("button", "retry", meaning);
+          button.type = "button";
+          button.onclick = () => confirm(label, meaning);
+          category.append(button);
+        }
+        if (useGrok && result.clarification.kind === "musakhan") {
+          const form = element("form");
+          const input = element("input");
+          input.placeholder = "Type your answer · اكتب جوابك";
+          input.setAttribute("aria-label", input.placeholder);
+          input.maxLength = 500;
+          input.dir = "auto";
+          const send = element("button", "retry", "Interpret with Groq");
+          const message = element("small", "purchase-review");
+          message.setAttribute("role", "status");
+          form.onsubmit = async event => {
+            event.preventDefault();
+            if (!input.value.trim() || send.disabled) return;
+            if (!get("grok-review").checked) {
+              message.textContent = "Groq is off. Choose a meaning above.";
+              return;
+            }
+            send.disabled = true;
+            input.readOnly = true;
+            message.textContent = "Interpreting…";
+            try {
+              const data = await request("/api/clarify", {
+                method: "POST", headers: {"Content-Type": "application/json"},
+                body: JSON.stringify({kind: "musakhan", groq_enabled: true, reply: input.value.trim()}),
+              });
+              if (Object.values(result.clarification.options).includes(data.category)) {
+                confirm(data.category, "Groq interpreted your reply: " + input.value.trim());
+              } else {
+                message.textContent = "No clear interpretation. Rephrase or choose a meaning above.";
+              }
+            } catch {
+              message.textContent = "Groq is unavailable. Choose a meaning above or retry.";
+            } finally {
+              send.disabled = false;
+              input.readOnly = false;
+            }
+          };
+          form.append(input, send, message);
+          category.append(form);
+        }
       } else if (result.review?.status === "Needs review") {
         const flag = element("small", "purchase-review", "Needs review");
         flag.title = result.review.reason;
@@ -260,6 +458,7 @@
           select.onchange = () => {
             if (!select.value) return;
             result.confirmedCategory = select.value;
+            renderTotals();
             category.textContent = select.value;
             category.append(element("small", "purchase-review", "Confirmed by you"));
           };
@@ -297,14 +496,14 @@
     } else if (!turn.results) {
       reply.setAttribute("aria-busy", "true");
       reply.append(element("p", "pending", turn.mode === "all" ? "Running the 12 classifiers…" : "Classifying expense…"));
-    } else if (["multiple","phase5","bilingual","learned","semantic","purchases"].includes(turn.mode) && !turn.results.length) {
+    } else if (["multiple","phase5","bilingual","learned","semantic","purchases","plus"].includes(turn.mode) && !turn.results.length) {
       reply.append(element("p", "reply-summary", turn.message || "No completed purchase detected."));
     } else {
-      reply.append(element("h3", "reply-summary", ["multiple","phase5","bilingual","learned","semantic","purchases"].includes(turn.mode) ? turn.results.length + (turn.results.length === 1 ? " purchase" : " purchases") : resultSummary(turn.results)));
+      reply.append(element("h3", "reply-summary", ["multiple","phase5","bilingual","learned","semantic","purchases","plus"].includes(turn.mode) ? turn.results.length + (turn.results.length === 1 ? " purchase" : " purchases") : resultSummary(turn.results)));
       const cards = element("div", "result-list");
       cards.append(...turn.results.map(result => modelCard(result, turn)));
-      if (["multiple","phase5","bilingual","learned","semantic","purchases"].includes(turn.mode)) {
-        reply.append(purchaseTable(turn.results));
+      if (["multiple","phase5","bilingual","learned","semantic","purchases","plus"].includes(turn.mode)) {
+        reply.append(purchaseTable(turn.results, () => updateTurn(chat, turn), turn.useGrok));
         const details = element("details", "purchase-evidence");
         details.append(element("summary", null, "Scores and review status"), cards);
         reply.append(details);
@@ -312,12 +511,16 @@
         reply.append(cards);
       }
     }
+    if (turn.grokReview) {
+      reply.append(element("h3", "reply-summary", "Groq assistance"), element("p", "", turn.grokReview));
+    }
     article.append(user, reply);
     return article;
   }
 
   function updateTurn(chat, turn, scroll = false) {
     if (chat !== current || !chat.turns.includes(turn)) return;
+    renderTotals();
     const thread = get("thread");
     const node = renderTurn(chat, turn);
     const previous = thread.children[chat.turns.indexOf(turn)];
@@ -335,10 +538,18 @@
     try {
       const data = await request("/api/analyze", {
         method: "POST", headers: {"Content-Type": "application/json"},
-        body: JSON.stringify({mode: turn.mode, description: turn.description}),
+        body: JSON.stringify({mode: turn.mode, description: turn.description, grok_review: turn.useGrok}),
       });
+      turn.grokReview = data.grok_review;
       turn.results = data.results;
-      for (const result of turn.results) result.choices = (await window.violetModels).classes;
+      for (const result of turn.results) {
+        result.choices = (await window.violetModels).classes;
+        if (["purchases","plus"].includes(turn.mode) && turn.confirmLow && !result.clarification &&
+            result.category && Number.isFinite(result.score) && result.score < 0.75) {
+          const options = Object.fromEntries(result.choices.map(label => [label, label]));
+          result.clarification = {question: "Did you mean " + result.category + "? Choose the purchase category.", options};
+        }
+      }
       turn.message = data.message;
     } catch (error) {
       turn.error = error.message;
@@ -355,8 +566,10 @@
     event.preventDefault();
     const field = get("description");
     const description = field.value.trim();
-    if (!description || current.busy) return;
-    const turn = {description, mode: effectiveMode(), expanded: new Set()};
+    if (!description || current.busy || recognition) return;
+    const turn = {description, useGrok: effectiveMode() !== "plus" && get("grok-review").checked, confirmLow: get("confirm-low-score").checked,
+      mode: effectiveMode(), expanded: new Set()};
+
     current.turns.push(turn);
     if (!current.title) current.title = description;
     current.draft = "";
@@ -531,7 +744,7 @@
     }
     for (const button of all("[data-mode]")) {
       const mode = metadata.modes.find(item => item.id === button.dataset.mode);
-      if (!mode && ["phase5","bilingual"].includes(button.dataset.mode)) {
+      if (!mode && ["phase5","bilingual","plus"].includes(button.dataset.mode)) {
         button.disabled = true;
         button.title = "Start the updated server to use this pilot";
       }

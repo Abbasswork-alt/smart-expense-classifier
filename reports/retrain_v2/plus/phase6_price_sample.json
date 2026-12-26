@@ -1,0 +1,110 @@
+{
+  "purchases": {
+    "all": {
+      "notes": 600,
+      "exact": 528
+    },
+    "lebanese_arabic": {
+      "notes": 300,
+      "exact": 261
+    },
+    "cancellation": {
+      "notes": 60,
+      "exact": 60
+    },
+    "correction": {
+      "notes": 60,
+      "exact": 54
+    },
+    "distraction": {
+      "notes": 60,
+      "exact": 53
+    },
+    "mixed_currency": {
+      "notes": 60,
+      "exact": 47
+    },
+    "negation": {
+      "notes": 60,
+      "exact": 57
+    },
+    "repeated": {
+      "notes": 60,
+      "exact": 55
+    },
+    "shared_verb": {
+      "notes": 60,
+      "exact": 44
+    },
+    "simulated_asr": {
+      "notes": 60,
+      "exact": 57
+    },
+    "single": {
+      "notes": 60,
+      "exact": 50
+    },
+    "typo": {
+      "notes": 60,
+      "exact": 51
+    },
+    "mixed": {
+      "notes": 300,
+      "exact": 267
+    }
+  },
+  "plus": {
+    "all": {
+      "notes": 600,
+      "exact": 516
+    },
+    "lebanese_arabic": {
+      "notes": 300,
+      "exact": 253
+    },
+    "cancellation": {
+      "notes": 60,
+      "exact": 60
+    },
+    "correction": {
+      "notes": 60,
+      "exact": 55
+    },
+    "distraction": {
+      "notes": 60,
+      "exact": 53
+    },
+    "mixed_currency": {
+      "notes": 60,
+      "exact": 44
+    },
+    "negation": {
+      "notes": 60,
+      "exact": 55
+    },
+    "repeated": {
+      "notes": 60,
+      "exact": 51
+    },
+    "shared_verb": {
+      "notes": 60,
+      "exact": 41
+    },
+    "simulated_asr": {
+      "notes": 60,
+      "exact": 58
+    },
+    "single": {
+      "notes": 60,
+      "exact": 50
+    },
+    "typo": {
+      "notes": 60,
+      "exact": 49
+    },
+    "mixed": {
+      "notes": 300,
+      "exact": 263
+    }
+  }
+}

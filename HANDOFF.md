@@ -2,6 +2,115 @@
 
 ## Work log
 
+- 2026-12-26 — Checked Git push setup. main tracks origin/main on Abbasswork-alt/smart-expense-classifier. Verified .env is ignored and reviewed pending source, model and Gradle changes. Provided staging and push instructions. Commit and push pending.
+
+- 2026-12-26 — Fixed English dictation in the live Violet studio. The web recorder captures a selectable microphone and posts mono WAV to the local endpoint in app/violet_v3.py. app/speech.py and app/windows_dictation.ps1 transcribe it with the installed Windows recognizer. Verified twice in Edge on port 8543 with simulated microphone audio: “Coffee for five dollars” produced the editable draft “Coffee for $5.00”. Recorder and existing voice tests passed. Port 8544 also serves the updated configuration. Physical mic unverified. The optional multilingual Whisper download failed, so Arabic still uses browser dictation.
+
+- 2026-12-25 — Tested app/violet_v3_web/workspace.js on live localhost:8543 in headless Edge with a synthesized expense supplied as fake microphone input. Recognition started, then reported no speech and left the draft empty. tests/voice_input.test.cjs passed with mocked transcripts. Physical microphone and normal browser-profile behavior remain unverified. No app changes.
+
+- 2026-12-25 — Compared README.md and app/violet_v3.py with live ports 8543 and 8544. Both served the full studio marker and accepted purchases, Plus and Unified. Both returned Food, USD 5 for coffee. Live 8544 differs from its documented purchase-only setup; launch configuration remains unverified.
+
+- 2026-12-25 — Reviewed reports/intelligence_v1/ranking.csv and reports/retrain_v2/comparison.csv. Plus led V1 (2,875/3,000), CatBoost led Lebanon v2 (73.01%). Verified port 8543 served the UI, listed 12 available candidates and returned Food, USD 5 for coffee in purchases and Plus. Voice tests passed. Python suite passed 48/49; the scenario audit needs data/unified_expenses.csv. Mobile build and independent real-note accuracy unverified.
+
+- 2026-12-25 — Verified V1 run instructions and regenerated reports/intelligence_v1/ranking.csv and cases.csv from saved results via intelligence_report. Plus led at 95.83%. V1 remains offline, Plus is selectable in full web chat. No deployment changes.
+
+- 2026-12-25 — Built offline Violet Intelligence V1 in experiments/retrain_v2/intelligence*.py and reports/intelligence_v1/. Two runs of eight approaches matched. Plus led ordered categories 2,875/3,000 vs PE 2,501. Router led complete notes 59/63 vs Plus and PE 58. Verified no normalized full-note matches in Lebanon v2 train/validation and unchanged PE/Plus model and source hashes. Synthetic evaluation only. Collect independent human notes and speech before deployment.
+
+- 2026-12-25 — Strategy review of PE_HANDOFF.md, reports/pe_seven and reports/retrain_v2/plus/README.md. Recommended testing weighted PE and Plus against the default on independent typed and spoken notes, measuring whole-expense accuracy and corrections by language. No app changes. Real-note evaluation remains open.
+
+- 2026-12-25 — Ran experiments/retrain_v2/seven.py and seven_rank.py on 46,376 reconstructed PE rows, verified NB feature counts and ranked 8,135 weight rows in reports/pe_seven/. LR/NB/MLP 50/20/30 and 60/20/20 tied at 528/560 v2+v3 and 483/560 v4 vs equal 521 and 478. No deployment changes. Validate on fresh notes.
+
+- 2026-12-25 — Added optional local Violet Plus, three multilingual vocabulary files, src/plus_parser.py, src/violet_plus.py, shared features, API/web integration, five NN and twelve classifier/voting experiments, tests/test_violet_plus.py and evaluation scripts. Full details in reports/retrain_v2/plus/README.md. Final disjoint synthetic test sample: ordered categories 2,592/3,000 vs 2,505 active (Arabic 806 vs 825, mixed 866 vs 817). Authored complete-note challenge 48/49 vs 44/49. Verified 48 checkout tests plus one isolated legacy test with its historical fixture, JS syntax and voice tests. Keep default unchanged. Arabic regression, sub-90% category results and independent real-note evaluation remain open.
+
+- 2026-12-25 — Checked Purchase Ensemble selection in experiments/retrain_v2/purchases.py and src/violet_v3_models.py against reports/retrain_v2/report.md. Replayed weighted_v4.py scoring in memory on 560 parsed notes. Equal 478, without Bayes 479, without LR 478, MLP alone 479, 40/15/45 blend 482. No model changes. Compare CatBoost and blends on fresh identical notes before choosing weights.
+
+- 2026-12-25 — Added browser dictation (English and Lebanese Arabic) to Violet web chat in app/violet_v3_web/{index.html, workspace.css, workspace.js}. Editable drafts use Analyze as usual. Node syntax and tests/voice_input.test.cjs passed with simulated speech, permission denial, chat switching and edited submission. Verify live mic and language support in target browsers.
+
+- 2026-12-25 — Checked reports/retrain_v2/comparison.csv, after/catboost.json and experiments/retrain_v2/train.py. CatBoost led all 12 Lebanon v2 candidates overall (284,720/390,000 validation purchases, 73.01% accuracy, 72.02% macro-F1) and in each language group. Purchase Ensemble MLP excluded. Review only, no test-set or deployment changes.
+
+- 2026-12-25 — Fixed payment-only endings in src/conversation.py to retain purchase subjects. Added tests/test_conversation.py coverage. All 28 conversation, attachment and phase1 tests passed. Reran experiments/retrain_v2/weighted_v4.py into reports/pe_phase1/weighted_v4_parser.csv. Equal 478/560, experimental 40/15/45 voting 482/560 (+3 each). App still uses equal weights. Validate on independent notes.
+
+- 2026-12-25 — Ran experiments/retrain_v2/weighted_v4.py and verified both votes via analyze on purchase_unseen_v4. LR/NB/MLP 40/15/45 scored 479/560 vs 475 equal (9 fixes, 5 regressions). Reviewed all 85 misses in reports/pe_phase1/weighted_v4.csv. 36 unanimous errors and some lost purchase context. App unchanged. Validate on fresh notes before deployment.
+
+- 2026-12-25 — Reviewed PE_HANDOFF.md and prior model scores. Recommended checking parser errors and testing voting weights on separate validation data before a fresh evaluation. No model changes. Gains remain unverified.
+
+- 2026-12-22 — Ran src/violet_v3_models.py analyze with each purchases.joblib classifier isolated in memory on data/benchmark/purchase_unseen_v4.txt. Correct English/Arabic out of 280 each were Logistic Regression 234/239 (84.46% overall), ComplementNB 217/235 (80.71%), MLP 232/244 (85.00%). Full ensemble 234/241 matched the saved 475/560 baseline (84.82%). No model changes or pending work.
+
+- 2026-12-22 — Confirmed experiments/retrain_v2/purchases.py defines three classifiers and saves them with the vectorizer in models/retrain_v2/purchases.joblib. Verified the file exists. No follow-up needed.
+
+- 2026-12-22 — Traced Purchase ensemble category scoring to experiments/retrain_v2/pe_phase1_audit.py. Verified reports/pe_phase1/baseline.json matches the current model hash and records 475/560 correct (84.82%) on purchase_unseen_v4. Reviewed saved results only. No pending changes.
+
+- 2026-12-22 — Reviewed app/violet_v3.py and app/api.py. Prediction routes do not append expenses to CSV. V3 returns batch CSV content to the browser. No code changes or pending work.
+
+- 2026-12-22 — Verified the Lebanon v2 CSV layout, tmp/retrain_v2 training files, and model saving in experiments/retrain_v2/{data,purchases}.py. Confirmed page-only chat history in app/violet_v3_web/workspace.js. Explanation only. No follow-up needed.
+
+- 2026-12-22 — Compared experiments/retrain_v2/purchases.py sampling with reports/retrain_v2/counts.json. Current English/Arabic single-purchase filter admits 1.28M of 2.4M training notes before sampling. Exact 12k-per-language rationale undocumented. Full-data impact remains untested in this review.
+
+- 2026-12-22 — Checked experiments/retrain_v2/purchases.py against models/retrain_v2/purchases.joblib. Confirmed 46,376 rows including repeats × 36,682 features (32,000 character and 4,682 word features), with 52 passes. No documented comparison establishing 32 hidden units as optimal found. Explanation only. No changes pending.
+
+- 2026-12-22 — Explained Purchase Ensemble training and scoring in experiments/retrain_v2/purchases.py and src/violet_v3_models.py. Verified models/retrain_v2/purchases.joblib has a 36,682 → 32 → 7 MLP trained for 52 epochs. Tested pizza (Food, 99.66% NN and 96.35% ensemble). Explanation only. No follow-up needed.
+
+- 2026-12-22 — Added lesson_2.py to demonstrate all 12 functions in src/conversation.py. Ran the script and all 15 conversation tests passed. No parser changes. The ticket example correctly totals $24 but retains “for each” in model_text.
+
+- 2026-12-22 — Added VIOLET_WALKTHROUGH.md with the purchase flow, Groq, spelling, training, score calculations and review behavior. Verified 34 link targets and both demo notes against the saved checkpoint locally. No runtime changes or live Groq call. Fresh independent validation remains open.
+
+- 2026-12-22 — Updated src/conversation.py to apply the stated price to each item in “paid 10 for both X and Y” and recognize “payed” and “coffe”. Added tests/test_purchase_clarification.py coverage. All 19 purchase clarification and conversation tests passed. Verified coffee 10 Food and doctor 10 Health via local API on port 8545 without Groq. Existing servers on 8543 and 8544 may need a restart.
+
+- 2026-12-22 — Added Groq typed replies to the مسخن meaning question in app/grok_review.py, app/violet_v3.py, src/violet_v3_models.py and the studio workspace.js. Live API tests resolved English, Arabic and mixed replies and left “Not sure” unresolved. Headless Edge confirmed both buttons with Groq off and a mixed typed reply with Groq on, preserving 14 USD. Added endpoint regression coverage in tests/test_purchase_clarification.py. Tested a fresh local server; existing studio process reload unverified.
+
+- 2026-12-22 — Moved Sum expenses into sidebar navigation and added per-currency category tables with totals in app/violet_v3_web/{index.html,workspace.js,workspace.css}. Tested in headless Edge against purchase_app. Health 25 + Food 8 gave USD 33, deleting Food gave 25. Verified multi-item decimals, separate LBP, missing amounts and empty new chat via mobile drawer. No pending fixes.
+
+- 2026-12-22 — Added the Sum expenses control to app/violet_v3_web/index.html and workspace.js. Current-chat Purchase ensemble amounts are grouped by confirmed or predicted category, with a total per currency and a count of missing amounts. Verified JS syntax and exercised aggregation with two currencies, a corrected category and a missing amount. Browser interaction remains unverified.
+
+- 2026-12-22 — Added per-item clarification for bare مسخن in src/violet_v3_models.py and meaning buttons plus optional below-75% score prompts in app/violet_v3_web/{index.html,workspace.js}. Verified both answers, preserved 14 USD, clear coffee and opt-in threshold in headless Edge on a temporary local server. Both API regression tests in tests/test_purchase_clarification.py and all 24 novel notes passed (23 direct answers, one question). No free-text answer interpretation; existing running studio reload unverified.
+
+- 2026-12-22 — Evaluated 24 authored novel English, Arabic and mixed notes (data/purchase_novel_notes.tsv, reports/purchase_novel_notes.csv, experiments/retrain_v2/novel_note_check.py). Target tokens absent from catalog. Baseline 17/24; two development item fixes gave 12/12 development and 7/12 untouched holdout. Added four reviewed holdout fixes to the alias builder and generated data/purchase_aliases.json; replay 23/24. Ambiguous مسخن remains unresolved. Verified 2,499 catalog labels, identical scores on extracted items from 1,852 previous notes and exact rows on 16 spelling cases. Fresh validation after final tuning remains open.
+
+- 2026-12-22 — Screened 2,499 catalog and spelling-pilot item forms. Added reproducible builder experiments/retrain_v2/purchase_aliases.py, exact-item aliases in data/purchase_aliases.json and shared inference in src/violet_v3_models.py. All catalog predictions now match their labels (79 raw checkpoint mismatches, including previously fixed shirt). Verified unchanged category outputs on 1,852 benchmark/development notes and 16/16 exact spelling-pilot notes with and without spelling correction. Results in reports/purchase_vocabulary.csv and reports/local_spelling_pilot.csv. Wider unseen wording and live service reload remain unverified.
+
+- 2026-12-22 — Traced Purchase ensemble text input, item extraction, score averaging and review output in src/violet_v3_models.py and checked the three classifiers in experiments/retrain_v2/purchases.py. Explanation only, verified by source inspection. No pending changes.
+
+- 2026-12-22 — Traced “a shirt” to LR/MLP favoring Other while “a shrit” weakly favors Shopping. Updated shared Purchase Ensemble scoring in src/violet_v3_models.py to supply garment context only for standalone shirt/a shirt/the shirt. Compared old/new category outputs on extracted items from 1,680 category, 124 complete and 48 development notes: no changes. Verified shirt repair, typo and multi-item behavior. Refreshed reports/local_spelling_pilot.csv: 15/16 raw, 16/16 with experimental spelling. Running web service reload and wider real-user validation remain unverified.
+
+- 2026-12-22 — Added src/purchase_spelling.py and experiments/retrain_v2/local_spelling.py. Ran the deployed Purchase Ensemble checkpoint locally on 16 authored English, Arabic and mixed notes before/after dictionary correction (reports/local_spelling_pilot.csv). Exact rows fell from 14/16 to 13/16: coffee fixed once, shirt regressed twice; one merchant name rewritten. Kept pilot outside the default pipeline. Broader independent evaluation and name protection remain open.
+
+- 2026-12-22 — Reviewed app/violet_v3.py and reports/retrain_v2/spelling_scorecard/{scores,pairs}.csv. Studio review is opt-in and the scorecard measures classification under text edits. One inspected clean/typo pair is reversed. Audit pair direction before using these data to evaluate correction or select a fallback threshold.
+
+- 2026-12-22 — Prioritized gaps against Reem’s weekly reports after reviewing README.md, app routes, spelling artifacts, and earlier audit entries. First address cash/change extraction and clarification on ambiguous notes, then evaluate on independent multilingual examples. Voice/mobile parity, automatic spelling and fallback, and hosted delivery remain follow-up areas. Evaluation only.
+
+- 2026-12-22 — Built and signature-verified `mobile/studio/Violet-8544.apk` from the Android client in `mobile/studio`. It opens the live Purchase Ensemble over USB via `adb reverse tcp:8544 tcp:8544`. Updated `app/grok_review.py`, `app/violet_v3.py`, `src/violet_v3_models.py`, and the web controls to simplify extracted item text before category prediction, preserving original amounts and using original text on provider failure. Restarted 8544 and verified live “7 USD for a cofee” → “a coffee”, Food, 7 USD. No Android device attached for installation or launch testing.
+
+- 2026-12-22 — Compared Reem Osama’s 11 and 18 December reports with README.md, the scaled comparison results, mobile project and existing handoff. Both projects cover multilingual expenses. Reem reports a universal model and hosted delivery, while Violet documents a 12-model benchmark and a local purchase ensemble. Different evaluation sets and metrics prevent a performance ranking. No shared benchmark or live deployment check was performed.
+
+- 2026-12-22 — Reproduced the Groq 403 in Chrome, restarted the local Violet server on port 8544 to load `app/grok_review.py`, and refreshed. Verified the browser displayed a live Groq review for one coffee at 7 USD. Browser verification complete.
+
+- 2026-12-22 — Updated `app/grok_review.py` to identify the expense app in Groq requests and report provider-specific 403 details. Verified a live review of a synthetic 5 USD coffee expense with the configured model. Browser retry remains unverified.
+
+### 22 December 2026 — Live Groq review test
+
+Restarted the purchase studio on 8544 and confirmed the Groq checkbox is served. A synthetic note reached the review path, but Groq returned HTTP 403 with edge error 1010. No Groq interpretation was received. Local rows had correct sandwich and shirt amounts but treated cash tendered and change as purchases. Provider access and local cash handling remain open.
+
+### 22 December 2026 — Project-local Groq configuration
+
+Created ignored .env and shareable .env.example, removed embedded credential from app/grok_review.py, switched the review endpoint and studio wording to Groq, and updated README.md. Verified missing-key handling, a mocked project-config request and JavaScript syntax. Rotate the exposed key, populate .env and test live.
+
+### 22 December 2026 — Provider configuration review
+
+Found an embedded Groq credential and incorrect environment lookups in app/grok_review.py. A dummy configuration reproduced the setup error without a network call. The studio and server target xAI. Rotate the exposed key and align provider, model and configuration before live testing.
+
+### 21 December 2026 — Optional Grok review
+
+Added per-note xAI review in app/grok_review.py, the Violet v3 endpoint and studio composer. README.md covers server configuration. Checked JavaScript syntax and the missing-configuration response. Live model verification requires a configured account.
+
+
+### 21 December 2026 — Shared studio design on port 8544
+
+The dedicated app in app/violet_v3.py now serves the Violet studio template and assets from app/violet_v3_web, with the standby switch hidden and disabled. Restarted port 8544 and verified its studio markup, stylesheet, and a $12 Food result.
+
+### 21 December 2026 — Dedicated Purchase Ensemble service
+
+Use http://127.0.0.1:8544 for everyday model work. README.md documents the startup command. app/violet_v3.py serves the dedicated app and app/violet_v3_web/purchases.html provides its input form. Verified the live page, a $12 Food prediction, and rejection of other modes on note and batch endpoints. The earlier benchmark measured 475/560 correct categories and 115/124 complete notes. Refund and change handling still needs work. Continue updating this log automatically under AGENTS.md.
+
 - **21 December 2026 — Repository handoff.** Resume with Purchase ensemble active in Violet (475/560 category, 115/124 complete notes). The separate [pilot checkpoint](models/pe_item_pilot/purchases.joblib) scored 477/560 and tied the active model on the 48 authored development notes. See the [paired results](reports/pe_item_pilot/summary.json) and [collection kit](reports/pe_phase2/README.md). Next steps are to recover the original training samples and collect independent development notes before evaluating a full refit. The six paid-plus-free cases pass with the parser fix. The falafel unit total and missing dataset-audit fixture remain open.
 
 - **21 December 2026** — Ran `..\.venv\Scripts\python.exe -m experiments.retrain_v2.pe_item_pilot`. Created 81 assistant-authored training notes (27 families) and 48 separately authored development notes (16 disjoint families), in English, Lebanese Arabic and mixed. Screened against prior purchase benchmarks and excluded overlapping families. The original prepared English/Arabic sample files are absent, so this offline candidate updated only ComplementNB, with weight three per example, keeping features, other heads, parser and blend frozen. The deployed checkpoint hash was verified unchanged. [Scores and hashes](reports/pe_item_pilot/summary.json): 477/560 on v4 versus 475 (+2 English corrections, zero losses), 115/124 exact for both, 42/48 development for both. Shopping 5/9 in development; goods near leisure or food contexts remain a weakness. All 27 targeted tests passed. Candidate saved separately under `models/pe_item_pilot/`. Keep current default. Next experiment: recover the original training sample and test a data-only refit of all heads, with separately collected evaluation notes before promotion.

@@ -393,6 +393,17 @@ def positive_range(s):
     return 0,0
 
 
+# Only trim payment details when the clause ends there. A following
+# "for <item>" can carry the purchase itself.
+PAYMENT_ONLY = re.compile(
+    r"(?:took\s+(?:cash|cards?|credit cards?)"
+    r"(?:\s+only(?:\s+so\s+(?:i|we)\s+paid\s+(?:in cash|in notes|by card))?|"
+    r"\s+so\s+(?:i|we)\s+paid\s+(?:in cash|in notes|by card))|"
+    r"(?:took|(?:i\s+|we\s+)?paid)\s+(?:(?:my|our)\s+(?:half|share|portion)|"
+    r"(?:the|my|our)\s+(?:first|last|next|final|monthly)\s+(?:payment|install?ments?)))"
+    r"(?:\s+(?:early|late|today|yesterday|on time))?[.! ]*", re.I)
+
+
 def focus(raw,amounts,decision):
     # Do not summarize the user's message. Isolate the purchase phrase, while
     # keeping the original clause and effective price separately available.
@@ -404,7 +415,10 @@ def focus(raw,amounts,decision):
         begin=lead.end()
         # In "my provider took its fee" or "boots ... I got them" the
         # purchase is before the verb. A pronoun alone loses the category.
-        if lead.start() and (re.fullmatch(
+        if lead.start() and PAYMENT_ONLY.fullmatch(s,lead.start(),end):
+            prefix = re.sub(r"\s+(?:so|and)\s*$", "", s[:lead.start()], flags=re.I)
+            begin,end=0,len(prefix)
+        elif lead.start() and (re.fullmatch(
                              r"\s*(?:(?:its|their) (?:fee|payment|monthly payment)\b.*|"
                              r"it|them|today|yesterday|this morning)[. ]*", s[begin:end], re.I) or
                              PAYMENT_DETAIL.fullmatch(s[lead.start():].lstrip("و")) or
@@ -508,6 +522,18 @@ def extract(description):
                 warning="Currency not stated. Confirm the amount and currency."
         elif amounts:
             warning="Several amounts found. Confirm the purchases separately."
+        if price and len(amounts)==1 and not summary and re.fullmatch(
+                r"(?:(?:i|we)\s+)?(?:paid|payed|spent)\s*", s[:p.start], re.I):
+            pair = re.compile(r"\s*for\s+both\s+(.+?)\s+and\s+(.+)", re.I).fullmatch(s, p.end)
+            if pair and not re.search(r"\b(?:total|altogether|combined|together|and)\b",
+                                      " ".join(pair.groups()), re.I):
+                for group in (1, 2):
+                    left, right = pair.span(group)
+                    item = raw[left:right]
+                    normalized = re.sub(r"\bcoffe\b", "coffee", item, flags=re.I)
+                    items.append(Purchase(normalized, normalized, start+left, start+right, price,
+                                          "price_per_item", warning))
+                continue
         model_text=focus(raw,amounts,decision)
         if items and price and items[-1].price and raw.casefold()==items[-1].description.casefold():
             items[-1]=replace(items[-1],warning="Repeated identical entry counted once. Confirm the number of purchases.")

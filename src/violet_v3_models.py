@@ -5,7 +5,7 @@ from pathlib import Path
 
 import joblib
 
-from src.conversation import extract, non_expense
+from src.conversation import extract, folded, non_expense
 from src.category_cues import cue
 from src import predict as english_predict
 from src.language_predict import explain_language, load_language
@@ -20,6 +20,7 @@ CHECKPOINTS = MODELS / "scaled_v1_candidates"
 REPORT = ROOT / "reports/scaled_v1_comparison/comparison_metrics.json"
 MODE_NAMES = {
     "purchases": "Purchase ensemble",
+    "plus": "Violet Plus (experimental)",
     "semantic": "Encoder + NN + Unified", "learned": "Learned bilingual", "phase5": "Phase 5 pilot", "bilingual": "Bilingual pilot",
     "multiple": "Multiple Unified", "unified": "Unified", "top3": "Top 3 models", "all": "All 12 models",
     "english": "English", "arabic": "Arabic", "mixed": "Arabic + English",
@@ -57,6 +58,12 @@ def metadata():
         "phase5/blend.json", "phase5/encoder64.joblib", "semantic_encoder/tokenizer.json",
         "semantic_encoder/model_quantized.onnx"))
     availability["purchases"] = (MODELS / "retrain_v2/purchases.joblib").is_file()
+    availability["plus"] = availability["purchases"] and all(
+        (ROOT / "data" / name).is_file() for name in ("violet_plus.psv", "violet_terms.psv", "violet_services.psv")
+    ) and all(
+        (MODELS / "retrain_v2" / path).is_file() for path in (
+            "plus/LR.joblib", "plus/NB.joblib", "plus/XGBoost.joblib", "plus/bank.joblib",
+            "encoder/model_quantized.onnx", "encoder/tokenizer.json", "stop.json"))
     availability["learned"] = availability["unified"] and all((MODELS / "phase5" / name).is_file() for name in ("typo_ann.joblib", "typo_stack.joblib"))
     availability["semantic"] = availability["learned"] and availability["phase5"] and (MODELS / "phase5/semantic_stack.joblib").is_file()
     availability["bilingual"] = availability["phase5"]
@@ -196,10 +203,18 @@ def bilingual_result(text):
     return result
 
 
+@lru_cache(maxsize=1)
+def purchase_aliases():
+    return json.loads((ROOT / "data/purchase_aliases.json").read_text(encoding="utf8"))
+
+
 def purchase_predictions(texts):
     """Use the same checkpoint and abstention rule for chat and CSV."""
     vector, heads = checkpoint(MODELS / "retrain_v2/purchases.joblib")
-    x = vector.transform(texts)
+    # Resolve complete catalog items only. Longer merchant/service phrases retain their context.
+    aliases = purchase_aliases()
+    inputs = [aliases.get(text.strip().casefold(), text) for text in texts]
+    x = vector.transform(inputs)
     probabilities = sum(head.predict_proba(x) for head in heads) / len(heads)
     for size,row in zip(x.getnnz(axis=1), probabilities):
         yield dict(zip(heads[0].classes_, map(float, row))) if size else {}
@@ -226,40 +241,71 @@ def purchase_csv_decisions(texts):
 
 
 def purchase_result(text):
-    scores = next(purchase_predictions([text]))
+    return _scored_result(next(purchase_predictions([text])), "Purchase ensemble", "Mean model score")
+
+
+def _scored_result(scores, name, kind):
     if not scores:
-        return empty_result("Purchase ensemble",review_status={"status":"Needs review","reason":"No recognized words"})
+        return empty_result(name,review_status={"status":"Needs review","reason":"No recognized words"})
     label = max(scores, key=scores.get)
-    result = empty_result("Purchase ensemble", review_status={
+    result = empty_result(name, review_status={
         "status": "Needs review", "reason": "Experimental model. Confirm the purchase category."})
-    return dict(result, category=label, scores=scores, score=scores[label], score_kind="Mean model score")
+    return dict(result, category=label, scores=scores, score=scores[label], score_kind=kind)
 
 
-def analyze(description, mode):
+def analyze(description, mode, simplify=None):
     if not isinstance(mode, str) or mode not in MODE_NAMES:
         raise ValueError("Choose one of the available model modes.")
     if not isinstance(description, str) or len(description) > MAX_DESCRIPTION_LENGTH:
         raise ValueError(f"Enter an expense description up to {MAX_DESCRIPTION_LENGTH} characters long.")
-    if mode in ("purchases", "multiple", "phase5", "bilingual", "learned", "semantic"):
+    if mode in ("purchases", "plus", "multiple", "phase5", "bilingual", "learned", "semantic"):
         if not description.strip():
             raise ValueError("Describe at least one purchase.")
-        purchases = extract(description)
+        if mode == "plus":
+            from src import plus_parser, violet_plus
+            purchases = plus_parser.extract(description)
+        else:
+            purchases = extract(description)
         if not purchases:
             intent=non_expense(description) or "unknown"
             return {"mode": mode, "results": [], "intent":intent,
                     "message": f"No completed purchase detected ({intent.replace('_',' ')}). Check the wording before recording an expense."}
+        model_inputs = [purchase.model_text for purchase in purchases]
+        support = None
+        if mode == "purchases" and simplify is not None:
+            cleaned = simplify(model_inputs)
+            if cleaned is None:
+                support = "Groq simplification unavailable. Used original purchase descriptions."
+            else:
+                model_inputs = cleaned
+                support = "Model input: " + " | ".join(cleaned)
         results = []
+        if mode == "plus":
+            scores = violet_plus.predictions(model_inputs)
         for index, purchase in enumerate(purchases, 1):
-            result = (purchase_result(purchase.model_text) if mode == "purchases"
+            result = (_scored_result(next(scores), "Violet Plus", "Blended score") if mode == "plus"
+                      else purchase_result(model_inputs[index - 1]) if mode == "purchases"
                       else learned_result(purchase.model_text, semantic=mode == "semantic") if mode in ("learned", "semantic")
                       else bilingual_result(purchase.model_text) if mode == "bilingual"
                       else pilot_result(purchase.model_text) if mode == "phase5"
                       else standalone_result(purchase.model_text, "unified"))
-            if mode=="purchases" and not result["category"]:
+            if mode in ("purchases", "plus"):
+                item = folded(purchase.model_text).strip()
+                if item in {"مسخن", "المسخن"}:
+                    result.update(category=None, score=None, scores={}, clarification={
+                        "kind": "musakhan",
+                        "question": "قصدك أكلة المسخّن أو جهاز للتدفئة؟ · Did you mean the dish or a heater?",
+                        "options": {"أكلة · Dish": "Food", "جهاز تدفئة · Heater": "Shopping"},
+                    }, review={"status": "Needs review", "reason": "Choose the intended meaning."})
+                elif item in {"طبق مسخن", "طبق المسخن", "وجبة مسخن", "مسخن كهربائي"}:
+                    label = "Shopping" if item == "مسخن كهربائي" else "Food"
+                    result.update(category=label, score=None, scores={},
+                                  review={"status": "Context identified", "reason": "Explicit item description."})
+            if mode in ("purchases", "plus") and not result["category"] and not result.get("clarification"):
                 continue
             price = purchase.price
             result.update(name=f"Purchase {index}", description=purchase.description,
-                          start=purchase.start, end=purchase.end, model_text=purchase.model_text,
+                          start=purchase.start, end=purchase.end, model_text=model_inputs[index - 1],
                           amount=price.value if price else None, currency=price.currency if price else None,
                           amount_span=[price.start, price.end] if price else None,
                           resolution=purchase.resolution)
@@ -268,6 +314,8 @@ def analyze(description, mode):
                 result["review"] = {"status": "Needs review",
                                     "reason": " ".join(filter(None, [purchase.warning, prior]))}
             results.append(result)
+        if support is not None:
+            return {"mode": mode, "results": results, "grok_review": support}
     elif mode == "top3":
         results = [comparison_result(result) for result in compare_expense(description)]
     elif mode == "all":

@@ -1,0 +1,822 @@
+[
+  {
+    "lang": "english",
+    "id": "lb2-cf5fba2ebf10376b80dbc9528baa5114",
+    "note": "this payment was for a new computer game over lunch with the cash I had, and then I split the cost of a contribution to the flat's broadband charge in Lebanese pounds this evening plus on Saturday log a replacement kitchen kettle in two payments",
+    "gold": [
+      "Entertainment",
+      "Bills",
+      "Shopping"
+    ],
+    "purchases": [
+      "Entertainment",
+      "Bills",
+      "Shopping"
+    ],
+    "purchases_inputs": [
+      "was for a new computer game over lunch with the cash I had",
+      "of a contribution to the flat's broadband charge in Lebanese pounds this evening",
+      "a replacement kitchen kettle in two payments"
+    ],
+    "plus": [
+      "Shopping",
+      "Bills",
+      "Shopping"
+    ],
+    "plus_inputs": [
+      "was for a new computer game over lunch with the cash I had",
+      "of a contribution to the flat's broadband charge in Lebanese pounds this evening",
+      "a replacement kitchen kettle in two payments"
+    ]
+  },
+  {
+    "lang": "english",
+    "id": "lb2-a36134bcd86cb14e343c443014bfa14d",
+    "note": "spent money on a film streaming subscription on Saturday and an electric kettle in two payments",
+    "gold": [
+      "Entertainment",
+      "Shopping"
+    ],
+    "purchases": [
+      "Entertainment"
+    ],
+    "purchases_inputs": [
+      "money on a film streaming subscription on Saturday and an electric kettle in two payments"
+    ],
+    "plus": [
+      "Entertainment"
+    ],
+    "plus_inputs": [
+      "money on a film streaming subscription on Saturday and an electric kettle in two payments"
+    ]
+  },
+  {
+    "lang": "english",
+    "id": "lb2-20b158179cc830ac690db3a37d853fc7",
+    "note": "I spent some money on a new computer game on my way home; I chipped in for fees for authenticating a document from my weekly budget; I covered the cost of sterile wound bandages in cash",
+    "gold": [
+      "Entertainment",
+      "Other",
+      "Health"
+    ],
+    "purchases": [
+      "Entertainment",
+      "Other",
+      "Health"
+    ],
+    "purchases_inputs": [
+      "some money on a new computer game on my way home",
+      "fees for authenticating a document from my weekly budget",
+      "sterile wound bandages"
+    ],
+    "plus": [
+      "Shopping",
+      "Other",
+      "Health"
+    ],
+    "plus_inputs": [
+      "some money on a new computer game on my way home",
+      "fees for authenticating a document from my weekly budget",
+      "sterile wound bandages"
+    ]
+  },
+  {
+    "lang": "english",
+    "id": "lb2-a8483dd0b3940772bcffae91701a6cd6",
+    "note": "a seat at a comedy performance in cash plus before my shift I paid for a paid parking bay at the station and a locksmith visit with the cash I had",
+    "gold": [
+      "Entertainment",
+      "Transport",
+      "Other"
+    ],
+    "purchases": [
+      "Entertainment",
+      "Other"
+    ],
+    "purchases_inputs": [
+      "a seat at a comedy performance",
+      "a paid parking bay at the station and a locksmith visit with the cash I had"
+    ],
+    "plus": [
+      "Entertainment",
+      "Transport"
+    ],
+    "plus_inputs": [
+      "a seat at a comedy performance",
+      "a paid parking bay at the station and a locksmith visit with the cash I had"
+    ]
+  },
+  {
+    "lang": "english",
+    "id": "lb2-a5da247f75f7e62a3d9457cbb7dc5a52",
+    "note": "put down a prepaid acrade play card on my way home with my debit card",
+    "gold": [
+      "Entertainment"
+    ],
+    "purchases": [
+      "Bills"
+    ],
+    "purchases_inputs": [
+      "a prepaid acrade play card on my way home with my debit card"
+    ],
+    "plus": [
+      "Bills"
+    ],
+    "plus_inputs": [
+      "a prepaid acrade play card on my way home with my debit card"
+    ]
+  },
+  {
+    "lang": "english",
+    "id": "lb2-b761b86f03ff2ded6caa1b78ea7691f1",
+    "note": "my part of the cost of a new computer game from my weekly budget over lunch",
+    "gold": [
+      "Entertainment"
+    ],
+    "purchases": [
+      "Entertainment"
+    ],
+    "purchases_inputs": [
+      "my part of the cost of a new computer game from my weekly budget over lunch"
+    ],
+    "plus": [
+      "Shopping"
+    ],
+    "plus_inputs": [
+      "my part of the cost of a new computer game from my weekly budget over lunch"
+    ]
+  },
+  {
+    "lang": "english",
+    "id": "lb2-4a23c2ded16d1623d3378dd9fe16b137",
+    "note": "put down a new computer game from my weekly budget over lunch",
+    "gold": [
+      "Entertainment"
+    ],
+    "purchases": [
+      "Entertainment"
+    ],
+    "purchases_inputs": [
+      "a new computer game from my weekly budget over lunch"
+    ],
+    "plus": [
+      "Shopping"
+    ],
+    "plus_inputs": [
+      "a new computer game from my weekly budget over lunch"
+    ]
+  },
+  {
+    "lang": "english",
+    "id": "lb2-e5a718852665c72b45eb194aecabd1f9",
+    "note": "this payment was for a tin of olive oil on Saturday using my credit card and a dermatologist consultation during the holidays in cash",
+    "gold": [
+      "Food",
+      "Health"
+    ],
+    "purchases": [
+      "Health"
+    ],
+    "purchases_inputs": [
+      "was for a tin of olive oil on Saturday using my credit card and a dermatologist consultation during the holidays"
+    ],
+    "plus": [
+      "Food"
+    ],
+    "plus_inputs": [
+      "was for a tin of olive oil on Saturday using my credit card and a dermatologist consultation during the holidays"
+    ]
+  },
+  {
+    "lang": "english",
+    "id": "lb2-65e678d33be279351ed9b09288e7ced9",
+    "note": "before my shift I got charged for a stand up comedy ticket and a medical X ray in dollars",
+    "gold": [
+      "Entertainment",
+      "Health"
+    ],
+    "purchases": [
+      "Entertainment"
+    ],
+    "purchases_inputs": [
+      "charged for a stand up comedy ticket and a medical X ray in dollars"
+    ],
+    "plus": [
+      "Entertainment"
+    ],
+    "plus_inputs": [
+      "charged for a stand up comedy ticket and a medical X ray in dollars"
+    ]
+  },
+  {
+    "lang": "english",
+    "id": "lb2-d070d5544a1c567944e6f19e7d4d4552",
+    "note": "over lunch I spent some money on fees for authenticating a document and an X ray examination in two payments; before my shift record blank notebooks and pens",
+    "gold": [
+      "Other",
+      "Health",
+      "Shopping"
+    ],
+    "purchases": [
+      "Health",
+      "Shopping"
+    ],
+    "purchases_inputs": [
+      "some money on fees for authenticating a document and an X ray examination in two payments",
+      "blank notebooks and pens"
+    ],
+    "plus": [
+      "Other",
+      "Shopping"
+    ],
+    "plus_inputs": [
+      "some money on fees for authenticating a document and an X ray examination in two payments",
+      "blank notebooks and pens"
+    ]
+  },
+  {
+    "lang": "english",
+    "id": "lb2-cfef2237c0fa32f241c81dbc941f6680",
+    "note": "my part of the cost of a contribution to the flat's broadband charge with some help from my family as well as put down key duplication on Thursday and put down plastic storage boxes and on my way home zoo admission",
+    "gold": [
+      "Bills",
+      "Other",
+      "Shopping",
+      "Entertainment"
+    ],
+    "purchases": [
+      "Bills",
+      "Other",
+      "Entertainment"
+    ],
+    "purchases_inputs": [
+      "my part of the cost of a contribution to the flat's broadband charge with some help from my family",
+      "key duplication on Thursday",
+      "plastic storage boxes and on my way home zoo admission"
+    ],
+    "plus": [
+      "Bills",
+      "Other",
+      "Shopping"
+    ],
+    "plus_inputs": [
+      "my part of the cost of a contribution to the flat's broadband charge with some help from my family",
+      "key duplication on Thursday",
+      "plastic storage boxes and on my way home zoo admission"
+    ]
+  },
+  {
+    "lang": "arabic",
+    "id": "lb2-40dfb21b8b4b69c9abe0b8ab88129f4e",
+    "note": "طيب يعني قبل دوامي دفعت مصاري مقابل مشاية طبية و قصدي الخميس صرفت على مبيت ليلة بفندق باللبناني",
+    "gold": [
+      "Health",
+      "Other"
+    ],
+    "purchases": [
+      "Other"
+    ],
+    "purchases_inputs": [
+      "مشاية طبية و قصدي الخميس صرفت على مبيت ليلة بفندق باللبناني"
+    ],
+    "plus": [
+      "Other"
+    ],
+    "plus_inputs": [
+      "مشاية طبية و قصدي الخميس صرفت على مبيت ليلة بفندق باللبناني"
+    ]
+  },
+  {
+    "lang": "arabic",
+    "id": "lb2-1f712df83da8244eded621bd3da92b0f",
+    "note": "هالمسا دفعت على جينز أزرق من مصروف الأسبوع؛ راحوا المصاري على شاش ولاصق طبي من مصروف الأسبوع من شي تلات أيام و وقت الغدا زيد تفويلة بنزين من جيبتي",
+    "gold": [
+      "Shopping",
+      "Health",
+      "Transport"
+    ],
+    "purchases": [
+      "Shopping",
+      "Transport"
+    ],
+    "purchases_inputs": [
+      "جينز أزرق من مصروف الأسبوع",
+      "تفويلة بنزين من جيبتي"
+    ],
+    "plus": [
+      "Shopping",
+      "Transport"
+    ],
+    "plus_inputs": [
+      "جينز أزرق من مصروف الأسبوع",
+      "تفويلة بنزين من جيبتي"
+    ]
+  },
+  {
+    "lang": "arabic",
+    "id": "lb2-ca1815c31ddeca5fef0af6663dddb7e7",
+    "note": "باقة نت عبر القمر الصناعي بمساعدة أهلي و عكاز للمشي باللبناني",
+    "gold": [
+      "Bills",
+      "Health"
+    ],
+    "purchases": [
+      "Bills"
+    ],
+    "purchases_inputs": [
+      "باقة نت عبر القمر الصناعي بمساعدة أهلي و عكاز للمشي باللبناني"
+    ],
+    "plus": [
+      "Bills"
+    ],
+    "plus_inputs": [
+      "باقة نت عبر القمر الصناعي بمساعدة أهلي و عكاز للمشي باللبناني"
+    ]
+  },
+  {
+    "lang": "arabic",
+    "id": "lb2-d8699bae4897f00c5f3211e1f51c3400",
+    "note": "إيه وكمان بطريقي عالبيت دفعة خدمة الغاز للسكن",
+    "gold": [
+      "Bills"
+    ],
+    "purchases": [
+      "Bills"
+    ],
+    "purchases_inputs": [
+      "إيه وكمان بطريقي عالبيت دفعة خدمة الغاز للسكن"
+    ],
+    "plus": [
+      "Food"
+    ],
+    "plus_inputs": [
+      "إيه وكمان"
+    ]
+  },
+  {
+    "lang": "arabic",
+    "id": "lb2-f4adaf12779f5d78aebc77a8580f09b6",
+    "note": "ايه ايه بطريقي عالبيت جلسة رعاية طفل من حسابي",
+    "gold": [
+      "Other"
+    ],
+    "purchases": [
+      "Other"
+    ],
+    "purchases_inputs": [
+      "ايه ايه بطريقي عالبيت جلسة رعاية طفل من حسابي"
+    ],
+    "plus": [
+      "Shopping"
+    ],
+    "plus_inputs": [
+      "ايه ايه"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-6c18fbaad30c4d6e4b55a645c658ac06",
+    "note": "وقت الغدا I put $20 towrad جلسة رعاية طفل plus من يومين I put $20 towrad موعد عند اخصائي جلد as well as السبت I put a million Lebanese poudns toward تذكرة عبارة و over lunch ساهمت بـ ٥٠٠ الف ليرة كرمال a zaatar mnaouche",
+    "gold": [
+      "Other",
+      "Health",
+      "Transport",
+      "Food"
+    ],
+    "purchases": [
+      "Other",
+      "Health",
+      "Transport"
+    ],
+    "purchases_inputs": [
+      "وقت الغدا I put towrad جلسة رعاية طفل",
+      "من يومين I put towrad موعد عند اخصائي جلد",
+      "السبت I put a million Lebanese poudns toward تذكرة عبارة و over lunch ساهمت بـ كرمال a zaatar mnaouche"
+    ],
+    "plus": [
+      "Other",
+      "Health",
+      "Transport"
+    ],
+    "plus_inputs": [
+      "وقت الغدا I put towrad جلسة رعاية طفل",
+      "من يومين I put towrad موعد عند اخصائي جلد",
+      "السبت I put a million Lebanese poudns toward تذكرة عبارة و over lunch ساهمت ب كرمال a zaatar mnaouche"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-658e5b9118271a3eb9a79993524f1042",
+    "note": "corrective spectacles بطريقي عالبيت and فاتورة شبكة التدفئة المركزية before my shift as well as مبارح بآخر الليل spent money on تذكرة ستاند أب كوميدي",
+    "gold": [
+      "Health",
+      "Bills",
+      "Entertainment"
+    ],
+    "purchases": [
+      "Bills",
+      "Entertainment"
+    ],
+    "purchases_inputs": [
+      "corrective spectacles بطريقي عالبيت and فاتورة شبكة التدفئة المركزية before my shift",
+      "money on تذكرة ستاند أب كوميدي"
+    ],
+    "plus": [
+      "Health",
+      "Entertainment"
+    ],
+    "plus_inputs": [
+      "corrective spectacles",
+      "money on تذكرة ستاند أب كوميدي"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-c6c26282f6c8b8a9e78a06f91e1b12ed",
+    "note": "yeah السبت the charge was for رسوم توثيق وثيقة و استنى شوي on Saturday زيد a jar of pickles بالبطاقة",
+    "gold": [
+      "Other",
+      "Food"
+    ],
+    "purchases": [
+      "Food"
+    ],
+    "purchases_inputs": [
+      "a jar of pickles"
+    ],
+    "plus": [
+      "Food"
+    ],
+    "plus_inputs": [
+      "a jar of pickles"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-c47a5e35a42c67504528f45b8ae648ad",
+    "note": "the household communal haeting payment من شي تلات ايام plus on Thrusday دفعت حق a pair of jeans",
+    "gold": [
+      "Bills",
+      "Shopping"
+    ],
+    "purchases": [
+      "Other",
+      "Shopping"
+    ],
+    "purchases_inputs": [
+      "the household communal haeting payment من شي تلات ايام",
+      "a pair of jeans"
+    ],
+    "plus": [
+      "Other",
+      "Shopping"
+    ],
+    "plus_inputs": [
+      "the household communal haeting payment من شي تلات ايام",
+      "a pair of jeans"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-b00e2d64fe4ed386a4fb0505310835c9",
+    "note": "آه تذكرت during the holidays دفعت تكلفة a pair of jeans و okay so من شي تلات أيام my part of the cost of حجز غرفة ضيوف لمبيت",
+    "gold": [
+      "Shopping",
+      "Other"
+    ],
+    "purchases": [
+      "Other"
+    ],
+    "purchases_inputs": [
+      "تكلفة a pair of jeans و okay so من شي تلات أيام my part of the cost of حجز غرفة ضيوف لمبيت"
+    ],
+    "plus": [
+      "Shopping"
+    ],
+    "plus_inputs": [
+      "تكلفة a pair of jeans و okay so من شي تلات أيام my part of the cost of حجز غرفة ضيوف لمبيت"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-f38d88341a04118c9fa6e72e873fb246",
+    "note": "over lunch دفعت حصتي من كلفة a frying pan، وغير هيك a new computer game مبارح بآخر الليل as well as وقت الغدا paid my share for دفعة خدمة الغاز للسكن",
+    "gold": [
+      "Shopping",
+      "Entertainment",
+      "Bills"
+    ],
+    "purchases": [
+      "Shopping",
+      "Entertainment",
+      "Bills"
+    ],
+    "purchases_inputs": [
+      "حصتي من كلفة a frying pan",
+      "a new computer game مبارح بآخر الليل",
+      "my share for دفعة خدمة الغاز للسكن"
+    ],
+    "plus": [
+      "Shopping",
+      "Shopping",
+      "Bills"
+    ],
+    "plus_inputs": [
+      "حصتي من كلفة a frying pan",
+      "a new computer game مبارح بآخر الليل",
+      "my share for دفعة خدمة الغاز للسكن"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-d51b0788c6555aff7cb89e2d4ca1914d",
+    "note": "لعبة رقمية للكونسول this evening و بطاقة تلفريك using my credit card",
+    "gold": [
+      "Entertainment",
+      "Transport"
+    ],
+    "purchases": [
+      "Entertainment"
+    ],
+    "purchases_inputs": [
+      "لعبة رقمية للكونسول this evening و بطاقة تلفريك using my credit card"
+    ],
+    "plus": [
+      "Entertainment"
+    ],
+    "plus_inputs": [
+      "لعبة رقمية للكونسول this evening و بطاقة تلفريك using my credit card"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-748cff232a6ee72dc824883d9702f072",
+    "note": "ربطة خبز اسمر with the cash I had plus حط عندك crutches beofre my shift and a dwonloadable video game بالكارت",
+    "gold": [
+      "Food",
+      "Health",
+      "Entertainment"
+    ],
+    "purchases": [
+      "Food",
+      "Entertainment"
+    ],
+    "purchases_inputs": [
+      "ربطة خبز اسمر with the cash I had",
+      "crutches beofre my shift and a dwonloadable video game بالكارت"
+    ],
+    "plus": [
+      "Food",
+      "Entertainment"
+    ],
+    "plus_inputs": [
+      "ربطة خبز اسمر with the cash I had",
+      "crutches beofre my shift and a dwonloadable video game"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-f1b76f142fafcb36f12764a35cb8f7a1",
+    "note": "خليني اتذكر نزللي professional clothes wasihng this evening",
+    "gold": [
+      "Other"
+    ],
+    "purchases": [
+      "Other"
+    ],
+    "purchases_inputs": [
+      "professional clothes wasihng this evening"
+    ],
+    "plus": [
+      "Shopping"
+    ],
+    "plus_inputs": [
+      "professional clothes wasihng this evening"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-dc0aa2cc85b13c635fa92e072dae16d3",
+    "note": "before my shift سجلي a vegetable pizza from the delivery restaurant و وقت الغدا my part of the cost of غلاية مطبخ بديلة من متجر الأجهزة المنزلية",
+    "gold": [
+      "Food",
+      "Shopping"
+    ],
+    "purchases": [
+      "Food"
+    ],
+    "purchases_inputs": [
+      "a vegetable pizza from the delivery restaurant و وقت الغدا my part of the cost of غلاية مطبخ بديلة من متجر الأجهزة المنزلية"
+    ],
+    "plus": [
+      "Food"
+    ],
+    "plus_inputs": [
+      "a vegetable pizza from the delivery restaurant و وقت الغدا my part of the cost of غلاية مطبخ بديلة من متجر الأجهزة المنزلية"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-0e686b2a5a4cbf5a5825ace657342bf9",
+    "note": "a walikng aid من يومين then دفعت حصتي من كلفة a Shaihd subscription وفوقها the charge was for حساب نت منزلي متاخر using my creidt card",
+    "gold": [
+      "Health",
+      "Entertainment",
+      "Bills"
+    ],
+    "purchases": [
+      "Health",
+      "Bills",
+      "Bills"
+    ],
+    "purchases_inputs": [
+      "a walikng aid من يومين",
+      "حصتي من كلفة a Shaihd subscription",
+      "the charge was for حساب نت منزلي متاخر using my creidt card"
+    ],
+    "plus": [
+      "Health",
+      "Bills",
+      "Bills"
+    ],
+    "plus_inputs": [
+      "a walikng aid من يومين",
+      "حصتي من كلفة a Shaihd subscription",
+      "the charge was for حساب نت منزلي متاخر using my creidt card"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-ad5eb86587c0a9e2f86a896525e88945",
+    "note": "paid my share for بطاقة دخول محمية حيوانات وقت الغدا و قسمي من اشتراك الإنترنت المشترك two days ago وكمان I had to pay for خيار مكبوس with my debit card",
+    "gold": [
+      "Entertainment",
+      "Bills",
+      "Food"
+    ],
+    "purchases": [
+      "Entertainment",
+      "Food"
+    ],
+    "purchases_inputs": [
+      "my share for بطاقة دخول محمية حيوانات وقت الغدا و قسمي من اشتراك الإنترنت المشترك two days ago",
+      "خيار مكبوس with my debit card"
+    ],
+    "plus": [
+      "Entertainment",
+      "Food"
+    ],
+    "plus_inputs": [
+      "my share for بطاقة دخول محمية حيوانات وقت الغدا و قسمي من اشتراك الإنترنت المشترك two days ago",
+      "خيار مكبوس with my debit card"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-650cada6fbb8133486d44a11638c0dd8",
+    "note": "آه تذكرت a few days ago حط عندك a tin of olive oil then قصدي حسبلي a pack of writing pads this evening as well as um بطريقي عالبيت the charge was for تذكرة ستاند أب كوميدي with my own money",
+    "gold": [
+      "Food",
+      "Shopping",
+      "Entertainment"
+    ],
+    "purchases": [
+      "Food",
+      "Health",
+      "Entertainment"
+    ],
+    "purchases_inputs": [
+      "a tin of olive oil",
+      "a pack of writing pads this evening",
+      "um بطريقي عالبيت the charge was for تذكرة ستاند أب كوميدي with my own money"
+    ],
+    "plus": [
+      "Food",
+      "Shopping",
+      "Shopping"
+    ],
+    "plus_inputs": [
+      "a tin of olive oil",
+      "a pack of writing pads this evening",
+      "um"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-a7f66336045dd29b895d8c1989b2ee06",
+    "note": "باقة نت عبر القمر الصناعي out of my own pocket and نظارات طبية بوصفة on Thursday",
+    "gold": [
+      "Bills",
+      "Health"
+    ],
+    "purchases": [
+      "Health"
+    ],
+    "purchases_inputs": [
+      "باقة نت عبر القمر الصناعي out of my own pocket and نظارات طبية بوصفة on Thursday"
+    ],
+    "plus": [
+      "Bills"
+    ],
+    "plus_inputs": [
+      "باقة نت عبر القمر الصناعي out of my own pocket and نظارات طبية بوصفة on Thursday"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-040cc39285f770d27cac13671b38acb8",
+    "note": "I covered the cost of بيتزا جبنة and تعباية بنزين a few days ago",
+    "gold": [
+      "Food",
+      "Transport"
+    ],
+    "purchases": [
+      "Food"
+    ],
+    "purchases_inputs": [
+      "بيتزا جبنة and تعباية بنزين a few days ago"
+    ],
+    "plus": [
+      "Food"
+    ],
+    "plus_inputs": [
+      "بيتزا جبنة and تعباية بنزين a few days ago"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-1ccb9259ee44fb6a3038ee713b7ab902",
+    "note": "uh yeah that was for عكازات طبية بطريقي عالبيت و استنى شوي زيد a new computer game over lunch وكمان I mean بطريقي عالبيت that was for رسم تصديق مستند",
+    "gold": [
+      "Health",
+      "Entertainment",
+      "Other"
+    ],
+    "purchases": [
+      "Health",
+      "Entertainment",
+      "Other"
+    ],
+    "purchases_inputs": [
+      "عكازات طبية بطريقي عالبيت",
+      "a new computer game over lunch",
+      "رسم تصديق مستند"
+    ],
+    "plus": [
+      "Health",
+      "Shopping",
+      "Other"
+    ],
+    "plus_inputs": [
+      "عكازات طبية",
+      "a new computer game over lunch",
+      "رسم تصديق مستند"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-4d8caeacb8074960654ba2183f9e4353",
+    "note": "um بالأعياد this payment was for بنطلون جينز؛ إيه نزللي a gondola lift ticket before my shift و I mean قبل دوامي I paid for تصليح قفل from my weekly budget",
+    "gold": [
+      "Shopping",
+      "Transport",
+      "Other"
+    ],
+    "purchases": [
+      "Shopping",
+      "Other"
+    ],
+    "purchases_inputs": [
+      "was for بنطلون جينز",
+      "تصليح قفل from my weekly budget"
+    ],
+    "plus": [
+      "Shopping",
+      "Other"
+    ],
+    "plus_inputs": [
+      "was for بنطلون جينز",
+      "تصليح قفل from my weekly budget"
+    ]
+  },
+  {
+    "lang": "mixed",
+    "id": "lb2-020a93fa378c2357d2f31d1f7c4d19fe",
+    "note": "اه تذكرت late last night حسبلي a pertol refill كاش",
+    "gold": [
+      "Transport"
+    ],
+    "purchases": [
+      "Bills"
+    ],
+    "purchases_inputs": [
+      "a pertol refill"
+    ],
+    "plus": [
+      "Bills"
+    ],
+    "plus_inputs": [
+      "a pertol refill"
+    ]
+  }
+]

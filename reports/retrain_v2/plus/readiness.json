@@ -1,0 +1,2794 @@
+{
+  "summary": {
+    "purchases": {
+      "counts": {
+        "all": {
+          "n": 98,
+          "correct": 95,
+          "ordered_categories": 95,
+          "priced_notes": 32,
+          "money": 32
+        },
+        "mixed": {
+          "n": 45,
+          "correct": 43,
+          "ordered_categories": 43,
+          "priced_notes": 3,
+          "money": 3
+        },
+        "single": {
+          "n": 58,
+          "correct": 55,
+          "ordered_categories": 55,
+          "priced_notes": 16,
+          "money": 16
+        },
+        "en": {
+          "n": 35,
+          "correct": 34,
+          "ordered_categories": 34,
+          "priced_notes": 19,
+          "money": 19
+        },
+        "negative": {
+          "n": 24,
+          "correct": 24,
+          "ordered_categories": 24
+        },
+        "ar": {
+          "n": 18,
+          "correct": 18,
+          "ordered_categories": 18,
+          "priced_notes": 10,
+          "money": 10
+        },
+        "multi": {
+          "n": 16,
+          "correct": 16,
+          "ordered_categories": 16,
+          "priced_notes": 16,
+          "money": 16
+        }
+      },
+      "ordered_item_f1": {
+        "Bills": 1.0,
+        "Entertainment": 1.0,
+        "Food": 1.0,
+        "Health": 0.96,
+        "Other": 0.8888888888888888,
+        "Shopping": 0.9473684210526315,
+        "Transport": 0.972972972972973
+      },
+      "seconds": 0.05
+    },
+    "plus": {
+      "counts": {
+        "all": {
+          "n": 98,
+          "correct": 98,
+          "ordered_categories": 98,
+          "priced_notes": 32,
+          "money": 32
+        },
+        "mixed": {
+          "n": 45,
+          "correct": 45,
+          "ordered_categories": 45,
+          "priced_notes": 3,
+          "money": 3
+        },
+        "single": {
+          "n": 58,
+          "correct": 58,
+          "ordered_categories": 58,
+          "priced_notes": 16,
+          "money": 16
+        },
+        "en": {
+          "n": 35,
+          "correct": 35,
+          "ordered_categories": 35,
+          "priced_notes": 19,
+          "money": 19
+        },
+        "negative": {
+          "n": 24,
+          "correct": 24,
+          "ordered_categories": 24
+        },
+        "ar": {
+          "n": 18,
+          "correct": 18,
+          "ordered_categories": 18,
+          "priced_notes": 10,
+          "money": 10
+        },
+        "multi": {
+          "n": 16,
+          "correct": 16,
+          "ordered_categories": 16,
+          "priced_notes": 16,
+          "money": 16
+        }
+      },
+      "ordered_item_f1": {
+        "Bills": 1.0,
+        "Entertainment": 1.0,
+        "Food": 1.0,
+        "Health": 1.0,
+        "Other": 1.0,
+        "Shopping": 1.0,
+        "Transport": 1.0
+      },
+      "seconds": 0.27
+    }
+  },
+  "notes": [
+    {
+      "lang": "mixed",
+      "note": "دفعت حق الـ broadband تبع بيت الجبل",
+      "gold": [
+        [
+          "Bills"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Bills"
+        ]
+      ],
+      "purchases_items": [
+        "الـ broadband تبع بيت الجبل"
+      ],
+      "plus": [
+        [
+          "Bills"
+        ]
+      ],
+      "plus_items": [
+        "broadband تبع بيت الجبل"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "My share من فاتورة المولد هالشهر",
+      "gold": [
+        [
+          "Bills"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Bills"
+        ]
+      ],
+      "purchases_items": [
+        "My share من فاتورة المولد هالشهر"
+      ],
+      "plus": [
+        [
+          "Bills"
+        ]
+      ],
+      "plus_items": [
+        "My share من فاتورة المولد هالشهر"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "عملت recharge لخط خيي قبل الويكند",
+      "gold": [
+        [
+          "Bills"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Bills"
+        ]
+      ],
+      "purchases_items": [
+        "عملت recharge لخط خيي قبل الويكند"
+      ],
+      "plus": [
+        [
+          "Bills"
+        ]
+      ],
+      "plus_items": [
+        "عملت recharge لخط خيي قبل الويكند"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "The فاتورة مي arrived so I settled it",
+      "gold": [
+        [
+          "Bills"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Bills"
+        ]
+      ],
+      "purchases_items": [
+        "The فاتورة مي arrived so I settled it"
+      ],
+      "plus": [
+        [
+          "Bills"
+        ]
+      ],
+      "plus_items": [
+        "The فاتورة مي arrived so I settled it"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "جددت ال mobile plan لإبني مبارح",
+      "gold": [
+        [
+          "Bills"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Bills"
+        ]
+      ],
+      "purchases_items": [
+        "جددت ال mobile plan لإبني مبارح"
+      ],
+      "plus": [
+        [
+          "Bills"
+        ]
+      ],
+      "plus_items": [
+        "جددت ال mobile plan لإبني مبارح"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Paid the صاحب النت عن شهرين",
+      "gold": [
+        [
+          "Bills"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Bills"
+        ]
+      ],
+      "purchases_items": [
+        "the صاحب النت عن شهرين"
+      ],
+      "plus": [
+        [
+          "Bills"
+        ]
+      ],
+      "plus_items": [
+        "the صاحب النت عن شهرين"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "دفعت admission لمعرض صور ببيروت",
+      "gold": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "purchases_items": [
+        "admission لمعرض صور ببيروت"
+      ],
+      "plus": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "plus_items": [
+        "admission لمعرض صور ببيروت"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Got تذاكر مسرحية for the whole class",
+      "gold": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "purchases_items": [
+        "تذاكر مسرحية for the whole class"
+      ],
+      "plus": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "plus_items": [
+        "تذاكر مسرحية for the whole class"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "حجزنا seats للـ comedy show الليلة",
+      "gold": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "purchases_items": [
+        "حجزنا seats للـ comedy show الليلة"
+      ],
+      "plus": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "plus_items": [
+        "حجزنا seats لل comedy show الليلة"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Spotify خصم مني حق الباقة العائلية",
+      "gold": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "purchases_items": [
+        "Spotify خصم مني حق الباقة العائلية"
+      ],
+      "plus": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "plus_items": [
+        "Spotify خصم مني حق الباقة العائلية"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "جولة go karts مع الشباب عحسابي",
+      "gold": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "purchases_items": [
+        "جولة go karts مع الشباب عحسابي"
+      ],
+      "plus": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "plus_items": [
+        "جولة go karts مع الشباب عحسابي"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Bought a تذكرة لحفلة روك بالجامعة",
+      "gold": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "purchases_items": [
+        "a تذكرة لحفلة روك بالجامعة"
+      ],
+      "plus": [
+        [
+          "Entertainment"
+        ]
+      ],
+      "plus_items": [
+        "a تذكرة لحفلة روك بالجامعة"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "طلبت chicken wrap بعد الدوام",
+      "gold": [
+        [
+          "Food"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food"
+        ]
+      ],
+      "purchases_items": [
+        "chicken wrap بعد الدوام"
+      ],
+      "plus": [
+        [
+          "Food"
+        ]
+      ],
+      "plus_items": [
+        "chicken wrap بعد الدوام"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Fresh عصير جزر من ضيعتي",
+      "gold": [
+        [
+          "Food"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food"
+        ]
+      ],
+      "purchases_items": [
+        "Fresh عصير جزر من ضيعتي"
+      ],
+      "plus": [
+        [
+          "Food"
+        ]
+      ],
+      "plus_items": [
+        "Fresh عصير جزر من ضيعتي"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "أخدت blueberry muffin من الكافيه",
+      "gold": [
+        [
+          "Food"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food"
+        ]
+      ],
+      "purchases_items": [
+        "blueberry muffin من الكافيه"
+      ],
+      "plus": [
+        [
+          "Food"
+        ]
+      ],
+      "plus_items": [
+        "blueberry muffin من الكافيه"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "I bought مناقيش للصبيان عالترويقة",
+      "gold": [
+        [
+          "Food"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food"
+        ]
+      ],
+      "purchases_items": [
+        "مناقيش للصبيان عالترويقة"
+      ],
+      "plus": [
+        [
+          "Food"
+        ]
+      ],
+      "plus_items": [
+        "مناقيش للصبيان عالترويقة"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "دفعت عالـ groceries لبيت إمّي",
+      "gold": [
+        [
+          "Food"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food"
+        ]
+      ],
+      "purchases_items": [
+        "groceries لبيت إمّي"
+      ],
+      "plus": [
+        [
+          "Food"
+        ]
+      ],
+      "plus_items": [
+        "groceries لبيت إمي"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Lunch كان فتوش مع دجاج",
+      "gold": [
+        [
+          "Food"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food"
+        ]
+      ],
+      "purchases_items": [
+        "Lunch كان فتوش مع دجاج"
+      ],
+      "plus": [
+        [
+          "Food"
+        ]
+      ],
+      "plus_items": [
+        "Lunch كان فتوش مع دجاج"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "عملت blood test عند المختبر الجديد",
+      "gold": [
+        [
+          "Health"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Health"
+        ]
+      ],
+      "purchases_items": [
+        "عملت blood test عند المختبر الجديد"
+      ],
+      "plus": [
+        [
+          "Health"
+        ]
+      ],
+      "plus_items": [
+        "عملت blood test عند المختبر الجديد"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Paid for دوا الحساسية at the mall",
+      "gold": [
+        [
+          "Health"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Health"
+        ]
+      ],
+      "purchases_items": [
+        "دوا الحساسية at the mall"
+      ],
+      "plus": [
+        [
+          "Health"
+        ]
+      ],
+      "plus_items": [
+        "دوا الحساسية at the mall"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "الدكتور طلب مني MRI ودفعت بالمركز",
+      "gold": [
+        [
+          "Health"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Health"
+        ],
+        [
+          "Health"
+        ]
+      ],
+      "purchases_items": [
+        "الدكتور طلب مني MRI",
+        "بالمركز"
+      ],
+      "plus": [
+        [
+          "Health"
+        ]
+      ],
+      "plus_items": [
+        "الدكتور طلب مني MRI"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "My موعد عند طبيب الجلد cost $22",
+      "gold": [
+        [
+          "Health"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Health"
+        ]
+      ],
+      "purchases_items": [
+        "My موعد عند طبيب الجلد"
+      ],
+      "plus": [
+        [
+          "Health"
+        ]
+      ],
+      "plus_items": [
+        "My موعد عند طبيب الجلد"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "جبت antibiotic من صيدلية الحي",
+      "gold": [
+        [
+          "Health"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Health"
+        ]
+      ],
+      "purchases_items": [
+        "antibiotic من صيدلية الحي"
+      ],
+      "plus": [
+        [
+          "Health"
+        ]
+      ],
+      "plus_items": [
+        "antibiotic من صيدلية الحي"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Dental checkup عند حكيمنا بجبيل",
+      "gold": [
+        [
+          "Health"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Health"
+        ]
+      ],
+      "purchases_items": [
+        "Dental checkup عند حكيمنا بجبيل"
+      ],
+      "plus": [
+        [
+          "Health"
+        ]
+      ],
+      "plus_items": [
+        "Dental checkup عند حكيمنا بجبيل"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "دفعت rent تبع الاستديو عن آذار",
+      "gold": [
+        [
+          "Other"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Other"
+        ]
+      ],
+      "purchases_items": [
+        "rent تبع الاستديو عن آذار"
+      ],
+      "plus": [
+        [
+          "Other"
+        ]
+      ],
+      "plus_items": [
+        "rent تبع الاستديو عن آذار"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "A haircut عند حلاق جنب الشركة",
+      "gold": [
+        [
+          "Other"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Other"
+        ]
+      ],
+      "purchases_items": [
+        "A haircut عند حلاق جنب الشركة"
+      ],
+      "plus": [
+        [
+          "Other"
+        ]
+      ],
+      "plus_items": [
+        "A haircut عند حلاق"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "حابب ساعد فعملت donation للمدرسة",
+      "gold": [
+        [
+          "Other"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Other"
+        ]
+      ],
+      "purchases_items": [
+        "حابب ساعد فعملت donation للمدرسة"
+      ],
+      "plus": [
+        [
+          "Other"
+        ]
+      ],
+      "plus_items": [
+        "حابب ساعد فعملت donation للمدرسة"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Paid the خياط to fix a sleeve",
+      "gold": [
+        [
+          "Other"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Other"
+        ]
+      ],
+      "purchases_items": [
+        "the خياط to fix a sleeve"
+      ],
+      "plus": [
+        [
+          "Other"
+        ]
+      ],
+      "plus_items": [
+        "the خياط to fix a sleeve"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "دفعت shipping لوثائق الشغل",
+      "gold": [
+        [
+          "Other"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Other"
+        ]
+      ],
+      "purchases_items": [
+        "shipping لوثائق الشغل"
+      ],
+      "plus": [
+        [
+          "Other"
+        ]
+      ],
+      "plus_items": [
+        "shipping لوثائق الشغل"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "One ليلة بفندق عالبحر before flying",
+      "gold": [
+        [
+          "Other"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Other"
+        ]
+      ],
+      "purchases_items": [
+        "One ليلة بفندق عالبحر before flying"
+      ],
+      "plus": [
+        [
+          "Other"
+        ]
+      ],
+      "plus_items": [
+        "One ليلة بفندق عالبحر before flying"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "اشتريت hoodie لإبني من التخفيضات",
+      "gold": [
+        [
+          "Shopping"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Shopping"
+        ]
+      ],
+      "purchases_items": [
+        "hoodie لإبني من التخفيضات"
+      ],
+      "plus": [
+        [
+          "Shopping"
+        ]
+      ],
+      "plus_items": [
+        "hoodie لإبني من التخفيضات"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "New جزدان جلد for my wife",
+      "gold": [
+        [
+          "Shopping"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Shopping"
+        ]
+      ],
+      "purchases_items": [
+        "New جزدان جلد for my wife"
+      ],
+      "plus": [
+        [
+          "Shopping"
+        ]
+      ],
+      "plus_items": [
+        "New جزدان جلد for my wife"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "طلبت laptop stand من محل بالحمرا",
+      "gold": [
+        [
+          "Shopping"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Shopping"
+        ]
+      ],
+      "purchases_items": [
+        "laptop stand من محل بالحمرا"
+      ],
+      "plus": [
+        [
+          "Shopping"
+        ]
+      ],
+      "plus_items": [
+        "laptop stand من محل بالحمرا"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "I paid for طنجرة ضغط عالغاز",
+      "gold": [
+        [
+          "Shopping"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Shopping"
+        ]
+      ],
+      "purchases_items": [
+        "طنجرة ضغط عالغاز"
+      ],
+      "plus": [
+        [
+          "Shopping"
+        ]
+      ],
+      "plus_items": [
+        "طنجرة ضغط عالغاز"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "شريت headphones كرمال آخدن عالسفر",
+      "gold": [
+        [
+          "Shopping"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Shopping"
+        ]
+      ],
+      "purchases_items": [
+        "headphones كرمال آخدن عالسفر"
+      ],
+      "plus": [
+        [
+          "Shopping"
+        ]
+      ],
+      "plus_items": [
+        "headphones كرمال آخدن عالسفر"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Bought some كراسي للبلكون on sale",
+      "gold": [
+        [
+          "Shopping"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Shopping"
+        ]
+      ],
+      "purchases_items": [
+        "some كراسي للبلكون on sale"
+      ],
+      "plus": [
+        [
+          "Shopping"
+        ]
+      ],
+      "plus_items": [
+        "some كراسي للبلكون on sale"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "طلبت Uber عالمدرسة بعد الضهر",
+      "gold": [
+        [
+          "Transport"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Transport"
+        ]
+      ],
+      "purchases_items": [
+        "Uber عالمدرسة بعد الضهر"
+      ],
+      "plus": [
+        [
+          "Transport"
+        ]
+      ],
+      "plus_items": [
+        "Uber عالمدرسة بعد الضهر"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Paid سرفيس from Dora to Hamra",
+      "gold": [
+        [
+          "Transport"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Transport"
+        ]
+      ],
+      "purchases_items": [
+        "سرفيس from Dora to Hamra"
+      ],
+      "plus": [
+        [
+          "Transport"
+        ]
+      ],
+      "plus_items": [
+        "سرفيس from Dora to Hamra"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "دفعت parking حد مكتب التأمين",
+      "gold": [
+        [
+          "Transport"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Other"
+        ]
+      ],
+      "purchases_items": [
+        "parking حد مكتب التأمين"
+      ],
+      "plus": [
+        [
+          "Transport"
+        ]
+      ],
+      "plus_items": [
+        "parking"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Cab ride من المستشفى لبيتنا",
+      "gold": [
+        [
+          "Transport"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Transport"
+        ]
+      ],
+      "purchases_items": [
+        "Cab ride من المستشفى لبيتنا"
+      ],
+      "plus": [
+        [
+          "Transport"
+        ]
+      ],
+      "plus_items": [
+        "Cab ride من المستشفى لبيتنا"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "شريت train ticket عالمدينة القديمة",
+      "gold": [
+        [
+          "Transport"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Transport"
+        ]
+      ],
+      "purchases_items": [
+        "train ticket عالمدينة القديمة"
+      ],
+      "plus": [
+        [
+          "Transport"
+        ]
+      ],
+      "plus_items": [
+        "train ticket عالمدينة القديمة"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Filled بنزين before the road trip",
+      "gold": [
+        [
+          "Transport"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Transport"
+        ]
+      ],
+      "purchases_items": [
+        "Filled بنزين before the road trip"
+      ],
+      "plus": [
+        [
+          "Transport"
+        ]
+      ],
+      "plus_items": [
+        "Filled بنزين before the road trip"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "I am thinking of buying a bike",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "I didn't buy the sandwich",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "My friend paid for the whole meal",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "I paid nothing for the taxi",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "Coffee was free today",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "The pharmacy refunded me $12",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "I cancelled my hotel reservation",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "How much would an MRI cost?",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "Remind me to pay rent tomorrow",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "My salary arrived today",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "No expenses today",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "I owe the driver $10 but haven't paid yet",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "ar",
+      "note": "ما اشتريت شي من المحل",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "ar",
+      "note": "بكرا رح ادفع فاتورة الكهرباء",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "ar",
+      "note": "قديش حق الكندرة؟",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "ar",
+      "note": "صاحبي عزمني عالغدا",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "ar",
+      "note": "القهوة كانت ببلاش",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "ar",
+      "note": "رجعولي مصاري الحجز",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "ar",
+      "note": "بعدني ما دفعت للمعلم",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "ar",
+      "note": "ناوي اشتري دراجة",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "Hey there",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "???",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "12345",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "😀",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "I paid $4 for breakfast and $7 for a taxi",
+      "gold": [
+        [
+          "Food",
+          4.0,
+          "USD"
+        ],
+        [
+          "Transport",
+          7.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Food",
+          4,
+          "USD"
+        ],
+        [
+          "Transport",
+          7,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "breakfast",
+        "a taxi"
+      ],
+      "plus": [
+        [
+          "Food",
+          4,
+          "USD"
+        ],
+        [
+          "Transport",
+          7,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "breakfast",
+        "a taxi"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "coffee $3; medicine $8",
+      "gold": [
+        [
+          "Food",
+          3.0,
+          "USD"
+        ],
+        [
+          "Health",
+          8.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Food",
+          3,
+          "USD"
+        ],
+        [
+          "Health",
+          8,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "coffee",
+        "medicine"
+      ],
+      "plus": [
+        [
+          "Food",
+          3,
+          "USD"
+        ],
+        [
+          "Health",
+          8,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "coffee",
+        "medicine"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "gas $20 and lunch $5",
+      "gold": [
+        [
+          "Transport",
+          20.0,
+          "USD"
+        ],
+        [
+          "Food",
+          5.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Transport",
+          20,
+          "USD"
+        ],
+        [
+          "Food",
+          5,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "gas",
+        "lunch"
+      ],
+      "plus": [
+        [
+          "Transport",
+          20,
+          "USD"
+        ],
+        [
+          "Food",
+          5,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "gas",
+        "lunch"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "shirt $12; cinema $8",
+      "gold": [
+        [
+          "Shopping",
+          12.0,
+          "USD"
+        ],
+        [
+          "Entertainment",
+          8.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Shopping",
+          12,
+          "USD"
+        ],
+        [
+          "Entertainment",
+          8,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "shirt",
+        "cinema"
+      ],
+      "plus": [
+        [
+          "Shopping",
+          12,
+          "USD"
+        ],
+        [
+          "Entertainment",
+          8,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "shirt",
+        "cinema"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "internet bill $40; rent $220",
+      "gold": [
+        [
+          "Bills",
+          40.0,
+          "USD"
+        ],
+        [
+          "Other",
+          220.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Bills",
+          40,
+          "USD"
+        ],
+        [
+          "Other",
+          220,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "internet bill",
+        "rent"
+      ],
+      "plus": [
+        [
+          "Bills",
+          40,
+          "USD"
+        ],
+        [
+          "Other",
+          220,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "internet bill",
+        "rent"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "tea $2 and cake $4",
+      "gold": [
+        [
+          "Food",
+          2.0,
+          "USD"
+        ],
+        [
+          "Food",
+          4.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Food",
+          2,
+          "USD"
+        ],
+        [
+          "Food",
+          4,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "tea",
+        "cake"
+      ],
+      "plus": [
+        [
+          "Food",
+          2,
+          "USD"
+        ],
+        [
+          "Food",
+          4,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "tea",
+        "cake"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "coffee $3 taxi $6",
+      "gold": [
+        [
+          "Food",
+          3.0,
+          "USD"
+        ],
+        [
+          "Transport",
+          6.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Food",
+          3,
+          "USD"
+        ],
+        [
+          "Transport",
+          6,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "coffee",
+        "taxi"
+      ],
+      "plus": [
+        [
+          "Food",
+          3,
+          "USD"
+        ],
+        [
+          "Transport",
+          6,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "coffee",
+        "taxi"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "doctor $24, parking $4",
+      "gold": [
+        [
+          "Health",
+          24.0,
+          "USD"
+        ],
+        [
+          "Transport",
+          4.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Health",
+          24,
+          "USD"
+        ],
+        [
+          "Transport",
+          4,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "doctor",
+        "parking"
+      ],
+      "plus": [
+        [
+          "Health",
+          24,
+          "USD"
+        ],
+        [
+          "Transport",
+          4,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "doctor",
+        "parking"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "دفعت ٣ دولار عالقهوة و٥ دولار عالتكسي",
+      "gold": [
+        [
+          "Food",
+          3.0,
+          "USD"
+        ],
+        [
+          "Transport",
+          5.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Food",
+          3,
+          "USD"
+        ],
+        [
+          "Transport",
+          5,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "coffee",
+        "التكسي"
+      ],
+      "plus": [
+        [
+          "Food",
+          3,
+          "USD"
+        ],
+        [
+          "Transport",
+          5,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "coffee",
+        "التكسي"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "بنزين 12 دولار ونت 22 دولار",
+      "gold": [
+        [
+          "Transport",
+          12.0,
+          "USD"
+        ],
+        [
+          "Bills",
+          22.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Transport",
+          12,
+          "USD"
+        ],
+        [
+          "Bills",
+          22,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "بنزين للسيارة",
+        "اشتراك النت"
+      ],
+      "plus": [
+        [
+          "Transport",
+          12,
+          "USD"
+        ],
+        [
+          "Bills",
+          22,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "بنزين للسيارة",
+        "اشتراك النت"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "قميص 30 دولار؛ دواء 8 دولار",
+      "gold": [
+        [
+          "Shopping",
+          30.0,
+          "USD"
+        ],
+        [
+          "Health",
+          8.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Shopping",
+          30,
+          "USD"
+        ],
+        [
+          "Health",
+          8,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "قميص",
+        "medicine"
+      ],
+      "plus": [
+        [
+          "Shopping",
+          30,
+          "USD"
+        ],
+        [
+          "Health",
+          8,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "قميص",
+        "medicine"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "منقوشة 150 ألف ليرة وسرفيس 250 ألف ليرة",
+      "gold": [
+        [
+          "Food",
+          150000.0,
+          "LBP"
+        ],
+        [
+          "Transport",
+          250000.0,
+          "LBP"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Food",
+          150000,
+          "LBP"
+        ],
+        [
+          "Transport",
+          250000,
+          "LBP"
+        ]
+      ],
+      "purchases_items": [
+        "منقوشة زعتر",
+        "أجرة سرفيس"
+      ],
+      "plus": [
+        [
+          "Food",
+          150000,
+          "LBP"
+        ],
+        [
+          "Transport",
+          250000,
+          "LBP"
+        ]
+      ],
+      "plus_items": [
+        "منقوشة زعتر",
+        "أجرة سرفيس"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "coffee بأربعة دولار واشتراك النت بعشرة دولار",
+      "gold": [
+        [
+          "Food",
+          4.0,
+          "USD"
+        ],
+        [
+          "Bills",
+          10.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Food",
+          4,
+          "USD"
+        ],
+        [
+          "Bills",
+          10,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "coffee",
+        "اشتراك النت"
+      ],
+      "plus": [
+        [
+          "Food",
+          4,
+          "USD"
+        ],
+        [
+          "Bills",
+          10,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "coffee",
+        "اشتراك النت"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Uber $6; غدا 190000 ليرة",
+      "gold": [
+        [
+          "Transport",
+          6.0,
+          "USD"
+        ],
+        [
+          "Food",
+          190000.0,
+          "LBP"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Transport",
+          6,
+          "USD"
+        ],
+        [
+          "Food",
+          190000,
+          "LBP"
+        ]
+      ],
+      "purchases_items": [
+        "Uber",
+        "lunch"
+      ],
+      "plus": [
+        [
+          "Transport",
+          6,
+          "USD"
+        ],
+        [
+          "Food",
+          190000,
+          "LBP"
+        ]
+      ],
+      "plus_items": [
+        "Uber",
+        "lunch"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "lunch $8, headphones $14 and parking $2",
+      "gold": [
+        [
+          "Food",
+          8.0,
+          "USD"
+        ],
+        [
+          "Shopping",
+          14.0,
+          "USD"
+        ],
+        [
+          "Transport",
+          2.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Food",
+          8,
+          "USD"
+        ],
+        [
+          "Shopping",
+          14,
+          "USD"
+        ],
+        [
+          "Transport",
+          2,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "lunch",
+        "headphones",
+        "parking"
+      ],
+      "plus": [
+        [
+          "Food",
+          8,
+          "USD"
+        ],
+        [
+          "Shopping",
+          14,
+          "USD"
+        ],
+        [
+          "Transport",
+          2,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "lunch",
+        "headphones",
+        "parking"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "قهوة بدولارين وتكسي بتلاتة دولار ودوا بتسعة دولار",
+      "gold": [
+        [
+          "Food",
+          2.0,
+          "USD"
+        ],
+        [
+          "Transport",
+          3.0,
+          "USD"
+        ],
+        [
+          "Health",
+          9.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Food",
+          2,
+          "USD"
+        ],
+        [
+          "Transport",
+          3,
+          "USD"
+        ],
+        [
+          "Health",
+          9,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "coffee",
+        "تاكسي",
+        "medicine"
+      ],
+      "plus": [
+        [
+          "Food",
+          2,
+          "USD"
+        ],
+        [
+          "Transport",
+          3,
+          "USD"
+        ],
+        [
+          "Health",
+          9,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "coffee",
+        "تاكسي",
+        "medicine"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "We spent $45 on dinner but my share was $9",
+      "gold": [
+        [
+          "Food",
+          9.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food",
+          9,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "dinner"
+      ],
+      "plus": [
+        [
+          "Food",
+          9,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "dinner"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "Taxi $50 sorry I mean $15",
+      "gold": [
+        [
+          "Transport",
+          15.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Transport",
+          15,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "Taxi"
+      ],
+      "plus": [
+        [
+          "Transport",
+          15,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "Taxi"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "Breakfast was USD 3.75",
+      "gold": [
+        [
+          "Food",
+          3.75,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food",
+          3.75,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "Breakfast"
+      ],
+      "plus": [
+        [
+          "Food",
+          3.75,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "Breakfast"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "دفعت مليون وميتين وخمسين ألف ليرة للموتور",
+      "gold": [
+        [
+          "Bills",
+          1250000.0,
+          "LBP"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Bills",
+          1250000,
+          "LBP"
+        ]
+      ],
+      "purchases_items": [
+        "اشتراك الموتور"
+      ],
+      "plus": [
+        [
+          "Bills",
+          1250000,
+          "LBP"
+        ]
+      ],
+      "plus_items": [
+        "اشتراك الموتور"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "سرفيس ٢٥٠٬٠٠٠ ليرة",
+      "gold": [
+        [
+          "Transport",
+          250000.0,
+          "LBP"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Transport",
+          250000,
+          "LBP"
+        ]
+      ],
+      "purchases_items": [
+        "أجرة سرفيس"
+      ],
+      "plus": [
+        [
+          "Transport",
+          250000,
+          "LBP"
+        ]
+      ],
+      "plus_items": [
+        "أجرة سرفيس"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "Got 2 shirts for $35",
+      "gold": [
+        [
+          "Shopping",
+          35.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Other",
+          35,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "2 shirts"
+      ],
+      "plus": [
+        [
+          "Shopping",
+          35,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "2 shirts"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "Two sandwiches at $3 each, total $6",
+      "gold": [
+        [
+          "Food",
+          6.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food",
+          6,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "Two sandwiches at each"
+      ],
+      "plus": [
+        [
+          "Food",
+          6,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "Two sandwiches at each"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "Rent for May was 320 USD",
+      "gold": [
+        [
+          "Other",
+          320.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Other",
+          320,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "Rent for May"
+      ],
+      "plus": [
+        [
+          "Other",
+          320,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "Rent for May"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "Paying my $5 share of a $25 lunch",
+      "gold": [
+        [
+          "Food",
+          5.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food",
+          5,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "Paying my share of a lunch"
+      ],
+      "plus": [
+        [
+          "Food",
+          5,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "Paying my share of a lunch"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "دفعت تمنطعش دولار عالدوا",
+      "gold": [
+        [
+          "Health",
+          18.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Health",
+          18,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "medicine"
+      ],
+      "plus": [
+        [
+          "Health",
+          18,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "medicine"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "العشا كلف 30 دولار وحصتي 10 دولار",
+      "gold": [
+        [
+          "Food",
+          10.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food",
+          10,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "العشا كلف"
+      ],
+      "plus": [
+        [
+          "Food",
+          10,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "العشا كلف"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "القهوة بدولارين",
+      "gold": [
+        [
+          "Food",
+          2.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food",
+          2,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "coffee"
+      ],
+      "plus": [
+        [
+          "Food",
+          2,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "coffee"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "أجرة تاكسي 450k LBP",
+      "gold": [
+        [
+          "Transport",
+          450000.0,
+          "LBP"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Transport",
+          450000,
+          "LBP"
+        ]
+      ],
+      "purchases_items": [
+        "أجرة تاكسي"
+      ],
+      "plus": [
+        [
+          "Transport",
+          450000,
+          "LBP"
+        ]
+      ],
+      "plus_items": [
+        "أجرة تاكسي"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "Prescription refill 12.50 dollars",
+      "gold": [
+        [
+          "Health",
+          12.5,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Health",
+          12.5,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "Prescription refill"
+      ],
+      "plus": [
+        [
+          "Health",
+          12.5,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "Prescription refill"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "2 cinema tickets for $20",
+      "gold": [
+        [
+          "Entertainment",
+          20.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Entertainment",
+          20,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "2 cinema tickets"
+      ],
+      "plus": [
+        [
+          "Entertainment",
+          20,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "2 cinema tickets"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "Paid $60 for 3 months of internet",
+      "gold": [
+        [
+          "Bills",
+          60.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Bills",
+          60,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "3 months of internet"
+      ],
+      "plus": [
+        [
+          "Bills",
+          60,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "3 months of internet"
+      ]
+    }
+  ]
+}

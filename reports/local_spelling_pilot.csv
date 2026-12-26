@@ -1,0 +1,17 @@
+﻿language,note,corrected,expected,baseline,pilot
+en,Bought coffe for $4,Bought coffee for $4,Food:4:USD,Food:4:USD,Food:4:USD
+en,Bought a shrit for $14,Bought a shirt for $14,Shopping:14:USD,Shopping:14:USD,Shopping:14:USD
+en,Paid $9 for a taxii,Paid $9 for a taxi,Transport:9:USD,Transport:9:USD,Transport:9:USD
+en,Bought medicne for $8,Bought medicine for $8,Health:8:USD,Health:8:USD,Health:8:USD
+en,Bought a shirt at coffe for $14,Bought a shirt at coffee for $14,Shopping:14:USD,Shopping:14:USD,Shopping:14:USD
+en,Bought coffee for $4 and a shirt for $14,Bought coffee for $4 and a shirt for $14,Food:4:USD|Shopping:14:USD,Food:4:USD|Shopping:14:USD,Food:4:USD|Shopping:14:USD
+ar,اشتريت قهوه ب 4 دولار,اشتريت قهوة ب 4 دولار,Food:4:USD,Food:4:USD,Food:4:USD
+ar,اشتريت قميصص ب 14 دولار,اشتريت قميص ب 14 دولار,Shopping:14:USD,Shopping:14:USD,Shopping:14:USD
+ar,دفعت 9 دولار تاكسيي,دفعت 9 دولار تاكسي,Transport:9:USD,Transport:9:USD,Transport:9:USD
+ar,اشتريت دوااء ب 8 دولار,اشتريت دواء ب 8 دولار,Health:8:USD,Health:8:USD,Health:8:USD
+ar,اشتريت قميص ب 14 دولار,اشتريت قميص ب 14 دولار,Shopping:14:USD,Shopping:14:USD,Shopping:14:USD
+mixed,اشتريت sandwch ب 6 دولار,اشتريت sandwich ب 6 دولار,Food:6:USD,Food:6:USD,Food:6:USD
+mixed,اشتريت shrit ب 14 دولار,اشتريت shirt ب 14 دولار,Shopping:14:USD,Shopping:14:USD,Shopping:14:USD
+mixed,paid $9 for تاكسيي,paid $9 for تاكسي,Transport:9:USD,Transport:9:USD,Transport:9:USD
+mixed,اشتريت medcine ب 8 دولار,اشتريت medcine ب 8 دولار,Health:8:USD,Health:8:USD,Health:8:USD
+mixed,اشتريت coffee ب 4 دولار,اشتريت coffee ب 4 دولار,Food:4:USD,Food:4:USD,Food:4:USD

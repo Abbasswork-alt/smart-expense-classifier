@@ -1,0 +1,25 @@
+split	language	target	note	expected
+development	en	sandwiich	Bought a sandwiich for $11	Food:11:USD
+development	en	antibiootics	Paid $18 for antibiootics	Health:18:USD
+development	en	gnocchi	Bought gnocchi for $13	Food:13:USD
+development	en	shoelaces	Bought shoelaces for $6	Shopping:6:USD
+development	ar	بنزيين	دفعت 17 دولار بنزيين	Transport:17:USD
+development	ar	سمااعاته	اشتريت سمااعاته ب 19 دولار	Shopping:19:USD
+development	ar	مقلوبة	اشتريت مقلوبة ب 12 دولار	Food:12:USD
+development	ar	عكازز	اشتريت عكازز ب 15 دولار	Health:15:USD
+development	mixed	sneaakers	اشتريت sneaakers ب 24 دولار	Shopping:24:USD
+development	mixed	risotto	دفعت 13 دولار على risotto	Food:13:USD
+development	mixed	جرابات	bought جرابات for $7	Shopping:7:USD
+development	mixed	cappuccinno	اشتريت cappuccinno ب 5 دولار	Food:5:USD
+holdout	en	sandwichh	Bought a sandwichh for $9 and a shirt for $16	Food:9:USD|Shopping:16:USD
+holdout	en	moccasins	Bought moccasins for $21	Shopping:21:USD
+holdout	en	antibiiotics	Bought antibiiotics for $12	Health:12:USD
+holdout	en	ravioli	Paid $14 for ravioli	Food:14:USD
+holdout	ar	بنززين	دفعت 18 دولار بنززين	Transport:18:USD
+holdout	ar	عكااز	اشتريت عكااز ب 27 دولار	Health:27:USD
+holdout	ar	مسخن	اشتريت مسخن ب 14 دولار	Food:14:USD
+holdout	ar	شمعدان	اشتريت شمعدان ب 22 دولار	Shopping:22:USD
+holdout	mixed	sneakeers	اشتريت sneakeers ب 32 دولار	Shopping:32:USD
+holdout	mixed	cappuuccino	اشتريت cappuuccino ب 7 دولار	Food:7:USD
+holdout	mixed	cardigan	دفعت 23 دولار على cardigan	Shopping:23:USD
+holdout	mixed	برياني	bought برياني for $11	Food:11:USD

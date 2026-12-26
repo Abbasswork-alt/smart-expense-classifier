@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Violet Purchase Ensemble</title>
+<style>body{font:1rem/1.5 system-ui;max-width:42rem;margin:8vh auto;padding:1rem;color:#292138}textarea,button{font:inherit;padding:.7rem}textarea{box-sizing:border-box;width:100%}button{margin:1rem 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style>
+<h1>Violet Purchase Ensemble</h1><form><label for="note">Describe your expense</label><textarea id="note" dir="auto" rows="4" required></textarea><button>Analyze expense</button></form><pre aria-live="polite" id="result"></pre>
+<script>
+document.querySelector("form").onsubmit = async event => {
+  event.preventDefault();
+  const button = event.target.querySelector("button");
+  const result = document.querySelector("#result");
+  button.disabled = true;
+  result.textContent = "Analyzing…";
+  try {
+    const response = await fetch("/api/analyze", {method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({description:document.querySelector("#note").value})});
+    const data = await response.json();
+    result.textContent = data.error || data.message || JSON.stringify(data.results,null,2);
+  } catch {
+    result.textContent = "Could not reach the local service. Try again.";
+  } finally { button.disabled = false; }
+};
+</script></html>

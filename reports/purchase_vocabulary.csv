@@ -1,0 +1,2500 @@
+﻿item,catalog_labels,model_before,alias,model_after
+a bag of assorted food supplies,Food,Food,,Food
+a bag of mixed nuts,Food,Food,,Food
+a bag of pita,Food,Food,,Food
+a bag of rice and lentils,Food,Food,,Food
+a bag of salad greens,Food,Food,,Food
+a bag of shrimp,Food,Food,,Food
+a band performance,Entertainment,Entertainment,,Entertainment
+a bank account maintenance fee,Other,Other,,Other
+a banking administration charge,Other,Other,,Other
+a barber appointment,Other,Other,,Other
+a basic handset,Shopping,Shopping,,Shopping
+a basket of fresh fruit,Food,Food,,Food
+a bedside lamp,Shopping,Shopping,,Shopping
+a beef shawarma,Food,Food,,Food
+a bicycle rental,Transport,Transport,,Transport
+a billiards table rental,Entertainment,Entertainment,,Entertainment
+a blender,Shopping,Shopping,,Shopping
+a blood panel,Health,Health,,Health
+a blood sugar test,Health,Health,,Health
+a blouse,Shopping,Shopping,,Shopping
+a board game table booking,Entertainment,Entertainment,,Entertainment
+a boat taxi ticket,Transport,Transport,,Transport
+a booked ride with a driver,Transport,Transport,,Transport
+a bottle of cooking oil,Food,Food,,Food
+a bottle of floor cleaner,Shopping,Shopping,,Shopping
+a bowl of hot soup,Food,Food,,Food
+a bowl of porridge with fruit,Food,Food,,Food
+a bowling game,Entertainment,Entertainment,,Entertainment
+a bowling lane session,Entertainment,Entertainment,,Entertainment
+a box of baklava,Food,Food,,Food
+a box of herbal tea,Food,Food,,Food
+a breakfast of eggs and toast,Food,Food,,Food
+a bridge crossing fee,Transport,Transport,,Transport
+a bulb for the hallway light,Shopping,Shopping,,Shopping
+a burger,Food,Food,,Food
+a bus ticket,Transport,Transport,,Transport
+a cab journey back home,Transport,Transport,,Transport
+a cab to hamra,Transport,Transport,,Transport
+a cab to the hospital,Transport,Transport,,Transport
+a cable car ride,Transport,Transport,,Transport
+a cableway fare,Transport,Transport,,Transport
+a can of fava beans,Food,Food,,Food
+a cappuccino,Food,Food,,Food
+a cardiology consultation,Health,Health,,Health
+a carpool contribution,Transport,Transport,,Transport
+a carpool fee,Transport,Transport,,Transport
+a carton of milk and cheese,Food,Food,,Food
+a cash expense with no purchase details,Other,Other,,Other
+a casual long sleeved shirt,Shopping,Transport,a new everyday top,Shopping
+a ceramic dinner plate,Shopping,Shopping,,Shopping
+a charge for renewing my passport,Other,Other,,Other
+a charger,Shopping,Shopping,,Shopping
+a charging adapter for my phone,Shopping,Shopping,,Shopping
+a charging cable,Shopping,Shopping,,Shopping
+a charitable donation,Other,Other,,Other
+a checkup,Health,Health,,Health
+a cheese pizza,Food,Food,,Food
+a chicken sandwich,Food,Food,,Food
+a child's medical checkup,Health,Health,,Health
+a childcare session,Other,Other,,Other
+a cholesterol test,Health,Health,,Health
+a cinema ticket,Entertainment,Entertainment,,Entertainment
+a circus ticket,Entertainment,Entertainment,,Entertainment
+a city bicycle hire charge,Transport,Transport,,Transport
+a cleaner's appointment,Other,Other,,Other
+a clinical allergy test,Health,Health,,Health
+a clinical hearing test,Health,Health,,Health
+a coach ticket to another city,Transport,Transport,,Transport
+a coat,Shopping,Shopping,,Shopping
+a cold brew,Food,Food,,Food
+a college enrollment charge,Other,Other,,Other
+a comedy show,Entertainment,Entertainment,,Entertainment
+a comedy streaming rental,Entertainment,Entertainment,,Entertainment
+a compact umbrella for my bag,Shopping,Shopping,,Shopping
+a concert pass,Entertainment,Entertainment,,Entertainment
+a concert ticket,Entertainment,Entertainment,,Entertainment
+a console multiplayer membership,Entertainment,Entertainment,,Entertainment
+a contribution to a relief fund,Other,Other,,Other
+a contribution to our shared power bill,Bills,Bills,,Bills
+a contribution to the flat's broadband charge,Bills,Bills,,Bills
+a cooked breakfast plate,Food,Food,,Food
+a cooked dinner at a restaurant,Food,Food,,Food
+a cooking gas refill,Bills,Bills,,Bills
+a cooking pot,Shopping,Shopping,,Shopping
+a cotton duvet cover,Shopping,Shopping,,Shopping
+a cotton shirt,Shopping,Shopping,,Shopping
+a counseling appointment,Health,Health,,Health
+a cup of brewed coffee,Food,Food,,Food
+a cup of fresh orange juice,Food,Food,,Food
+a curtain panel for the room,Shopping,Health,window curtains,Shopping
+a daily bus and rail travel pass,Transport,Transport,,Transport
+a daily vehicle hire charge,Transport,Transport,,Transport
+a darts game,Entertainment,Entertainment,,Entertainment
+a day of pet sitting,Other,Other,,Other
+a day ticket for public transport,Transport,Transport,,Transport
+a daycare attendance fee,Other,Other,,Other
+a delivered lunch box,Food,Food,,Food
+a delivery of home heating oil,Bills,Bills,,Bills
+a delivery of prescribed medication,Health,Health,,Health
+a delivery of weekly groceries,Food,Food,,Food
+a dental cleaning appointment,Health,Health,,Health
+a dental filling,Health,Health,,Health
+a dermatologist consultation,Health,Health,,Health
+a desk chair,Shopping,Shopping,,Shopping
+a diagnostic mri scan,Health,Health,,Health
+a diagnostic radiograph,Health,Health,,Health
+a diagnostic ultrasound,Health,Health,,Health
+a digital console game,Entertainment,Entertainment,,Entertainment
+a digital rental of a stand up special,Entertainment,Entertainment,,Entertainment
+a doctor visit,Health,Health,,Health
+a doctor's consultation,Health,Health,,Health
+a doctor's fee,Health,Health,,Health
+a document notarization fee,Other,Other,,Other
+a domestic flight,Transport,Transport,,Transport
+a donation,Other,Other,,Other
+a donation to the local charity,Other,Other,,Other
+a double espresso,Food,Food,,Food
+a downloadable video game,Entertainment,Entertainment,,Entertainment
+a dress shirt,Shopping,Shopping,,Shopping
+a falafel sandwich,Food,Food,,Food
+a family size pizza,Food,Food,,Food
+a ferry ticket,Transport,Transport,,Transport
+a fiction listening membership,Entertainment,Entertainment,,Entertainment
+a filling,Health,Health,,Health
+a filling at the dentist,Health,Health,,Health
+a film screening,Entertainment,Entertainment,,Entertainment
+a film streaming subscription,Entertainment,Entertainment,,Entertainment
+a fixed broadband subscription,Bills,Bills,,Bills
+a fixed telephone service charge,Bills,Bills,,Bills
+a fixed wireless home internet renewal,Bills,Bills,,Bills
+a folding rain umbrella,Shopping,Shopping,,Shopping
+a folding umbrella,Shopping,Shopping,,Shopping
+a follow-up appointment with my doctor,Health,Health,,Health
+a food processor,Shopping,Shopping,,Shopping
+a football match ticket,Entertainment,Entertainment,,Entertainment
+a football ticket,Entertainment,Entertainment,,Entertainment
+a freshly squeezed juice,Food,Food,,Food
+a frozen yogurt dessert,Food,Food,,Food
+a frying pan,Shopping,Shopping,,Shopping
+a fuel top-up,Transport,Transport,,Transport
+a furniture moving service,Other,Other,,Other
+a game of bowling,Entertainment,Entertainment,,Entertainment
+a game of pool,Entertainment,Entertainment,,Entertainment
+a garage parking fee,Transport,Transport,,Transport
+a gas cylinder,Bills,Bills,,Bills
+a gig ticket,Entertainment,Entertainment,,Entertainment
+a gondola lift ticket,Transport,Transport,,Transport
+a gondola ticket,Transport,Transport,,Transport
+a gp visit,Health,Health,,Health
+a grocery order of bread and vegetables,Food,Food,,Food
+a group karaoke session,Entertainment,Entertainment,,Entertainment
+a haircut,Other,Other,,Other
+a hand mixer,Shopping,Shopping,,Shopping
+a headset,Shopping,Shopping,,Shopping
+a hearing assessment,Health,Health,,Health
+a heart specialist appointment,Health,Health,,Health
+a hired car for the day,Transport,Transport,,Transport
+a hired electric scooter ride,Transport,Transport,,Transport
+a home cleaning service,Other,Other,,Other
+a home insurance renewal,Other,Other,,Other
+a home internet router,Shopping,Shopping,,Shopping
+a home internet service extension,Bills,Bills,,Bills
+a home nursing visit,Health,Health,,Health
+a hotel room,Other,Other,,Other
+a hotel room for one night,Other,Other,,Other
+a household insurance premium,Other,Other,,Other
+a household nursing care session,Health,Health,,Health
+a household plumbing repair,Other,Other,,Other
+a household wastewater bill,Bills,Bills,,Bills
+a household water tanker refill,Bills,Bills,,Bills
+a hygienist visit for my teeth,Health,Health,,Health
+a jacket,Shopping,Shopping,,Shopping
+a jar of pickles,Food,Food,,Food
+a juicer,Shopping,Shopping,,Shopping
+a karaoke room booking,Entertainment,Entertainment,,Entertainment
+a kebab platter,Food,Food,,Food
+a labneh sandwich,Food,Food,,Food
+a laboratory blood analysis,Health,Health,,Health
+a language course,Other,Other,,Other
+a language course tuition payment,Other,Other,,Other
+a laptop,Shopping,Shopping,,Shopping
+a laptop computer,Shopping,Shopping,,Shopping
+a large household towel,Shopping,Shopping,,Shopping
+a large pizza,Food,Shopping,cheese pizza,Food
+a laser tag game,Entertainment,Entertainment,,Entertainment
+a late home internet invoice,Bills,Bills,,Bills
+a late night public bus ride,Transport,Transport,,Transport
+a latte,Food,Food,,Food
+a laundry service charge,Other,Other,,Other
+a lawyer's appointment,Other,Other,,Other
+a legal consultation,Other,Other,,Other
+a live music show,Entertainment,Entertainment,,Entertainment
+a loaf of brown bread,Food,Food,,Food
+a lock repair,Other,Other,,Other
+a locksmith visit,Other,Other,,Other
+a lunch served at the restaurant,Food,Food,,Food
+a lunch special,Food,Food,,Food
+a magic show ticket,Entertainment,Entertainment,,Entertainment
+a magnetic resonance examination,Health,Health,,Health
+a makeup palette,Shopping,Shopping,,Shopping
+a mango smoothie,Food,Food,,Food
+a matinee ticket,Entertainment,Entertainment,,Entertainment
+a medical allergy panel,Health,Health,,Health
+a medical ankle support,Health,Health,,Health
+a medical appointment,Health,Health,,Health
+a medical blood test,Health,Health,,Health
+a medical cardiac checkup,Health,Health,,Health
+a medical skin examination,Health,Health,,Health
+a medical sonography appointment,Health,Health,,Health
+a medical vision check,Health,Health,,Health
+a medical walker,Health,Health,,Health
+a medical x ray,Health,Health,,Health
+a mental health therapy session,Health,Health,,Health
+a metro journey,Transport,Transport,,Transport
+a mini golf course ticket,Entertainment,Entertainment,,Entertainment
+a miniature golf session,Entertainment,Entertainment,,Entertainment
+a minibus fare,Transport,Transport,,Transport
+a mobile data bundle,Bills,Bills,,Bills
+a mobile refill card,Bills,Bills,,Bills
+a month of public transport travel,Transport,Transport,,Transport
+a month of self storage,Other,Other,,Other
+a monthly audiobook app plan,Entertainment,Entertainment,,Entertainment
+a monthly bus pass,Transport,Transport,,Transport
+a monthly fiber broadband charge,Bills,Bills,,Bills
+a monthly mobile phone plan,Bills,Bills,,Bills
+a monthly movie streaming plan,Entertainment,Entertainment,,Entertainment
+a monthly music listening subscription,Entertainment,Entertainment,,Entertainment
+a monthly transit card renewal,Transport,Transport,,Transport
+a motorcycle tank refill,Transport,Transport,,Transport
+a movie rental,Entertainment,Entertainment,,Entertainment
+a movie screening admission,Entertainment,Entertainment,,Entertainment
+a movie ticket,Entertainment,Entertainment,,Entertainment
+a municipal waste collection charge,Bills,Bills,,Bills
+a museum admission ticket,Entertainment,Entertainment,,Entertainment
+a music festival day pass,Entertainment,Entertainment,,Entertainment
+a music streaming membership,Entertainment,Entertainment,,Entertainment
+a netflix renewal,Entertainment,Entertainment,,Entertainment
+a new book bag,Shopping,Shopping,,Shopping
+a new computer game,Entertainment,Entertainment,,Entertainment
+a new everyday top,Shopping,Shopping,,Shopping
+a new mobile,Shopping,Shopping,,Shopping
+a new mobile phone,Shopping,Shopping,,Shopping
+a night bus ticket,Transport,Transport,,Transport
+a nonstick saucepan,Shopping,Shopping,,Shopping
+a notary service charge,Other,Other,,Other
+a notebook computer,Shopping,Shopping,,Shopping
+a one day car rental,Transport,Transport,,Transport
+a one night hotel stay,Other,Other,,Other
+a pack of light bulbs,Shopping,Shopping,,Shopping
+a pack of mineral water,Food,Food,,Food
+a pack of water,Food,Food,,Food
+a pack of writing pads,Shopping,Health,blank notebooks and pens,Shopping
+a packet of black tea,Food,Food,,Food
+a packet of frozen vegetables,Food,Food,,Food
+a padded office chair,Shopping,Shopping,,Shopping
+a paid parking bay at the station,Transport,Transport,,Transport
+a pair of bedroom drapes,Shopping,Shopping,,Shopping
+a pair of headphones,Shopping,Shopping,,Shopping
+a pair of jeans,Shopping,Shopping,,Shopping
+a pair of new trainers,Shopping,Shopping,,Shopping
+a pair of walking shoes,Shopping,Shopping,,Shopping
+a pan,Shopping,Shopping,,Shopping
+a parcel postage charge,Other,Other,,Other
+a parking meter top-up,Transport,Transport,,Transport
+a parking space for my car,Transport,Transport,,Transport
+a pass to see the museum galleries,Entertainment,Entertainment,,Entertainment
+a passenger boat fare,Transport,Transport,,Transport
+a passenger launch ride,Transport,Transport,,Transport
+a passport renewal fee,Other,Other,,Other
+a payment to someone,Other,Other,,Other
+a payment to someone without an explanation,Other,Other,,Other
+a payment toward school fees,Other,Other,,Other
+a payment with no memo,Other,Other,,Other
+a pediatrician appointment,Health,Health,,Health
+a personal tax payment,Other,Other,,Other
+a personal transfer,Other,Other,,Other
+a pet boarding service,Other,Other,,Other
+a petrol refill,Transport,Transport,,Transport
+a phone,Shopping,Shopping,,Shopping
+a phone charger,Shopping,Shopping,,Shopping
+a physical therapy appointment,Health,Health,,Health
+a physio session,Health,Health,,Health
+a physiotherapy session,Health,Health,,Health
+a pizza,Food,Food,,Food
+a place in a puzzle room session,Entertainment,Entertainment,,Entertainment
+a plane ticket,Transport,Transport,,Transport
+a planetarium show ticket,Entertainment,Entertainment,,Entertainment
+a plate of kibbeh,Food,Food,,Food
+a plumber's service visit,Other,Other,,Other
+a plumbing repair,Other,Other,,Other
+a pool hall session,Entertainment,Entertainment,,Entertainment
+a porcelain serving dish,Shopping,Shopping,,Shopping
+a portable computer,Shopping,Shopping,,Shopping
+a portion of fresh seafood,Food,Food,,Food
+a portion of minced meat,Food,Food,,Food
+a postal mailing fee,Other,Other,,Other
+a pot of tea,Food,Food,,Food
+a power bank,Shopping,Shopping,,Shopping
+a prepaid arcade play card,Entertainment,Entertainment,,Entertainment
+a prepaid bus card refill,Transport,Bills,a top up for my transport card,Transport
+a prepaid internet bundle for my phone,Bills,Bills,,Bills
+a prepaid mobile recharge,Bills,Bills,,Bills
+a prepared lunch portion,Food,Food,,Food
+a prepared salad and bread,Food,Food,,Food
+a prescribed inhaler,Health,Health,,Health
+a prescribed wrist brace,Health,Health,,Health
+a prescription,Health,Health,,Health
+a prescription refill,Health,Health,,Health
+a professional association membership,Other,Entertainment,annual trade association fee,Other
+a professional household cleaning visit,Other,Other,,Other
+a propane refill,Bills,Bills,,Bills
+a public bus fare,Transport,Transport,,Transport
+a puppet show,Entertainment,Entertainment,,Entertainment
+a rain umbrella,Shopping,Shopping,,Shopping
+a raincoat,Shopping,Shopping,,Shopping
+a refill for the kitchen gas cylinder,Bills,Bills,,Bills
+a refill of filtered drinking water,Food,Food,,Food
+a refill of my prescription inhaler,Health,Health,,Health
+a refill of prescribed tablets,Health,Health,,Health
+a refill of the home's heating tank,Bills,Bills,,Bills
+a rehabilitation treatment session,Health,Health,,Health
+a renewal of my game service plan,Entertainment,Entertainment,,Entertainment
+a renewal of my music app plan,Entertainment,Entertainment,,Entertainment
+a renewal of my video entertainment subscription,Entertainment,Entertainment,,Entertainment
+a rental car,Transport,Transport,,Transport
+a rented space for storing belongings,Other,Other,,Other
+a repair to a leaking home tap,Other,Other,,Other
+a replacement cylinder of household cooking gas,Bills,Bills,,Bills
+a replacement kitchen kettle,Shopping,Shopping,,Shopping
+a replacement mobile charging cable,Shopping,Shopping,,Shopping
+a replacement notebook computer,Shopping,Shopping,,Shopping
+a replacement phone,Shopping,Shopping,,Shopping
+a replacement smartphone,Shopping,Shopping,,Shopping
+a replacement wireless router,Shopping,Shopping,,Shopping
+a replacement wrist timepiece,Shopping,Shopping,,Shopping
+a residential rent payment,Other,Other,,Other
+a return flight,Transport,Transport,,Transport
+a return train ticket,Transport,Transport,,Transport
+a reusable dining plate,Shopping,Shopping,,Shopping
+a ride booked through an app,Transport,Transport,,Transport
+a ride home in a hired taxi,Transport,Transport,,Transport
+a road toll,Transport,Transport,,Transport
+a roaming pass,Bills,Entertainment,mobile roaming charges,Bills
+a rooftop water tank refill,Bills,Bills,,Bills
+a root canal,Health,Health,,Health
+a round of darts,Entertainment,Entertainment,,Entertainment
+a round trip rail fare,Transport,Transport,,Transport
+a satellite broadband plan,Bills,Bills,,Bills
+a scale and polish,Health,Shopping,hygienist visit for my teeth,Health
+a scheduled nurse appointment at home,Health,Health,,Health
+a school backpack,Shopping,Shopping,,Shopping
+a school tuition installment,Other,Other,,Other
+a scoop of sorbet,Food,Food,,Food
+a scooter rental,Transport,Transport,,Transport
+a seat at a comedy performance,Entertainment,Entertainment,,Entertainment
+a seat at a musical performance,Entertainment,Entertainment,,Entertainment
+a seat at the planetarium presentation,Entertainment,Entertainment,,Entertainment
+a seat for a film showing,Entertainment,Entertainment,,Entertainment
+a seat for a stage play,Entertainment,Entertainment,,Entertainment
+a seat in a shared cab,Transport,Transport,,Transport
+a seat in a shared taxi,Transport,Transport,,Transport
+a seat on the local minibus,Transport,Transport,,Transport
+a seat on the long distance bus,Transport,Transport,,Transport
+a seat to watch a sports match,Entertainment,Entertainment,,Entertainment
+a selection of cooking spices,Food,Food,,Food
+a service ride to hamra,Transport,Transport,,Transport
+a service taxi,Transport,Transport,,Transport
+a service taxi ride,Transport,Transport,,Transport
+a serving of pasta,Food,Food,,Food
+a session playing billiards,Entertainment,Entertainment,,Entertainment
+a session with a clinical therapist,Health,Health,,Health
+a set of bath towels,Shopping,Shopping,,Shopping
+a set of bed sheets,Shopping,Shopping,,Shopping
+a set of household containers,Shopping,Shopping,,Shopping
+a shahid subscription,Entertainment,Entertainment,,Entertainment
+a shared airport minibus fare,Transport,Transport,,Transport
+a shared cab,Transport,Transport,,Transport
+a shared taxi,Transport,Transport,,Transport
+a shared taxi fare,Transport,Transport,,Transport
+a shawarma wrap,Food,Food,,Food
+a shirt,Shopping,Other,clothing shirt,Shopping
+a short electric scooter rental,Transport,Transport,,Transport
+a shuttle transfer to the terminal,Transport,Transport,,Transport
+a simple everyday watch,Shopping,Shopping,,Shopping
+a sit down restaurant meal,Food,Food,,Food
+a skin specialist appointment,Health,Health,,Health
+a slice of cake,Food,Food,,Food
+a small birthday cake,Food,Food,,Food
+a small reading light,Shopping,Shopping,,Shopping
+a small tub of ice cream,Food,Food,,Food
+a small water boiling kettle,Shopping,Shopping,,Shopping
+a smoothie,Food,Food,,Food
+a spare key,Other,Other,,Other
+a stainless steel cooking pot,Shopping,Shopping,,Shopping
+a stand up comedy ticket,Entertainment,Entertainment,,Entertainment
+a storage unit rental,Other,Other,,Other
+a streetcar fare,Transport,Transport,,Transport
+a sturdy bag for textbooks,Shopping,Shopping,,Shopping
+a subway ticket,Transport,Transport,,Transport
+a supermarket delivery,Food,Food,,Food
+a t-shirt,Shopping,Shopping,,Shopping
+a tabbouleh salad,Food,Food,,Food
+a table rental for playing board games,Entertainment,Entertainment,,Entertainment
+a tailoring service,Other,Other,,Other
+a takeaway coffee,Food,Food,,Food
+a takeaway rice meal,Food,Food,,Food
+a tank of gas,Transport,Transport,,Transport
+a tank refill of gasoline,Transport,Transport,,Transport
+a tawouk wrap,Food,Food,,Food
+a tax installment,Other,Other,,Other
+a taxi,Transport,Transport,,Transport
+a taxi downtown,Transport,Transport,,Transport
+a taxi ride home,Transport,Transport,,Transport
+a taxi to the airport,Transport,Transport,,Transport
+a team laser game booking,Entertainment,Entertainment,,Entertainment
+a tee,Shopping,Health,a new everyday top,Shopping
+a term of language lessons,Other,Other,,Other
+a theater admission ticket,Entertainment,Entertainment,,Entertainment
+a theme park entry pass,Entertainment,Entertainment,,Entertainment
+a thyme flatbread,Food,Food,,Food
+a ticket for an intercity train,Transport,Transport,,Transport
+a ticket for the city bus,Transport,Transport,,Transport
+a ticket for the harbor ferry,Transport,Transport,,Transport
+a ticket for the local tram,Transport,Transport,,Transport
+a ticket for the shared van,Transport,Transport,,Transport
+a ticket for the visiting art show,Entertainment,Entertainment,,Entertainment
+a ticket to a live drama performance,Entertainment,Entertainment,,Entertainment
+a tin of olive oil,Food,Food,,Food
+a tooth filling,Health,Health,,Health
+a toothbrush and toothpaste,Shopping,Shopping,,Shopping
+a top up for my prepaid phone line,Bills,Bills,,Bills
+a top up for my transport card,Transport,Transport,,Transport
+a top up for the home power meter,Bills,Bills,,Bills
+a touch top-up,Bills,Bills,,Bills
+a tram ticket,Transport,Transport,,Transport
+a transfer to a friend,Other,Other,,Other
+a transfer with no purchase purpose recorded,Other,Other,,Other
+a travel visa application fee,Other,Other,,Other
+a tray of namoura,Food,Food,,Food
+a tray of sweet pastries,Food,Food,,Food
+a trim,Other,Other,,Other
+a trim at the hairdresser,Other,Other,,Other
+a university registration fee,Other,Other,,Other
+a usb adapter,Shopping,Shopping,,Shopping
+a usb charger,Shopping,Shopping,,Shopping
+a vaccination appointment,Health,Health,,Health
+a vaccine administered at the clinic,Health,Health,,Health
+a valet parking fee,Transport,Transport,,Transport
+a vegetable pizza,Food,Food,,Food
+a video streaming plan,Entertainment,Entertainment,,Entertainment
+a visa processing charge,Other,Other,,Other
+a visit to the children's doctor,Health,Health,,Health
+a visit to the physician,Health,Health,,Health
+a walking aid,Health,Health,,Health
+a wall adapter,Shopping,Shopping,,Shopping
+a warm jacket,Shopping,Shopping,,Shopping
+a wash and fold laundry service,Other,Other,,Other
+a water taxi fare,Transport,Transport,,Transport
+a water truck delivery for the building,Bills,Bills,,Bills
+a waterproof outer jacket,Shopping,Shopping,,Shopping
+a wifi router device,Shopping,Shopping,,Shopping
+a wildlife park entry pass,Entertainment,Entertainment,,Entertainment
+a winter coat,Shopping,Shopping,,Shopping
+a wired headset,Shopping,Shopping,,Shopping
+a wristwatch,Shopping,Shopping,,Shopping
+a zaatar manouche,Food,Food,,Food
+a zaatar manoushe,Food,Food,,Food
+a zipper repair,Other,Other,,Other
+a zoo ticket,Entertainment,Entertainment,,Entertainment
+account fees,Other,Other,,Other
+adjustable desk lamp,Shopping,Shopping,,Shopping
+adjustable study chair,Shopping,Shopping,,Shopping
+admission to a gallery exhibition,Entertainment,Entertainment,,Entertainment
+admission to a live comedy show,Entertainment,Entertainment,,Entertainment
+admission to a live football game,Entertainment,Entertainment,,Entertainment
+admission to a live music show,Entertainment,Entertainment,,Entertainment
+admission to a star projection show,Entertainment,Entertainment,,Entertainment
+admission to an outdoor arts festival,Entertainment,Entertainment,,Entertainment
+admission to the funfair rides,Entertainment,Entertainment,,Entertainment
+afternoon of babysitting,Other,Other,,Other
+airfare,Transport,Transport,,Transport
+airport parking,Transport,Transport,,Transport
+airport shuttle,Transport,Transport,,Transport
+airport shuttle seat,Transport,Transport,,Transport
+airport taxi,Transport,Transport,,Transport
+alfa recharge,Bills,Bills,,Bills
+all day transit pass,Transport,Transport,,Transport
+allergy assessment appointment,Health,Health,,Health
+alterations,Other,Other,,Other
+amount due on my tax notice,Other,Other,,Other
+amusement park ticket,Entertainment,Entertainment,,Entertainment
+an adjustable desk lamp,Shopping,Shopping,,Shopping
+an adjustable study chair,Shopping,Shopping,,Shopping
+an afternoon of babysitting,Other,Other,,Other
+an airport shuttle seat,Transport,Transport,,Transport
+an alfa recharge,Bills,Bills,,Bills
+an all day transit pass,Transport,Transport,,Transport
+an allergy assessment appointment,Health,Health,,Health
+an amount due on my tax notice,Other,Other,,Other
+an amusement park ticket,Entertainment,Entertainment,,Entertainment
+an annual trade association fee,Other,Other,,Other
+an app based car ride,Transport,Transport,,Transport
+an art exhibition entry ticket,Entertainment,Entertainment,,Entertainment
+an audiobook entertainment subscription,Entertainment,Entertainment,,Entertainment
+an audiology appointment,Health,Health,,Health
+an education fee installment,Other,Other,,Other
+an electric kettle,Shopping,Shopping,,Shopping
+an entry ticket for a cultural festival,Entertainment,Entertainment,,Entertainment
+an er visit,Health,Health,,Health
+an escape room booking,Entertainment,Entertainment,,Entertainment
+an espresso,Food,Food,,Food
+an espresso to go,Food,Food,,Food
+an evening board game session,Entertainment,Entertainment,,Entertainment
+an expense i can't place,Other,Other,,Other
+an extra cellular data package,Bills,Bills,,Bills
+an eye exam,Health,Health,,Health
+an eye examination,Health,Health,,Health
+an eyesight test,Health,Health,,Health
+an hour at the bowling alley,Entertainment,Entertainment,,Entertainment
+an hour in a karaoke booth,Entertainment,Entertainment,,Entertainment
+an hour of car parking,Transport,Transport,,Transport
+an hour of pool table use,Entertainment,Entertainment,,Entertainment
+an hour on a hired bike,Transport,Transport,,Transport
+an ice cream cone,Food,Food,,Food
+an immunization service,Health,Health,,Health
+an inhaler,Health,Health,,Health
+an inhaler from my medical prescription,Health,Health,,Health
+an insurance policy payment,Other,Other,,Other
+an intercity bus ticket,Transport,Transport,,Transport
+an internet line activation charge,Bills,Bills,,Bills
+an mri appointment,Health,Health,,Health
+an online gaming subscription,Entertainment,Entertainment,,Entertainment
+an optometrist appointment,Health,Health,,Health
+an orthopedic support recommended by my clinician,Health,Health,,Health
+an overdue internet service bill,Bills,Bills,,Bills
+an overdue mobile service invoice,Bills,Bills,,Bills
+an overnight city bus fare,Transport,Transport,,Transport
+an overnight guest room booking,Other,Other,,Other
+an overnight stay at the pet boarding facility,Other,Other,,Other
+an uber ride,Transport,Transport,,Transport
+an ultrasound scan,Health,Health,,Health
+an umbrella,Shopping,Shopping,,Shopping
+an underground train fare,Transport,Transport,,Transport
+an unexplained personal transfer,Other,Other,,Other
+an unidentified cash outlay,Other,Other,,Other
+an unitemized cash payment,Other,Other,,Other
+an x ray examination,Health,Health,,Health
+an x-ray,Health,Health,,Health
+annual trade association fee,Other,Other,,Other
+antibiotics,Health,Health,,Health
+app based car ride,Transport,Transport,,Transport
+apples,Food,Food,,Food
+apples and bananas,Food,Food,,Food
+arcade,Entertainment,Entertainment,,Entertainment
+arcade game tokens,Entertainment,Entertainment,,Entertainment
+arcade games,Entertainment,Entertainment,,Entertainment
+arcade tokens,Entertainment,Entertainment,,Entertainment
+art exhibition entry ticket,Entertainment,Entertainment,,Entertainment
+art show,Entertainment,Entertainment,,Entertainment
+asthma medication,Health,Health,,Health
+audiobook entertainment subscription,Entertainment,Entertainment,,Entertainment
+audiology appointment,Health,Health,,Health
+backup power subscription,Bills,Bills,,Bills
+bag of assorted food supplies,Food,Food,,Food
+bag of mixed nuts,Food,Food,,Food
+bag of pita,Food,Food,,Food
+bag of rice and lentils,Food,Food,,Food
+bag of salad greens,Food,Food,,Food
+bag of shrimp,Food,Food,,Food
+baklava,Food,Food,,Food
+bananas,Food,Food,,Food
+band performance,Entertainment,Entertainment,,Entertainment
+bandages,Health,Health,,Health
+bank account maintenance fee,Other,Other,,Other
+bank charges,Other,Shopping,account fees,Other
+bank fee,Other,Other,,Other
+banking administration charge,Other,Other,,Other
+barber,Other,Other,,Other
+barber appointment,Other,Other,,Other
+basic handset,Shopping,Shopping,,Shopping
+basket of fresh fruit,Food,Food,,Food
+basketball game,Entertainment,Entertainment,,Entertainment
+beans and rice,Food,Food,,Food
+bedside lamp,Shopping,Shopping,,Shopping
+beef for a stew,Food,Food,,Food
+beef shawarma,Food,Food,,Food
+bicycle rental,Transport,Transport,,Transport
+billed mobile line balance,Bills,Bills,,Bills
+billiards,Entertainment,Entertainment,,Entertainment
+billiards table rental,Entertainment,Entertainment,,Entertainment
+blank notebooks and pens,Shopping,Shopping,,Shopping
+blender,Shopping,Shopping,,Shopping
+blood panel,Health,Health,,Health
+blood pressure medication,Health,Health,,Health
+blood sugar test,Health,Health,,Health
+blood tests,Health,Health,,Health
+bloodwork ordered by my doctor,Health,Health,,Health
+blouse,Shopping,Shopping,,Shopping
+blue jeans,Shopping,Shopping,,Shopping
+board game table booking,Entertainment,Entertainment,,Entertainment
+boat taxi ticket,Transport,Transport,,Transport
+booked ride with a driver,Transport,Transport,,Transport
+boots,Shopping,Shopping,,Shopping
+bottle of cooking oil,Food,Food,,Food
+bottle of floor cleaner,Shopping,Shopping,,Shopping
+bottled drinking water,Food,Food,,Food
+bottled water,Food,Food,,Food
+bowl of hot soup,Food,Food,,Food
+bowl of porridge with fruit,Food,Food,,Food
+bowling,Entertainment,Entertainment,,Entertainment
+bowling alley,Entertainment,Entertainment,,Entertainment
+bowling game,Entertainment,Entertainment,,Entertainment
+bowling lane session,Entertainment,Entertainment,,Entertainment
+box of baklava,Food,Food,,Food
+box of herbal tea,Food,Food,,Food
+bread,Food,Food,,Food
+breakfast,Food,Food,,Food
+breakfast at the corner cafe,Food,Food,,Food
+breakfast of eggs and toast,Food,Food,,Food
+bridge crossing fee,Transport,Transport,,Transport
+bulb for the hallway light,Shopping,Shopping,,Shopping
+bulgur and dried chickpeas,Food,Food,,Food
+burger,Food,Food,,Food
+bus,Transport,Transport,,Transport
+bus fare,Transport,Transport,,Transport
+bus ticket,Transport,Transport,,Transport
+cab fare,Transport,Transport,,Transport
+cab journey back home,Transport,Transport,,Transport
+cab to hamra,Transport,Transport,,Transport
+cab to the hospital,Transport,Transport,,Transport
+cable car,Transport,Transport,,Transport
+cable car ride,Transport,Transport,,Transport
+cableway fare,Transport,Transport,,Transport
+can of fava beans,Food,Food,,Food
+canned beans,Food,Food,,Food
+canned chickpeas,Food,Food,,Food
+cappuccino,Food,Food,,Food
+car hire,Transport,Transport,,Transport
+car rental,Transport,Transport,,Transport
+cardiology consultation,Health,Health,,Health
+carpool contribution,Transport,Transport,,Transport
+carpool fee,Transport,Transport,,Transport
+carton of milk and cheese,Food,Food,,Food
+cash expense with no purchase details,Other,Other,,Other
+casual long sleeved shirt,Shopping,Transport,a new everyday top,Shopping
+ceramic dinner plate,Shopping,Shopping,,Shopping
+charge for a rental scooter trip,Transport,Transport,,Transport
+charge for connecting our home internet,Bills,Bills,,Bills
+charge for renewing my passport,Other,Other,,Other
+charger,Shopping,Shopping,,Shopping
+charging adapter for my phone,Shopping,Shopping,,Shopping
+charging cable,Shopping,Shopping,,Shopping
+charitable donation,Other,Other,,Other
+charity drive,Other,Other,,Other
+checkup,Health,Health,,Health
+cheese manakish,Food,Food,,Food
+cheese pizza,Food,Food,,Food
+chest x-rays,Health,Health,,Health
+chicken sandwich,Food,Food,,Food
+chicken tawouk,Food,Food,,Food
+child's medical checkup,Health,Health,,Health
+childcare session,Other,Other,,Other
+cholesterol test,Health,Health,,Health
+cinema ticket,Entertainment,Entertainment,,Entertainment
+cinema tickets,Entertainment,Entertainment,,Entertainment
+circus ticket,Entertainment,Entertainment,,Entertainment
+city bicycle hire charge,Transport,Transport,,Transport
+cleaned fish for grilling,Food,Food,,Food
+cleaner's appointment,Other,Other,,Other
+cleaning supplies,Shopping,Other,dish soap,Shopping
+clinic consultation copayment,Health,Health,,Health
+clinical allergy test,Health,Health,,Health
+clinical hearing test,Health,Health,,Health
+coach ticket to another city,Transport,Transport,,Transport
+coat,Shopping,Shopping,,Shopping
+coffe,Food,Shopping,coffee,Food
+coffee,Food,Food,,Food
+cold brew,Food,Food,,Food
+college enrollment charge,Other,Other,,Other
+comedy night,Entertainment,Entertainment,,Entertainment
+comedy show,Entertainment,Entertainment,,Entertainment
+comedy streaming rental,Entertainment,Entertainment,,Entertainment
+comfortable everyday footwear,Shopping,Shopping,,Shopping
+compact umbrella for my bag,Shopping,Shopping,,Shopping
+concert pass,Entertainment,Entertainment,,Entertainment
+concert ticket,Entertainment,Entertainment,,Entertainment
+console multiplayer membership,Entertainment,Entertainment,,Entertainment
+contribution to a relief fund,Other,Other,,Other
+contribution to our shared power bill,Bills,Bills,,Bills
+contribution to the flat's broadband charge,Bills,Bills,,Bills
+cooked breakfast plate,Food,Food,,Food
+cooked dinner at a restaurant,Food,Food,,Food
+cooking gas,Bills,Bills,,Bills
+cooking gas refill,Bills,Bills,,Bills
+cooking pot,Shopping,Food,new cookware,Shopping
+corrective spectacles,Health,Health,,Health
+cost of sending a package,Other,Other,,Other
+cotton duvet cover,Shopping,Shopping,,Shopping
+cotton shirt,Shopping,Shopping,,Shopping
+counseling appointment,Health,Health,,Health
+credit for amusement machines,Entertainment,Entertainment,,Entertainment
+credit for the transit smartcard,Transport,Transport,,Transport
+crutches,Health,Health,,Health
+cup of brewed coffee,Food,Food,,Food
+cup of fresh orange juice,Food,Food,,Food
+curtain panel for the room,Shopping,Health,window curtains,Shopping
+daily bus and rail travel pass,Transport,Transport,,Transport
+daily vehicle hire charge,Transport,Transport,,Transport
+darts game,Entertainment,Entertainment,,Entertainment
+data bundle,Bills,Bills,,Bills
+day of pet sitting,Other,Other,,Other
+day ticket for public transport,Transport,Transport,,Transport
+daycare attendance fee,Other,Other,,Other
+delivered lunch box,Food,Food,,Food
+delivery of home heating oil,Bills,Bills,,Bills
+delivery of prescribed medication,Health,Health,,Health
+delivery of weekly groceries,Food,Food,,Food
+denim shorts,Shopping,Shopping,,Shopping
+dental cleaning,Health,Health,,Health
+dental cleaning appointment,Health,Health,,Health
+dental filling,Health,Health,,Health
+dental work,Health,Health,,Health
+dermatologist,Health,Health,,Health
+dermatologist consultation,Health,Health,,Health
+desk chair,Shopping,Shopping,,Shopping
+detergent,Shopping,Shopping,,Shopping
+diagnostic mri scan,Health,Health,,Health
+diagnostic radiograph,Health,Health,,Health
+diagnostic ultrasound,Health,Health,,Health
+diesel for the car,Transport,Transport,,Transport
+digital console game,Entertainment,Entertainment,,Entertainment
+digital rental of a stand up special,Entertainment,Entertainment,,Entertainment
+dinner,Food,Food,,Food
+dish soap,Shopping,Shopping,,Shopping
+district heating bill,Bills,Bills,,Bills
+doctor visit,Health,Health,,Health
+doctor's consultation,Health,Health,,Health
+doctor's fee,Health,Health,,Health
+document notarization fee,Other,Other,,Other
+domestic flight,Transport,Transport,,Transport
+donation,Other,Other,,Other
+donation to the local charity,Other,Other,,Other
+double espresso,Food,Food,,Food
+downloadable video game,Entertainment,Entertainment,,Entertainment
+drainage utility charge,Bills,Bills,,Bills
+dress shirt,Shopping,Shopping,,Shopping
+dried mint and black pepper,Food,Food,,Food
+dry beans and rice,Food,Food,,Food
+dry cleaning,Other,Other,,Other
+dsl bill,Bills,Bills,,Bills
+dues for my professional society,Other,Bills,annual trade association fee,Other
+earbuds,Shopping,Shopping,,Shopping
+edl bill,Bills,Bills,,Bills
+education fee installment,Other,Other,,Other
+eggs and toast,Food,Food,,Food
+electric kettle,Shopping,Shopping,,Shopping
+electric utility charges,Bills,Bills,,Bills
+electricity,Bills,Bills,,Bills
+electricity balance,Bills,Bills,,Bills
+electricity bill,Bills,Bills,,Bills
+electricity meter recharge units,Bills,Bills,,Bills
+emergency care,Health,Health,,Health
+emergency room treatment,Health,Health,,Health
+emergency treatment,Health,Health,,Health
+english lessons,Other,Other,,Other
+entry for a round of mini golf,Entertainment,Entertainment,,Entertainment
+entry ticket for a cultural festival,Entertainment,Entertainment,,Entertainment
+entry to a laser tag session,Entertainment,Entertainment,,Entertainment
+entry to a museum exhibition,Entertainment,Entertainment,,Entertainment
+entry to an escape game,Entertainment,Entertainment,,Entertainment
+er visit,Health,Health,,Health
+escape room booking,Entertainment,Entertainment,,Entertainment
+espresso,Food,Food,,Food
+espresso to go,Food,Food,,Food
+evening board game session,Entertainment,Entertainment,,Entertainment
+everyday personal cleaning products,Shopping,Other,shampoo,Shopping
+exhibition,Entertainment,Entertainment,,Entertainment
+expense i can't place,Other,Other,,Other
+extra cellular data package,Bills,Bills,,Bills
+extra data,Bills,Bills,,Bills
+eye exam,Health,Health,,Health
+eye examination,Health,Health,,Health
+eyesight test,Health,Health,,Health
+falafel sandwich,Food,Food,,Food
+family size pizza,Food,Food,,Food
+fees for a language class,Other,Other,,Other
+fees for authenticating a document,Other,Other,,Other
+fees for enrolling at university,Other,Other,,Other
+fees for submitting my visa application,Other,Other,,Other
+ferry ticket,Transport,Transport,,Transport
+fiber internet subscription,Bills,Bills,,Bills
+fiction listening membership,Entertainment,Entertainment,,Entertainment
+filling,Health,Health,,Health
+filling at the dentist,Health,Health,,Health
+film screening,Entertainment,Entertainment,,Entertainment
+film streaming subscription,Entertainment,Entertainment,,Entertainment
+five amp generator fee,Bills,Bills,,Bills
+fixed broadband subscription,Bills,Bills,,Bills
+fixed telephone service charge,Bills,Bills,,Bills
+fixed wireless home internet renewal,Bills,Bills,,Bills
+fixing the sink,Other,Other,,Other
+flat rental,Other,Other,,Other
+flat rental payment,Other,Other,,Other
+folding rain umbrella,Shopping,Shopping,,Shopping
+folding umbrella,Shopping,Shopping,,Shopping
+follow-up appointment with my doctor,Health,Health,,Health
+food processor,Shopping,Shopping,,Shopping
+football match ticket,Entertainment,Entertainment,,Entertainment
+football ticket,Entertainment,Entertainment,,Entertainment
+fresh chicken pieces,Food,Food,,Food
+fresh cotton towels,Shopping,Shopping,,Shopping
+fresh fish fillets,Food,Food,,Food
+fresh pillowcases and sheets,Shopping,Shopping,,Shopping
+fresh pita bread,Food,Food,,Food
+fresh squid,Food,Food,,Food
+fresh tomatoes and cucumbers,Food,Food,,Food
+freshly squeezed juice,Food,Food,,Food
+frozen mixed vegetables,Food,Food,,Food
+frozen peas and spinach,Food,Food,,Food
+frozen yogurt dessert,Food,Food,,Food
+fruit,Food,Food,,Food
+frying pan,Shopping,Shopping,,Shopping
+fuel for my motorbike,Transport,Transport,,Transport
+fuel for the family car,Transport,Transport,,Transport
+fuel oil for the household heater,Bills,Bills,,Bills
+fuel top-up,Transport,Transport,,Transport
+fundraiser,Other,Other,,Other
+furniture moving service,Other,Other,,Other
+gallery admission,Entertainment,Entertainment,,Entertainment
+game of bowling,Entertainment,Entertainment,,Entertainment
+game of pool,Entertainment,Entertainment,,Entertainment
+garage parking fee,Transport,Transport,,Transport
+gas,Transport,Transport,,Transport
+gas cylinder,Bills,Bills,,Bills
+gas for my scooter,Transport,Transport,,Transport
+gasoline,Transport,Transport,,Transport
+gauze,Health,Health,,Health
+gauze and medical tape,Health,Health,,Health
+gelato,Food,Food,,Food
+generator bill,Bills,Bills,,Bills
+generator fees,Bills,Bills,,Bills
+genset subscription,Bills,Bills,,Bills
+gig,Entertainment,Entertainment,,Entertainment
+gig ticket,Entertainment,Entertainment,,Entertainment
+glasses made to my eye prescription,Health,Health,,Health
+gondola lift ticket,Transport,Transport,,Transport
+gondola ticket,Transport,Transport,,Transport
+gp visit,Health,Health,,Health
+green tea,Food,Food,,Food
+grilled chicken,Food,Food,,Food
+groceries,Food,Food,,Food
+grocery order of bread and vegetables,Food,Food,,Food
+ground cumin and cinnamon,Food,Food,,Food
+group karaoke session,Entertainment,Entertainment,,Entertainment
+haircut,Other,Other,,Other
+hand mixer,Shopping,Shopping,,Shopping
+headphones,Shopping,Shopping,,Shopping
+headset,Shopping,Shopping,,Shopping
+hearing assessment,Health,Health,,Health
+heart specialist appointment,Health,Health,,Health
+hemming my pants,Other,Other,,Other
+highway toll,Transport,Transport,,Transport
+highway toll charge,Transport,Transport,,Transport
+hired car for the day,Transport,Transport,,Transport
+hired electric scooter ride,Transport,Transport,,Transport
+home broadband charges,Bills,Bills,,Bills
+home broadband installation fee,Bills,Bills,,Bills
+home cleaning service,Other,Other,,Other
+home insurance renewal,Other,Other,,Other
+home internet,Bills,Bills,,Bills
+home internet bill,Bills,Bills,,Bills
+home internet router,Shopping,Shopping,,Shopping
+home internet service extension,Bills,Bills,,Bills
+home landline bill,Bills,Bills,,Bills
+home nursing visit,Health,Health,,Health
+hotel room,Other,Other,,Other
+hotel room for one night,Other,Other,,Other
+hotel stay,Other,Other,,Other
+hour at the bowling alley,Entertainment,Entertainment,,Entertainment
+hour in a karaoke booth,Entertainment,Entertainment,,Entertainment
+hour of car parking,Transport,Transport,,Transport
+hour of pool table use,Entertainment,Entertainment,,Entertainment
+hour on a hired bike,Transport,Transport,,Transport
+hourly parking charge,Transport,Transport,,Transport
+house movers,Other,Other,,Other
+household communal heating payment,Bills,Bills,,Bills
+household electricity bill,Bills,Bills,,Bills
+household gas utility bill,Bills,Bills,,Bills
+household generator subscription,Bills,Bills,,Bills
+household insurance premium,Other,Other,,Other
+household nursing care session,Health,Health,,Health
+household plumbing repair,Other,Other,,Other
+household rubbish collection bill,Bills,Bills,,Bills
+household wastewater bill,Bills,Bills,,Bills
+household water tanker refill,Bills,Bills,,Bills
+household water utility charge,Bills,Bills,,Bills
+household wireless broadband plan,Bills,Bills,,Bills
+hummus and fattoush,Food,Food,,Food
+hygienist visit for my teeth,Health,Health,,Health
+ice cream,Food,Food,,Food
+ice cream cone,Food,Food,,Food
+iced coffee,Food,Food,,Food
+immunization service,Health,Health,,Health
+inhaler,Health,Health,,Health
+inhaler from my medical prescription,Health,Health,,Health
+insurance policy payment,Other,Other,,Other
+intercity bus ticket,Transport,Transport,,Transport
+international phone roaming,Bills,Bills,,Bills
+international roaming,Bills,Bills,,Bills
+internet arrears,Bills,Bills,,Bills
+internet line activation charge,Bills,Bills,,Bills
+jacket,Shopping,Shopping,,Shopping
+jar of pickles,Food,Food,,Food
+jeans,Shopping,Other,denim shorts,Shopping
+juicer,Shopping,Shopping,,Shopping
+kaak,Food,Entertainment,fresh pita bread,Food
+karaoke room booking,Entertainment,Entertainment,,Entertainment
+kebab platter,Food,Food,,Food
+key cutting,Other,Other,,Other
+key duplication,Other,Other,,Other
+knefeh,Food,Food,,Food
+lab work,Health,Health,,Health
+labneh and cheese,Food,Food,,Food
+labneh and fresh dairy products,Food,Food,,Food
+labneh sandwich,Food,Food,,Food
+laboratory blood analysis,Health,Health,,Health
+language course,Other,Other,,Other
+language course tuition payment,Other,Other,,Other
+laptop,Shopping,Shopping,,Shopping
+laptop computer,Shopping,Shopping,,Shopping
+large household towel,Shopping,Shopping,,Shopping
+large pizza,Food,Food,,Food
+laser tag game,Entertainment,Entertainment,,Entertainment
+late home internet invoice,Bills,Bills,,Bills
+late night public bus ride,Transport,Transport,,Transport
+latte,Food,Food,,Food
+laundromat,Other,Other,,Other
+laundry detergent,Shopping,Shopping,,Shopping
+laundry service,Other,Other,,Other
+laundry service charge,Other,Other,,Other
+lawyer's appointment,Other,Other,,Other
+lebanese coffee,Food,Food,,Food
+legal consultation,Other,Other,,Other
+lemonade,Food,Food,,Food
+lentils,Food,Food,,Food
+lipstick,Shopping,Shopping,,Shopping
+live music show,Entertainment,Entertainment,,Entertainment
+live show,Entertainment,Entertainment,,Entertainment
+loaf of brown bread,Food,Food,,Food
+lock repair,Other,Other,,Other
+locksmith,Other,Other,,Other
+locksmith visit,Other,Other,,Other
+loose leaf tea,Food,Food,,Food
+lunch,Food,Food,,Food
+lunch delivery,Food,Food,,Food
+lunch for two,Food,Food,,Food
+lunch served at the restaurant,Food,Food,,Food
+lunch special,Food,Food,,Food
+maamoul,Food,Food,,Food
+magic show ticket,Entertainment,Entertainment,,Entertainment
+magnetic resonance examination,Health,Health,,Health
+makeup palette,Shopping,Shopping,,Shopping
+manakish,Food,Food,,Food
+mango smoothie,Food,Food,,Food
+manousheh,Food,Food,,Food
+mascara,Shopping,Food,a makeup palette,Shopping
+match tickets,Entertainment,Entertainment,,Entertainment
+matinee ticket,Entertainment,Entertainment,,Entertainment
+medical allergy panel,Health,Health,,Health
+medical ankle support,Health,Health,,Health
+medical appointment,Health,Health,,Health
+medical blood test,Health,Health,,Health
+medical cardiac checkup,Health,Health,,Health
+medical dressings,Health,Health,,Health
+medical skin examination,Health,Health,,Health
+medical sonography appointment,Health,Health,,Health
+medical tape,Health,Health,,Health
+medical vision check,Health,Health,,Health
+medical walker,Health,Health,,Health
+medical x ray,Health,Health,,Health
+medication on my doctor's prescription,Health,Health,,Health
+medicine,Health,Health,,Health
+medicne,Health,Health,,Health
+mental health therapy session,Health,Health,,Health
+metered household water balance,Bills,Bills,,Bills
+metro journey,Transport,Transport,,Transport
+mezze,Food,Food,,Food
+milk,Food,Food,,Food
+milk and plain yogurt,Food,Food,,Food
+mineral water,Food,Food,,Food
+mini golf course ticket,Entertainment,Entertainment,,Entertainment
+miniature golf session,Entertainment,Entertainment,,Entertainment
+minibus,Transport,Transport,,Transport
+minibus fare,Transport,Transport,,Transport
+mobile data,Bills,Bills,,Bills
+mobile data bundle,Bills,Bills,,Bills
+mobile package,Bills,Bills,,Bills
+mobile refill card,Bills,Bills,,Bills
+mobile roaming charges,Bills,Bills,,Bills
+mobile service subscription,Bills,Bills,,Bills
+money sent to my cousin,Other,Other,,Other
+month of public transport travel,Transport,Transport,,Transport
+month of self storage,Other,Other,,Other
+monthly account service charge,Other,Bills,account fees,Other
+monthly apartment rent,Other,Other,,Other
+monthly audiobook app plan,Entertainment,Entertainment,,Entertainment
+monthly bus pass,Transport,Transport,,Transport
+monthly electric utility charge,Bills,Bills,,Bills
+monthly fiber broadband charge,Bills,Bills,,Bills
+monthly mobile phone plan,Bills,Bills,,Bills
+monthly movie streaming plan,Entertainment,Entertainment,,Entertainment
+monthly music listening subscription,Entertainment,Entertainment,,Entertainment
+monthly transit card renewal,Transport,Transport,,Transport
+motorbike fuel,Transport,Transport,,Transport
+motorcycle tank refill,Transport,Transport,,Transport
+movers,Other,Shopping,furniture moving service,Other
+movie rental,Entertainment,Entertainment,,Entertainment
+movie screening admission,Entertainment,Entertainment,,Entertainment
+movie streaming,Entertainment,Entertainment,,Entertainment
+movie ticket,Entertainment,Entertainment,,Entertainment
+movie tickets,Entertainment,Entertainment,,Entertainment
+movies,Entertainment,Entertainment,,Entertainment
+moving company,Other,Other,,Other
+moving expenses,Other,Other,,Other
+mri appointment,Health,Health,,Health
+mujaddara,Food,Food,,Food
+municipal waste collection charge,Bills,Bills,,Bills
+museum,Entertainment,Entertainment,,Entertainment
+museum admission,Entertainment,Entertainment,,Entertainment
+museum admission ticket,Entertainment,Entertainment,,Entertainment
+museum tickets,Entertainment,Entertainment,,Entertainment
+music festival day pass,Entertainment,Entertainment,,Entertainment
+music streaming,Entertainment,Entertainment,,Entertainment
+music streaming membership,Entertainment,Entertainment,,Entertainment
+music subscription,Entertainment,Entertainment,,Entertainment
+my apartment rent,Other,Other,,Other
+my asthma inhaler,Health,Health,,Health
+my grocery order,Food,Food,,Food
+my lunch order,Food,Food,,Food
+my meds,Health,Health,,Health
+my monthly cellular service invoice,Bills,Bills,,Bills
+my monthly phone bill,Bills,Bills,,Bills
+my part of the shared internet subscription,Bills,Bills,,Bills
+my phone plan,Bills,Bills,,Bills
+my phone plan renewal,Bills,Bills,,Bills
+my portion of the household electricity charge,Bills,Bills,,Bills
+my prescription refill brought home,Health,Health,,Health
+my ride home,Transport,Transport,,Transport
+my shahid subscription,Entertainment,Entertainment,,Entertainment
+my share of a carpool ride,Transport,Transport,,Transport
+my share of a medical appointment charge,Health,Health,,Health
+my share of rent,Other,Other,,Other
+my share of the apartment electricity bill,Bills,Bills,,Bills
+my share of the home internet bill,Bills,Bills,,Bills
+my skin check,Health,Health,,Health
+neighborhood power fees,Bills,Bills,,Bills
+netflix,Entertainment,Entertainment,,Entertainment
+netflix renewal,Entertainment,Entertainment,,Entertainment
+new book bag,Shopping,Shopping,,Shopping
+new computer,Shopping,Shopping,,Shopping
+new computer game,Entertainment,Entertainment,,Entertainment
+new cookware,Shopping,Shopping,,Shopping
+new everyday top,Shopping,Shopping,,Shopping
+new mobile,Shopping,Shopping,,Shopping
+new mobile phone,Shopping,Shopping,,Shopping
+night bus ticket,Transport,Transport,,Transport
+nonstick saucepan,Shopping,Shopping,,Shopping
+notary service charge,Other,Other,,Other
+notebook computer,Shopping,Shopping,,Shopping
+notebooks,Shopping,Shopping,,Shopping
+ogero internet bill,Bills,Bills,,Bills
+olive oil for cooking,Food,Food,,Food
+one day car rental,Transport,Transport,,Transport
+one night at the hotel,Other,Other,,Other
+one night hotel stay,Other,Other,,Other
+online access to a recorded show,Entertainment,Entertainment,,Entertainment
+online gaming subscription,Entertainment,Entertainment,,Entertainment
+optometrist appointment,Health,Health,,Health
+orange juice,Food,Food,,Food
+oranges and pears,Food,Food,,Food
+orthopedic support recommended by my clinician,Health,Health,,Health
+our backup power service bill,Bills,Bills,,Bills
+our building internet,Bills,Bills,,Bills
+our fiber connection renewal,Bills,Bills,,Bills
+our home power bill,Bills,Bills,,Bills
+our household telephone line rental,Bills,Bills,,Bills
+our metered heating gas charge,Bills,Bills,,Bills
+our monthly home connection charge,Bills,Bills,,Bills
+our monthly mains water bill,Bills,Bills,,Bills
+our residential refuse service fee,Bills,Bills,,Bills
+our shared heating network charge,Bills,Bills,,Bills
+our water meter usage bill,Bills,Bills,,Bills
+outstanding phone service balance,Bills,Bills,,Bills
+overdue internet fees,Bills,Bills,,Bills
+overdue internet service bill,Bills,Bills,,Bills
+overdue mobile service invoice,Bills,Bills,,Bills
+overnight city bus fare,Transport,Transport,,Transport
+overnight guest room booking,Other,Other,,Other
+overnight stay at the pet boarding facility,Other,Other,,Other
+pack of light bulbs,Shopping,Shopping,,Shopping
+pack of mineral water,Food,Food,,Food
+pack of water,Food,Food,,Food
+pack of writing pads,Shopping,Health,blank notebooks and pens,Shopping
+packet of black tea,Food,Food,,Food
+packet of frozen vegetables,Food,Food,,Food
+padded office chair,Shopping,Shopping,,Shopping
+paid parking bay at the station,Transport,Transport,,Transport
+painkillers,Health,Health,,Health
+pair of bedroom drapes,Shopping,Shopping,,Shopping
+pair of headphones,Shopping,Shopping,,Shopping
+pair of jeans,Shopping,Shopping,,Shopping
+pair of new trainers,Shopping,Shopping,,Shopping
+pair of walking shoes,Shopping,Shopping,,Shopping
+pan,Shopping,Shopping,,Shopping
+parcel postage charge,Other,Other,,Other
+parking,Transport,Transport,,Transport
+parking beside the railway station,Transport,Transport,,Transport
+parking meter top-up,Transport,Transport,,Transport
+parking space for my car,Transport,Transport,,Transport
+pass to see the museum galleries,Entertainment,Entertainment,,Entertainment
+passenger boat fare,Transport,Transport,,Transport
+passenger launch ride,Transport,Transport,,Transport
+passport application processing fees,Other,Other,,Other
+passport renewal fee,Other,Other,,Other
+patient contribution for a consultation,Health,Health,,Health
+payment to someone,Other,Other,,Other
+payment to someone without an explanation,Other,Other,,Other
+payment toward school fees,Other,Other,,Other
+payment with no memo,Other,Other,,Other
+pediatrician appointment,Health,Health,,Health
+pens,Shopping,Shopping,,Shopping
+personal tax payment,Other,Other,,Other
+personal transfer,Other,Other,,Other
+pet boarding service,Other,Other,,Other
+petrol,Transport,Transport,,Transport
+petrol for my bike,Transport,Transport,,Transport
+petrol for my car,Transport,Transport,,Transport
+petrol for the scooter,Transport,Transport,,Transport
+petrol refill,Transport,Transport,,Transport
+phone,Shopping,Bills,a basic handset,Shopping
+phone bill,Bills,Bills,,Bills
+phone charger,Shopping,Shopping,,Shopping
+phone credit,Bills,Bills,,Bills
+phone credit for calls,Bills,Bills,,Bills
+phone subscription,Bills,Bills,,Bills
+physical therapy,Health,Health,,Health
+physical therapy appointment,Health,Health,,Health
+physio session,Health,Health,,Health
+physiotherapy,Health,Health,,Health
+physiotherapy session,Health,Health,,Health
+pickled cucumbers,Food,Food,,Food
+pickled turnips,Food,Food,,Food
+piped water service bill,Bills,Bills,,Bills
+pizza,Food,Food,,Food
+pizza delivery,Food,Food,,Food
+place in a puzzle room session,Entertainment,Entertainment,,Entertainment
+plane ticket,Transport,Transport,,Transport
+planetarium show ticket,Entertainment,Entertainment,,Entertainment
+plastic storage boxes,Shopping,Shopping,,Shopping
+plate of kibbeh,Food,Food,,Food
+play,Entertainment,Entertainment,,Entertainment
+plumber,Other,Other,,Other
+plumber's service visit,Other,Other,,Other
+plumbing repair,Other,Other,,Other
+pool hall session,Entertainment,Entertainment,,Entertainment
+pool table rental,Entertainment,Entertainment,,Entertainment
+porcelain serving dish,Shopping,Shopping,,Shopping
+portable computer,Shopping,Shopping,,Shopping
+portion of fresh seafood,Food,Food,,Food
+portion of minced meat,Food,Food,,Food
+postal mailing fee,Other,Other,,Other
+postpaid line,Bills,Bills,,Bills
+postpaid telephone bill,Bills,Bills,,Bills
+pot of tea,Food,Food,,Food
+power bank,Shopping,Shopping,,Shopping
+power bill,Bills,Bills,,Bills
+prawns,Food,Shopping,fresh squid,Food
+prepaid arcade play card,Entertainment,Entertainment,,Entertainment
+prepaid bus card refill,Transport,Bills,a top up for my transport card,Transport
+prepaid household electricity credit,Bills,Bills,,Bills
+prepaid internet bundle for my phone,Bills,Bills,,Bills
+prepaid mobile recharge,Bills,Bills,,Bills
+prepaid phone credit,Bills,Bills,,Bills
+prepared lunch portion,Food,Food,,Food
+prepared salad and bread,Food,Food,,Food
+prescribed inhaler,Health,Health,,Health
+prescribed medicine,Health,Health,,Health
+prescribed wrist brace,Health,Health,,Health
+prescription,Health,Health,,Health
+prescription eyeglasses,Health,Health,,Health
+prescription medicines ordered from the pharmacy,Health,Health,,Health
+prescription refill,Health,Health,,Health
+professional association membership,Other,Entertainment,annual trade association fee,Other
+professional clothes washing,Other,Other,,Other
+professional household cleaning visit,Other,Other,,Other
+professional legal advice,Other,Other,,Other
+professional teeth cleaning,Health,Health,,Health
+propane refill,Bills,Bills,,Bills
+public bus fare,Transport,Transport,,Transport
+puppet show,Entertainment,Entertainment,,Entertainment
+radiology test,Health,Health,,Health
+rain umbrella,Shopping,Shopping,,Shopping
+raincoat,Shopping,Shopping,,Shopping
+refill for the kitchen gas cylinder,Bills,Bills,,Bills
+refill of filtered drinking water,Food,Food,,Food
+refill of my prescription inhaler,Health,Health,,Health
+refill of prescribed tablets,Health,Health,,Health
+refill of the home's heating tank,Bills,Bills,,Bills
+rehabilitation treatment session,Health,Health,,Health
+remaining telephone bill,Bills,Bills,,Bills
+removal services,Other,Other,,Other
+renewal of my game service plan,Entertainment,Entertainment,,Entertainment
+renewal of my music app plan,Entertainment,Entertainment,,Entertainment
+renewal of my video entertainment subscription,Entertainment,Entertainment,,Entertainment
+rent,Other,Other,,Other
+rent for the flat i live in,Other,Other,,Other
+rental car,Transport,Transport,,Transport
+rented space for storing belongings,Other,Other,,Other
+renting a scooter,Transport,Transport,,Transport
+repair to a leaking home tap,Other,Other,,Other
+replacement cylinder of household cooking gas,Bills,Bills,,Bills
+replacement kitchen kettle,Shopping,Shopping,,Shopping
+replacement led bulbs,Shopping,Shopping,,Shopping
+replacement mobile charging cable,Shopping,Shopping,,Shopping
+replacement notebook computer,Shopping,Shopping,,Shopping
+replacement phone,Shopping,Shopping,,Shopping
+replacement smartphone,Shopping,Shopping,,Shopping
+replacement wireless router,Shopping,Shopping,,Shopping
+replacement wrist timepiece,Shopping,Shopping,,Shopping
+residential gas service payment,Bills,Bills,,Bills
+residential rent payment,Other,Other,,Other
+return flight,Transport,Transport,,Transport
+return train ticket,Transport,Transport,,Transport
+reusable dining plate,Shopping,Shopping,,Shopping
+rice,Food,Food,,Food
+ride booked through an app,Transport,Transport,,Transport
+ride downtown,Transport,Transport,,Transport
+ride home in a hired taxi,Transport,Transport,,Transport
+road toll,Transport,Transport,,Transport
+roaming,Bills,Bills,,Bills
+roaming fees,Bills,Other,mobile roaming charges,Bills
+roaming pass,Bills,Entertainment,mobile roaming charges,Bills
+roasted almonds,Food,Food,,Food
+roasted pistachios and cashews,Food,Food,,Food
+rooftop water tank refill,Bills,Bills,,Bills
+root canal,Health,Health,,Health
+round of darts,Entertainment,Entertainment,,Entertainment
+round trip rail fare,Transport,Transport,,Transport
+running shoes,Shopping,Shopping,,Shopping
+saj bread,Food,Food,,Food
+salad greens,Food,Food,,Food
+sandals,Shopping,Shopping,,Shopping
+sandwch,Food,Food,,Food
+sandwich,Food,Food,,Food
+satellite broadband,Bills,Bills,,Bills
+satellite broadband plan,Bills,Bills,,Bills
+satellite internet,Bills,Bills,,Bills
+satellite internet charges,Bills,Bills,,Bills
+satellite internet plan,Bills,Bills,,Bills
+satellite internet service,Bills,Bills,,Bills
+scale and polish,Health,Shopping,hygienist visit for my teeth,Health
+scheduled nurse appointment at home,Health,Health,,Health
+school backpack,Shopping,Shopping,,Shopping
+school fees,Other,Other,,Other
+school tuition,Other,Other,,Other
+school tuition installment,Other,Other,,Other
+scoop of sorbet,Food,Food,,Food
+scooter hire,Transport,Transport,,Transport
+scooter rental,Transport,Transport,,Transport
+seasonal vegetables,Food,Food,,Food
+seat at a comedy performance,Entertainment,Entertainment,,Entertainment
+seat at a musical performance,Entertainment,Entertainment,,Entertainment
+seat at the planetarium presentation,Entertainment,Entertainment,,Entertainment
+seat for a film showing,Entertainment,Entertainment,,Entertainment
+seat for a stage play,Entertainment,Entertainment,,Entertainment
+seat in a shared cab,Transport,Transport,,Transport
+seat in a shared taxi,Transport,Transport,,Transport
+seat on the local minibus,Transport,Transport,,Transport
+seat on the long distance bus,Transport,Transport,,Transport
+seat to watch a sports match,Entertainment,Entertainment,,Entertainment
+selection of cooking spices,Food,Food,,Food
+service ride to hamra,Transport,Transport,,Transport
+service taxi,Transport,Transport,,Transport
+service taxi ride,Transport,Transport,,Transport
+serving of pasta,Food,Food,,Food
+session playing billiards,Entertainment,Entertainment,,Entertainment
+session with a clinical therapist,Health,Health,,Health
+set of bath towels,Shopping,Shopping,,Shopping
+set of bed sheets,Shopping,Shopping,,Shopping
+set of household containers,Shopping,Shopping,,Shopping
+sewerage service charge,Bills,Bills,,Bills
+shahid subscription,Entertainment,Entertainment,,Entertainment
+shampoo,Shopping,Shopping,,Shopping
+shampoo and ordinary soap,Shopping,Shopping,,Shopping
+shared airport minibus fare,Transport,Transport,,Transport
+shared broadband bill,Bills,Bills,,Bills
+shared cab,Transport,Transport,,Transport
+shared generator electricity charge,Bills,Bills,,Bills
+shared taxi,Transport,Transport,,Transport
+shared taxi fare,Transport,Transport,,Transport
+shared wifi plan,Bills,Bills,,Bills
+shawarma wrap,Food,Food,,Food
+shirt,Shopping,Other,clothing shirt,Shopping
+shoes,Shopping,Shopping,,Shopping
+short electric scooter rental,Transport,Transport,,Transport
+shrit,Shopping,Shopping,,Shopping
+shuttle,Transport,Transport,,Transport
+shuttle bus,Transport,Transport,,Transport
+shuttle transfer to the terminal,Transport,Transport,,Transport
+simple everyday watch,Shopping,Shopping,,Shopping
+sit down restaurant meal,Food,Food,,Food
+skin consultation,Health,Health,,Health
+skin specialist appointment,Health,Health,,Health
+slice of cake,Food,Food,,Food
+slippers,Shopping,Shopping,,Shopping
+small birthday cake,Food,Food,,Food
+small reading light,Shopping,Shopping,,Shopping
+small tub of ice cream,Food,Food,,Food
+small water boiling kettle,Shopping,Shopping,,Shopping
+smoothie,Food,Food,,Food
+sneakers,Shopping,Shopping,,Shopping
+soap,Shopping,Shopping,,Shopping
+something from the mall,Other,Other,,Other
+something i forgot,Other,Other,,Other
+spare key,Other,Other,,Other
+spinach fatayer,Food,Food,,Food
+spotify premium,Entertainment,Entertainment,,Entertainment
+stackable storage bins,Shopping,Shopping,,Shopping
+stainless steel cooking pot,Shopping,Shopping,,Shopping
+stand up comedy ticket,Entertainment,Entertainment,,Entertainment
+standup tickets,Entertainment,Entertainment,,Entertainment
+station car park charges,Transport,Transport,,Transport
+stationery,Shopping,Shopping,,Shopping
+stationery for taking notes,Shopping,Shopping,,Shopping
+sterile wound bandages,Health,Health,,Health
+storage unit rental,Other,Other,,Other
+streetcar fare,Transport,Transport,,Transport
+sturdy bag for textbooks,Shopping,Shopping,,Shopping
+subway ticket,Transport,Transport,,Transport
+supermarket delivery,Food,Food,,Food
+t-shirt,Shopping,Shopping,,Shopping
+tabbouleh salad,Food,Food,,Food
+table rental for playing board games,Entertainment,Entertainment,,Entertainment
+tailor,Other,Other,,Other
+tailoring service,Other,Other,,Other
+takeaway coffee,Food,Food,,Food
+takeaway rice meal,Food,Food,,Food
+tank of gas,Transport,Transport,,Transport
+tank refill of gasoline,Transport,Transport,,Transport
+tawouk wrap,Food,Food,,Food
+tax installment,Other,Other,,Other
+taxi,Transport,Transport,,Transport
+taxi downtown,Transport,Transport,,Transport
+taxi ride home,Transport,Transport,,Transport
+taxi to the airport,Transport,Transport,,Transport
+taxii,Transport,Transport,,Transport
+tea,Food,Food,,Food
+team laser game booking,Entertainment,Entertainment,,Entertainment
+tee,Shopping,Health,a new everyday top,Shopping
+teeth cleaning,Health,Health,,Health
+term of language lessons,Other,Other,,Other
+the airport shuttle,Transport,Transport,,Transport
+the airport taxi,Transport,Transport,,Transport
+the arcade,Entertainment,Entertainment,,Entertainment
+the art show,Entertainment,Entertainment,,Entertainment
+the backup power subscription,Bills,Bills,,Bills
+the bank fee,Other,Other,,Other
+the barber,Other,Other,,Other
+the basketball game,Entertainment,Entertainment,,Entertainment
+the billed mobile line balance,Bills,Bills,,Bills
+the bowling alley,Entertainment,Entertainment,,Entertainment
+the bus,Transport,Transport,,Transport
+the cable car,Transport,Transport,,Transport
+the cable car ride,Transport,Transport,,Transport
+the car rental,Transport,Transport,,Transport
+the charge for a rental scooter trip,Transport,Transport,,Transport
+the charge for connecting our home internet,Bills,Bills,,Bills
+the charity drive,Other,Other,,Other
+the clinic consultation copayment,Health,Health,,Health
+the comedy night,Entertainment,Entertainment,,Entertainment
+the cost of sending a package,Other,Other,,Other
+the data bundle,Bills,Bills,,Bills
+the dermatologist,Health,Health,,Health
+the district heating bill,Bills,Bills,,Bills
+the doctor's fee,Health,Health,,Health
+the drainage utility charge,Bills,Bills,,Bills
+the dsl bill,Bills,Bills,,Bills
+the edl bill,Bills,Bills,,Bills
+the electricity balance,Bills,Bills,,Bills
+the electricity bill,Bills,Bills,,Bills
+the er visit,Health,Health,,Health
+the exhibition,Entertainment,Entertainment,,Entertainment
+the fiber internet subscription,Bills,Bills,,Bills
+the five amp generator fee,Bills,Bills,,Bills
+the flat rental,Other,Other,,Other
+the flat rental payment,Other,Other,,Other
+the fundraiser,Other,Other,,Other
+the generator bill,Bills,Bills,,Bills
+the genset subscription,Bills,Bills,,Bills
+the gig,Entertainment,Entertainment,,Entertainment
+the highway toll,Transport,Transport,,Transport
+the highway toll charge,Transport,Transport,,Transport
+the home broadband installation fee,Bills,Bills,,Bills
+the home internet bill,Bills,Bills,,Bills
+the home landline bill,Bills,Bills,,Bills
+the hotel stay,Other,Other,,Other
+the hourly parking charge,Transport,Transport,,Transport
+the household communal heating payment,Bills,Bills,,Bills
+the household electricity bill,Bills,Bills,,Bills
+the household gas utility bill,Bills,Bills,,Bills
+the household generator subscription,Bills,Bills,,Bills
+the household rubbish collection bill,Bills,Bills,,Bills
+the household water utility charge,Bills,Bills,,Bills
+the household wireless broadband plan,Bills,Bills,,Bills
+the laundromat,Other,Other,,Other
+the laundry service,Other,Other,,Other
+the live show,Entertainment,Entertainment,,Entertainment
+the locksmith,Other,Other,,Other
+the lunch delivery,Food,Food,,Food
+the metered household water balance,Bills,Bills,,Bills
+the minibus,Transport,Transport,,Transport
+the mobile package,Bills,Bills,,Bills
+the mobile service subscription,Bills,Bills,,Bills
+the monthly account service charge,Other,Bills,account fees,Other
+the monthly apartment rent,Other,Other,,Other
+the monthly electric utility charge,Bills,Bills,,Bills
+the movers,Other,Shopping,furniture moving service,Other
+the movies,Entertainment,Entertainment,,Entertainment
+the moving company,Other,Other,,Other
+the museum,Entertainment,Entertainment,,Entertainment
+the music subscription,Entertainment,Entertainment,,Entertainment
+the new computer,Shopping,Shopping,,Shopping
+the ogero internet bill,Bills,Bills,,Bills
+the outstanding phone service balance,Bills,Bills,,Bills
+the patient contribution for a consultation,Health,Health,,Health
+the phone bill,Bills,Bills,,Bills
+the phone subscription,Bills,Bills,,Bills
+the piped water service bill,Bills,Bills,,Bills
+the play,Entertainment,Entertainment,,Entertainment
+the plumber,Other,Other,,Other
+the pool table rental,Entertainment,Entertainment,,Entertainment
+the postpaid line,Bills,Bills,,Bills
+the postpaid telephone bill,Bills,Bills,,Bills
+the power bill,Bills,Bills,,Bills
+the radiology test,Health,Health,,Health
+the remaining telephone bill,Bills,Bills,,Bills
+the residential gas service payment,Bills,Bills,,Bills
+the ride downtown,Transport,Transport,,Transport
+the road toll,Transport,Transport,,Transport
+the satellite internet plan,Bills,Bills,,Bills
+the school fees,Other,Other,,Other
+the sewerage service charge,Bills,Bills,,Bills
+the shared broadband bill,Bills,Bills,,Bills
+the shared cab,Transport,Transport,,Transport
+the shared generator electricity charge,Bills,Bills,,Bills
+the shared wifi plan,Bills,Bills,,Bills
+the shuttle,Transport,Transport,,Transport
+the shuttle bus,Transport,Transport,,Transport
+the skin consultation,Health,Health,,Health
+the tailor,Other,Other,,Other
+the theater show,Entertainment,Entertainment,,Entertainment
+the tuition installment,Other,Other,,Other
+the unpaid broadband balance,Bills,Bills,,Bills
+the unpaid internet bill,Bills,Bills,,Bills
+the valet,Transport,Transport,,Transport
+the van to beirut,Transport,Transport,,Transport
+the vision screening,Health,Health,,Health
+the water bill,Bills,Bills,,Bills
+the water consumption invoice,Bills,Bills,,Bills
+the water subscription,Bills,Bills,,Bills
+the wi-fi bill,Bills,Bills,,Bills
+the wifi bill,Bills,Bills,,Bills
+theater admission ticket,Entertainment,Entertainment,,Entertainment
+theater show,Entertainment,Entertainment,,Entertainment
+theatre tickets,Entertainment,Entertainment,,Entertainment
+theme park entry pass,Entertainment,Entertainment,,Entertainment
+this month's rent,Other,Other,,Other
+thyme flatbread,Food,Food,,Food
+ticket for an intercity train,Transport,Transport,,Transport
+ticket for the city bus,Transport,Transport,,Transport
+ticket for the harbor ferry,Transport,Transport,,Transport
+ticket for the local tram,Transport,Transport,,Transport
+ticket for the shared van,Transport,Transport,,Transport
+ticket for the visiting art show,Entertainment,Entertainment,,Entertainment
+ticket to a live drama performance,Entertainment,Entertainment,,Entertainment
+tin of olive oil,Food,Food,,Food
+tinned lentils,Food,Food,,Food
+toiletries,Shopping,Food,shampoo,Shopping
+toll fees,Transport,Transport,,Transport
+tomatoes and cucumbers,Food,Food,,Food
+tooth extraction,Health,Health,,Health
+tooth filling,Health,Health,,Health
+toothbrush and toothpaste,Shopping,Shopping,,Shopping
+top up for my prepaid phone line,Bills,Bills,,Bills
+top up for my transport card,Transport,Transport,,Transport
+top up for the home power meter,Bills,Bills,,Bills
+touch top-up,Bills,Bills,,Bills
+trainers,Shopping,Shopping,,Shopping
+tram ticket,Transport,Transport,,Transport
+transfer to a friend,Other,Other,,Other
+transfer with no purchase purpose recorded,Other,Other,,Other
+travel visa application fee,Other,Other,,Other
+tray of namoura,Food,Food,,Food
+tray of sweet pastries,Food,Food,,Food
+treatment for a tooth cavity,Health,Health,,Health
+trim,Other,Other,,Other
+trim at the hairdresser,Other,Other,,Other
+trouser alterations,Other,Other,,Other
+tuition installment,Other,Other,,Other
+tutoring,Other,Other,,Other
+two seats at the movies,Entertainment,Entertainment,,Entertainment
+uber ride,Transport,Transport,,Transport
+ultrasound scan,Health,Health,,Health
+umbrella,Shopping,Shopping,,Shopping
+underground train fare,Transport,Transport,,Transport
+unexplained personal transfer,Other,Other,,Other
+unidentified cash outlay,Other,Other,,Other
+unitemized cash payment,Other,Other,,Other
+university registration fee,Other,Other,,Other
+unpaid broadband balance,Bills,Bills,,Bills
+unpaid internet bill,Bills,Bills,,Bills
+usb adapter,Shopping,Shopping,,Shopping
+usb charger,Shopping,Shopping,,Shopping
+vaccination appointment,Health,Health,,Health
+vaccine administered at the clinic,Health,Health,,Health
+valet,Transport,Transport,,Transport
+valet parking fee,Transport,Transport,,Transport
+van to beirut,Transport,Transport,,Transport
+vegetable pizza,Food,Food,,Food
+vegetables,Food,Food,,Food
+video streaming plan,Entertainment,Entertainment,,Entertainment
+visa processing charge,Other,Other,,Other
+vision screening,Health,Health,,Health
+visit to the children's doctor,Health,Health,,Health
+visit to the physician,Health,Health,,Health
+walking aid,Health,Health,,Health
+wall adapter,Shopping,Shopping,,Shopping
+warm flatbread,Food,Food,,Food
+warm jacket,Shopping,Shopping,,Shopping
+wash and fold laundry service,Other,Other,,Other
+washing liquid and cleaning sponges,Shopping,Shopping,,Shopping
+water bill,Bills,Bills,,Bills
+water consumption invoice,Bills,Bills,,Bills
+water service,Bills,Bills,,Bills
+water subscription,Bills,Bills,,Bills
+water taxi fare,Transport,Transport,,Transport
+water truck delivery for the building,Bills,Bills,,Bills
+waterproof outer jacket,Shopping,Shopping,,Shopping
+wi-fi bill,Bills,Bills,,Bills
+wifi bill,Bills,Bills,,Bills
+wifi router device,Shopping,Shopping,,Shopping
+wildlife park entry pass,Entertainment,Entertainment,,Entertainment
+window curtains,Shopping,Shopping,,Shopping
+winter coat,Shopping,Shopping,,Shopping
+wired headset,Shopping,Shopping,,Shopping
+wireless earphones,Shopping,Shopping,,Shopping
+wisdom tooth removal,Health,Health,,Health
+wristwatch,Shopping,Shopping,,Shopping
+x ray examination,Health,Health,,Health
+x-ray,Health,Health,,Health
+yogurt,Food,Food,,Food
+zaatar manouche,Food,Food,,Food
+zaatar manoushe,Food,Food,,Food
+zipper repair,Other,Other,,Other
+zoo admission,Entertainment,Entertainment,,Entertainment
+zoo ticket,Entertainment,Entertainment,,Entertainment
+آيس كريم,Food,Shopping,حلو لبن مثلج,Food
+أجار البيت,Other,Other,,Other
+أجار سكوتر,Transport,Other,أجرة رحلة بسكوتر للتأجير,Transport
+أجار سيارة,Transport,Transport,,Transport
+أجار هالشهر,Other,Other,,Other
+أجرة إرسال بالبريد,Other,Other,,Other
+أجرة الباص,Transport,Transport,,Transport
+أجرة السرفيس,Transport,Transport,,Transport
+أجرة السكوتر,Transport,Transport,,Transport
+أجرة الفان,Transport,Transport,,Transport
+أجرة الموقف,Transport,Transport,,Transport
+أجرة تاكسي,Transport,Transport,,Transport
+أجرة تاكسي مائي,Transport,Transport,,Transport
+أجرة ترام المدينة,Transport,Transport,,Transport
+أجرة توصيل النت المنزلي,Bills,Bills,,Bills
+أجرة حافلة عامة,Transport,Transport,,Transport
+أجرة حافلة ليلية بالمدينة,Transport,Transport,,Transport
+أجرة خياط,Other,Other,,Other
+أجرة رحلة بسكوتر للتأجير,Transport,Transport,,Transport
+أجرة ركوب المترو,Transport,Transport,,Transport
+أجرة سرفيس,Transport,Transport,,Transport
+أجرة سكة حديد ذهاب وإياب,Transport,Transport,,Transport
+أجرة عمال نقل البيت,Other,Other,,Other
+أجرة فتح قفل,Other,Other,,Other
+أجرة مركب ركاب,Transport,Transport,,Transport
+أجرة مركبة باليوم,Transport,Transport,,Transport
+أجرة ميني باص,Transport,Transport,,Transport
+أجرة ميني باص مشترك للمطار,Transport,Transport,,Transport
+أدوية بوصفة مطلوبة من الصيدلية,Health,Health,,Health
+أدوية موصوفة من الدكتور,Health,Health,,Health
+أدويتي,Health,Health,,Health
+أغراض السوبرماركت,Food,Food,,Food
+أغراض حمام,Shopping,Shopping,,Shopping
+أقلام,Shopping,Shopping,,Shopping
+أكياس مخدات وشراشف جديدة,Shopping,Shopping,,Shopping
+ألعاب الأركيد,Entertainment,Entertainment,,Entertainment
+أواني طبخ,Shopping,Shopping,,Shopping
+إبريق شاي,Food,Shopping,كيس شاي أسود,Food
+إبريق غلي مي صغير,Shopping,Shopping,,Shopping
+إزالة الجير,Health,Other,موعد تنظيف أسنان,Health
+إصلاح حنفية مي بالبيت,Other,Other,,Other
+إنترنت البناية,Bills,Bills,,Bills
+إنترنت فضائي,Bills,Bills,,Bills
+إيجار الشقة,Other,Other,,Other
+إيجار الشقة الشهري,Other,Other,,Other
+إيجار دراجة هوائية,Transport,Transport,,Transport
+إيجار رقمي لسهرة ستاند أب,Entertainment,Entertainment,,Entertainment
+إيجار سكوتر كهربائي قصير,Transport,Other,أجرة رحلة بسكوتر للتأجير,Transport
+إيجار سيارة ليوم,Transport,Transport,,Transport
+إيجار طاولة بلياردو,Entertainment,Entertainment,,Entertainment
+إيجار طاولة للعب ألعاب جماعية,Entertainment,Entertainment,,Entertainment
+إيجار مستودع أغراض,Other,Other,,Other
+استئجار عرض كوميدي بالبث,Entertainment,Entertainment,,Entertainment
+استئجار فيلم,Entertainment,Entertainment,,Entertainment
+استشارة قانونية,Other,Other,,Other
+اشتراك ألعاب أونلاين,Entertainment,Entertainment,,Entertainment
+اشتراك إنترنت ألياف ضوئية,Bills,Bills,,Bills
+اشتراك إنترنت فضائي,Bills,Bills,,Bills
+اشتراك الأغاني,Entertainment,Entertainment,,Entertainment
+اشتراك الأفلام,Entertainment,Entertainment,,Entertainment
+اشتراك الإنترنت,Bills,Bills,,Bills
+اشتراك الخط,Bills,Bills,,Bills
+اشتراك الموتور,Bills,Bills,,Bills
+اشتراك الموسيقى,Entertainment,Entertainment,,Entertainment
+اشتراك المولد,Bills,Bills,,Bills
+اشتراك المي,Bills,Bills,,Bills
+اشتراك النت الفضائي,Bills,Bills,,Bills
+اشتراك الواي فاي,Bills,Bills,,Bills
+اشتراك باص شهري,Transport,Transport,,Transport
+اشتراك باص وقطار نهاري,Transport,Transport,,Transport
+اشتراك برودباند منزلي,Bills,Bills,,Bills
+اشتراك جمعية اختصاصي,Other,Bills,annual trade association fee,Other
+اشتراك خدمة الهاتف المحمول,Bills,Bills,,Bills
+اشتراك سبوتيفاي,Entertainment,Entertainment,,Entertainment
+اشتراك سماع كتب ترفيهي,Entertainment,Entertainment,,Entertainment
+اشتراك شاهد,Entertainment,Entertainment,,Entertainment
+اشتراك مشاهدة أفلام,Entertainment,Entertainment,,Entertainment
+اشتراك منصة أفلام,Entertainment,Entertainment,,Entertainment
+اشتراك موسيقى شهري,Entertainment,Entertainment,,Entertainment
+اشتراك مولد البيت,Bills,Bills,,Bills
+الباركينغ,Transport,Transport,,Transport
+الباص,Transport,Transport,,Transport
+البلياردو,Entertainment,Entertainment,,Entertainment
+الترويقة,Food,Food,,Food
+التلفريك,Transport,Transport,,Transport
+الحفلة,Entertainment,Entertainment,,Entertainment
+الحلاق,Other,Other,,Other
+الخياط,Other,Other,,Other
+السنكري,Other,Other,,Other
+الطوارئ,Health,Health,,Health
+العشا,Food,Food,,Food
+الغدا,Food,Shopping,وجبة رز سفري,Food
+الفان,Transport,Transport,,Transport
+القسط المدرسي,Other,Other,,Other
+القهوة,Food,Shopping,كابتشينو,Food
+الكمبيوتر الجديد,Shopping,Shopping,,Shopping
+الكهربا,Bills,Bills,,Bills
+المتحف,Entertainment,Entertainment,,Entertainment
+المسرحية,Entertainment,Entertainment,,Entertainment
+المصبغة,Other,Other,,Other
+المعرض,Entertainment,Entertainment,,Entertainment
+المنامة بالفندق,Other,Other,,Other
+النت,Bills,Bills,,Bills
+النت المشترك,Bills,Bills,,Bills
+الواي فاي,Bills,Bills,,Bills
+باركينغ المطار,Transport,Transport,,Transport
+بازيلا وسبانخ مجمدة,Food,Food,,Food
+باص التوصيل,Transport,Transport,,Transport
+باص المطار,Transport,Transport,,Transport
+باقة إنترنت للموبايل,Bills,Bills,,Bills
+باقة التلفون,Bills,Bills,,Bills
+باقة الداتا,Bills,Bills,,Bills
+باقة الموبايل,Bills,Bills,,Bills
+باقة بيانات للهاتف,Bills,Bills,,Bills
+باقة تجوال,Bills,Bills,,Bills
+باقة موبايل شهرية,Bills,Bills,,Bills
+باقة نت عبر القمر الصناعي,Bills,Bills,,Bills
+باقة نت مسبقة الدفع للموبايل,Bills,Bills,,Bills
+باقي حساب التلفون,Bills,Bills,,Bills
+باقي حساب النت,Bills,Bills,,Bills
+باور بانك,Shopping,Shopping,,Shopping
+بخاخ بوصفة طبية,Health,Health,,Health
+بخاخ حسب وصفة الدكتور,Health,Health,,Health
+بخاخ ربو,Health,Health,,Health
+بخاخ للصدر,Health,Health,,Health
+بدل إيجار السيارة,Transport,Transport,,Transport
+بدل إيجار الشقة,Other,Other,,Other
+بدل إيجار الشقة اللي ساكن فيها,Other,Other,,Other
+بدل اشتراك الخط الأرضي,Bills,Bills,,Bills
+بدل الإيجار,Other,Other,,Other
+بدل انتساب للكلية,Other,Other,,Other
+بدل تجديد الباسبور,Other,Other,,Other
+بدل تفعيل خط الإنترنت,Bills,Bills,,Bills
+بدل خدمة النفايات للسكن,Bills,Bills,,Bills
+بدل خدمة شبكة المجاري,Bills,Bills,,Bills
+بدل خدمة كاتب عدل,Other,Other,,Other
+بدل عبور الأوتوستراد,Transport,Transport,,Transport
+بدل مرور,Transport,Transport,,Transport
+بدل معالجة الفيزا,Other,Other,,Other
+بدل نقلة مشتركة بالسيارة,Transport,Transport,,Transport
+برتقال وإجاص,Food,Food,,Food
+بردايات لغرفة النوم,Shopping,Shopping,,Shopping
+برغر,Food,Food,,Food
+برغل وحمص يابس,Food,Food,,Food
+بطاقة الحفل,Entertainment,Entertainment,,Entertainment
+بطاقة باص بين المدن,Transport,Transport,,Transport
+بطاقة تاتش,Bills,Bills,,Bills
+بطاقة تلفريك,Transport,Transport,,Transport
+بطاقة حفلة غنائية,Entertainment,Entertainment,,Entertainment
+بطاقة دخول حديقة ترفيهية,Entertainment,Entertainment,,Entertainment
+بطاقة دخول محمية حيوانات,Entertainment,Entertainment,,Entertainment
+بطاقة ركوب الترام المحلي,Transport,Transport,,Transport
+بطاقة ركوب باص المدينة,Transport,Transport,,Transport
+بطاقة زيارة عرض فني,Entertainment,Entertainment,,Entertainment
+بطاقة زيارة قاعات المتحف,Entertainment,Entertainment,,Entertainment
+بطاقة سفر بالطيارة,Transport,Transport,,Transport
+بطاقة عبور بعبارة المرفأ,Transport,Transport,,Transport
+بطاقة عرض تمثيلي مباشر,Entertainment,Entertainment,,Entertainment
+بطاقة عرض سحر,Entertainment,Entertainment,,Entertainment
+بطاقة قطار بين المدن,Transport,Transport,,Transport
+بطاقة نقل عام لشهر,Transport,Transport,,Transport
+بطاقة نقل ليوم كامل,Transport,Transport,,Transport
+بطاقة يوم لمهرجان موسيقى,Entertainment,Entertainment,,Entertainment
+بطاقتين للسينما,Entertainment,Entertainment,,Entertainment
+بعد ضهر مع جليسة أطفال,Other,Other,,Other
+بقلاوة,Food,Food,,Food
+بلوزة,Shopping,Shopping,,Shopping
+بلوزة جديدة للاستعمال اليومي,Shopping,Shopping,,Shopping
+بندورة وخيار,Food,Food,,Food
+بندورة وخيار طازج,Food,Food,,Food
+بنزين,Transport,Transport,,Transport
+بنزين الموتو,Transport,Transport,,Transport
+بنزين لسيارتي,Transport,Transport,,Transport
+بنزين للدراجة,Transport,Transport,,Transport
+بنزين للسيارة,Transport,Transport,,Transport
+بنزين للموتوسيكل,Transport,Transport,,Transport
+بنطلون جينز,Shopping,Shopping,,Shopping
+بوط رياضة,Shopping,Shopping,,Shopping
+بوظة,Food,Food,,Food
+بوظة ببسكوت,Food,Food,,Food
+بوظة عالحامض,Food,Food,,Food
+بولينغ,Entertainment,Entertainment,,Entertainment
+بيتزا,Food,Food,,Food
+بيتزا جبنة,Food,Food,,Food
+بيتزا خضرة,Food,Food,,Food
+بيتزا عائلية,Food,Food,,Food
+بيتزا كبيرة,Food,Food,,Food
+بيض وتوست,Food,Food,,Food
+تأجير السيارة,Transport,Transport,,Transport
+تأجير سكوتر,Transport,Transport,,Transport
+تاكسي,Transport,Transport,,Transport
+تاكسي المطار,Transport,Transport,,Transport
+تاكسي عالبلد,Transport,Transport,,Transport
+تاكسي عالمستشفى,Transport,Transport,,Transport
+تاكسيي,Transport,Transport,,Transport
+تبديل جرة الغاز,Bills,Bills,,Bills
+تبديل جرة غاز منزلية,Bills,Bills,,Bills
+تبرع,Other,Other,,Other
+تبرع خيري,Other,Other,,Other
+تبرع للجمعية المحلية,Other,Other,,Other
+تبولة,Food,Food,,Food
+تجديد إنترنت منزلي لاسلكي,Bills,Bills,,Bills
+تجديد اشتراك الفيديو الترفيهي,Entertainment,Entertainment,,Entertainment
+تجديد بخاخ موصوف,Health,Health,,Health
+تجديد تأمين البيت,Other,Other,,Other
+تجديد حبوب بوصفة طبية,Health,Health,,Health
+تجديد خط الألياف للبيت,Bills,Bills,,Bills
+تجديد خطة تطبيق الموسيقى,Entertainment,Entertainment,,Entertainment
+تجديد خطة خدمة الألعاب,Entertainment,Entertainment,,Entertainment
+تجديد خطة خطي الخلوي,Bills,Bills,,Bills
+تجديد كرت المواصلات الشهري,Transport,Transport,,Transport
+تجديد نتفلكس,Entertainment,Entertainment,,Entertainment
+تجديد وصفة دوا,Health,Health,,Health
+تجديد وصفتي واصلة للبيت,Health,Shopping,توصيل دواء موصوف,Health
+تجوال,Bills,Other,باقة تجوال,Bills
+تجوال دولي,Bills,Other,باقة تجوال,Bills
+تجوال دولي للتلفون,Bills,Shopping,باقة تجوال,Bills
+تحاليل الدم,Health,Health,,Health
+تحاليل دم طلبها الدكتور,Health,Health,,Health
+تحاليل مختبر,Health,Health,,Health
+تحليل دم بالمختبر,Health,Health,,Health
+تحليل سكري,Health,Health,,Health
+تحويل شخصي بلا توضيح,Other,Other,,Other
+تحويلة شخصية,Other,Other,,Other
+تخفيف شعر عند الكوافير,Other,Other,,Other
+تذاكر المباراة,Entertainment,Entertainment,,Entertainment
+تذاكر المتحف,Entertainment,Entertainment,,Entertainment
+تذاكر المسرح,Entertainment,Entertainment,,Entertainment
+تذاكر ستاند أب,Entertainment,Entertainment,,Entertainment
+تذاكر سينما,Entertainment,Entertainment,,Entertainment
+تذكرة الباص,Transport,Transport,,Transport
+تذكرة باص,Transport,Transport,,Transport
+تذكرة باص ليلي,Transport,Transport,,Transport
+تذكرة ترام,Transport,Transport,,Transport
+تذكرة تلفريك,Transport,Transport,,Transport
+تذكرة جنينة الحيوانات,Entertainment,Entertainment,,Entertainment
+تذكرة حافلة لمدينة تانية,Transport,Transport,,Transport
+تذكرة حفلة,Entertainment,Entertainment,,Entertainment
+تذكرة حفلة موسيقية,Entertainment,Entertainment,,Entertainment
+تذكرة دخول متحف,Entertainment,Entertainment,,Entertainment
+تذكرة دخول مسرح,Entertainment,Entertainment,,Entertainment
+تذكرة دخول معرض فن,Entertainment,Entertainment,,Entertainment
+تذكرة دخول مهرجان ثقافي,Entertainment,Entertainment,,Entertainment
+تذكرة ستاند أب كوميدي,Entertainment,Entertainment,,Entertainment
+تذكرة سيرك,Entertainment,Entertainment,,Entertainment
+تذكرة سينما,Entertainment,Entertainment,,Entertainment
+تذكرة سينما بعد الضهر,Entertainment,Entertainment,,Entertainment
+تذكرة طيارة رايح جايي,Transport,Transport,,Transport
+تذكرة طيران,Transport,Transport,,Transport
+تذكرة عبارة,Transport,Transport,,Transport
+تذكرة عرض قبة فلكية,Entertainment,Entertainment,,Entertainment
+تذكرة فان مشترك,Transport,Transport,,Transport
+تذكرة قارب أجرة,Transport,Transport,,Transport
+تذكرة قطار أنفاق,Transport,Transport,,Transport
+تذكرة قطار رايح جايي,Transport,Transport,,Transport
+تذكرة ماتش,Entertainment,Entertainment,,Entertainment
+تذكرة مباراة كرة قدم,Entertainment,Entertainment,,Entertainment
+تذكرة مدينة ملاهي,Entertainment,Entertainment,,Entertainment
+تذكرة ملعب ميني غولف,Entertainment,Entertainment,,Entertainment
+تذكرة مواصلات يومية,Transport,Transport,,Transport
+ترميم سن عند طبيب الأسنان,Health,Health,,Health
+تشريج ألفا,Bills,Bills,,Bills
+تشكيلة بهارات للطبخ,Food,Food,,Food
+تصليح الحنفية,Other,Other,,Other
+تصليح المجلى,Other,Other,,Other
+تصليح سباكة منزلية,Other,Other,,Other
+تصليح سحاب,Other,Other,,Other
+تصليح قفل,Other,Other,,Other
+تصوير رنين مغناطيسي تشخيصي,Health,Health,,Health
+تصوير شعاعي تشخيصي,Health,Health,,Health
+تعبئة بطاقة الباص المسبقة الدفع,Transport,Bills,شحن بطاقة المواصلات,Transport
+تعبئة خزان الدراجة النارية,Transport,Transport,,Transport
+تعبئة خزان بنزين,Transport,Transport,,Transport
+تعبئة خزان تدفئة البيت,Bills,Bills,,Bills
+تعبئة خطي الخلوي,Bills,Bills,,Bills
+تعبئة غاز الطبخ,Bills,Bills,,Bills
+تعبئة قنينة غاز المطبخ,Bills,Bills,,Bills
+تعبئة مياه مفلترة للشرب,Food,Food,,Food
+تعباية بنزين,Transport,Transport,,Transport
+تعباية بنزين للموتسيك,Transport,Transport,,Transport
+تعباية خزان المي عالسطح,Bills,Bills,,Bills
+تعديل تياب,Other,Shopping,تصليح سحاب,Other
+تفاح,Food,Food,,Food
+تفاح وموز,Food,Food,,Food
+تفويلة بنزين,Transport,Transport,,Transport
+تقصير البنطلون,Other,Other,,Other
+تقصير بنطلون,Other,Other,,Other
+تقييم للقدرة السمعية,Health,Health,,Health
+تكسي عالحمرا,Transport,Transport,,Transport
+تكسي عالمطار,Transport,Transport,,Transport
+تكلفة بعث رزمة,Other,Other,,Other
+تلفون جديد,Shopping,Shopping,,Shopping
+تمديد خدمة نت البيت,Bills,Bills,,Bills
+تنضيف الأسنان,Health,Health,,Health
+تنظيف أسنان عند المختص,Health,Health,,Health
+تنظيف جاف,Other,Other,,Other
+تنظيف سنان,Health,Health,,Health
+تنكة بنزين,Transport,Transport,,Transport
+تنكة زيت زيتون,Food,Food,,Food
+توصيل دواء موصوف,Health,Health,,Health
+توصيلة بسيارة أجرة للمنزل,Transport,Transport,,Transport
+توصيلة عالبلد,Transport,Transport,,Transport
+توصيلة محجوزة بالتطبيق,Transport,Transport,,Transport
+توصيلة نقل لصالة السفر,Transport,Transport,,Transport
+تي شيرت,Shopping,Shopping,,Shopping
+تيكيت السينما,Entertainment,Entertainment,,Entertainment
+تيكيت سينما,Entertainment,Entertainment,,Entertainment
+جاكيت,Shopping,Shopping,,Shopping
+جاكيت دافي,Shopping,Shopping,,Shopping
+جبيرة معصم موصوفة,Health,Health,,Health
+جزء من قسط التعليم,Other,Other,,Other
+جزمة,Shopping,Shopping,,Shopping
+جزمة مريحة للاستعمال اليومي,Shopping,Shopping,,Shopping
+جلسة ألعاب طاولة مسائية,Entertainment,Entertainment,,Entertainment
+جلسة تأهيل علاجي,Health,Health,,Health
+جلسة رعاية طفل,Other,Other,,Other
+جلسة علاج طبيعي,Health,Health,,Health
+جلسة علاج نفسي,Health,Health,,Health
+جلسة عناية تمريضية منزلية,Health,Health,,Health
+جلسة فيزيو,Health,Health,,Health
+جلسة كاريوكي جماعية,Entertainment,Entertainment,,Entertainment
+جلسة لعب بلياردو,Entertainment,Entertainment,,Entertainment
+جلسة مع معالج نفسي,Health,Health,,Health
+جلسة ميني غولف,Entertainment,Entertainment,,Entertainment
+جهاز تلفون,Shopping,Shopping,,Shopping
+جهاز تلفون بسيط,Shopping,Shopping,,Shopping
+جهاز توزيع واي فاي,Shopping,Shopping,,Shopping
+جهاز راوتر للبيت,Shopping,Shopping,,Shopping
+جهاز موبايل جديد,Shopping,Shopping,,Shopping
+جولة بولينغ,Entertainment,Entertainment,,Entertainment
+جولة دارتس,Entertainment,Entertainment,,Entertainment
+جولة ليزر تاغ,Entertainment,Entertainment,,Entertainment
+جينز,Shopping,Shopping,,Shopping
+جينز أزرق,Shopping,Shopping,,Shopping
+حاسوب محمول بديل,Shopping,Shopping,,Shopping
+حجز طاولة ألعاب لوحية,Entertainment,Entertainment,,Entertainment
+حجز غرفة ضيوف لمبيت,Other,Other,,Other
+حجز غرفة كاريوكي,Entertainment,Entertainment,,Entertainment
+حجز غرفة هروب,Entertainment,Entertainment,,Entertainment
+حجز لعبة ليزر جماعية,Entertainment,Entertainment,,Entertainment
+حجز مسار بولينغ,Entertainment,Entertainment,,Entertainment
+حذاء,Shopping,Shopping,,Shopping
+حذاء ركض,Shopping,Shopping,,Shopping
+حذاء رياضي جديد,Shopping,Shopping,,Shopping
+حذاء للمشي,Shopping,Shopping,,Shopping
+حزمة إنترنت خلوي إضافية,Bills,Bills,,Bills
+حساب اتصال الإنترنت الشهري,Bills,Bills,,Bills
+حساب استعمال عداد المياه,Bills,Bills,,Bills
+حساب الكهرباء للمنزل,Bills,Bills,,Bills
+حساب خدمة الموبايل الشهري,Bills,Bills,,Bills
+حساب مياه الشبكة الشهري,Bills,Bills,,Bills
+حساب نت منزلي متأخر,Bills,Bills,,Bills
+حشوة,Health,Health,,Health
+حشوة سن,Health,Health,,Health
+حشوة ضرس,Health,Health,,Health
+حصة غدا جاهزة,Food,Food,,Food
+حصة مأكولات بحرية طازجة,Food,Food,,Food
+حصتي بمشوار السيارة المشترك,Transport,Transport,,Transport
+حصتي من الإيجار,Other,Other,,Other
+حصتي من رسم الموعد الطبي,Health,Health,,Health
+حصتي من فاتورة كهربا الشقة,Bills,Bills,,Bills
+حصتي من فاتورة نت البيت,Bills,Bills,,Bills
+حق الأمبيرات,Bills,Bills,,Bills
+حق الإنترنت بالبيت,Bills,Bills,,Bills
+حق الخمسة أمبير,Bills,Bills,,Bills
+حق كهربا الدولة,Bills,Bills,,Bills
+حقيبة كتب جديدة,Shopping,Shopping,,Shopping
+حلو لبن مثلج,Food,Food,,Food
+حليب,Food,Food,,Food
+حليب ولبن,Food,Food,,Food
+حمرة شفايف,Shopping,Shopping,,Shopping
+حمص معلب,Food,Food,,Food
+حملة التبرعات,Other,Other,,Other
+حوالة بلا ذكر سبب شراء,Other,Other,,Other
+حوالة لرفيقي,Other,Other,,Other
+خبز,Food,Food,,Food
+خبز تنور ساخن,Food,Food,,Food
+خبز صاج,Food,Food,,Food
+خبز طازج,Food,Food,,Food
+خدمة إيواء حيوان أليف,Other,Other,,Other
+خدمة تلقيح,Health,Health,,Health
+خدمة تنظيف منزلية,Other,Other,,Other
+خدمة غسيل وطي ملابس,Other,Other,,Other
+خدمة نقل عفش,Other,Other,,Other
+خضار الموسم,Food,Food,,Food
+خضرة,Food,Food,,Food
+خضرة للسلطة,Food,Food,,Food
+خضرة مشكلة مجمدة,Food,Food,,Food
+خط الفاتورة,Bills,Bills,,Bills
+خطة برودباند لاسلكي للبيت,Bills,Shopping,تجديد إنترنت منزلي لاسلكي,Bills
+خطة شهرية لبث الأفلام,Entertainment,Entertainment,,Entertainment
+خطة شهرية لتطبيق كتب صوتية,Entertainment,Entertainment,,Entertainment
+خفاقة كهربا,Shopping,Shopping,,Shopping
+خلاط,Shopping,Shopping,,Shopping
+خلع سن,Health,Health,,Health
+خيار مكبوس,Food,Food,,Food
+داتا,Bills,Bills,,Bills
+دبل اسبرسو,Food,Health,كابتشينو,Food
+دخلة السينما,Entertainment,Entertainment,,Entertainment
+دخلة المتحف,Entertainment,Entertainment,,Entertainment
+دخول ألعاب الملاهي,Entertainment,Entertainment,,Entertainment
+دخول إلكتروني لعرض مسجل,Entertainment,Entertainment,,Entertainment
+دخول المعرض,Entertainment,Entertainment,,Entertainment
+دخول جلسة لعبة ليزر,Entertainment,Entertainment,,Entertainment
+دخول جولة غولف مصغر,Entertainment,Entertainment,,Entertainment
+دخول حديقة حيوانات,Entertainment,Entertainment,,Entertainment
+دخول سهرة كوميديا مباشرة,Entertainment,Entertainment,,Entertainment
+دخول عرض فيلم,Entertainment,Entertainment,,Entertainment
+دخول عرض موسيقى مباشر,Entertainment,Entertainment,,Entertainment
+دخول عرض نجوم ضوئي,Entertainment,Entertainment,,Entertainment
+دخول لعبة الهروب,Entertainment,Entertainment,,Entertainment
+دخول مباراة فوتبول مباشرة,Entertainment,Entertainment,,Entertainment
+دخول معرض بالصالة الفنية,Entertainment,Entertainment,,Entertainment
+دخول معرض بالمتحف,Entertainment,Entertainment,,Entertainment
+دخول مهرجان فنون خارجي,Entertainment,Entertainment,,Entertainment
+دروس إنكليزي,Other,Other,,Other
+دروس خصوصية,Other,Other,,Other
+دعامة عظمية نصح فيها المعالج,Health,Health,,Health
+دعامة كاحل طبية,Health,Health,,Health
+دفاتر,Shopping,Shopping,,Shopping
+دفاتر فارغة وأقلام,Shopping,Shopping,,Shopping
+دفعة إيجار سكن,Other,Other,,Other
+دفعة بلا ملاحظة,Other,Other,,Other
+دفعة بوليصة تأمين,Other,Other,,Other
+دفعة تدفئة البيت الجماعية,Bills,Bills,,Bills
+دفعة خدمة الغاز للسكن,Bills,Bills,,Bills
+دفعة ضريبة شخصية,Other,Other,,Other
+دفعة قسط مدرسة,Other,Other,,Other
+دفعة كاش بلا تفصيل,Other,Other,,Other
+دفعة لحدا,Other,Other,,Other
+دفعة لشخص بلا تفسير,Other,Other,,Other
+دفعة من رسوم المدرسة,Other,Other,,Other
+دكتور الجلد,Health,Health,,Health
+دوا,Health,Health,,Health
+دوا الربو,Health,Health,,Health
+دوا ضغط,Health,Health,,Health
+دواء,Health,Health,,Health
+دواء بوصفة,Health,Health,,Health
+دوااء,Health,Health,,Health
+دوايي,Health,Health,,Health
+دور بلياردو,Entertainment,Entertainment,,Entertainment
+دور بولينغ,Entertainment,Entertainment,,Entertainment
+دورة لغة,Other,Other,,Other
+راس شاحن,Shopping,Shopping,,Shopping
+راوتر لاسلكي بديل,Shopping,Shopping,,Shopping
+ربطة خبز,Food,Food,,Food
+ربطة خبز أسمر,Food,Food,,Food
+رحلة بقارب ركاب صغير,Transport,Transport,,Transport
+رحلة تكسي عالبيت,Transport,Transport,,Transport
+رحلة طيران داخلية,Transport,Transport,,Transport
+رحلة محجوزة مع سائق,Transport,Transport,,Transport
+رز,Food,Food,,Food
+رسم إدارة مصرفية,Other,Other,,Other
+رسم إرسال طرد بريدي,Other,Other,,Other
+رسم اجتياز الجسر,Transport,Transport,,Transport
+رسم استئجار بسكليت,Transport,Transport,,Transport
+رسم استهلاك الكهرباء الشهري,Bills,Bills,,Bills
+رسم اصطفاف بالساعة,Transport,Transport,,Transport
+رسم المرور,Transport,Transport,,Transport
+رسم تجديد جواز سفر,Other,Other,,Other
+رسم تركيب إنترنت البيت,Bills,Bills,,Bills
+رسم تسجيل جامعة,Other,Other,,Other
+رسم تصديق مستند,Other,Other,,Other
+رسم جمع القمامة البلدي,Bills,Bills,,Bills
+رسم حضور حضانة,Other,Other,,Other
+رسم خدمة التدفئة المشتركة,Bills,Bills,,Bills
+رسم خدمة الصرف الصحي,Bills,Bills,,Bills
+رسم خدمة المياه المنزلية,Bills,Bills,,Bills
+رسم خدمة الهاتف الثابت,Bills,Bills,,Bills
+رسم خدمة مغسلة,Other,Other,,Other
+رسم سنوي لرابطة المهنة,Other,Bills,annual trade association fee,Other
+رسم صيانة حساب بنكي,Other,Other,,Other
+رسم طلب تأشيرة سفر,Other,Transport,بدل معالجة الفيزا,Other
+رسم غاز التدفئة المقاس بالعداد,Bills,Bills,,Bills
+رسم فايبر شهري,Bills,Bills,,Bills
+رسم كهربا المولد المشترك,Bills,Bills,,Bills
+رسم مرور الطريق,Transport,Transport,,Transport
+رسوم الإنترنت الفضائي,Bills,Bills,,Bills
+رسوم البنك,Other,Other,,Other
+رسوم التجوال,Bills,Other,باقة تجوال,Bills
+رسوم الحساب,Other,Other,,Other
+رسوم العبور,Transport,Other,بدل عبور الأوتوستراد,Transport
+رسوم المدرسة,Other,Other,,Other
+رسوم المياه,Bills,Bills,,Bills
+رسوم تجوال الخط,Bills,Bills,,Bills
+رسوم تقديم طلب التأشيرة,Other,Shopping,بدل معالجة الفيزا,Other
+رسوم توثيق وثيقة,Other,Other,,Other
+رسوم صف لغة,Other,Other,,Other
+رسوم قيد بالجامعة,Other,Other,,Other
+رسوم معالجة طلب جواز,Other,Other,,Other
+رسوم موقف محطة القطار,Transport,Transport,,Transport
+رصيد استهلاك عداد مي البيت,Bills,Bills,,Bills
+رصيد التلفون,Bills,Bills,,Bills
+رصيد برودباند غير مسدد,Bills,Bills,,Bills
+رصيد تلفون,Bills,Bills,,Bills
+رصيد خدمة الهاتف المتأخر,Bills,Bills,,Bills
+رصيد فاتورة خط الهاتف,Bills,Bills,,Bills
+رصيد كهربا منزلي مسبق الدفع,Bills,Bills,,Bills
+رصيد لكرت النقل الذكي,Transport,Transport,,Transport
+رصيد ماكينات تسلية,Entertainment,Entertainment,,Entertainment
+رصيد مكالمات للهاتف,Bills,Bills,,Bills
+ركنة حد محطة السكة,Transport,Transport,,Transport
+زيارة الدكتور,Health,Health,,Health
+زيارة الطوارئ,Health,Health,,Health
+زيارة تمريض منزلية,Health,Health,,Health
+زيارة تنظيف بيت احترافية,Other,Other,,Other
+زيارة تنظيف عند أخصائي الأسنان,Health,Health,,Health
+زيارة خدمة سباك,Other,Other,,Other
+زيارة طبيب عام,Health,Health,,Health
+زيارة قسم الطوارئ,Health,Health,,Health
+زيارة لدكتور الأطفال,Health,Health,,Health
+زيارة للطبيب,Health,Health,,Health
+زيت زيتون للطبخ,Food,Food,,Food
+سائل جلي,Shopping,Shopping,,Shopping
+سائل جلي وإسفنج تنظيف,Shopping,Shopping,,Shopping
+ساعة إيد,Shopping,Shopping,,Shopping
+ساعة استعمال طاولة بول,Entertainment,Entertainment,,Entertainment
+ساعة بدراجة مستأجرة,Transport,Transport,,Transport
+ساعة بسيطة للاستعمال اليومي,Shopping,Shopping,,Shopping
+ساعة بصالة البولينغ,Entertainment,Entertainment,,Entertainment
+ساعة بغرفة غناء كاريوكي,Entertainment,Entertainment,,Entertainment
+ساعة بلياردو,Entertainment,Entertainment,,Entertainment
+ساعة ركن للسيارة,Transport,Transport,,Transport
+ساعة معصم بديلة,Shopping,Shopping,,Shopping
+ساندويش شاورما,Food,Food,,Food
+سبادري,Shopping,Shopping,,Shopping
+ستائر شبابيك,Shopping,Shopping,,Shopping
+سترة خارجية ضد المطر,Shopping,Shopping,,Shopping
+سحب عصب ضرس,Health,Health,,Health
+سرفيس,Transport,Transport,,Transport
+سرفيس عالحمرا,Transport,Transport,,Transport
+سلة فواكه طازجة,Food,Food,,Food
+سلطة جاهزة وخبز,Food,Food,,Food
+سلك شحن خلوي بديل,Shopping,Shopping,,Shopping
+سماعات,Shopping,Shopping,,Shopping
+سماعات أذن,Shopping,Shopping,,Shopping
+سماعات أذن لاسلكية,Shopping,Shopping,,Shopping
+سماعات للرأس,Shopping,Shopping,,Shopping
+سماعة بسلك,Shopping,Shopping,,Shopping
+سماعة راس,Shopping,Shopping,,Shopping
+سمك منظف للشوي,Food,Food,,Food
+سموذي مانغا,Food,Food,,Food
+سندويش شاورما,Food,Food,,Food
+سندويش طاووق,Food,Food,,Food
+سندويشة دجاج,Food,Food,,Food
+سندويشة فلافل,Food,Food,,Food
+سهرة كوميديا,Entertainment,Entertainment,,Entertainment
+سهرة موسيقى حية,Entertainment,Entertainment,,Entertainment
+سيارة مستأجرة لنهار واحد,Transport,Transport,,Transport
+سيرفيس,Transport,Transport,,Transport
+شاحن,Shopping,Shopping,,Shopping
+شاحن هاتف,Shopping,Shopping,,Shopping
+شاحن يو إس بي,Shopping,Shopping,,Shopping
+شاش,Health,Shopping,ضمادات طبية,Health
+شاش معقم للجروح,Health,Health,,Health
+شاش ولاصق طبي,Health,Health,,Health
+شامبو,Shopping,Shopping,,Shopping
+شامبو وصابون عادي,Shopping,Shopping,,Shopping
+شاورما لحمة,Food,Food,,Food
+شاي,Food,Shopping,كيس شاي أسود,Food
+شاي أخضر,Food,Shopping,كيس شاي أسود,Food
+شاي فرط,Food,Shopping,كيس شاي أسود,Food
+شحاطة,Shopping,Shopping,,Shopping
+شحن بطاقة المواصلات,Transport,Transport,,Transport
+شحن خط موبايل مسبق الدفع,Bills,Bills,,Bills
+شحن عداد كهرباء البيت,Bills,Bills,,Bills
+شركة النقل,Other,Transport,خدمة نقل عفش,Other
+شغلة نسيتها,Other,Other,,Other
+شمسية,Shopping,Shopping,,Shopping
+شمسية صغيرة,Shopping,Shopping,,Shopping
+شمسية صغيرة للشنطة,Shopping,Shopping,,Shopping
+شمسية مطر,Shopping,Shopping,,Shopping
+شنطة متينة للكتب,Shopping,Shopping,,Shopping
+شنطة مدرسية,Shopping,Shopping,,Shopping
+شهر تخزين ذاتي,Other,Other,,Other
+شورت جينز,Shopping,Shopping,,Shopping
+شوفان مطبوخ مع فواكه,Food,Food,,Food
+شي من المول,Other,Other,,Other
+صابون,Shopping,Shopping,,Shopping
+صالة الألعاب,Entertainment,Entertainment,,Entertainment
+صالة البولينغ,Entertainment,Entertainment,,Entertainment
+صحن حمص وفتوش,Food,Food,,Food
+صحن سفرة قابل لإعادة الاستخدام,Shopping,Shopping,,Shopping
+صحن شوربة ساخنة,Food,Food,,Food
+صحن عشا من السيراميك,Shopping,Shopping,,Shopping
+صحن فطور جاهز,Food,Food,,Food
+صحن مشاوي,Food,Food,,Food
+صف السيارة,Transport,Transport,,Transport
+صناديق تخزين فوق بعضها,Shopping,Shopping,,Shopping
+صندل,Shopping,Shopping,,Shopping
+صهريج مي للبناية,Bills,Bills,,Bills
+صورة أشعة,Health,Health,,Health
+صورة أشعة طبية,Health,Health,,Health
+صورة ألتراساوند,Health,Health,,Health
+صورة صدر,Health,Health,,Health
+صينية حلويات,Food,Food,,Food
+صينية نمورة,Food,Food,,Food
+ضمادات,Health,Health,,Health
+ضمادات طبية,Health,Health,,Health
+ضو قراءة صغير,Shopping,Shopping,,Shopping
+طاووق,Food,Food,,Food
+طبخة اليوم,Food,Food,,Food
+طبق تقديم من الخزف,Shopping,Shopping,,Shopping
+طقم أوعية للبيت,Shopping,Shopping,,Shopping
+طقم شراشف للسرير,Shopping,Shopping,,Shopping
+طقم مناشف حمام,Shopping,Shopping,,Shopping
+طلبية الدكان,Food,Food,,Food
+طلبية الغدا,Food,Food,,Food
+طلبية بيتزا,Food,Food,,Food
+طلبية خبز وخضار,Food,Food,,Food
+طلبية مازوت تدفئة للبيت,Bills,Bills,,Bills
+طلبية مونة الأسبوع,Food,Food,,Food
+طنجرة,Shopping,Shopping,,Shopping
+طنجرة ستانلس,Shopping,Shopping,,Shopping
+عبوة مياه معدنية,Food,Food,,Food
+عداد الموقف,Transport,Transport,,Transport
+عدس,Food,Food,,Food
+عدس معلب,Food,Food,,Food
+عرض دمى,Entertainment,Entertainment,,Entertainment
+عرض فرقة موسيقية,Entertainment,Entertainment,,Entertainment
+عرض فيلم,Entertainment,Entertainment,,Entertainment
+عرض كوميدي,Entertainment,Entertainment,,Entertainment
+عرض مسرحي,Entertainment,Entertainment,,Entertainment
+عروسة لبنة,Food,Food,,Food
+عشا مطبوخ بالمطعم,Food,Food,,Food
+عصارة,Shopping,Shopping,,Shopping
+عصير برتقال,Food,Food,,Food
+عصير معصور طازج,Food,Food,,Food
+عضوية استماع موسيقى,Entertainment,Entertainment,,Entertainment
+عضوية سماع روايات,Entertainment,Entertainment,,Entertainment
+عضوية لعب جماعي للكونسول,Entertainment,Entertainment,,Entertainment
+عضوية نقابة مهنية,Other,Entertainment,annual trade association fee,Other
+عكاز للمشي,Health,Health,,Health
+عكازات طبية,Health,Health,,Health
+علاج الأسنان,Health,Health,,Health
+علاج بغرفة الطوارئ,Health,Health,,Health
+علاج تسوس ضرس,Health,Health,,Health
+علاج طوارئ,Health,Health,,Health
+علاج فيزيائي,Health,Health,,Health
+علاج مستعجل,Health,Health,,Health
+علب تخزين بلاستيك,Shopping,Shopping,,Shopping
+علبة بقلاوة,Food,Food,,Food
+علبة حليب وجبنة,Food,Food,,Food
+علبة دفاتر كتابة,Shopping,Shopping,,Shopping
+علبة شاي أعشاب,Food,Shopping,كيس شاي أسود,Food
+علبة غدا دليفري,Food,Food,,Food
+علبة فاصوليا,Food,Food,,Food
+علبة فول,Food,Food,,Food
+علبة لمبات,Shopping,Shopping,,Shopping
+علبة مثلجات صغيرة,Food,Food,,Food
+علبة مكياج,Shopping,Shopping,,Shopping
+عمولة المصرف,Other,Other,,Other
+عمولة خدمة الحساب الشهرية,Other,Other,,Other
+غاز المطبخ,Bills,Bills,,Bills
+غدا المكتب,Food,Other,وجبة رز سفري,Food
+غدا لشخصين,Food,Other,وجبة بالمطعم,Food
+غدا مقدم بالمطعم,Food,Food,,Food
+غرفة فندق,Other,Other,,Other
+غرفة فندق لليلة,Other,Other,,Other
+غسيل التياب,Other,Other,,Other
+غسيل تياب عند مختص,Other,Other,,Other
+غطا لحاف قطني,Shopping,Shopping,,Shopping
+غلاية كهربائية,Shopping,Shopping,,Shopping
+غلاية مطبخ بديلة,Shopping,Shopping,,Shopping
+فاتورة أوجيرو,Bills,Bills,,Bills
+فاتورة إنترنت البيت,Bills,Bills,,Bills
+فاتورة إنترنت متأخرة,Bills,Bills,,Bills
+فاتورة استهلاك المياه,Bills,Bills,,Bills
+فاتورة اشتراك مي الشبكة,Bills,Bills,,Bills
+فاتورة الإنترنت المتأخرة,Bills,Bills,,Bills
+فاتورة التلفون,Bills,Bills,,Bills
+فاتورة الدي إس إل,Bills,Bills,,Bills
+فاتورة الكهربا,Bills,Bills,,Bills
+فاتورة الكهرباء,Bills,Bills,,Bills
+فاتورة الموبايل,Bills,Bills,,Bills
+فاتورة الموتور,Bills,Bills,,Bills
+فاتورة المولد,Bills,Bills,,Bills
+فاتورة المي,Bills,Bills,,Bills
+فاتورة الواي فاي المشتركة,Bills,Bills,,Bills
+فاتورة تلفون البيت الأرضي,Bills,Bills,,Bills
+فاتورة جمع نفايات البيت,Bills,Bills,,Bills
+فاتورة خدمة كهرباء احتياطية,Bills,Bills,,Bills
+فاتورة خط خلوي لاحق الدفع,Bills,Bills,,Bills
+فاتورة شبكة التدفئة المركزية,Bills,Bills,,Bills
+فاتورة غاز التدفئة المنزلي,Bills,Bills,,Bills
+فاتورة كهربا البيت,Bills,Bills,,Bills
+فاتورة كهرباء لبنان,Bills,Bills,,Bills
+فاتورة موبايل غير مدفوعة,Bills,Bills,,Bills
+فاتورة مياه مبتذلة منزلية,Bills,Bills,,Bills
+فاتورة نت أوجيرو,Bills,Bills,,Bills
+فاصوليا ورز,Food,Food,,Food
+فان بيروت,Transport,Transport,,Transport
+فتح القفل,Other,Other,,Other
+فحص الأشعة,Health,Health,,Health
+فحص الجلد,Health,Health,,Health
+فحص السكري,Health,Health,,Health
+فحص بالأشعة,Health,Health,,Health
+فحص بالرنين المغناطيسي,Health,Health,,Health
+فحص جلدي طبي,Health,Health,,Health
+فحص حساسية طبي,Health,Health,,Health
+فحص دم شامل,Health,Health,,Health
+فحص دم طبي,Health,Health,,Health
+فحص سمع طبي,Health,Health,,Health
+فحص سونار تشخيصي,Health,Health,,Health
+فحص طبي للقلب,Health,Health,,Health
+فحص عيون,Health,Health,,Health
+فحص كوليسترول,Health,Health,,Health
+فحص نظر,Health,Health,,Health
+فحص نظر طبي,Health,Health,,Health
+فحوصات المختبر,Health,Health,,Health
+فرشاة ومعجون أسنان,Shopping,Health,شامبو وصابون عادي,Shopping
+فروج مشوي,Food,Food,,Food
+فستق وكاجو محمص,Food,Food,,Food
+فصل دروس لغة,Other,Other,,Other
+فطاير سبانخ,Food,Food,,Food
+فطور بالمقهى,Food,Food,,Food
+فطور بيض وتوست,Food,Food,,Food
+فنجان إسبريسو,Food,Food,,Food
+فواكه,Food,Food,,Food
+فيش الألعاب,Entertainment,Entertainment,,Entertainment
+فيليه سمك طازج,Food,Food,,Food
+قالب كاتو صغير,Food,Food,,Food
+قدر ما بيلزق,Shopping,Shopping,,Shopping
+قرطاسية,Shopping,Shopping,,Shopping
+قرطاسية لتدوين الملاحظات,Shopping,Shopping,,Shopping
+قريدس,Food,Shopping,كيس جمبري,Food
+قسط المدرسة,Other,Other,,Other
+قسط تأمين منزلي,Other,Other,,Other
+قسط دورة لغة,Other,Other,,Other
+قسط ضريبي,Other,Other,,Other
+قسمي من اشتراك الإنترنت المشترك,Bills,Bills,,Bills
+قسمي من رسم كهربا البيت,Bills,Bills,,Bills
+قص الشعر,Other,Other,,Other
+قصة شعر,Other,Other,,Other
+قطع دجاج طازجة,Food,Food,,Food
+قطع لعب أركيد,Entertainment,Entertainment,,Entertainment
+قطعة برداية للغرفة,Shopping,Shopping,,Shopping
+قطعة كيك,Food,Food,,Food
+قلع ضرس العقل,Health,Health,,Health
+قميص,Shopping,Shopping,,Shopping
+قميص رسمي,Shopping,Shopping,,Shopping
+قميص قطن,Shopping,Shopping,,Shopping
+قميص كاجوال بأكمام طويلة,Shopping,Shopping,,Shopping
+قميصص,Shopping,Shopping,,Shopping
+قناني مي للشرب,Food,Food,,Food
+قنينة زيت نباتي,Food,Food,,Food
+قنينة غاز,Bills,Bills,,Bills
+قنينة منظف أرض,Shopping,Shopping,,Shopping
+قنينة مي,Food,Food,,Food
+قهوة,Food,Shopping,coffee,Food
+قهوة سفري,Food,Food,,Food
+قهوة عالبارد,Food,Shopping,كابتشينو,Food
+قهوة عالركوة,Food,Shopping,كابتشينو,Food
+قهوه,Food,Shopping,coffee,Food
+كابتشينو,Food,Food,,Food
+كاسة عصير برتقال,Food,Food,,Food
+كالاماري طازج,Food,Food,,Food
+كبة بالصينية,Food,Food,,Food
+كبيس لفت,Food,Food,,Food
+كرت تاتش,Bills,Bills,,Bills
+كرت تشريج,Bills,Bills,,Bills
+كرت لعب مسبق الدفع للأركيد,Entertainment,Entertainment,,Entertainment
+كرتونة مي,Food,Food,,Food
+كرسي دراسة قابل للتعديل,Shopping,Shopping,,Shopping
+كرسي شغل مبطن,Shopping,Shopping,,Shopping
+كرسي مكتب,Shopping,Shopping,,Shopping
+كرواسان جبنة,Food,Food,,Food
+كشف طبي للطفل,Health,Health,,Health
+كشفية الحكيم,Health,Health,,Health
+كشفية حكيم,Health,Health,,Health
+كشفية طبيب العيون,Health,Health,,Health
+كعكة عصرية,Food,Food,,Food
+كمبيوتر قابل للحمل,Shopping,Shopping,,Shopping
+كمبيوتر محمول,Shopping,Shopping,,Shopping
+كمون وقرفة مطحونين,Food,Food,,Food
+كمية لحمة مفرومة,Food,Food,,Food
+كنافة,Food,Food,,Food
+كنافة بكعكة,Food,Food,,Food
+كنزة خفيفة,Shopping,Shopping,,Shopping
+كهربا الدولة,Bills,Bills,,Bills
+كوب قهوة فلتر,Food,Shopping,كابتشينو,Food
+كوكتيل,Food,Other,كاسة عصير برتقال,Food
+كيس جمبري,Food,Food,,Food
+كيس خضار مثلجة,Food,Food,,Food
+كيس خضرة للسلطة,Food,Food,,Food
+كيس رز وعدس,Food,Food,,Food
+كيس شاي أسود,Food,Food,,Food
+كيس مكسرات مشكلة,Food,Food,,Food
+كيس مواد غذائية مشكلة,Food,Food,,Food
+لابتوب,Shopping,Shopping,,Shopping
+لاتيه,Food,Food,,Food
+لبن,Food,Food,,Food
+لبنة وجبنة,Food,Food,,Food
+لبنة ومشتقات حليب طازجة,Food,Food,,Food
+لحم بقر للطبخ,Food,Food,,Food
+لصقة جروح,Health,Health,,Health
+لعبة دارتس,Entertainment,Entertainment,,Entertainment
+لعبة رقمية للكونسول,Entertainment,Entertainment,,Entertainment
+لعبة رمي سهام,Entertainment,Entertainment,,Entertainment
+لعبة فيديو للتحميل,Entertainment,Entertainment,,Entertainment
+لعبة كمبيوتر جديدة,Entertainment,Shopping,لعبة فيديو للتحميل,Entertainment
+لقاح معطى بالعيادة,Health,Health,,Health
+لمبة لضو الممر,Shopping,Shopping,,Shopping
+لمبة مكتب قابلة للتعديل,Shopping,Shopping,,Shopping
+لوز محمص,Food,Food,,Food
+ليلة بالفندق,Other,Other,,Other
+ليموناضة,Food,Food,,Food
+مازة,Food,Food,,Food
+مازوت للسيارة,Transport,Transport,,Transport
+ماسكارا,Shopping,Shopping,,Shopping
+مانطو,Shopping,Shopping,,Shopping
+مباراة السلة,Entertainment,Entertainment,,Entertainment
+مبلغ مستحق بإشعار الضريبة,Other,Other,,Other
+مبلغ نقدي مجهول الغرض,Other,Other,,Other
+مبيت بمركز رعاية الحيوانات,Other,Other,,Other
+مبيت ليلة بفندق,Other,Other,,Other
+متأخرات الكهربا,Bills,Bills,,Bills
+متأخرات النت,Bills,Bills,,Bills
+مجدرة,Food,Food,,Food
+مجموعة تحاليل حساسية,Health,Health,,Health
+محضرة طعام,Shopping,Shopping,,Shopping
+محول شحن للموبايل,Shopping,Shopping,,Shopping
+مراجعة عند الحكيم,Health,Health,,Health
+مرطبان مخلل,Food,Food,,Food
+مساحة مستأجرة لحفظ الأغراض,Other,Other,,Other
+مساعدة للجمعية,Other,Other,,Other
+مساهمة المريض بتكلفة الاستشارة,Health,Health,,Health
+مساهمة بصندوق إغاثة,Other,Other,,Other
+مساهمة بمشوار سيارة مشترك,Transport,Transport,,Transport
+مساهمة معاينة العيادة,Health,Health,,Health
+مساهمتي بحساب الكهرباء المشترك,Bills,Bills,,Bills
+مساهمتي بحساب برودباند الشقة,Bills,Bills,,Bills
+مسحوق غسيل,Shopping,Shopping,,Shopping
+مسكن وجع,Health,Health,,Health
+مشاية طبية,Health,Health,,Health
+مشوار أوبر,Transport,Transport,,Transport
+مشوار باص عام بآخر الليل,Transport,Transport,,Transport
+مشوار بسيارة السرفيس,Transport,Transport,,Transport
+مشوار تاكسي للبيت,Transport,Transport,,Transport
+مشوار تلفريك,Transport,Transport,,Transport
+مشوار سكوتر كهربائي مستأجر,Transport,Transport,,Transport
+مشوار سيارة عن طريق تطبيق,Transport,Transport,,Transport
+مشوار عالبيت,Transport,Transport,,Transport
+مشوار مترو,Transport,Transport,,Transport
+مصابيح ليد بديلة,Shopping,Shopping,,Shopping
+مصاري بعتتها لابن عمي,Other,Other,,Other
+مصاريف النقلة,Other,Transport,خدمة نقل عفش,Other
+مصباح حد السرير,Shopping,Shopping,,Shopping
+مصروف مش متذكر شو هو,Other,Other,,Other
+مصروف نقدي بلا تفاصيل شراء,Other,Other,,Other
+مضاد حيوي,Health,Health,,Health
+مظلة,Shopping,Shopping,,Shopping
+مظلة مطوية,Shopping,Shopping,,Shopping
+معاينة,Health,Health,,Health
+معاينة جلدية,Health,Health,,Health
+معاينة دكتور,Health,Health,,Health
+معاينة طبيب جلدية,Health,Health,,Health
+معاينة طبيب قلب,Health,Health,,Health
+معاينة عيون,Health,Health,,Health
+معرض الرسم,Entertainment,Entertainment,,Entertainment
+معطف شتوي,Shopping,Shopping,,Shopping
+معمول تمر,Food,Food,,Food
+مقعد بأمسية موسيقية,Entertainment,Entertainment,,Entertainment
+مقعد بباص المطار,Transport,Transport,,Transport
+مقعد بباص سفر طويل,Transport,Transport,,Transport
+مقعد بتاكسي مشترك,Transport,Transport,,Transport
+مقعد بجلسة غرفة ألغاز,Entertainment,Entertainment,,Entertainment
+مقعد بحافلة صغيرة محلية,Transport,Transport,,Transport
+مقعد بعرض القبة السماوية,Entertainment,Entertainment,,Entertainment
+مقعد بعرض فكاهي,Entertainment,Entertainment,,Entertainment
+مقعد لحضور فيلم,Entertainment,Entertainment,,Entertainment
+مقعد لحضور مسرحية,Entertainment,Entertainment,,Entertainment
+مقعد لمشاهدة مباراة,Entertainment,Entertainment,,Entertainment
+مقلاة طبخ,Shopping,Shopping,,Shopping
+مقلاية,Shopping,Shopping,,Shopping
+مناشف قطن جديدة,Shopping,Shopping,,Shopping
+مناقيش,Food,Food,,Food
+مناقيش جبنة,Food,Food,,Food
+مناقيش عالصاج,Food,Food,,Food
+منشفة منزلية كبيرة,Shopping,Shopping,,Shopping
+منقوشة زعتر,Food,Food,,Food
+مواد تنظيف,Shopping,Other,سائل جلي,Shopping
+مواد نظافة شخصية يومية,Shopping,Other,شامبو وصابون عادي,Shopping
+موبايل,Shopping,Bills,هاتف ذكي بديل,Shopping
+موز,Food,Food,,Food
+موعد أخصائي سمع,Health,Health,,Health
+موعد أخصائي قلب,Health,Health,,Health
+موعد استشارة نفسية,Health,Health,,Health
+موعد تصوير بالموجات فوق الصوتية,Health,Health,,Health
+موعد تطعيم,Health,Health,,Health
+موعد تقييم للحساسية,Health,Health,,Health
+موعد تنظيف أسنان,Health,Health,,Health
+موعد صورة رنين,Health,Health,,Health
+موعد طبي,Health,Health,,Health
+موعد طبيب أطفال,Health,Health,,Health
+موعد علاج فيزيائي,Health,Health,,Health
+موعد عند أخصائي جلد,Health,Health,,Health
+موعد عند أخصائي نظر,Health,Health,,Health
+موعد عند الحلاق,Other,Other,,Other
+موعد محامي,Other,Other,,Other
+موعد مع عامل تنظيف,Other,Other,,Other
+موعد ممرض بالبيت,Health,Health,,Health
+موقف المطار,Transport,Transport,,Transport
+موقف لسيارتي,Transport,Transport,,Transport
+موقف مدفوع عند المحطة,Transport,Transport,,Transport
+مونة البيت,Food,Food,,Food
+مي للشرب,Food,Food,,Food
+نت فضائي,Bills,Bills,,Bills
+نتفلكس,Entertainment,Entertainment,,Entertainment
+نسخ مفاتيح,Other,Other,,Other
+نسخ مفتاح,Other,Other,,Other
+نسخة مفتاح,Other,Other,,Other
+نسكافيه,Food,Food,,Food
+نصيحة قانونية مختصة,Other,Other,,Other
+نظارات حسب وصفة العيون,Health,Health,,Health
+نظارات طبية بوصفة,Health,Health,,Health
+نظارات لتصحيح النظر,Health,Health,,Health
+نعنع يابس وفلفل أسود,Food,Food,,Food
+نقل أثاث,Other,Other,,Other
+نقل العفش,Other,Other,,Other
+نقلة عالمطار,Transport,Transport,,Transport
+نقلة مي للخزان,Bills,Bills,,Bills
+هاتف ذكي بديل,Shopping,Shopping,,Shopping
+وجبة بالمطعم,Food,Food,,Food
+وجبة رز سفري,Food,Food,,Food
+وجبة معكرونة,Food,Food,,Food
+وحدات تعبئة لعداد الكهربا,Bills,Bills,,Bills
+وصفة دوا,Health,Health,,Health
+وصلة شحن,Shopping,Shopping,,Shopping
+وقود لسيارة العيلة,Transport,Transport,,Transport
+وقود للسكوتر,Transport,Transport,,Transport
+وقود لمدفأة المنزل,Bills,Bills,,Bills
+يوم جليس للحيوان الأليف,Other,Other,,Other

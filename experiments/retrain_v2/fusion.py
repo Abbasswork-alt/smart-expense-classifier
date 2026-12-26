@@ -17,6 +17,7 @@ from experiments.retrain_v2.metrics import validation, rows
 from experiments.retrain_v2.optimize import features, EXTRA, NAMES
 from experiments.retrain_v2.optimized_features import normalize, Encoder
 from experiments.retrain_v2.features import focus
+from src.plus_features import transform, linear
 
 HERE = Path(__file__).parent
 DEST = NEW / "fusion"
@@ -48,28 +49,9 @@ def build(encoder, vocab):
                 banks=[encoder.encode(texts), word.fit_transform(texts), char.fit_transform(texts)])
 
 
-def transform(bank, texts, vectors):
-    channels = []
-    for matrix, anchors in zip([vectors,bank["word"].transform(texts),
-                                bank["char"].transform(texts)], bank["banks"]):
-        sims = matrix @ anchors.T
-        if hasattr(sims,"toarray"):
-            sims = sims.toarray()
-        bounds = bank["bounds"]
-        best = np.stack([np.sort(sims[:,a:b])[:,-3:] for a,b in zip(bounds,bounds[1:])],axis=1)
-        for channel in (best[:,:,-1],best.mean(axis=2)):
-            diff = channel-channel.mean(axis=1,keepdims=True)
-            channels.append(diff/np.maximum(diff.std(axis=1,keepdims=True),.035))
-    return np.stack(channels,axis=1)
-
-
 def rotations(z,y,w):
     return (np.concatenate([np.roll(z,i,axis=2) for i in range(K)]).reshape(-1,z.shape[1]*K),
             np.concatenate([(y+i)%K for i in range(K)]),np.tile(w/K,K))
-
-
-def linear(x):
-    return np.maximum(np.hstack([x,-x]),0)
 
 
 def train(encoder, destination=DEST, vocab=None):

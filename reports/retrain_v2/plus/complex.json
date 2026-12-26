@@ -1,0 +1,1813 @@
+{
+  "summary": {
+    "purchases": {
+      "counts": {
+        "all": {
+          "n": 49,
+          "correct": 44,
+          "ordered_categories": 44,
+          "priced_notes": 39,
+          "money": 39
+        },
+        "ar": {
+          "n": 18,
+          "correct": 16,
+          "ordered_categories": 16,
+          "priced_notes": 14,
+          "money": 14
+        },
+        "multi": {
+          "n": 17,
+          "correct": 15,
+          "ordered_categories": 15,
+          "priced_notes": 17,
+          "money": 17
+        },
+        "single": {
+          "n": 22,
+          "correct": 19,
+          "ordered_categories": 19,
+          "priced_notes": 22,
+          "money": 22
+        },
+        "negative": {
+          "n": 10,
+          "correct": 10,
+          "ordered_categories": 10
+        },
+        "mixed": {
+          "n": 18,
+          "correct": 18,
+          "ordered_categories": 18,
+          "priced_notes": 14,
+          "money": 14
+        },
+        "en": {
+          "n": 6,
+          "correct": 6,
+          "ordered_categories": 6,
+          "priced_notes": 4,
+          "money": 4
+        },
+        "arabizi": {
+          "n": 7,
+          "correct": 4,
+          "ordered_categories": 4,
+          "priced_notes": 7,
+          "money": 7
+        }
+      },
+      "ordered_item_f1": {
+        "Bills": 1.0,
+        "Entertainment": 0.9230769230769231,
+        "Food": 0.9523809523809523,
+        "Health": 0.875,
+        "Other": 0.8333333333333334,
+        "Shopping": 0.8421052631578947,
+        "Transport": 0.9473684210526315
+      },
+      "seconds": 0.72
+    },
+    "plus": {
+      "counts": {
+        "all": {
+          "n": 49,
+          "correct": 48,
+          "ordered_categories": 48,
+          "priced_notes": 39,
+          "money": 39
+        },
+        "ar": {
+          "n": 18,
+          "correct": 17,
+          "ordered_categories": 17,
+          "priced_notes": 14,
+          "money": 14
+        },
+        "multi": {
+          "n": 17,
+          "correct": 16,
+          "ordered_categories": 16,
+          "priced_notes": 17,
+          "money": 17
+        },
+        "single": {
+          "n": 22,
+          "correct": 22,
+          "ordered_categories": 22,
+          "priced_notes": 22,
+          "money": 22
+        },
+        "negative": {
+          "n": 10,
+          "correct": 10,
+          "ordered_categories": 10
+        },
+        "mixed": {
+          "n": 18,
+          "correct": 18,
+          "ordered_categories": 18,
+          "priced_notes": 14,
+          "money": 14
+        },
+        "en": {
+          "n": 6,
+          "correct": 6,
+          "ordered_categories": 6,
+          "priced_notes": 4,
+          "money": 4
+        },
+        "arabizi": {
+          "n": 7,
+          "correct": 7,
+          "ordered_categories": 7,
+          "priced_notes": 7,
+          "money": 7
+        }
+      },
+      "ordered_item_f1": {
+        "Bills": 1.0,
+        "Entertainment": 1.0,
+        "Food": 1.0,
+        "Health": 1.0,
+        "Other": 0.9230769230769231,
+        "Shopping": 1.0,
+        "Transport": 0.9473684210526315
+      },
+      "seconds": 1.55
+    }
+  },
+  "notes": [
+    {
+      "lang": "ar",
+      "note": "بكير قبل الدوام جبت مناقيش بـ٨ دولار وبعدها ركبت سرفيس بـ٤ دولار",
+      "gold": [
+        [
+          "Food",
+          8.0,
+          "USD"
+        ],
+        [
+          "Transport",
+          4.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Food",
+          8,
+          "USD"
+        ],
+        [
+          "Transport",
+          4,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "مناقيش",
+        "أجرة سرفيس"
+      ],
+      "plus": [
+        [
+          "Food",
+          8,
+          "USD"
+        ],
+        [
+          "Transport",
+          4,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "مناقيش",
+        "أجرة سرفيس"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "بالصيدلية اشتريت دوا للحساسية ب١٥ دولار وشامبو بستة دولار",
+      "gold": [
+        [
+          "Health",
+          15.0,
+          "USD"
+        ],
+        [
+          "Shopping",
+          6.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Health",
+          15,
+          "USD"
+        ],
+        [
+          "Shopping",
+          6,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "دوا للحساسية",
+        "شامبو"
+      ],
+      "plus": [
+        [
+          "Health",
+          15,
+          "USD"
+        ],
+        [
+          "Shopping",
+          6,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "دوا للحساسية",
+        "شامبو"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "دفعت للموتور ٢٥ دولار وبعدين جبت خضرة بـ٣٥٠ ألف ليرة",
+      "gold": [
+        [
+          "Bills",
+          25.0,
+          "USD"
+        ],
+        [
+          "Food",
+          350000.0,
+          "LBP"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Bills",
+          25,
+          "USD"
+        ],
+        [
+          "Food",
+          350000,
+          "LBP"
+        ]
+      ],
+      "purchases_items": [
+        "اشتراك الموتور",
+        "خضرة"
+      ],
+      "plus": [
+        [
+          "Bills",
+          25,
+          "USD"
+        ],
+        [
+          "Food",
+          350000,
+          "LBP"
+        ]
+      ],
+      "plus_items": [
+        "اشتراك الموتور",
+        "خضرة"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "تذكرتين سينما بـ١٢ دولار وباركينغ بدولارين",
+      "gold": [
+        [
+          "Entertainment",
+          12.0,
+          "USD"
+        ],
+        [
+          "Transport",
+          2.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Entertainment",
+          12,
+          "USD"
+        ],
+        [
+          "Transport",
+          2,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "تذكرتين سينما",
+        "parking"
+      ],
+      "plus": [
+        [
+          "Entertainment",
+          12,
+          "USD"
+        ],
+        [
+          "Transport",
+          2,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "تذكرتين سينما",
+        "parking"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "دفعت ٤٠ دولار أجرة الفندق و٢٠ دولار فاتورة الإنترنت",
+      "gold": [
+        [
+          "Other",
+          40.0,
+          "USD"
+        ],
+        [
+          "Bills",
+          20.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Transport",
+          40,
+          "USD"
+        ],
+        [
+          "Bills",
+          20,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "أجرة الفندق",
+        "فاتورة الإنترنت"
+      ],
+      "plus": [
+        [
+          "Transport",
+          40,
+          "USD"
+        ],
+        [
+          "Bills",
+          20,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "أجرة الفندق",
+        "فاتورة الإنترنت"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "كنت ناوية اشتري جزدان بس بالأخير اشتريت كنزة بـ١٦ دولار",
+      "gold": [
+        [
+          "Shopping",
+          16.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Shopping",
+          16,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "كنزة"
+      ],
+      "plus": [
+        [
+          "Shopping",
+          16,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "كنزة"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "مرقت عالمستشفى واشتريت سندويشة بخمسة دولار",
+      "gold": [
+        [
+          "Food",
+          5.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food",
+          5,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "سندويشة"
+      ],
+      "plus": [
+        [
+          "Food",
+          5,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "سندويشة"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "دفعت للتاكسي ٩ دولار، قصدي ٧ دولار",
+      "gold": [
+        [
+          "Transport",
+          7.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Transport",
+          7,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "التاكسي"
+      ],
+      "plus": [
+        [
+          "Transport",
+          7,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "التاكسي"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "ما اشتريت تياب بس دفعت ٣٠ دولار حق معاينة الدكتور",
+      "gold": [
+        [
+          "Health",
+          30.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Health",
+          30,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "معاينة الدكتور"
+      ],
+      "plus": [
+        [
+          "Health",
+          30,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "معاينة الدكتور"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "طلعت من الشغل ورحت عند الحلاق دفعت ٤٥٠ ألف ليرة للحلاقة",
+      "gold": [
+        [
+          "Other",
+          450000.0,
+          "LBP"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Other",
+          450000,
+          "LBP"
+        ]
+      ],
+      "purchases_items": [
+        "الحلاقة"
+      ],
+      "plus": [
+        [
+          "Other",
+          450000,
+          "LBP"
+        ]
+      ],
+      "plus_items": [
+        "الحلاقة"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "فاتورة الكهربا كانت ٥٤ دولار بس حصتي ١٨ دولار",
+      "gold": [
+        [
+          "Bills",
+          18.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Bills",
+          18,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "فاتورة الكهربا كانت"
+      ],
+      "plus": [
+        [
+          "Bills",
+          18,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "فاتورة الكهربا كانت"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "دفعت ١٤ دولار عاشتراك نتفليكس هالشهر",
+      "gold": [
+        [
+          "Entertainment",
+          14.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Entertainment",
+          14,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "عاشتراك نتفليكس هالشهر"
+      ],
+      "plus": [
+        [
+          "Entertainment",
+          14,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "اشتراك نتفليكس هالشهر"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "قهوة بـ٣ دولار، وقميص بـ١٩ دولار، ودوا بعشرة دولار",
+      "gold": [
+        [
+          "Food",
+          3.0,
+          "USD"
+        ],
+        [
+          "Shopping",
+          19.0,
+          "USD"
+        ],
+        [
+          "Health",
+          10.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Food",
+          3,
+          "USD"
+        ],
+        [
+          "Shopping",
+          19,
+          "USD"
+        ],
+        [
+          "Health",
+          10,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "coffee",
+        "قميص",
+        "medicine"
+      ],
+      "plus": [
+        [
+          "Food",
+          3,
+          "USD"
+        ],
+        [
+          "Shopping",
+          19,
+          "USD"
+        ],
+        [
+          "Health",
+          10,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "coffee",
+        "قميص",
+        "medicine"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "دفعت ٢٠٠ ألف ليرة عالسرفيس وبعدين تغديت بـ١١ دولار",
+      "gold": [
+        [
+          "Transport",
+          200000.0,
+          "LBP"
+        ],
+        [
+          "Food",
+          11.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Transport",
+          200000,
+          "LBP"
+        ],
+        [
+          "Shopping",
+          11,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "السرفيس",
+        "تغديت"
+      ],
+      "plus": [
+        [
+          "Transport",
+          200000,
+          "LBP"
+        ],
+        [
+          "Food",
+          11,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "السرفيس",
+        "تغديت"
+      ]
+    },
+    {
+      "lang": "ar",
+      "note": "بكرا رح اشتري سماعات بـ٢٢ دولار",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "ar",
+      "note": "المحل رجعولي ١٣ دولار حق الحذاء",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "ar",
+      "note": "قديش حق التاكسي من هون عالمطار؟",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "ar",
+      "note": "ما دفعت شي عالغدا رفيقي عزمني",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "mixed",
+      "note": "بعد ال meeting جبت coffee بـ٤$ ودفعت 9 USD للتاكسي",
+      "gold": [
+        [
+          "Food",
+          4.0,
+          "USD"
+        ],
+        [
+          "Transport",
+          9.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Food",
+          4,
+          "USD"
+        ],
+        [
+          "Transport",
+          9,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "coffee",
+        "التاكسي"
+      ],
+      "plus": [
+        [
+          "Food",
+          4,
+          "USD"
+        ],
+        [
+          "Transport",
+          9,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "coffee",
+        "التاكسي"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "جبت headphones ب٢٠ دولار و painkillers بـ6$",
+      "gold": [
+        [
+          "Shopping",
+          20.0,
+          "USD"
+        ],
+        [
+          "Health",
+          6.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Shopping",
+          20,
+          "USD"
+        ],
+        [
+          "Health",
+          6,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "headphones",
+        "painkillers"
+      ],
+      "plus": [
+        [
+          "Shopping",
+          20,
+          "USD"
+        ],
+        [
+          "Health",
+          6,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "headphones",
+        "painkillers"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "Paid $14 for الواي فاي وبعدين اشتريت عصير بـ3$",
+      "gold": [
+        [
+          "Bills",
+          14.0,
+          "USD"
+        ],
+        [
+          "Food",
+          3.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Bills",
+          14,
+          "USD"
+        ],
+        [
+          "Food",
+          3,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "internet bill",
+        "عصير"
+      ],
+      "plus": [
+        [
+          "Bills",
+          14,
+          "USD"
+        ],
+        [
+          "Food",
+          3,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "internet bill",
+        "عصير"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "حجزت movie tickets بـ16$ ودفعت 12$ عالحلاقة",
+      "gold": [
+        [
+          "Entertainment",
+          16.0,
+          "USD"
+        ],
+        [
+          "Other",
+          12.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Entertainment",
+          16,
+          "USD"
+        ],
+        [
+          "Other",
+          12,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "movie tickets",
+        "الحلاقة"
+      ],
+      "plus": [
+        [
+          "Entertainment",
+          16,
+          "USD"
+        ],
+        [
+          "Other",
+          12,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "movie tickets",
+        "الحلاقة"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "اليوم دفعت 650,000 LBP عالبنزين وبعدها bought a notebook for $10",
+      "gold": [
+        [
+          "Transport",
+          650000.0,
+          "LBP"
+        ],
+        [
+          "Shopping",
+          10.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Transport",
+          650000,
+          "LBP"
+        ],
+        [
+          "Shopping",
+          10,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "بنزين للسيارة",
+        "a notebook"
+      ],
+      "plus": [
+        [
+          "Transport",
+          650000,
+          "LBP"
+        ],
+        [
+          "Shopping",
+          10,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "بنزين للسيارة",
+        "a notebook"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "ما طلبت taxi بس ordered pizza for $8",
+      "gold": [
+        [
+          "Food",
+          8.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food",
+          8,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "pizza"
+      ],
+      "plus": [
+        [
+          "Food",
+          8,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "pizza"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "I paid $23 حق تحليل دم بعد الشغل",
+      "gold": [
+        [
+          "Health",
+          23.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Health",
+          23,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "تحليل دم بعد الشغل"
+      ],
+      "plus": [
+        [
+          "Health",
+          23,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "تحليل دم بعد الشغل"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "دفعت $35 for internet، قصدي $30",
+      "gold": [
+        [
+          "Bills",
+          30.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Bills",
+          30,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "internet"
+      ],
+      "plus": [
+        [
+          "Bills",
+          30,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "internet"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "دفعت 70 USD for a hotel room حد المستشفى",
+      "gold": [
+        [
+          "Other",
+          70.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Other",
+          70,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "a hotel room حد المستشفى"
+      ],
+      "plus": [
+        [
+          "Other",
+          70,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "a hotel room"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "ال Netflix subscription كان 24$ بس حصتي 8$",
+      "gold": [
+        [
+          "Entertainment",
+          8.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Entertainment",
+          8,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "ال Netflix subscription"
+      ],
+      "plus": [
+        [
+          "Entertainment",
+          8,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "Netflix subscription"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "كنت بدي اشتري shoes بس جبت backpack بـ25$",
+      "gold": [
+        [
+          "Shopping",
+          25.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Shopping",
+          25,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "backpack"
+      ],
+      "plus": [
+        [
+          "Shopping",
+          25,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "backpack"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "بعد السينما I paid $6 for parking",
+      "gold": [
+        [
+          "Transport",
+          6.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Transport",
+          6,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "parking"
+      ],
+      "plus": [
+        [
+          "Transport",
+          6,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "parking"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "دفعت 9$ phone credit و7$ شاحن و2$ bottled water",
+      "gold": [
+        [
+          "Bills",
+          9.0,
+          "USD"
+        ],
+        [
+          "Shopping",
+          7.0,
+          "USD"
+        ],
+        [
+          "Food",
+          2.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Bills",
+          9,
+          "USD"
+        ],
+        [
+          "Shopping",
+          7,
+          "USD"
+        ],
+        [
+          "Food",
+          2,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "phone credit",
+        "phone charger",
+        "bottled water"
+      ],
+      "plus": [
+        [
+          "Bills",
+          9,
+          "USD"
+        ],
+        [
+          "Shopping",
+          7,
+          "USD"
+        ],
+        [
+          "Food",
+          2,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "phone credit",
+        "phone charger",
+        "bottled water"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "دفعت $15 للغسيل وبعدها $35 for the dentist",
+      "gold": [
+        [
+          "Other",
+          15.0,
+          "USD"
+        ],
+        [
+          "Health",
+          35.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Other",
+          15,
+          "USD"
+        ],
+        [
+          "Health",
+          35,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "الغسيل",
+        "the dentist"
+      ],
+      "plus": [
+        [
+          "Other",
+          15,
+          "USD"
+        ],
+        [
+          "Health",
+          35,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "الغسيل",
+        "the dentist"
+      ]
+    },
+    {
+      "lang": "mixed",
+      "note": "رجعولي $40 refund عال jacket",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "mixed",
+      "note": "بدي اشتري a new charger بكرا",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "mixed",
+      "note": "How much دفعت مبارح عالنت؟",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "mixed",
+      "note": "ال lunch كان free اليوم",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "I bought lunch for $7 near the clinic and took a taxi for $11",
+      "gold": [
+        [
+          "Food",
+          7.0,
+          "USD"
+        ],
+        [
+          "Transport",
+          11.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Food",
+          7,
+          "USD"
+        ],
+        [
+          "Transport",
+          11,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "lunch for near the clinic",
+        "a taxi"
+      ],
+      "plus": [
+        [
+          "Food",
+          7,
+          "USD"
+        ],
+        [
+          "Transport",
+          11,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "lunch for",
+        "a taxi"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "After work I paid $12 for a frying pan and $30 for the water bill",
+      "gold": [
+        [
+          "Shopping",
+          12.0,
+          "USD"
+        ],
+        [
+          "Bills",
+          30.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Shopping",
+          12,
+          "USD"
+        ],
+        [
+          "Bills",
+          30,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "a frying pan",
+        "the water bill"
+      ],
+      "plus": [
+        [
+          "Shopping",
+          12,
+          "USD"
+        ],
+        [
+          "Bills",
+          30,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "a frying pan",
+        "the water bill"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "The prescription was $18, sorry $15",
+      "gold": [
+        [
+          "Health",
+          15.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Health",
+          15,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "The prescription"
+      ],
+      "plus": [
+        [
+          "Health",
+          15,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "The prescription"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "I paid $8 for laundry then $10 for a movie ticket",
+      "gold": [
+        [
+          "Other",
+          8.0,
+          "USD"
+        ],
+        [
+          "Entertainment",
+          10.0,
+          "USD"
+        ]
+      ],
+      "group": "multi",
+      "purchases": [
+        [
+          "Other",
+          8,
+          "USD"
+        ],
+        [
+          "Entertainment",
+          10,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "laundry",
+        "a movie ticket"
+      ],
+      "plus": [
+        [
+          "Other",
+          8,
+          "USD"
+        ],
+        [
+          "Entertainment",
+          10,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "laundry",
+        "a movie ticket"
+      ]
+    },
+    {
+      "lang": "en",
+      "note": "I might buy new shoes for $40 tomorrow",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "en",
+      "note": "My friend treated me to dinner",
+      "gold": [],
+      "group": "negative",
+      "purchases": [],
+      "purchases_items": [],
+      "plus": [],
+      "plus_items": []
+    },
+    {
+      "lang": "arabizi",
+      "note": "dafa3et 4$ 3a man2oushe",
+      "gold": [
+        [
+          "Food",
+          4.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Food",
+          4,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "dafa3et 3a man2oushe"
+      ],
+      "plus": [
+        [
+          "Food",
+          4,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "man2oushe"
+      ]
+    },
+    {
+      "lang": "arabizi",
+      "note": "akhadet taxi b 10$",
+      "gold": [
+        [
+          "Transport",
+          10.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Transport",
+          10,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "akhadet taxi b"
+      ],
+      "plus": [
+        [
+          "Transport",
+          10,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "taxi"
+      ]
+    },
+    {
+      "lang": "arabizi",
+      "note": "shtarayt tyeb b 26$",
+      "gold": [
+        [
+          "Shopping",
+          26.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Entertainment",
+          26,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "shtarayt tyeb b"
+      ],
+      "plus": [
+        [
+          "Shopping",
+          26,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "tyeb"
+      ]
+    },
+    {
+      "lang": "arabizi",
+      "note": "dafa3et 12$ 7a2 el internet",
+      "gold": [
+        [
+          "Bills",
+          12.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Bills",
+          12,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "dafa3et 7a2 el internet"
+      ],
+      "plus": [
+        [
+          "Bills",
+          12,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "internet"
+      ]
+    },
+    {
+      "lang": "arabizi",
+      "note": "jebet dawa b 6$",
+      "gold": [
+        [
+          "Health",
+          6.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Shopping",
+          6,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "jebet dawa b"
+      ],
+      "plus": [
+        [
+          "Health",
+          6,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "dawa"
+      ]
+    },
+    {
+      "lang": "arabizi",
+      "note": "dafa3et 14$ 3al cinema",
+      "gold": [
+        [
+          "Entertainment",
+          14.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Entertainment",
+          14,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "dafa3et 3al cinema"
+      ],
+      "plus": [
+        [
+          "Entertainment",
+          14,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "cinema"
+      ]
+    },
+    {
+      "lang": "arabizi",
+      "note": "7ale2 b 9$",
+      "gold": [
+        [
+          "Other",
+          9.0,
+          "USD"
+        ]
+      ],
+      "group": "single",
+      "purchases": [
+        [
+          "Health",
+          9,
+          "USD"
+        ]
+      ],
+      "purchases_items": [
+        "7ale2 b"
+      ],
+      "plus": [
+        [
+          "Other",
+          9,
+          "USD"
+        ]
+      ],
+      "plus_items": [
+        "7ale2"
+      ]
+    }
+  ]
+}

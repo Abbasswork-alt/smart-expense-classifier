@@ -9,6 +9,19 @@ from src.violet_v3_models import purchase_segments
 
 
 class ConversationTests(unittest.TestCase):
+    def test_payment_details_preserve_subject(self):
+        for note, expected in [
+            ("The airport bus took cash only so I paid in notes", "The airport bus"),
+            ("Our electricity bill doubled so I paid my half early", "Our electricity bill doubled"),
+            ("The broadband provider took the first payment today", "The broadband provider"),
+            ("Our gym took the final installment yesterday", "Our gym"),
+        ]:
+            with self.subTest(note=note):
+                item, = extract(note)
+                self.assertEqual(item.model_text, expected)
+        self.assertIn("jacket", extract("The shop took cash for a jacket")[0].model_text)
+        self.assertIn("lunch", extract("Yesterday I paid my share for lunch")[0].model_text)
+
     def test_subject_before_payment(self):
         self.assertEqual(extract("Streaming service took its fee yesterday")[0].model_text,
                          "Streaming service")

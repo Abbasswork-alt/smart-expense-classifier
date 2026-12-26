@@ -1,5 +1,13 @@
 # Smart Expense Classifier
 
+## Main development service
+
+Open [Purchase Ensemble](http://127.0.0.1:8544) after starting it from the project root.
+
+```powershell
+.venv/Scripts/python.exe -m uvicorn app.violet_v3:purchase_app --host 127.0.0.1 --port 8544
+```
+
 ## Violet v3 expense studio
 
 **Purchase ensemble** is the default for new chats, `POST /api/analyze` without a mode, and `POST /api/batch`. It requires `models/retrain_v2/purchases.joblib`. Scores are averages of three model outputs. Review the predictions before recording expenses. To retain the previous behavior, select Multiple Unified for chat, specify `"mode": "unified"` for single-note API calls, or append `&mode=unified` to the batch URL after the column parameter.
@@ -19,6 +27,16 @@ Run the third demo from the project root with the project virtual environment an
 ```
 
 Open [Violet v3](http://127.0.0.1:8543). Enter purchases in English, Arabic, or a mix. **Single model** offers Unified and three language specialists. **Top 3** compares the deployed winners on the same text. **All 12 models** runs the saved experiment candidates in validation rank order. Open any result to inspect available category scores and supporting words. Hard Voting displays vote share. Chat history lasts until the page reloads. **Batch CSV** classifies a selected column and downloads the original rows with predictions and review status.
+
+For English or Arabic dictation, choose the language, tap the microphone, speak, then tap again. Local recordings stop after 30 seconds. On Windows, English can use the installed Windows speech recognizer. Install the optional multilingual model for local Arabic and English transcription. Other languages or platforms without a local engine use browser dictation when available. After granting permission, you can choose another microphone when several are available.
+
+To set up local dictation on another machine, install `requirements.txt`, then install the optional engine and download the multilingual base model once from the project root:
+
+```powershell
+.venv/Scripts/python.exe -m pip install faster-whisper==1.2.1
+.venv/Scripts/python.exe -c "from faster_whisper.utils import download_model; download_model('base', output_dir='models/speech/whisper-base')"
+```
+
 
 Editable examples follow the conversation-starter pattern in [IBM watsonx Assistant](https://cloud.ibm.com/docs/watson-assistant?topic=watson-assistant-web-chat-architecture). The category appears first and score details expand on demand, following [Google PAIR’s explainability guidance](https://pair.withgoogle.com/guidebook-v2/chapter/explainability-trust/). Aligned results for a single input draw on [MLflow’s evaluation interface](https://www.mlflow.org/genai/evaluations/).
 
@@ -293,3 +311,7 @@ The combined dataset has **40,924 descriptions**: 25,152 training, 8,044 validat
 Overall test accuracy was **99.5%**. Bank statements account for 7,595 of the 7,728 test rows. Across the three everyday-note groups, the model classified **121 of 133 correctly (91.0%)**. These small, authored sets were explored during development. Fresh expense descriptions provide a stronger check on real-world performance.
 
 For the original experiments, see the [model comparison notebook](notebooks/02_final_project.ipynb.ipynb). The [project handoff](HANDOFF.md) records model history, device checks, and build-machine details.
+
+### Optional Groq expense review
+
+Copy `.env.example` to `.env` in the project root if needed. Paste a fresh Groq key after `GROQ_API_KEY=` and set `GROQ_MODEL` to your chat model ID. Use plain unquoted values. Server environment variables take precedence. Select the Groq review checkbox to send an individual note to Groq.

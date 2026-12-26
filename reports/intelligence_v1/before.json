@@ -1,0 +1,22 @@
+{
+  "models\\retrain_v2\\purchases.joblib": "b4965f57ae7244fe177ccdab482e2e579ff62bbe7adf1cc261898089a8a170e8",
+  "models\\retrain_v2\\plus\\AdaBoost.joblib": "5599532574fe76133e5633b66e30e9a9eb14e3fe95ff75cbd447f704c2fed7e2",
+  "models\\retrain_v2\\plus\\Bagging.joblib": "e7193179cdff4abeb93bc7e6f83611cba2dfa1fb089e63ddfd5ff9df8ea30722",
+  "models\\retrain_v2\\plus\\bank.joblib": "6cc18a7d47654d2d8d105b42306d768c5f8a92dc98b69eb7f8b3697557548102",
+  "models\\retrain_v2\\plus\\CatBoost.joblib": "fb99e6b43c682ff17307e5667a4851bb8c21bf3549a5f826607e5c0ded195198",
+  "models\\retrain_v2\\plus\\GradientBoosting.joblib": "6803177f5c87201f4113f195daa766d1f2681408562d7a6469cb9c1047176080",
+  "models\\retrain_v2\\plus\\LightGBM.joblib": "e2e7047b481fa297efa0978db2042d9adec5beb3466194c1a84f6f774f5a8476",
+  "models\\retrain_v2\\plus\\LR.joblib": "8eb7b7b690d2eeb819991502adc3ed2fec4176bf651e4d340dda9304a8ad64d6",
+  "models\\retrain_v2\\plus\\NB.joblib": "d8aa0153f9b8a9516573261c19007aca1ee773a9dd576b93c7059f01cfee60af",
+  "models\\retrain_v2\\plus\\NN_128.joblib": "51b008d4645d7a5720dac808a11c7cc7c90f9cdfda4d06963e15e035c109b6f9",
+  "models\\retrain_v2\\plus\\NN_128_64_32.joblib": "283b260b34ed90309a6160b7078a6647be789430f189ed8910b42760068cecee",
+  "models\\retrain_v2\\plus\\NN_32.joblib": "9220c266160d3074b1f7ae7868aefbd3ee556ac459d703da6f67effca4ecb51a",
+  "models\\retrain_v2\\plus\\NN_64.joblib": "3247a8ccfc940fda74583d85d6d18e379b5a03f9eb9bdac4e57903838d7340cb",
+  "models\\retrain_v2\\plus\\NN_64_32.joblib": "c76bff7bc26c5ba0a6f0825319dcf190305fcc322b4d337c7fbd8fd04eb6822b",
+  "models\\retrain_v2\\plus\\RandomForest.joblib": "a6d63bfa75dd291bdb41157a21041674972738e3f1d07f0dd110d419d3ae2373",
+  "models\\retrain_v2\\plus\\SVM.joblib": "6fc43a9ca911e6d419063b9bb9a5234a437b83d9496c38eab8765944a3af5a83",
+  "models\\retrain_v2\\plus\\XGBoost.joblib": "674c095db267d732fe4902330afa2f372ed98a877a7d9b1fe6fee07c500ef17a",
+  "src\\violet_v3_models.py": "312167eedbac46253c9a07da950cfea9c79a1084e7339422e481702f53638f68",
+  "src\\violet_plus.py": "0764d2ba640624f7d6b63f1fa86ef1daef7d33034978ff13aafda7f2a3d8126a",
+  "src\\plus_parser.py": "77a2d33869b6114b7295470e3bee6d8e03bc21ebe4719d47de67f498c3e2e47d"
+}
