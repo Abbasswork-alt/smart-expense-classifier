@@ -1,6 +1,6 @@
 "use strict";
 
-// Expense text, chat history and batch downloads live only in this page session.
+// Chats are temporary. Only explicitly remembered items persist on the server.
 (() => {
   const get = id => document.getElementById(id);
   const all = selector => [...document.querySelectorAll(selector)];
@@ -363,7 +363,98 @@
     return missing ? `${summary} · ${missing} unavailable` : summary;
   }
 
-  function purchaseTable(results, refresh, useGrok) {
+  function profileHeaders(create = false) {
+    try {
+      const key = "violet.profile.v1";
+      let token = localStorage.getItem(key);
+      if (!token && create) {
+        token = Array.from(crypto.getRandomValues(new Uint8Array(32)),
+          n => n.toString(16).padStart(2, "0")).join("");
+        localStorage.setItem(key, token);
+      }
+      if (token) return {"X-Violet-Profile": token};
+    } catch {
+      if (create) throw new Error("Enable browser storage to remember purchases.");
+    }
+    return {};
+  }
+
+  async function feedback(method, body) {
+    return request("/api/feedback", {
+      method, headers: {"Content-Type": "application/json", ...profileHeaders(true)},
+      body: JSON.stringify(body),
+    });
+  }
+
+  async function showCorrections(method = "GET", body) {
+    const list = get("feedback-items");
+    list.textContent = "Loading…";
+    try {
+      const {items} = await feedback(method, body);
+      list.textContent = Object.keys(items).length ? "" : "No saved corrections yet.";
+      for (const [item, label] of Object.entries(items)) {
+        const row = element("p", "feedback-entry");
+        const name = element("span", "", item + " · " + label);
+        name.dir = "auto";
+        const remove = element("button", "retry", "Forget");
+        remove.onclick = () => showCorrections("DELETE", {item});
+        row.append(name, remove);
+        list.append(row);
+      }
+    } catch (error) { list.textContent = error.message; }
+  }
+
+  get("manage-feedback").onclick = () => {
+    get("feedback-dialog").showModal();
+    showCorrections();
+  };
+
+  function correctionControls(cell, result, refresh) {
+    const select = element("select");
+    select.setAttribute("aria-label", "Change category for " + result.description);
+    select.append(new Option("Change category", ""));
+    for (const label of result.choices) select.append(new Option(label, label));
+    select.onchange = () => {
+      if (!select.value) return;
+      result.confirmedCategory = select.value;
+      result.feedbackMessage = "";
+      refresh();
+    };
+    cell.append(select);
+    if (!result.confirmedCategory && result.suggested_category) {
+      const suggestion = element("button", "retry", "Similar purchases · " + result.suggested_category);
+      suggestion.onclick = () => {
+        result.confirmedCategory = result.suggested_category;
+        refresh();
+      };
+      cell.append(suggestion);
+    }
+    if (result.confirmedCategory && !result.feedbackMessage) {
+      const save = element("button", "retry", "Remember for next time");
+      save.disabled = !!result.saving;
+      save.onclick = async () => {
+        if (!window.confirm("Save this item and its categories on the local server for this browser? Anyone using this browser profile can view it.\n\n" +
+            result.model_text + " → " + result.confirmedCategory)) return;
+        save.disabled = result.saving = true;
+        select.disabled = true;
+        try {
+          await feedback("POST", {item: result.model_text, original: result.original_category || result.category,
+            category: result.confirmedCategory, consent: true});
+          result.feedbackMessage = "Saved for future purchases";
+        } catch (error) {
+          result.feedbackError = error.message;
+        } finally {
+          result.saving = false;
+          refresh();
+        }
+      };
+      cell.append(save);
+      if (result.feedbackError) cell.append(element("small", "error-text", result.feedbackError));
+    }
+    if (result.feedbackMessage) cell.append(element("small", "purchase-review", result.feedbackMessage));
+  }
+
+  function purchaseTable(results, refresh, useGrok, learn) {
     const table = element("table", "purchase-table");
     table.setAttribute("aria-label", "Purchases, amounts and categories");
     const head = table.createTHead().insertRow();
@@ -391,6 +482,8 @@
       category.textContent = result.confirmedCategory || result.category || "Unclassified";
       if (result.confirmedCategory) {
         category.append(element("small", "purchase-review", "Confirmed by you"));
+      } else if (result.personalized) {
+        category.append(element("small", "purchase-review", "Saved correction · model predicted " + result.original_category));
       } else if (result.clarification) {
         category.textContent = result.clarification.question;
         const confirm = (label, reason) => {
@@ -450,7 +543,7 @@
         const flag = element("small", "purchase-review", "Needs review");
         flag.title = result.review.reason;
         category.append(flag);
-        if (result.choices?.length) {
+        if (!learn && result.choices?.length) {
           const select = element("select");
           select.setAttribute("aria-label", "Confirm category for " + result.description);
           select.append(new Option("Choose category / اختار الفئة", ""));
@@ -464,6 +557,9 @@
           };
           category.append(select);
         }
+      }
+      if (learn && result.model_text && result.category && (!result.clarification || result.confirmedCategory)) {
+        correctionControls(category, result, refresh);
       }
     }
     return table;
@@ -503,7 +599,9 @@
       const cards = element("div", "result-list");
       cards.append(...turn.results.map(result => modelCard(result, turn)));
       if (["multiple","phase5","bilingual","learned","semantic","purchases","plus"].includes(turn.mode)) {
-        reply.append(purchaseTable(turn.results, () => updateTurn(chat, turn), turn.useGrok));
+        if (turn.feedbackWarning) reply.append(element("p", "error-text", turn.feedbackWarning));
+        reply.append(purchaseTable(turn.results, () => updateTurn(chat, turn), turn.useGrok,
+          ["purchases","plus"].includes(turn.mode)));
         const details = element("details", "purchase-evidence");
         details.append(element("summary", null, "Scores and review status"), cards);
         reply.append(details);
@@ -537,9 +635,10 @@
     if (current === chat) syncComposer();
     try {
       const data = await request("/api/analyze", {
-        method: "POST", headers: {"Content-Type": "application/json"},
+        method: "POST", headers: {"Content-Type": "application/json", ...profileHeaders()},
         body: JSON.stringify({mode: turn.mode, description: turn.description, grok_review: turn.useGrok}),
       });
+      turn.feedbackWarning = data.feedback_warning;
       turn.grokReview = data.grok_review;
       turn.results = data.results;
       for (const result of turn.results) {

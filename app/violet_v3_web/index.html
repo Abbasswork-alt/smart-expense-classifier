@@ -5,10 +5,16 @@
   <meta name="theme-color" content="#251e33">
   <title>Violet v3 · Expense studio</title>
   <link rel="icon" href="/static/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/static/workspace.css?v=voice1">
-  <script src="/static/shell.js" defer></script><script src="/static/recorder.js?v=2" defer></script><script src="/static/workspace.js?v=voice3" defer></script>
+  <link rel="stylesheet" href="/static/workspace.css?v=feedback1">
+  <script src="/static/shell.js" defer></script><script src="/static/recorder.js?v=2" defer></script><script src="/static/workspace.js?v=feedback1" defer></script>
 </head>
 <body data-local-languages="">
+<dialog id="feedback-dialog" aria-labelledby="feedback-title">
+  <form method="dialog"><button class="retry" style="float:right">Close</button></form>
+  <h2 id="feedback-title">Saved corrections</h2>
+  <p>Violet remembers these items on the local server for this browser. Clearing a chat keeps them. Forgetting an item affects future predictions only.</p>
+  <div id="feedback-items" aria-live="polite"></div>
+</dialog>
 <a href="#main" class="skip">Skip to workspace</a>
 <div class="layout">
 <aside id="rail" aria-label="Workspace navigation">
@@ -21,6 +27,7 @@
     <button type="button" data-view="sum"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6V4H6l7 8-7 8h12v-2"/></svg>Sum expenses</button>
   </nav>
   <div class="rail-rule"></div>
+  <button type="button" id="manage-feedback" class="retry">Saved corrections</button>
   <div class="rail-label">Recent chats</div>
   <div id="history"></div><p id="history-empty">Your chats appear here.</p>
   <div class="rail-footer"><span class="local-icon"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18v13H3z M9 21h6M12 17v4"/></svg></span><div><strong>Local workspace</strong><small>This browser session</small></div></div>
@@ -73,7 +80,7 @@
             <select id="voice-input" aria-label="Dictation microphone" title="Dictation microphone" hidden>
               <option value="">Default microphone</option>
             </select>
-            <select id="voice-language" aria-label="Dictation language"><option value="en-US">EN</option><option value="ar-LB">عربي</option></select>
+            <select id="voice-language" aria-label="Dictation language"><option value="en-US">EN</option><option value="ar-LB">عربي</option><!-- mixed-dictation --></select>
             <button id="mic" type="button" aria-label="Start dictation" aria-pressed="false" title="Record an expense. Tap again to transcribe.">
               <svg width="19" height="19" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3"/></svg>
             </button>

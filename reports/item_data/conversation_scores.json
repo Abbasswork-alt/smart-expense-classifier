@@ -1,0 +1,30 @@
+{
+  "all": {
+    "n": 5000,
+    "active": 4583,
+    "expanded": 4607,
+    "gains": 33,
+    "losses": 9
+  },
+  "english": {
+    "n": 1667,
+    "active": 1555,
+    "expanded": 1561,
+    "gains": 8,
+    "losses": 2
+  },
+  "arabic": {
+    "n": 1667,
+    "active": 1524,
+    "expanded": 1540,
+    "gains": 18,
+    "losses": 2
+  },
+  "mixed": {
+    "n": 1666,
+    "active": 1504,
+    "expanded": 1506,
+    "gains": 7,
+    "losses": 5
+  }
+}

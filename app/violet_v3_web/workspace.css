@@ -132,3 +132,12 @@ body.drawer-open { overflow: hidden; }
 #clear-chat:disabled { opacity:.55; }
 .amount-note { display:block; font-size:.8rem; color:var(--muted); }
 @media(min-width:1150px){.mode-grid{grid-template-columns:repeat(5,minmax(0,1fr))}.mode-grid .radio{display:none}}
+
+#feedback-dialog { width:min(92vw,480px); max-height:80vh; padding:22px; border:0; border-radius:18px; color:#30213d; }
+#feedback-dialog::backdrop { background:#251e3366; }
+#feedback-dialog h2 { margin:0 0 14px; font-size:19px; }
+#feedback-dialog p { line-height:1.5; font-size:14px; }
+.feedback-entry { display:flex; align-items:center; justify-content:space-between; gap:12px; border-top:1px solid #ede7f1; padding-top:10px; overflow-wrap:anywhere; }
+#manage-feedback { align-self:flex-start; margin:8px 0; }
+#thread td select { display:block; margin:6px 0; max-width:100%; font:inherit; font-size:12px; color:#55397a; background:#faf7ff; border:1px solid #dcd1ea; border-radius:6px; padding:5px; }
+#thread td .retry { white-space:normal; }

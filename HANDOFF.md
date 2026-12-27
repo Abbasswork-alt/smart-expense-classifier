@@ -2,6 +2,14 @@
 
 ## Work log
 
+- 2026-12-27 — Added browser-specific SQLite learning in app/feedback.py, app/violet_v3.py and app/violet_v3_web. Purchase Ensemble and Plus chat remember opt-in corrections and suggest similar labels. Updated README and .gitignore. Verified 14 Python tests including tests/test_feedback.py, Node feedback_controls and voice tests, and live save/replay/forget on port 8545 with a changed price. Shared weights unchanged. Browser walkthrough and accuracy on independent user notes remain open.
+
+- 2026-12-26 — Built data/pe_item_pilot/{contrasts.psv,expanded.csv} and offline supplement via experiments/retrain_v2/{item_data,item_conversations}.py. Verified 11,588 unique rows, model reload and reports/item_data/ scores. V4 active/control/expanded 478/475/493 of 560. Synthetic complete notes improved from 4,583 to 4,607 of 5,000 across all languages. Live model unchanged. Review nine regressions and evaluate independent real notes before rollout.
+
+- 2026-12-26 — Tested seven itemized modes on both live ports using the same 5,000 held-out synthetic conversation notes. Verified 70,000 scored responses, zero HTTP errors and identical predictions across ports. Purchase Ensemble led at 4,583/5,000 complete notes, followed by Plus at 4,543. Scripts and results in reports/live_complex_5k/. Independent real-note accuracy remains open.
+
+- 2026-12-26 — Compared Hugging Face Transformers ASR and Whisper documentation with Violet’s recorder.js and app/speech.py. Violet already prepares 16 kHz mono audio. The last verified English path used Windows dictation. Multilingual transcription still needs testing. Review only.
+
 - 2026-12-26 — Checked Git push setup. main tracks origin/main on Abbasswork-alt/smart-expense-classifier. Verified .env is ignored and reviewed pending source, model and Gradle changes. Provided staging and push instructions. Commit and push pending.
 
 - 2026-12-26 — Fixed English dictation in the live Violet studio. The web recorder captures a selectable microphone and posts mono WAV to the local endpoint in app/violet_v3.py. app/speech.py and app/windows_dictation.ps1 transcribe it with the installed Windows recognizer. Verified twice in Edge on port 8543 with simulated microphone audio: “Coffee for five dollars” produced the editable draft “Coffee for $5.00”. Recorder and existing voice tests passed. Port 8544 also serves the updated configuration. Physical mic unverified. The optional multilingual Whisper download failed, so Arabic still uses browser dictation.

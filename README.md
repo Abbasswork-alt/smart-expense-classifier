@@ -28,13 +28,13 @@ Run the third demo from the project root with the project virtual environment an
 
 Open [Violet v3](http://127.0.0.1:8543). Enter purchases in English, Arabic, or a mix. **Single model** offers Unified and three language specialists. **Top 3** compares the deployed winners on the same text. **All 12 models** runs the saved experiment candidates in validation rank order. Open any result to inspect available category scores and supporting words. Hard Voting displays vote share. Chat history lasts until the page reloads. **Batch CSV** classifies a selected column and downloads the original rows with predictions and review status.
 
-For English or Arabic dictation, choose the language, tap the microphone, speak, then tap again. Local recordings stop after 30 seconds. On Windows, English can use the installed Windows speech recognizer. Install the optional multilingual model for local Arabic and English transcription. Other languages or platforms without a local engine use browser dictation when available. After granting permission, you can choose another microphone when several are available.
+For English or Arabic dictation, choose the language, tap the microphone, speak, then tap again. Local recordings stop after 30 seconds. On Windows, English can use the installed Windows speech recognizer. Install the multilingual Whisper Small model for local English, Lebanese Arabic and mixed transcription. Select EN + عربي for Lebanese Arabic with English words. This mode uses Arabic as the base language and a bilingual vocabulary cue. Other languages or platforms without a local engine use browser dictation when available. After granting permission, you can choose another microphone when several are available.
 
 To set up local dictation on another machine, install `requirements.txt`, then install the optional engine and download the multilingual base model once from the project root:
 
 ```powershell
 .venv/Scripts/python.exe -m pip install faster-whisper==1.2.1
-.venv/Scripts/python.exe -c "from faster_whisper.utils import download_model; download_model('base', output_dir='models/speech/whisper-base')"
+.venv/Scripts/python.exe -c "from faster_whisper.utils import download_model; download_model('small', output_dir='models/speech/whisper-small')"
 ```
 
 
@@ -315,3 +315,35 @@ For the original experiments, see the [model comparison notebook](notebooks/02_f
 ### Optional Groq expense review
 
 Copy `.env.example` to `.env` in the project root if needed. Paste a fresh Groq key after `GROQ_API_KEY=` and set `GROQ_MODEL` to your chat model ID. Use plain unquoted values. Server environment variables take precedence. Select the Groq review checkbox to send an individual note to Groq.
+
+## Personal category learning
+
+Start the local studio from the repository root with
+`python -m uvicorn app.violet_v3:app --host 127.0.0.1 --port 8545`.
+Use the same browser profile and origin each time. In Purchase Ensemble or
+Violet Plus chat, choose **Change category** on an item. Totals update immediately.
+Choose **Remember for next time** and confirm the displayed text to persist it.
+Use **Saved corrections** in the sidebar to inspect or forget individual items.
+
+The server stores the normalized model input (which may contain sensitive context),
+original and chosen categories, update time and a hashed profile identifier in
+`private/feedback.sqlite3`. Override the path with `VIOLET_FEEDBACK_DB`.
+The file is ignored by Git and unencrypted. Protect it and any backups.
+A browser-generated bearer token in local storage identifies the profile.
+Anyone sharing that browser profile can view and edit corrections. Forget saved
+items before clearing site data, which loses access without deleting server rows.
+Keep this service on localhost. It has no user accounts or public hosting safeguards.
+
+The personal classifier uses saved examples directly. Exact normalized matches
+override the category while preserving amount and currency. Two or more distinct
+character TF-IDF neighbors with cosine similarity at least 0.75 must agree for
+a suggestion. Suggestions require a user choice. Explicit ambiguity prompts
+remain manual. Shared model weights, CSV runs and anonymous predictions stay unchanged.
+
+The API uses a 64-character lowercase hexadecimal random X-Violet-Profile header
+on /api/analyze and /api/feedback. GET feedback lists items. POST accepts
+`{"item":"coffee grinder","original":"Food","category":"Shopping","consent":true}`.
+DELETE accepts `{"item":"coffee grinder"}` or `{"all":true}`. Each profile
+supports 1,000 distinct items. Re-saving the same normalized text replaces its label.
+
+Run `python -m unittest tests.test_feedback` and `node tests/feedback_controls.test.cjs`.

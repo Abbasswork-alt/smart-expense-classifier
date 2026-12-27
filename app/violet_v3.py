@@ -3,7 +3,7 @@ import asyncio
 import csv
 import json
 import os
-from importlib.util import find_spec
+import sqlite3
 from pathlib import Path
 
 from starlette.applications import Starlette
@@ -14,7 +14,8 @@ from starlette.routing import Mount, Route
 from starlette.staticfiles import StaticFiles
 
 from app.grok_review import interpret_musakhan, review_note, simplify_items
-from app.speech import MODEL as SPEECH_MODEL, transcribe
+from app.speech import small_available, transcribe
+from app.feedback import personalize, profile, records
 from src.unified_review import classify_csv, read_csv
 from src.violet_v3_models import analyze, metadata, purchase_csv_decisions
 
@@ -28,8 +29,8 @@ speech_slot = asyncio.Semaphore(1)
 
 async def dictate(request):
     language = request.query_params.get("language")
-    if language not in {"en", "ar"}:
-        return error("Choose English or Arabic for dictation.", 400)
+    if language not in {"en", "ar", "mixed"}:
+        return error("Choose English, Arabic or mixed speech for dictation.", 400)
     audio = await limited_body(request, 4 * 1024 * 1024)
     if audio is None:
         return error("The recording is too large. Try a shorter expense.", 413)
@@ -58,9 +59,11 @@ async def limited_body(request, limit):
 
 async def home(request):
     page = (WEB / "index.html").read_text(encoding="utf-8")
-    multilingual = (SPEECH_MODEL / "model.bin").is_file() and find_spec("faster_whisper") is not None
-    languages = "en ar" if multilingual else ("en" if os.name == "nt" else "")
+    multilingual = small_available()
+    languages = "en ar mixed" if multilingual else ("en" if os.name == "nt" else "")
     page = page.replace('data-local-languages=""', f'data-local-languages="{languages}"')
+    if multilingual:
+        page = page.replace('<!-- mixed-dictation -->', '<option value="mixed">EN + عربي</option>')
     if getattr(request.app.state, "purchase_only", False):
         page = page.replace("data-standby-control", "hidden").replace("data-standby-input", "disabled")
     return HTMLResponse(page)
@@ -71,6 +74,30 @@ async def model_list(request):
         return JSONResponse(await run_in_threadpool(metadata))
     except FileNotFoundError:
         return error("The model catalog or review policy is missing from this checkout.", 503)
+
+
+async def feedback(request):
+    owner = profile(request)
+    if not owner:
+        return error("A browser profile is required.", 401)
+    body = {}
+    if request.method in ("POST", "DELETE"):
+        raw = await limited_body(request, 8192)
+        if raw is None:
+            return error("Feedback is too large.", 413)
+        try:
+            body = json.loads(raw)
+        except (ValueError, RecursionError):
+            return error("Invalid feedback.", 400)
+        if not isinstance(body, dict):
+            return error("Invalid feedback.", 400)
+    try:
+        items = await run_in_threadpool(records, owner, request.method, body)
+    except ValueError as exc:
+        return error(str(exc), 422)
+    except (OSError, sqlite3.Error):
+        return error("Saved corrections are unavailable. Try again.", 503)
+    return JSONResponse({"items": items}, headers={"Cache-Control": "no-store"})
 
 
 async def classify_note(request: Request):
@@ -96,7 +123,13 @@ async def classify_note(request: Request):
         return error("The selected model or its local dependencies are unavailable. Try another model mode.", 503)
     if mode not in ('purchases', 'plus') and body.get('grok_review') is True:
         result['grok_review'] = await run_in_threadpool(review_note, body['description'])
-    return JSONResponse(result)
+    owner = profile(request)
+    if mode in ("purchases", "plus") and owner:
+        try:
+            await run_in_threadpool(personalize, owner, result["results"])
+        except (OSError, sqlite3.Error):
+            result["feedback_warning"] = "Saved corrections unavailable. Showing model predictions."
+    return JSONResponse(result, headers={"Cache-Control": "no-store"})
 
 
 def process_batch(raw, preview_only, column_value, mode="purchases"):
@@ -156,6 +189,7 @@ app = Starlette(routes=[
     Route("/", home),
     Route("/api/models", model_list),
     Route("/api/analyze", classify_note, methods=["POST"]),
+    Route("/api/feedback", feedback, methods=["GET", "POST", "DELETE"]),
     Route("/api/clarify", clarify, methods=["POST"]),
     Route("/api/dictate", dictate, methods=["POST"]),
     Route("/api/batch/preview", batch, methods=["POST"]),

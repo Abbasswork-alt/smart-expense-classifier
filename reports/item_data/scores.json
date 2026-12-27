@@ -1,0 +1,118 @@
+{
+  "active": {
+    "development": {
+      "n": 48,
+      "correct": 42,
+      "gains": 0,
+      "losses": 0,
+      "macro_f1": 0.8772
+    },
+    "v4": {
+      "n": 560,
+      "correct": 478,
+      "gains": 0,
+      "losses": 0,
+      "macro_f1": 0.853
+    },
+    "v4/en": {
+      "n": 280,
+      "correct": 237,
+      "gains": 0,
+      "losses": 0,
+      "macro_f1": 0.8454
+    },
+    "v4/ar": {
+      "n": 280,
+      "correct": 241,
+      "gains": 0,
+      "losses": 0,
+      "macro_f1": 0.8612
+    },
+    "complete": {
+      "n": 124,
+      "correct": 115,
+      "gains": 0,
+      "losses": 0
+    }
+  },
+  "control": {
+    "training_rows": 9886,
+    "conflicts": [],
+    "scores": {
+      "development": {
+        "n": 48,
+        "correct": 41,
+        "gains": 0,
+        "losses": 1,
+        "macro_f1": 0.8602
+      },
+      "v4": {
+        "n": 560,
+        "correct": 475,
+        "gains": 10,
+        "losses": 13,
+        "macro_f1": 0.849
+      },
+      "v4/en": {
+        "n": 280,
+        "correct": 235,
+        "gains": 6,
+        "losses": 8,
+        "macro_f1": 0.8403
+      },
+      "v4/ar": {
+        "n": 280,
+        "correct": 240,
+        "gains": 4,
+        "losses": 5,
+        "macro_f1": 0.8584
+      },
+      "complete": {
+        "n": 124,
+        "correct": 116,
+        "gains": 1,
+        "losses": 0
+      }
+    }
+  },
+  "expanded": {
+    "training_rows": 11588,
+    "conflicts": [],
+    "scores": {
+      "development": {
+        "n": 48,
+        "correct": 43,
+        "gains": 1,
+        "losses": 0,
+        "macro_f1": 0.9033
+      },
+      "v4": {
+        "n": 560,
+        "correct": 493,
+        "gains": 25,
+        "losses": 10,
+        "macro_f1": 0.8811
+      },
+      "v4/en": {
+        "n": 280,
+        "correct": 242,
+        "gains": 12,
+        "losses": 7,
+        "macro_f1": 0.8654
+      },
+      "v4/ar": {
+        "n": 280,
+        "correct": 251,
+        "gains": 13,
+        "losses": 3,
+        "macro_f1": 0.8974
+      },
+      "complete": {
+        "n": 124,
+        "correct": 118,
+        "gains": 4,
+        "losses": 1
+      }
+    }
+  }
+}
