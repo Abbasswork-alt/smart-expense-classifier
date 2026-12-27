@@ -1,0 +1,17 @@
+﻿model,correct,total,errors,Bills,Entertainment,Food,Health,Other,Shopping,Transport
+App / Purchase ensemble,35,35,0,5,5,5,5,5,5,5
+App / Violet Plus (experimental),35,35,0,5,5,5,5,5,5,5
+Lebanon v2 / linear_svm,31,35,0,5,5,5,5,2,4,5
+Lebanon v2 / logistic_regression,31,35,0,5,5,5,5,2,4,5
+Lebanon v2 / random_forest,31,35,0,5,5,5,5,2,4,5
+Lebanon v2 / voting_hard,31,35,0,5,5,5,5,2,4,5
+Lebanon v2 / voting_soft,31,35,0,5,5,5,5,2,4,5
+Lebanon v2 / lightgbm,30,35,0,4,5,5,4,3,4,5
+Lebanon v2 / xgboost,30,35,0,5,5,5,5,1,4,5
+Lebanon v2 / catboost,29,35,0,5,5,5,5,1,3,5
+Lebanon v2 / gradient_boosting,28,35,0,4,4,5,4,2,4,5
+Lebanon v2 / naive_bayes,26,35,0,3,4,5,5,2,3,4
+Lebanon v2 / adaboost,25,35,0,3,3,5,4,2,4,4
+Lebanon v2 / bagging,23,35,0,3,3,4,4,1,3,5
+App / Arabic + English,22,35,0,5,3,2,5,3,2,2
+App / Bilingual pilot,22,35,13,3,1,4,4,2,4,4

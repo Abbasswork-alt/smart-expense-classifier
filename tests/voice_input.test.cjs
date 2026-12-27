@@ -23,6 +23,10 @@ vm.runInNewContext(require('fs').readFileSync('app/violet_v3_web/workspace.js','
 const field=get('description'), mic=get('mic');
 field.value='Paid';
 field.input();
+get('voice-language').value='mixed';
+mic.click();
+assert.equal(active,undefined);
+assert.match(get('voice-status').textContent,/local recorder/);
 get('voice-language').value='ar-LB';
 mic.click();
 assert.equal(active.lang,'ar-LB');

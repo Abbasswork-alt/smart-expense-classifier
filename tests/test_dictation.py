@@ -1,5 +1,6 @@
 """Regression checks for Violet's multilingual dictation route."""
 from io import BytesIO
+from importlib.util import find_spec
 from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
@@ -32,15 +33,32 @@ class DictationTests(unittest.TestCase):
         client = TestClient(app)
         engine = recognizer.return_value
         engine.transcribe.return_value = ([SimpleNamespace(text=" first "), SimpleNamespace(text="second")], None)
-        for mode, language in (("en", "en"), ("ar", "ar"), ("mixed", "ar")):
+        for mode, language in (("en", "en"), ("ar", "ar")):
             response = client.post("/api/dictate?language=" + mode, content=recording(b"\x00\x10"))
             self.assertEqual(response.json(), {"text": "first second"})
             options = engine.transcribe.call_args.kwargs
             self.assertEqual(options["language"], language)
             self.assertEqual(options["task"], "transcribe")
-            if mode == "mixed":
-                self.assertIn("دولار", options["initial_prompt"])
-                self.assertIn("shopping", options["initial_prompt"])
+
+    @unittest.skipUnless(find_spec("faster_whisper"), "requires optional Whisper VAD")
+    @patch("app.speech.small_available", return_value=True)
+    @patch("app.speech.recognizer")
+    def test_mixed_switches_at_pause(self, recognizer, available):
+        engine = recognizer.return_value
+        engine.detect_language.side_effect = [
+            ("en", .9, [("en", .9), ("ar", .1)]),
+            ("ur", .6, [("ur", .6), ("ar", .35), ("en", .05)]),
+        ]
+        engine.transcribe.side_effect = [
+            ([SimpleNamespace(text="Coffee")], None),
+            ([SimpleNamespace(text="بخمسة دولارات")], None),
+        ]
+        with patch("faster_whisper.vad.get_speech_timestamps", return_value=[
+            {"start": 0, "end": 6500}, {"start": 9000, "end": 16000},
+        ]):
+            response = TestClient(app).post("/api/dictate?language=mixed", content=recording(b"\x00\x10"))
+        self.assertEqual(response.json(), {"text": "Coffee بخمسة دولارات"})
+        self.assertEqual([call.kwargs["language"] for call in engine.transcribe.call_args_list], ["en", "ar"])
 
     def test_silence_and_invalid_input(self):
         client = TestClient(app)

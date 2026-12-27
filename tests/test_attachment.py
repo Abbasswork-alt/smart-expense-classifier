@@ -1,8 +1,52 @@
 import unittest
 from src.conversation import extract
+from src.plus_parser import extract as extract_plus
 
 
 class AttachmentTests(unittest.TestCase):
+    def assert_attachments(self, note, expected):
+        for parser in (extract, extract_plus):
+            with self.subTest(note=note, parser=parser.__module__):
+                rows = parser(note)
+                self.assertEqual(len(rows), len(expected))
+                for row, (name, price) in zip(rows, expected):
+                    self.assertIn(name, row.description)
+                    self.assertEqual(note[row.start:row.end], row.description)
+                    self.assertEqual((row.price.value, row.price.currency) if row.price else None, price)
+                    if row.price:
+                        self.assertTrue(row.start <= row.price.start < row.price.end <= row.end)
+
+    def test_every_price_position_in_three_purchase_notes(self):
+        cases = [
+            (["I had coffee", "picked up a notebook", "bought bread"], [", ", ", and "],
+             ["coffee", "notebook", "bread"], [" for $3", " for $12.50", " for $4"],
+             [(3, "USD"), (12.5, "USD"), (4, "USD")]),
+            (["شربت قهوة", "اشتريت كتاب", "طلبت بيتزا"], [". و", "، و"],
+             ["قهوة", "كتاب", "بيتزا"], [" بثلاثة دولار", " بـ ١٢٥ ألف ليرة", " بـ ٤ دولار"],
+             [(3, "USD"), (125000, "LBP"), (4, "USD")]),
+        ]
+        for clauses, joins, names, prices, amounts in cases:
+            for mask in range(8):
+                pieces = [clause + (prices[i] if mask & (1 << i) else "")
+                          for i, clause in enumerate(clauses)]
+                note = pieces[0] + joins[0] + pieces[1] + joins[1] + pieces[2]
+                expected = [(name, amounts[i] if mask & (1 << i) else None)
+                            for i, name in enumerate(names)]
+                self.assert_attachments(note, expected)
+
+    def test_shorthand_lists_and_referenced_payments(self):
+        for note, expected in [
+            ("Coffee, taxi for $7, and lunch", [("Coffee", None), ("taxi", (7, "USD")), ("lunch", None)]),
+            ("قهوة، تاكسي بـ ٧ دولار، وغدا", [("قهوة", None), ("تاكسي", (7, "USD")), ("غدا", None)]),
+            ("I got tea and paid $3 for it, then bought books", [("tea", (3, "USD")), ("books", None)]),
+            ("اشتريت قهوة ودفعت ٣ دولار حقها، وطلبت بيتزا", [("قهوة", (3, "USD")), ("بيتزا", None)]),
+            ("I grabbed coffee and paid $9 for parking", [("coffee", None), ("parking", (9, "USD"))]),
+            ("اشتريت قهوة ودفعت ٣٠ دولار حق الكتب", [("قهوة", None), ("الكتب", (30, "USD"))]),
+            ("I bought bread, milk and eggs for $8", [("bread, milk and eggs", (8, "USD"))]),
+            ("اشتريت خبز وحليب بـ ٨ دولار", [("خبز وحليب", (8, "USD"))]),
+        ]:
+            self.assert_attachments(note, expected)
+
     def test_free_item_preserves_paid_purchase(self):
         for paid, suffix in [
             ("Three falafel wraps at $4 each for our table", ", and the mint tea was on the house"),

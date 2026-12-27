@@ -10,7 +10,13 @@ $stream = [IO.MemoryStream]::new([Convert]::FromBase64String([Console]::In.ReadT
 try {
     $engine.LoadGrammar([System.Speech.Recognition.DictationGrammar]::new())
     $engine.SetInputToWaveStream($stream)
-    $parts = while ($result = $engine.Recognize()) { $result.Text }
+    # A completed WAV detaches its input; another Recognize() would throw and
+    # discard the transcript we already received.
+    $parts = do {
+        $result = $engine.Recognize()
+        if ($result -and $result.Confidence -lt 0.20) { exit 3 }
+        if ($result) { $result.Text }
+    } while ($result -and $engine.AudioState -ne [System.Speech.Recognition.AudioState]::Stopped)
     [Console]::Write(($parts -join ' '))
 } finally {
     $engine.Dispose()

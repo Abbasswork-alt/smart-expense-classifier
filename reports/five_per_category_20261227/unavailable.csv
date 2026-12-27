@@ -1,0 +1,20 @@
+﻿model,reason
+Scaled v1 / Linear SVM,Missing checkpoint/features or Git LFS pointer
+Scaled v1 / Logistic Regression,Missing checkpoint/features or Git LFS pointer
+Scaled v1 / Voting (Hard),Missing checkpoint/features or Git LFS pointer
+Scaled v1 / Voting (Soft),Missing checkpoint/features or Git LFS pointer
+Scaled v1 / Naive Bayes,Missing checkpoint/features or Git LFS pointer
+Scaled v1 / Random Forest,Missing checkpoint/features or Git LFS pointer
+Scaled v1 / LightGBM,Missing checkpoint/features or Git LFS pointer
+Scaled v1 / XGBoost,Missing checkpoint/features or Git LFS pointer
+Scaled v1 / CatBoost,Missing checkpoint/features or Git LFS pointer
+Scaled v1 / Gradient Boosting,Missing checkpoint/features or Git LFS pointer
+Scaled v1 / Bagging,Missing checkpoint/features or Git LFS pointer
+Scaled v1 / AdaBoost,Missing checkpoint/features or Git LFS pointer
+App / Encoder + NN + Unified,KeyError: 118
+App / Learned bilingual,KeyError: 118
+App / Phase 5 pilot,KeyError: 118
+App / Multiple Unified,KeyError: 118
+App / Unified,KeyError: 118
+App / English,KeyError: 118
+App / Arabic,FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\MOH\\OneDrive\\Desktop\\Abbass Work\\InterShip Ai\\models\\arabic.joblib'

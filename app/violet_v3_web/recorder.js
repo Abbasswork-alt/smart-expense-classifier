@@ -44,7 +44,7 @@ class VioletRecorder {
   async start() {
     try {
       const inputs = document.getElementById("voice-input");
-      const audio = {channelCount: 1, echoCancellation: false, noiseSuppression: false, autoGainControl: false};
+      const audio = {channelCount: 1, echoCancellation: true, noiseSuppression: true, autoGainControl: true};
       if (inputs.value) audio.deviceId = {exact: inputs.value};
       const stream = await navigator.mediaDevices.getUserMedia({audio});
       this.stream = stream;

@@ -99,7 +99,9 @@ def prices(s):
 # Strong clause boundaries and weak list separators. An attached Lebanese waw can
 # be a conjunction, but is also the first letter of many ordinary words.
 VERB = (r"(?:bought|paid|pay(?:ed|ing)?(?=\s+for\b)|took|purchased|ordered|(?<!what I )spent|booked|got(?!\s+(?:home|back|there|to)\b)|"
-        r"covered|chipped in|split the cost|was charged|had to pay|اشتريت|شريت|دفعت|طلبت(?!\s+مني)|"
+        r"(?:went\s+shopping|shopped)\s+for|picked up|grabbed|"
+        r"had(?=\s+(?:(?:a|an|some|my)\s+)?(?:cup of |glass of )?(?:coffee|tea|breakfast|lunch|dinner)\b)|"
+        r"شربت|covered|chipped in|split the cost|was charged|had to pay|اشتريت|شريت|دفعت|طلبت(?!\s+مني)|"
         r"اخدت|اخذت|ركبت|حجزت|(?<!شو )صرفت|حاسبت|جبت|عب[يّ]+ت|سددت|دفعنا|صرفنا)")
 PAY = re.compile(rf"(?<!\w)(?:و)?(?:I\s+|we\s+|انا\s+)?{VERB}\b",re.I)
 START = re.compile(rf"^(?:(?:I|we|انا)\s+)?(?:{VERB}|add|log|record|put down|that was for|"
@@ -112,7 +114,7 @@ HARD = re.compile(r"(?:[;؛\n]+[ \t]*(?:(?:then|also|وبعدين|وكمان)\s+
                   r"(?<!\bايه)[،,]?\s+(?:and then|and also|then|(?<!playstation )plus|as well as|وبعدين|وكمان|وبعدها|وفوقها|وغير هيك|ثم)\s+|"
                   r"\s+[+&]\s+)",re.I)
 SOFT = re.compile(r"(?:[,،](?!\d{3}\b)\s*(?:and\s+|ثم\s+|و\s*)?|"
-                  r"\.(?!\d)\s+|\s+(?:and\s+|/\s+|و\s*))",re.I)
+                  rf"\.(?!\d)\s+(?:and\s+|و(?={VERB}\b))?|\s+(?:and\s+|/\s+|و\s*))",re.I)
 # A separate item with its own free-price predicate, e.g. "the tea was
 # on the house". A pronoun such as "it" can refer back to the priced item.
 FREE_ITEM = re.compile(
@@ -185,11 +187,21 @@ PAYMENT_DETAIL = re.compile(
     r"عالموقع|عربون|نص المبلغ|الفرق|انا|عن الكل|قبل ما|للسائق|حقها|الرسوم|اول قسط)\b.*)?[. ]*$", re.I)
 
 
+def priced_list_item(text):
+    """Recognize a short item and its own trailing price in a receipt-style list."""
+    amounts = list(prices(text))
+    if len(amounts) != 1 or text[amounts[0].end:].strip(STRIP):
+        return False
+    name = re.sub(r"\s+(?:for|at|بـ?)\s*$", "", text[:amounts[0].start].strip(), flags=re.I)
+    return ITEM.fullmatch(name) is not None
+
+
 def list_boundaries(s, amounts):
     """Choose a separator between price anchors, protecting compound nouns."""
     occupied = [(p.start,p.end) for p in amounts]
     prev = 0
-    for m in SOFT.finditer(s):
+    separators = list(SOFT.finditer(s))
+    for index, m in enumerate(separators):
         if any(a<m.end() and m.start()<b for a,b in occupied):
             continue
         left,right = s[prev:m.start()],s[m.end():]
@@ -199,12 +211,17 @@ def list_boundaries(s, amounts):
             continue
         before = [p for p in amounts if prev<=p.start and p.end<=m.start()]
         after = [p for p in amounts if p.start>=m.end()]
+        clause_end = separators[index+1].start() if index+1 < len(separators) else len(s)
         if not before and after and RIDE.search(left) and DRIVER_PAYMENT.fullmatch(s[m.end():after[0].start]):
             if not re.match(r"\s+(?:for\b|ع(?:ال|لى)|حق\b)", s[after[0].end:], re.I):
                 continue
         if before and after and TOTAL.fullmatch(s[m.end():after[0].start]):
             continue
         if after and re.fullmatch(r"(?:(?:i |we )?paid|دفعت|حاسبت)\s*",s[m.end():after[0].start],re.I):
+            if not before and after[0].end <= clause_end and re.fullmatch(
+                    r"for (?:it|them)|حقها|حقه|حقهم|تمنها|ثمنها",
+                    s[after[0].end:clause_end].strip(STRIP), re.I):
+                continue
             tail = s[after[0].end:].strip(STRIP)
             if not before and not non_expense(left) and re.match(r"^بالمجموع(?:$|[.,;]|\s+و)",tail):
                 continue
@@ -222,7 +239,7 @@ def list_boundaries(s, amounts):
                 continue
         # "Yesterday, I paid ..." is a single clause. Commas after a location,
         # hesitation or backstory should not produce fictitious purchases.
-        plain_pause = m[0].strip() in {",","."}
+        plain_pause = m[0].strip() == "," or m[0].startswith(".")
         if (plain_pause or right.startswith(("سجل","حسبلي","اكتب","حط عندك"))) and not (
                 before or PAY.search(left) or ACTION.search(left) or ITEM.match(left)):
             continue
@@ -245,6 +262,16 @@ def list_boundaries(s, amounts):
             yield m.span()
             prev=m.end()
             continue
+        # In a comma list, a price on a middle entry is local to that item.
+        # A single final price can instead describe a bundle.
+        if m[0].startswith(",") and amounts:
+            middle = s[m.end():clause_end] if index+1 < len(separators) else ""
+            tail = s[m.end():clause_end].strip(STRIP)
+            if ((ITEM.fullmatch(left.strip()) and priced_list_item(middle)) or
+                    (priced_list_item(left) and ITEM.fullmatch(tail))):
+                yield m.span()
+                prev = m.end()
+                continue
         if not amounts and not NEG.search(s) and distinct_items(left,right):
             yield m.span()
             prev=m.end()
@@ -286,6 +313,14 @@ def clause_spans(s):
         clause=s[left:right]
         offset=0
         candidates=list(prices(clause))
+        # Dictation can set off a leading price with commas before its item.
+        # Mask just those pauses for boundary detection, retaining source offsets.
+        for price in candidates:
+            opening = re.search(r"\b(?:bought|purchased|ordered)\s*(,)\s*for\s*$", clause[:price.start], re.I)
+            closing = re.match(r"\s*(,)\s*(?=[a-z])", clause[price.end:], re.I)
+            if opening and closing:
+                a, b = opening.start(1), price.end + closing.start(1)
+                clause = clause[:a] + " " + clause[a+1:b] + " " + clause[b+1:]
         for start,end in list_boundaries(clause,candidates):
             if len(candidates)>1:
                 yield from transcript_spans(s,left+offset,left+start)
@@ -316,7 +351,7 @@ ALIASES = {
 }
 LEAD = re.compile(r"^(?:(?:only|just|another|for|towards?|on|out|the cost of|my share of|"
                   r"على|علي|حق|كرمال|بدل|مقابل|بس|مصاري|بـ?)\s+)+",re.I)
-TAIL = re.compile(r"\s+(?:for|on|with|at|was|cost(?: me)?|in cash|by card|out of my own pocket|"
+TAIL = re.compile(r"\s+(?:for|on|with|at|was|(?:that\s+)?cost(?: me)?(?:\s+(?:around|about|approximately))?|in cash|by card|out of my own pocket|"
                   r"كاش|بالبطاقة|بـ?|طلع|كان|حق|على|علي)\s*$",re.I)
 
 
@@ -433,6 +468,10 @@ def focus(raw,amounts,decision):
         if begin<=price.start and price.end<=end:
             chunk=chunk[:price.start-begin]+" "+chunk[price.end-begin:]
     chunk=" ".join(chunk.split()).strip(STRIP)
+    if amounts:
+        chunk = re.sub(r"(?:,?\s+and\s+(?:(?:i|we)\s+)?paid\s+for (?:it|them)|"
+                       r"[,،]?\s+و\s*(?:دفعت|حاسبت)\s+(?:حقها|حقه|حقهم|تمنها|ثمنها))$",
+                       "", chunk, flags=re.I)
     chunk=re.sub(r"\s+(?:بس|but|and|لا|بالمجموع|altogether|ورجعت عالبيت)$","",chunk,flags=re.I)
     chunk=LEAD.sub("",chunk).strip(STRIP)
     chunk=TAIL.sub("",chunk).strip(STRIP)

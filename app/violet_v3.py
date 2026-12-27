@@ -15,7 +15,7 @@ from starlette.staticfiles import StaticFiles
 
 from app.grok_review import interpret_musakhan, review_note, simplify_items
 from app.speech import small_available, transcribe
-from app.feedback import personalize, profile, records
+from app.feedback import personalize, profile, records, review_learning_notes, save_learning_note, save_clarification
 from src.unified_review import classify_csv, read_csv
 from src.violet_v3_models import analyze, metadata, purchase_csv_decisions
 
@@ -82,7 +82,7 @@ async def feedback(request):
         return error("A browser profile is required.", 401)
     body = {}
     if request.method in ("POST", "DELETE"):
-        raw = await limited_body(request, 8192)
+        raw = await limited_body(request, 65536 if request.url.path == "/api/clarification-labels" else 8192)
         if raw is None:
             return error("Feedback is too large.", 413)
         try:
@@ -92,11 +92,25 @@ async def feedback(request):
         if not isinstance(body, dict):
             return error("Invalid feedback.", 400)
     try:
+        if request.url.path == "/api/clarification-labels":
+            return JSONResponse(await run_in_threadpool(save_clarification, owner, body))
+        if request.url.path == "/api/learning-comparison":
+            from app.learning_comparison import compare_approved
+            async with inference_slot:
+                result = await run_in_threadpool(compare_approved, owner)
+            return JSONResponse(result, headers={"Cache-Control": "no-store"})
+        if request.url.path == "/api/learning-review":
+            result = await run_in_threadpool(review_learning_notes, owner,
+                                             body if request.method == "POST" else None)
+            return JSONResponse(result, headers={"Cache-Control": "no-store"})
+        if request.url.path == "/api/learning-notes":
+            saved = await run_in_threadpool(save_learning_note, owner, body)
+            return JSONResponse(saved, headers={"Cache-Control": "no-store"})
         items = await run_in_threadpool(records, owner, request.method, body)
     except ValueError as exc:
         return error(str(exc), 422)
     except (OSError, sqlite3.Error):
-        return error("Saved corrections are unavailable. Try again.", 503)
+        return error("Feedback storage is unavailable. Try again.", 503)
     return JSONResponse({"items": items}, headers={"Cache-Control": "no-store"})
 
 
@@ -187,9 +201,14 @@ async def clarify(request):
 
 app = Starlette(routes=[
     Route("/", home),
+    Route("/review", home),
     Route("/api/models", model_list),
     Route("/api/analyze", classify_note, methods=["POST"]),
     Route("/api/feedback", feedback, methods=["GET", "POST", "DELETE"]),
+    Route("/api/learning-notes", feedback, methods=["POST"]),
+    Route("/api/learning-review", feedback, methods=["GET", "POST"]),
+    Route("/api/clarification-labels", feedback, methods=["POST"]),
+    Route("/api/learning-comparison", feedback, methods=["POST"]),
     Route("/api/clarify", clarify, methods=["POST"]),
     Route("/api/dictate", dictate, methods=["POST"]),
     Route("/api/batch/preview", batch, methods=["POST"]),

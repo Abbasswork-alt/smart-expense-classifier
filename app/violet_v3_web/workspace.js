@@ -1,6 +1,6 @@
 "use strict";
 
-// Chats are temporary. Only explicitly remembered items persist on the server.
+// Chats are temporary. Explicitly saved corrections and learning notes persist.
 (() => {
   const get = id => document.getElementById(id);
   const all = selector => [...document.querySelectorAll(selector)];
@@ -10,8 +10,12 @@
     purchases: "Purchase ensemble", plus: "Violet Plus", semantic: "Encoder + NN + Unified", learned: "Learned bilingual", phase5: "Phase 5 pilot", bilingual: "Bilingual pilot", multiple: "Multiple Unified", top3: "Top 3", all: "All 12",
   };
   const chats = [];
+  const expenseCategories = ["Bills", "Entertainment", "Food", "Health", "Other", "Shopping", "Transport"];
   let current;
   let workspace = "chat";
+  const openReview = window.location?.pathname === "/review";
+  let reviewRows = [];
+  let reviewBusy = false;
   let csvFile;
   let csvPreview;
   let csvBusy = false;
@@ -86,6 +90,10 @@
   mic.addEventListener("click", () => {
     const localRecording = localLanguages.includes(speechLanguage.value.split("-")[0]) &&
       window.VioletRecorder && navigator.mediaDevices?.getUserMedia && window.MediaRecorder && window.OfflineAudioContext;
+    if (speechLanguage.value === "mixed" && !localRecording) {
+      setText("voice-status", "English + Arabic needs the local recorder. Open the studio on HTTPS or localhost in a browser that supports microphone recording.");
+      return;
+    }
     const Recognition = localRecording ? window.VioletRecorder : browserRecognition;
     if (!Recognition || !window.isSecureContext) {
       setText("voice-status", "Dictation needs a supported browser on HTTPS or localhost. You can still type.");
@@ -171,10 +179,16 @@
     }
     get("language-wrap").hidden = current.mode !== "unified";
     get("language").value = current.language;
-    get("grok-review").disabled = effectiveMode() === "plus";
+    get("learning-toggle").checked = !!current.learning;
+    get("learning-type-wrap").hidden = !current.learning;
+    get("learning-type").value = current.learningKind || "correction";
+    get("grok-review").disabled = !!current.learning || effectiveMode() === "plus";
+    setText("draft-label", current.learning ? "Feedback message" : "Expense description");
+    setText("send-label", current.learning ? "Save feedback" : "Analyze");
     setText("mode-label", names[effectiveMode()]);
     setText("thread-title", current.title || "New chat");
     get("description").placeholder = ["multiple","phase5","bilingual","learned","semantic","purchases","plus"].includes(effectiveMode()) ? "Try “دفعت 10 دولار عالبنزين و5 دولار عالقهوة”" : "What did you buy or pay for?";
+    if (current.learning) get("description").placeholder = "Include the item and what Violet should learn from it…";
     syncComposer();
   }
 
@@ -184,6 +198,11 @@
     get("chat-view").hidden = view !== "chat";
     get("batch-view").hidden = view !== "batch";
     get("sum-view").hidden = view !== "sum";
+    get("review-view").hidden = view !== "review";
+    if (window.history && (view === "review" || window.location.pathname === "/review")) {
+      window.history.replaceState(null, "", view === "review" ? "/review" : "/");
+    }
+    if (view === "review") loadReview();
     renderTotals();
     for (const button of all("[data-view]")) {
       const selected = button.dataset.view === view;
@@ -192,7 +211,71 @@
       else button.removeAttribute("aria-current");
     }
     setText("thread-title", view === "batch" ? "Batch CSV" : current.title || "New chat");
-    setText("page-label", {batch: "Batch CSV", chat: "Expense chat", sum: "Sum expenses"}[view]);
+    setText("page-label", {batch: "Batch CSV", chat: "Expense chat", sum: "Sum expenses", review: "Feedback review"}[view]);
+  }
+
+  function drawReview() {
+    const list = get("review-entries");
+    list.replaceChildren();
+    const filter = get("review-filter").value;
+    const visible = reviewRows.filter(row => filter === "all" || row.status === filter);
+    if (!visible.length) {
+      list.append(element("p", "review-empty", reviewRows.length ? "No entries in this view." :
+        "Your queue is empty. In Expense chat, check “Share this message as learning feedback” to add an entry."));
+    }
+    const labels = {pending: "Pending", approved: "Approved", rejected: "Rejected"};
+    for (const row of visible) {
+      const card = element("article", "review-entry");
+      const header = element("div", "review-meta");
+      header.append(element("strong", "", row.kind), element("span", "", labels[row.status]),
+        element("small", "", row.created + " UTC"));
+      const text = element("p", "", row.text);
+      text.dir = "auto";
+      const actions = element("div", "review-actions");
+      for (const [next, title] of [["approved", "Approve"], ["rejected", "Reject"], ["pending", "Return to pending"]]) {
+        if (next === row.status) continue;
+        const button = element("button", next === "approved" ? "action" : "retry", title);
+        button.type = "button";
+        button.disabled = reviewBusy;
+        button.addEventListener("click", () => loadReview({id: row.id, status: next, corrected: row.corrected}));
+        actions.append(button);
+      }
+      card.append(header, text, actions);
+      if (row.corrected) {
+        const detail = element("p", "purchase-review",
+          row.item + " · " + names[row.mode] + " predicted " + row.predicted + " (" +
+          (row.confidence * 100).toFixed(2) + "%) · Your answer: " + row.corrected);
+        card.insertBefore(detail, actions);
+      }
+      list.append(card);
+    }
+  }
+
+  async function loadReview(decision) {
+    if (reviewBusy) return;
+    reviewBusy = true;
+    get("review-refresh").disabled = true;
+    get("review-entries").replaceChildren();
+    status("review-status", decision ? "Saving decision…" : "Loading feedback…");
+    try {
+      const options = {headers: profileHeaders(true)};
+      if (decision) {
+        options.method = "POST";
+        options.headers["Content-Type"] = "application/json";
+        options.body = JSON.stringify(decision);
+      }
+      const data = await request("/api/learning-review", options);
+      reviewRows = data.notes;
+      status("review-status", decision ? "Decision saved." : "");
+      if (decision?.corrected) await compareApproved();
+    } catch (error) {
+      status("review-status", error.message, true);
+      return;
+    } finally {
+      reviewBusy = false;
+      get("review-refresh").disabled = false;
+    }
+    drawReview();
   }
 
   function renderHistory() {
@@ -224,7 +307,7 @@
           continue;
         }
         const currency = item.currency || "Currency unspecified";
-        if (!groups.has(currency)) groups.set(currency, new Map());
+        if (!groups.has(currency)) groups.set(currency, new Map(expenseCategories.map(name => [name, 0])));
         const categories = groups.get(currency);
         const category = item.confirmedCategory || item.category || "Unclassified";
         categories.set(category, (categories.get(category) || 0) + item.amount);
@@ -234,19 +317,19 @@
     output.replaceChildren();
     const format = value => value.toLocaleString("en-US", {maximumFractionDigits: 6});
     for (const [currency, categories] of groups) {
-      const card = element("div", "batch-card");
+      const card = element("details", "batch-card");
+      const total = [...categories.values()].reduce((sum, amount) => sum + amount, 0);
+      const summary = element("summary", "", currency + " total");
+      summary.append(element("strong", "expense-total-amount", format(total)));
       const table = element("table", "batch-table");
       table.setAttribute("aria-label", currency + " expenses");
       const header = table.createTHead().insertRow();
       header.append(element("th", "", "Category"), element("th", "", "Amount"));
       const body = table.createTBody();
-      let total = 0;
       for (const [category, amount] of categories) {
         body.insertRow().append(element("td", "", category), element("td", "", format(amount)));
-        total += amount;
       }
-      table.createTFoot().insertRow().append(element("td", "", "Total"), element("td", "", format(total)));
-      card.append(element("h2", "", currency), table);
+      card.append(summary, table);
       output.append(card);
     }
     if (!groups.size) output.append("No purchase amounts in this chat yet.");
@@ -409,13 +492,15 @@
     showCorrections();
   };
 
-  function correctionControls(cell, result, refresh) {
+  function correctionControls(cell, result, refresh, saveAnswer) {
     const select = element("select");
     select.setAttribute("aria-label", "Change category for " + result.description);
     select.append(new Option("Change category", ""));
     for (const label of result.choices) select.append(new Option(label, label));
+    select.disabled = !!result.savingAnswer;
     select.onchange = () => {
       if (!select.value) return;
+      if (saveAnswer) { saveAnswer(select.value); return; }
       result.confirmedCategory = select.value;
       result.feedbackMessage = "";
       refresh();
@@ -454,7 +539,7 @@
     if (result.feedbackMessage) cell.append(element("small", "purchase-review", result.feedbackMessage));
   }
 
-  function purchaseTable(results, refresh, useGrok, learn) {
+  function purchaseTable(results, refresh, useGrok, learn, turn) {
     const table = element("table", "purchase-table");
     table.setAttribute("aria-label", "Purchases, amounts and categories");
     const head = table.createTHead().insertRow();
@@ -479,9 +564,33 @@
         amount.append(element("small", "purchase-review", "Confirm currency"));
       }
       const category = row.insertCell();
+      const saveAnswer = result.clarification?.kind === "low_confidence" ? async label => {
+        if (result.savingAnswer) return;
+        result.savingAnswer = true;
+        result.answerError = "";
+        refresh();
+        try {
+          result.answerId ||= Array.from(crypto.getRandomValues(new Uint8Array(16)),
+            n => n.toString(16).padStart(2, "0")).join("");
+          await request("/api/clarification-labels", {
+            method: "POST", headers: {"Content-Type": "application/json", ...profileHeaders(true)},
+            body: JSON.stringify({id: result.answerId, text: turn.description, item: result.description,
+              model_text: result.model_text, mode: turn.mode, predicted: result.category,
+              confidence: result.score, corrected: label}),
+          });
+          result.confirmedCategory = label;
+          result.feedbackMessage = "";
+        } catch (error) {
+          result.answerError = error.message + " Choose the category again to retry.";
+        } finally {
+          result.savingAnswer = false;
+          refresh();
+        }
+      } : null;
       category.textContent = result.confirmedCategory || result.category || "Unclassified";
       if (result.confirmedCategory) {
         category.append(element("small", "purchase-review", "Confirmed by you"));
+        if (saveAnswer) category.append(element("small", "purchase-review", "Saved to Feedback review"));
       } else if (result.personalized) {
         category.append(element("small", "purchase-review", "Saved correction · model predicted " + result.original_category));
       } else if (result.clarification) {
@@ -496,7 +605,8 @@
         for (const [meaning, label] of Object.entries(result.clarification.options)) {
           const button = element("button", "retry", meaning);
           button.type = "button";
-          button.onclick = () => confirm(label, meaning);
+          button.disabled = !!result.savingAnswer;
+          button.onclick = () => saveAnswer ? saveAnswer(label) : confirm(label, meaning);
           category.append(button);
         }
         if (useGrok && result.clarification.kind === "musakhan") {
@@ -559,8 +669,9 @@
         }
       }
       if (learn && result.model_text && result.category && (!result.clarification || result.confirmedCategory)) {
-        correctionControls(category, result, refresh);
+        correctionControls(category, result, refresh, saveAnswer);
       }
+      if (result.answerError) category.append(element("small", "error-text", result.answerError));
     }
     return table;
   }
@@ -573,7 +684,7 @@
     user.append(element("span", "user-label", "You"), text);
     const reply = element("div", "reply");
     const heading = element("div", "reply-heading");
-    heading.append(element("span", "reply-name", "Violet"), element("span", "reply-mode", names[turn.mode]));
+    heading.append(element("span", "reply-name", "Violet"), element("span", "reply-mode", turn.learningKind || names[turn.mode]));
     const remove = element("button", "chat-delete", "Delete message");
     remove.type = "button";
     remove.addEventListener("click", () => {
@@ -589,6 +700,8 @@
       retry.type = "button";
       retry.addEventListener("click", () => performAnalysis(chat, turn));
       reply.append(retry);
+    } else if (turn.learningKind) {
+      reply.append(element("p", "reply-summary", turn.saved ? "Feedback saved for training review." : "Saving feedback…"));
     } else if (!turn.results) {
       reply.setAttribute("aria-busy", "true");
       reply.append(element("p", "pending", turn.mode === "all" ? "Running the 12 classifiers…" : "Classifying expense…"));
@@ -601,7 +714,7 @@
       if (["multiple","phase5","bilingual","learned","semantic","purchases","plus"].includes(turn.mode)) {
         if (turn.feedbackWarning) reply.append(element("p", "error-text", turn.feedbackWarning));
         reply.append(purchaseTable(turn.results, () => updateTurn(chat, turn), turn.useGrok,
-          ["purchases","plus"].includes(turn.mode)));
+          ["purchases","plus"].includes(turn.mode), turn));
         const details = element("details", "purchase-evidence");
         details.append(element("summary", null, "Scores and review status"), cards);
         reply.append(details);
@@ -634,6 +747,15 @@
     updateTurn(chat, turn, true);
     if (current === chat) syncComposer();
     try {
+      if (turn.learningKind) {
+        const data = await request("/api/learning-notes", {
+          method: "POST", headers: {"Content-Type": "application/json", ...profileHeaders(true)},
+          body: JSON.stringify({id: turn.noteId, kind: turn.learningKind, text: turn.description, consent: true}),
+        });
+        if (!data.saved) throw new Error("Feedback could not be saved. Try again.");
+        turn.saved = true;
+        return;
+      }
       const data = await request("/api/analyze", {
         method: "POST", headers: {"Content-Type": "application/json", ...profileHeaders()},
         body: JSON.stringify({mode: turn.mode, description: turn.description, grok_review: turn.useGrok}),
@@ -643,10 +765,11 @@
       turn.results = data.results;
       for (const result of turn.results) {
         result.choices = (await window.violetModels).classes;
-        if (["purchases","plus"].includes(turn.mode) && turn.confirmLow && !result.clarification &&
+        if (["purchases","plus"].includes(turn.mode) && !result.clarification &&
             result.category && Number.isFinite(result.score) && result.score < 0.75) {
           const options = Object.fromEntries(result.choices.map(label => [label, label]));
-          result.clarification = {question: "Did you mean " + result.category + "? Choose the purchase category.", options};
+          result.clarification = {kind: "low_confidence", question: "Did you mean " + result.category +
+            "? Choose a category to save your answer in Feedback review.", options};
         }
       }
       turn.message = data.message;
@@ -666,8 +789,15 @@
     const field = get("description");
     const description = field.value.trim();
     if (!description || current.busy || recognition) return;
-    const turn = {description, useGrok: effectiveMode() !== "plus" && get("grok-review").checked, confirmLow: get("confirm-low-score").checked,
+    const turn = {description, useGrok: effectiveMode() !== "plus" && get("grok-review").checked,
       mode: effectiveMode(), expanded: new Set()};
+    if (current.learning) {
+      turn.learningKind = get("learning-type").value;
+      turn.noteId = Array.from(crypto.getRandomValues(new Uint8Array(16)),
+        n => n.toString(16).padStart(2, "0")).join("");
+      current.learning = false;
+      renderControls();
+    }
 
     current.turns.push(turn);
     if (!current.title) current.title = description;
@@ -687,6 +817,7 @@
     downloadUrl = null;
     const link = get("csv-download");
     link.hidden = true;
+    link.onclick = null;
     link.removeAttribute("href");
   }
 
@@ -763,6 +894,12 @@
       const link = get("csv-download");
       link.href = downloadUrl;
       link.download = `${csvFile.name.replace(/\.csv$/i, "")}-classified.csv`;
+      if (window.VioletAndroid) {
+        link.onclick = event => {
+          event.preventDefault();
+          window.VioletAndroid.saveCsv(link.download, data.csv);
+        };
+      }
       link.hidden = false;
       status("csv-status", `${data.row_count} rows classified. Your CSV is ready to download.`);
     } catch (error) {
@@ -797,6 +934,30 @@
   });
   for (const button of all("[data-view]")) button.addEventListener("click", () => showView(button.dataset.view));
   get("composer").addEventListener("submit", submit);
+  get("review-refresh").addEventListener("click", () => loadReview());
+  async function compareApproved() {
+    const button = get("train-approved");
+    button.disabled = true;
+    status("comparison-status", "Training and testing a private candidate…");
+    try {
+      const r = await request("/api/learning-comparison", {method: "POST",
+        headers: {"Content-Type": "application/json", ...profileHeaders(true)}, body: "{}"});
+      const score = n => n + "/" + r.tested + " (" + (100*n/r.tested).toFixed(2) + "%)";
+      status("comparison-status", r.trained ? "Trained on " + r.used + " distinct items from " + r.approved +
+        " approved answers. Synthetic benchmark accuracy: current " + score(r.baseline) +
+        ", candidate " + score(r.candidate) + "." : r.message);
+    } catch (error) { status("comparison-status", error.message, true); }
+    finally { button.disabled = false; }
+  }
+  get("train-approved").addEventListener("click", compareApproved);
+  get("review-filter").addEventListener("change", drawReview);
+  get("learning-toggle").addEventListener("change", () => {
+    current.learning = get("learning-toggle").checked;
+    renderControls();
+  });
+  get("learning-type").addEventListener("change", () => {
+    current.learningKind = get("learning-type").value;
+  });
   get("description").addEventListener("input", syncComposer);
   get("description").addEventListener("keydown", event => {
     if (event.key === "Enter" && !event.shiftKey && !event.isComposing && event.keyCode !== 229) {
@@ -834,6 +995,7 @@
   updateBatchControls();
   clearDownload();
   newChat();
+  if (openReview) showView("review");
   window.violetModels = request("/api/models");
   window.violetModels.then(metadata => {
     const selector = get("language");

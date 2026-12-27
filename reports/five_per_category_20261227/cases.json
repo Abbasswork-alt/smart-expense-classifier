@@ -1,0 +1,212 @@
+[
+  {
+    "id": "bills_1",
+    "category": "Bills",
+    "language": "english",
+    "text": "I paid 38 USD for my home electricity bill."
+  },
+  {
+    "id": "bills_2",
+    "category": "Bills",
+    "language": "english",
+    "text": "I paid 22 USD for the monthly internet connection."
+  },
+  {
+    "id": "bills_3",
+    "category": "Bills",
+    "language": "arabic",
+    "text": "دفعت ١٨ دولار فاتورة المي للبيت"
+  },
+  {
+    "id": "bills_4",
+    "category": "Bills",
+    "language": "arabic",
+    "text": "دفعت ٢٧ دولار اشتراك المولد"
+  },
+  {
+    "id": "bills_5",
+    "category": "Bills",
+    "language": "mixed",
+    "text": "دفعت 14 USD for my mobile data bundle"
+  },
+  {
+    "id": "entertainment_1",
+    "category": "Entertainment",
+    "language": "english",
+    "text": "I paid 17 USD for admission to a comedy show."
+  },
+  {
+    "id": "entertainment_2",
+    "category": "Entertainment",
+    "language": "english",
+    "text": "I spent 9 USD renting a movie online."
+  },
+  {
+    "id": "entertainment_3",
+    "category": "Entertainment",
+    "language": "arabic",
+    "text": "دفعت ١٢ دولار تذكرة سينما"
+  },
+  {
+    "id": "entertainment_4",
+    "category": "Entertainment",
+    "language": "arabic",
+    "text": "دفعت ٢٠ دولار لنلعب بولينغ"
+  },
+  {
+    "id": "entertainment_5",
+    "category": "Entertainment",
+    "language": "mixed",
+    "text": "دفعت 16 USD for concert admission"
+  },
+  {
+    "id": "food_1",
+    "category": "Food",
+    "language": "english",
+    "text": "I bought a lentil soup for 6 USD."
+  },
+  {
+    "id": "food_2",
+    "category": "Food",
+    "language": "english",
+    "text": "I paid 11 USD for apples and bananas."
+  },
+  {
+    "id": "food_3",
+    "category": "Food",
+    "language": "arabic",
+    "text": "اشتريت منقوشة زعتر بخمسة دولار"
+  },
+  {
+    "id": "food_4",
+    "category": "Food",
+    "language": "arabic",
+    "text": "دفعت ٨ دولار سندويشة شاورما"
+  },
+  {
+    "id": "food_5",
+    "category": "Food",
+    "language": "mixed",
+    "text": "اشتريت a chicken sandwich for 7 USD"
+  },
+  {
+    "id": "health_1",
+    "category": "Health",
+    "language": "english",
+    "text": "I paid 45 USD for a dental checkup."
+  },
+  {
+    "id": "health_2",
+    "category": "Health",
+    "language": "english",
+    "text": "I bought prescription eye drops for 13 USD."
+  },
+  {
+    "id": "health_3",
+    "category": "Health",
+    "language": "arabic",
+    "text": "دفعت ٣٠ دولار فحص دم بالمختبر"
+  },
+  {
+    "id": "health_4",
+    "category": "Health",
+    "language": "arabic",
+    "text": "اشتريت دواء للسعال بعشرة دولار"
+  },
+  {
+    "id": "health_5",
+    "category": "Health",
+    "language": "mixed",
+    "text": "دفعت 25 USD for physiotherapy"
+  },
+  {
+    "id": "other_1",
+    "category": "Other",
+    "language": "english",
+    "text": "I paid 8 USD to have a spare key cut."
+  },
+  {
+    "id": "other_2",
+    "category": "Other",
+    "language": "english",
+    "text": "I paid 19 USD for dry cleaning my coat."
+  },
+  {
+    "id": "other_3",
+    "category": "Other",
+    "language": "arabic",
+    "text": "دفعت ١٥ دولار لتقصير البنطلون عند الخياط"
+  },
+  {
+    "id": "other_4",
+    "category": "Other",
+    "language": "arabic",
+    "text": "دفعت ٢٤ دولار رسوم تحويل بالبنك"
+  },
+  {
+    "id": "other_5",
+    "category": "Other",
+    "language": "mixed",
+    "text": "دفعت 35 USD for school tuition"
+  },
+  {
+    "id": "shopping_1",
+    "category": "Shopping",
+    "language": "english",
+    "text": "I bought a winter jacket for 48 USD."
+  },
+  {
+    "id": "shopping_2",
+    "category": "Shopping",
+    "language": "english",
+    "text": "I bought a frying pan for 21 USD."
+  },
+  {
+    "id": "shopping_3",
+    "category": "Shopping",
+    "language": "arabic",
+    "text": "اشتريت حذاء رياضة بأربعين دولار"
+  },
+  {
+    "id": "shopping_4",
+    "category": "Shopping",
+    "language": "arabic",
+    "text": "اشتريت مكنسة كهربائية بستين دولار"
+  },
+  {
+    "id": "shopping_5",
+    "category": "Shopping",
+    "language": "mixed",
+    "text": "اشتريت a phone charger for 12 USD"
+  },
+  {
+    "id": "transport_1",
+    "category": "Transport",
+    "language": "english",
+    "text": "I paid 7 USD for a taxi ride to work."
+  },
+  {
+    "id": "transport_2",
+    "category": "Transport",
+    "language": "english",
+    "text": "I spent 32 USD filling my car with petrol."
+  },
+  {
+    "id": "transport_3",
+    "category": "Transport",
+    "language": "arabic",
+    "text": "دفعت ٣ دولار اجرة الباص"
+  },
+  {
+    "id": "transport_4",
+    "category": "Transport",
+    "language": "arabic",
+    "text": "دفعت ٦ دولار رسم موقف السيارة"
+  },
+  {
+    "id": "transport_5",
+    "category": "Transport",
+    "language": "mixed",
+    "text": "دفعت 10 USD for a train ticket"
+  }
+]

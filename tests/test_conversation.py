@@ -47,6 +47,21 @@ class ConversationTests(unittest.TestCase):
                 self.assertTrue(p.start <= p.price.start < p.price.end <= p.end)
         return rows
 
+    def test_mixed_priced_and_unpriced_purchase_clauses(self):
+        text = ("I ordered pizza yesterday for 5 dollars. I got a cup of coffee before work. "
+                "And I went shopping for books that cost me around 30 dollars")
+        rows = self.check_amounts(text, [(5, "USD"), None, (30, "USD")])
+        self.assertEqual([row.description for row in rows], text.replace(". And ", ". ").split(". "))
+        self.assertEqual(rows[-1].model_text, "books")
+        for separator, action in [(". And we ", "ordered"), (" and ", "shopped for"),
+                                  (", and I ", "went shopping for")]:
+            with self.subTest(separator=separator, action=action):
+                rows = self.check_amounts("I bought tea" + separator + action + " gloves for $12",
+                                          [None, (12, "USD")])
+                self.assertEqual([row.model_text for row in rows], ["tea", "gloves"])
+        self.check_amounts("I bought tea. And I paid $3 by card", [(3, "USD")])
+        self.check_amounts("I went shopping for bread and milk for $4", [(4, "USD")])
+
     def test_waw_and_unstated_currency(self):
         rows = self.check_amounts("دفعت عشرة عالبنزين وخمسة عالقهوة وعشرين عالنت",
                                   [(10, None), (5, None), (20, None)])

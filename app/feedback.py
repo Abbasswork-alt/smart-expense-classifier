@@ -34,6 +34,101 @@ def database():
     return sqlite3.connect(path, timeout=3)
 
 
+def learning_schema(db):
+    db.execute("""CREATE TABLE IF NOT EXISTS learning_notes (
+        owner TEXT NOT NULL, id TEXT NOT NULL, kind TEXT NOT NULL, text TEXT NOT NULL,
+        created TEXT DEFAULT CURRENT_TIMESTAMP, PRIMARY KEY(owner, id))""")
+    db.execute("""CREATE TABLE IF NOT EXISTS learning_decisions (
+        owner TEXT NOT NULL, id TEXT NOT NULL, status TEXT NOT NULL
+        CHECK(status IN ('approved','rejected')), PRIMARY KEY(owner, id))""")
+    db.execute("""CREATE VIEW IF NOT EXISTS approved_learning_notes AS
+        SELECT n.* FROM learning_notes n JOIN learning_decisions d USING(owner,id)
+        WHERE d.status='approved'""")
+    db.execute("""CREATE TABLE IF NOT EXISTS clarification_labels (
+        owner TEXT NOT NULL, id TEXT NOT NULL, item TEXT NOT NULL, model_text TEXT NOT NULL,
+        mode TEXT NOT NULL, predicted TEXT NOT NULL, confidence REAL NOT NULL, corrected TEXT NOT NULL,
+        PRIMARY KEY(owner,id))""")
+
+
+def save_clarification(owner, body):
+    note_id, text, item, model_text, mode, predicted, score, corrected = (
+        body.get(k) for k in ("id", "text", "item", "model_text", "mode", "predicted", "confidence", "corrected"))
+    if (not isinstance(note_id, str) or not re.fullmatch("[0-9a-f]{32}", note_id)
+            or not all(isinstance(s, str) and 0 < len(s.strip()) <= 4000
+                       and not re.search(r"[\ud800-\udfff]", s) for s in (text, item, model_text))
+            or mode not in ("purchases", "plus") or predicted not in CATEGORIES or corrected not in CATEGORIES
+            or type(score) not in (float, int) or not 0 <= score < .75):
+        raise ValueError("A category answer requires a valid prediction below 75% confidence.")
+    with closing(database()) as db, db:
+        learning_schema(db)
+        db.execute("BEGIN IMMEDIATE")
+        previous = db.execute("""SELECT n.text,c.item,c.model_text,c.mode,c.predicted,c.confidence,c.corrected
+            FROM learning_notes n LEFT JOIN clarification_labels c USING(owner,id)
+            WHERE n.owner=? AND n.id=?""", (owner, note_id)).fetchone()
+        if previous is None:
+            db.execute("INSERT INTO learning_notes(owner,id,kind,text) VALUES(?,?,'correction',?)",
+                       (owner, note_id, text))
+            db.execute("INSERT INTO clarification_labels VALUES(?,?,?,?,?,?,?,?)",
+                       (owner, note_id, item, model_text, mode, predicted, score, corrected))
+        elif previous[:-1] != (text, item, model_text, mode, predicted, score):
+            raise ValueError("This answer belongs to a different prediction.")
+        elif corrected != previous[-1]:
+            db.execute("UPDATE clarification_labels SET corrected=? WHERE owner=? AND id=?", (corrected, owner, note_id))
+            db.execute("DELETE FROM learning_decisions WHERE owner=? AND id=?", (owner, note_id))
+    return {"saved": True}
+
+
+def review_learning_notes(owner, decision=None):
+    with closing(database()) as db, db:
+        learning_schema(db)
+        if decision is not None:
+            note_id, status = decision.get("id"), decision.get("status")
+            if not isinstance(note_id, str) or status not in ("approved", "rejected", "pending"):
+                raise ValueError("Choose a valid feedback decision.")
+            db.execute("BEGIN IMMEDIATE")
+            if not db.execute("SELECT 1 FROM learning_notes WHERE owner=? AND id=?",
+                              (owner, note_id)).fetchone():
+                raise ValueError("This feedback entry is unavailable.")
+            answer = db.execute("SELECT corrected FROM clarification_labels WHERE owner=? AND id=?",
+                                (owner, note_id)).fetchone()
+            if answer and answer[0] != decision.get("corrected"):
+                raise ValueError("The category answer changed. Refresh the queue before reviewing it.")
+            if status == "pending":
+                db.execute("DELETE FROM learning_decisions WHERE owner=? AND id=?", (owner, note_id))
+            else:
+                db.execute("""INSERT INTO learning_decisions VALUES(?,?,?)
+                    ON CONFLICT(owner,id) DO UPDATE SET status=excluded.status""", (owner, note_id, status))
+        db.row_factory = sqlite3.Row
+        rows = db.execute("""SELECT n.id,n.kind,n.text,n.created,COALESCE(d.status,'pending') AS status,
+            c.item,c.mode,c.predicted,c.confidence,c.corrected
+            FROM learning_notes n LEFT JOIN learning_decisions d USING(owner,id)
+            LEFT JOIN clarification_labels c USING(owner,id)
+            WHERE n.owner=? ORDER BY n.created DESC,n.rowid DESC""", (owner,))
+        return {"notes": [dict(row) for row in rows]}
+
+
+def save_learning_note(owner, body):
+    note_id = body.get("id")
+    kind = body.get("kind")
+    text = body.get("text")
+    if (body.get("consent") is not True or not isinstance(note_id, str)
+            or not re.fullmatch("[a-f0-9]{32}", note_id)
+            or kind not in ("correction", "recommendation", "note")
+            or not isinstance(text, str) or not 1 <= len(text.strip()) <= 1000
+            or re.search(r"[\ud800-\udfff]", text)):
+        raise ValueError("Choose a feedback type and enter up to 1,000 characters.")
+    text = text.strip()
+    with closing(database()) as db, db:
+        learning_schema(db)
+        db.execute("""INSERT INTO learning_notes(owner, id, kind, text) VALUES(?,?,?,?)
+            ON CONFLICT(owner, id) DO NOTHING""", (owner, note_id, kind, text))
+        existing = db.execute("SELECT kind,text FROM learning_notes WHERE owner=? AND id=?",
+                              (owner, note_id)).fetchone()
+        if existing != (kind, text):
+            raise ValueError("This submission ID already belongs to another note.")
+    return {"saved": True}
+
+
 def records(owner, action="GET", body=None):
     with closing(database()) as db, db:
         db.execute("""CREATE TABLE IF NOT EXISTS feedback (

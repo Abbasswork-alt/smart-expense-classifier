@@ -5,8 +5,8 @@
   <meta name="theme-color" content="#251e33">
   <title>Violet v3 · Expense studio</title>
   <link rel="icon" href="/static/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/static/workspace.css?v=feedback1">
-  <script src="/static/shell.js" defer></script><script src="/static/recorder.js?v=2" defer></script><script src="/static/workspace.js?v=feedback1" defer></script>
+  <link rel="stylesheet" href="/static/workspace.css?v=totals1">
+  <script src="/static/shell.js" defer></script><script src="/static/recorder.js?v=3" defer></script><script src="/static/workspace.js?v=totals1" defer></script>
 </head>
 <body data-local-languages="">
 <dialog id="feedback-dialog" aria-labelledby="feedback-title">
@@ -25,6 +25,7 @@
     <button type="button" data-view="chat" aria-current="page"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14a2 2 0 012 2v10a2 2 0 01-2 2H9l-5 3v-3a2 2 0 01-2-2V7a3 3 0 013-3z M7 9h10M7 13h6"/></svg>Expense chat</button>
     <button type="button" data-view="batch"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h16v18H4z M4 9h16M4 15h16M10 9v12"/></svg>Batch CSV</button>
     <button type="button" data-view="sum"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6V4H6l7 8-7 8h12v-2"/></svg>Sum expenses</button>
+    <button type="button" data-view="review"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h12v16H5V4h2m1 8 3 3 5-6"/></svg>Feedback review</button>
   </nav>
   <div class="rail-rule"></div>
   <button type="button" id="manage-feedback" class="retry">Saved corrections</button>
@@ -71,9 +72,8 @@
           <label data-standby-control><input data-standby-input type="checkbox" id="enable-standby"> Enable standby models for this session</label>
         </fieldset>
         <form id="composer" class="composer">
-          <label for="description">Expense description</label>
+          <label id="draft-label" for="description">Expense description</label>
           <label><input type="checkbox" id="grok-review" checked> Use Groq assistance (sends purchase text to Groq)</label>
-          <label><input type="checkbox" id="confirm-low-score"> Ask me when a Purchase Ensemble score is below 75%</label>
           <textarea id="description" dir="auto" rows="2" maxlength="1000" placeholder="What did you buy or pay for?" required></textarea>
           <div class="composer-bottom"><div id="language-wrap" hidden class="language-wrap"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z M3 12h18M12 3c-5 5-5 13 0 18 5-5 5-13 0-18z"/></svg><label for="language" class="sr-only">Single model</label><select id="language"><option value="unified">Unified · multilingual</option><option value="english">English specialist</option><option value="arabic">Arabic specialist</option><option value="mixed">Mixed specialist</option></select></div>
           <div class="voice-controls">
@@ -85,7 +85,14 @@
               <svg width="19" height="19" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3"/></svg>
             </button>
           </div>
-          <button id="send" type="submit" class="action">Analyze <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4l18 8-18 8 3-8z M6 12h14"/></svg></button></div>
+          <button id="send" type="submit" class="action"><span id="send-label">Analyze</span> <svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4l18 8-18 8 3-8z M6 12h14"/></svg></button></div>
+          <div class="learning-option">
+            <label for="learning-toggle"><input id="learning-toggle" type="checkbox" aria-describedby="learning-hint"><span>Share this message as learning feedback</span></label>
+            <small id="learning-hint">Save this message locally for training review.</small>
+            <label id="learning-type-wrap" hidden>Feedback type
+              <select id="learning-type"><option value="correction">Correction</option><option value="recommendation">Recommendation</option><option value="note">Note</option></select>
+            </label>
+          </div>
         </form>
         <div id="voice-status" role="status"></div>
         <p id="status" role="status"></p>
@@ -99,8 +106,20 @@
         </div>
       </div>
     </section>
+    <section id="review-view" aria-labelledby="review-heading" hidden>
+      <div class="batch-intro"><h1 id="review-heading">Feedback <em>review</em></h1>
+        <p>Review feedback submitted from this browser. Approve the entries you want to use for future training.</p></div>
+      <div class="review-toolbar"><label for="review-filter">Show</label>
+        <select id="review-filter"><option value="pending">Pending</option><option value="approved">Approved</option><option value="rejected">Rejected</option><option value="all">All feedback</option></select>
+        <button id="review-refresh" class="retry" type="button">Refresh</button></div>
+      <p id="review-status" role="status"></p><div id="review-entries"></div>
+      <div class="review-entry"><h2>Test approved corrections</h2>
+        <p>Train a private Purchase Ensemble candidate using your approved category answers and compare it with the current classifier on English and Arabic benchmark purchases.</p>
+        <button id="train-approved" type="button" class="action">Retrain and compare</button>
+        <p id="comparison-status" role="status"></p></div>
+    </section>
     <section id="sum-view" aria-labelledby="sum-heading" hidden>
-      <div class="batch-intro"><h1 id="sum-heading">Expense totals</h1><p>Purchase ensemble results from this chat, grouped by currency.</p></div>
+      <div class="batch-intro"><h1 id="sum-heading">Expense totals</h1><p>Select a currency total to see this chat’s spending by category.</p></div>
       <div id="expense-totals" aria-live="polite"></div>
     </section>
     <section id="batch-view" aria-labelledby="batch-heading" hidden>

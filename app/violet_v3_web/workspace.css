@@ -28,7 +28,11 @@ button:focus-visible, a:focus-visible, select:focus-visible, summary:focus-visib
 .nav-list { display: grid; gap: 4px; }
 #expense-totals { display:grid; gap:16px; }
 #expense-totals td:last-child, #expense-totals th:last-child { text-align:right; font-variant-numeric:tabular-nums; }
-#expense-totals tfoot { background:var(--lavender); font-weight:700; }
+#expense-totals .batch-card { padding:0; }
+#expense-totals summary { padding:15px 18px; font-weight:650; border-radius:inherit; }
+#expense-totals summary:hover { background:var(--lavender); }
+.expense-total-amount { float:right; font-variant-numeric:tabular-nums; }
+#expense-totals table { width:calc(100% - 24px); margin:0 12px 12px; }
 .nav-list button, .history-item { border: 0; border-radius: 8px; background: transparent; color: #d4cddd; padding: 10px 12px; display: flex; align-items: center; gap: 11px; text-align: left; font-size: .91rem; }
 .nav-list button[aria-current]:not([aria-current="false"]), .history-item[aria-current="true"] { background: #44374f; color: white; }
 .nav-list button[aria-current]:not([aria-current="false"]) .icon { color: #dbc2ff; }
@@ -141,3 +145,19 @@ body.drawer-open { overflow: hidden; }
 #manage-feedback { align-self:flex-start; margin:8px 0; }
 #thread td select { display:block; margin:6px 0; max-width:100%; font:inherit; font-size:12px; color:#55397a; background:#faf7ff; border:1px solid #dcd1ea; border-radius:6px; padding:5px; }
 #thread td .retry { white-space:normal; }
+.learning-option { margin-top: 12px; padding: 10px 12px; border-radius: 9px; background: #f6f2fa; color: #483555; }
+.learning-option label { display: flex; align-items: center; gap: 8px; font-size: .85rem; font-weight: 650; cursor: pointer; }
+.learning-option input { width: 17px; height: 17px; accent-color: #734b96; margin: 0; }
+.learning-option small { display: block; margin: 4px 0 0 25px; color: #63556d; }
+.learning-option label[hidden] { display: none; }
+#learning-type-wrap { margin-top: 9px; flex-wrap: wrap; }
+.review-toolbar, .review-meta, .review-actions { display: flex; align-items: center; gap: .7rem; flex-wrap: wrap; }
+.review-toolbar label, .review-meta strong { font-weight: 650; }
+.review-toolbar select { border: 1px solid #cfc4db; border-radius: .5rem; padding: .45rem .65rem; background: white; }
+#review-entries { display: grid; gap: .8rem; }
+.review-entry, .review-empty { background: white; border: 1px solid #dbd4e2; border-radius: 12px; padding: 1rem 1.2rem; }
+.review-meta { color: #665571; font-size: .88rem; }
+.review-meta strong { text-transform: capitalize; color: #483555; }
+.review-meta small { margin-inline-start: auto; }
+.review-entry p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.review-actions .action { margin: 0; }

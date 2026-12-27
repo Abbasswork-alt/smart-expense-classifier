@@ -10,6 +10,10 @@ __pycache__/
 
 # Local secrets
 .env
+/private/*.sqlite3*
+/private/learning_candidates/
+/retraining_queue.csv
+/retraining_queue.csv.lock
 
 # Editor settings
 .vscode/
@@ -33,3 +37,4 @@ tmp/
 output/
 
 .tools/
+models/speech/whisper-small/
