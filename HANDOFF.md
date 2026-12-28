@@ -2,6 +2,10 @@
 
 ## Work log
 
+- **28 December 2026** — Saved the review site and cost calculator in `reports/deployment_review/` with its two measurement reports and replay scripts. Added a link and local serving instructions to `README.md`. Verified the local report links and four budget presets. The report runs in a browser without the Studio backend. Hosting it publicly remains a separate step.
+
+- **28 December 2026** — Added an engineering review and interactive budget in `reports/deployment_review/index.html`, served locally on 127.0.0.1:8550. From the repo root ran `..\.venv\Scripts\python.exe -X utf8 -m reports.deployment_review.measure --wav tmp/voice-check-20261228/short.wav` and `..\.venv\Scripts\python.exe -X utf8 -m reports.deployment_review.check_review`. Saved results in `measurements.json` and `clarifications.json`. Current PE without Groq or personalization reached 479/560 v4 (4 corrections vs original, no regressions), macro-F1 0.8548 and 115/124 exact notes. The 0.75 threshold flags 123 notes including 56 errors. Text median 12.6 ms, warm mixed speech median 14.7 s on one 5.26 s synthetic clip, local peak process working set 881 MiB with speech. The live 8544 speech route took about 15 s. Checked four budget presets, store totals and mobile layout. Example monthly budgets for 30,000 notes with 20% voice are $48.15 with a proposed hosted speech API and $78.55 for self-hosted CPU speech. Next decisions are whether to persist expenses across devices and whether to trial external speech on consented recordings. No public deployment, retraining or production changes.
+
 - 2026-12-27 — Prepared the current Studio, feedback, dictation, Android and evaluation changes for delivery to `origin/main`. Checked the configured remote, Git LFS tracking and the expense breakdown in the web workspace.
 
 - 2026-12-27 — Checked Git status for push instructions. Local `main` was one commit ahead of its tracking ref with additional unstaged changes. Provided commands for pushing the existing commit and selectively staging the expense breakdown. No commit or push performed.

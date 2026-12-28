@@ -1,5 +1,13 @@
 # Smart Expense Classifier
 
+## Engineering review and deployment budget
+
+Open [Violet’s review and cost calculator](reports/deployment_review/index.html) in a browser from a local checkout. The page works offline and includes model benchmarks, launch recommendations and adjustable hosting estimates. Keep the two JSON files beside it to access the measurement details.
+
+To serve the report locally from the repository root, run `python -m http.server 8550 --bind 127.0.0.1 --directory reports/deployment_review` and visit [the cost calculator](http://127.0.0.1:8550/#cost).
+
+## Project overview
+
 Violet chat can collect opt-in corrections, recommendations, and notes. See [Feedback and reinforcement learning setup](docs/feedback-learning.md) for the review queue and offline accept-or-ask experiment.
 
 

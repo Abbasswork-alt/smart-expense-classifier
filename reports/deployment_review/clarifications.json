@@ -1,0 +1,25 @@
+{
+  "cutoff": 0.75,
+  "review": {
+    "ask": {
+      "n": 123,
+      "wrong": 56,
+      "correct": 67
+    },
+    "no_score": {},
+    "above_or_equal": {
+      "n": 437,
+      "correct": 412,
+      "wrong": 25
+    }
+  },
+  "vs_original_475": {
+    "corrected": [
+      "152-en",
+      "179-en",
+      "212-en",
+      "221-en"
+    ],
+    "regressed": []
+  }
+}

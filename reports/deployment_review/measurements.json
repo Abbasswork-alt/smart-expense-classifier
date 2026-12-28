@@ -1,0 +1,138 @@
+{
+  "os": "Windows",
+  "python": "3.13.7",
+  "logical_cpus": 20,
+  "ram_gib": 15.7,
+  "rss_mib": {
+    "before_inference": 170.5,
+    "before_inference_peak": 206.6,
+    "after_text": 228.2,
+    "after_text_peak": 233.7,
+    "after_speech": 594.0,
+    "after_speech_peak": 880.8
+  },
+  "pe_bytes": 39282638,
+  "sha256": {
+    "models/retrain_v2/purchases.joblib": "b4965f57ae7244fe177ccdab482e2e579ff62bbe7adf1cc261898089a8a170e8",
+    "data/benchmark/purchase_unseen_v4.txt": "1261cc6ea5705c04801cf117e3a61be0baf93eaf3b476dfef5dbe15765f72082",
+    "data/benchmark/phase1_fresh.txt": "83d9a0c31764b2c247ec60750079708f42e8419cf6a47edec60b628778516a5c",
+    "data/benchmark/phase1_followup.txt": "20a67a6338e05a5b2f4559c6c6832e7c14831dd5a92dc8a2c235bdf7ab075408",
+    "data/purchase_aliases.json": "06840b1275998297fe7c59c13acd0acceac3c5f6b3a82b7ce54d511223ee1b99",
+    "src/conversation.py": "ac124b71b7eb8e424a947fd7e49ca46e057999fdb6059844edaaabf97cfed7f8",
+    "src/violet_v3_models.py": "312167eedbac46253c9a07da950cfea9c79a1084e7339422e481702f53638f68"
+  },
+  "first_request_ms": 1152.7,
+  "v4": {
+    "all": {
+      "correct": 479,
+      "total": 560,
+      "macro_f1": 0.8548
+    },
+    "en": {
+      "correct": 238,
+      "total": 280,
+      "macro_f1": 0.849
+    },
+    "Entertainment": {
+      "correct": 64,
+      "total": 80
+    },
+    "ar": {
+      "correct": 241,
+      "total": 280,
+      "macro_f1": 0.8612
+    },
+    "Health": {
+      "correct": 74,
+      "total": 80
+    },
+    "Food": {
+      "correct": 68,
+      "total": 80
+    },
+    "Shopping": {
+      "correct": 62,
+      "total": 80
+    },
+    "Transport": {
+      "correct": 68,
+      "total": 80
+    },
+    "Bills": {
+      "correct": 76,
+      "total": 80
+    },
+    "Other": {
+      "correct": 67,
+      "total": 80
+    }
+  },
+  "confusions": {
+    "Food -> Shopping": 7,
+    "Shopping -> Food": 7,
+    "Entertainment -> Other": 6,
+    "Entertainment -> Transport": 6,
+    "Health -> Shopping": 4,
+    "Transport -> Health": 4,
+    "Other -> Shopping": 4,
+    "Entertainment -> Food": 3,
+    "Shopping -> Other": 3,
+    "Shopping -> Entertainment": 3,
+    "Transport -> Entertainment": 3,
+    "Transport -> Other": 3,
+    "Other -> Transport": 3,
+    "Other -> Bills": 3,
+    "Health -> Food": 2,
+    "Food -> Entertainment": 2,
+    "Food -> Health": 2,
+    "Shopping -> Health": 2,
+    "Shopping -> Bills": 2,
+    "Transport -> Bills": 2,
+    "Bills -> Entertainment": 2,
+    "Entertainment -> Shopping": 1,
+    "Food -> Transport": 1,
+    "Shopping -> Transport": 1,
+    "Bills -> Other": 1,
+    "Bills -> Shopping": 1,
+    "Other -> Health": 1,
+    "Other -> Entertainment": 1,
+    "Other -> Food": 1
+  },
+  "warm_request_ms": {
+    "p50": 12.6,
+    "p95": 15.05,
+    "p99": 16.32
+  },
+  "exact_notes": {
+    "all": {
+      "correct": 115,
+      "total": 124
+    },
+    "negative": {
+      "correct": 40,
+      "total": 40
+    },
+    "single": {
+      "correct": 45,
+      "total": 50
+    },
+    "multi": {
+      "correct": 11,
+      "total": 13
+    },
+    "receipt": {
+      "correct": 19,
+      "total": 21
+    }
+  },
+  "mixed_speech": {
+    "model_bytes": 486212372,
+    "clip_seconds": 5.2575,
+    "first_seconds": 12.343,
+    "warm_seconds": [
+      16.724,
+      14.085,
+      14.708
+    ]
+  }
+}

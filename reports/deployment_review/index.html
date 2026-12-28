@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Violet · Engineering review & launch costs</title>
+<style>
+:root{--ink:#201e33;--sub:#595969;--line:#dfdfea;--v:#5b3ec6;--pale:#f1ecff;--mint:#0b7561;--bg:#faf9fd;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--v);text-underline-offset:.19em}
+a:hover{color:#31118e}
+.wrap{width:min(1112px,92%);margin:auto}
+nav,nav div,.brand,.row,.totalrow{display:flex;align-items:center;justify-content:space-between;gap:16px}
+nav{padding:21px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:22px;font-weight:750;letter-spacing:-.8px;gap:8px}
+nav a,button{font-size:14px;font-weight:600;text-decoration:none;color:var(--ink)}
+button,input,select{font:inherit;border:1px solid #cfccde;background:var(--white);color:var(--ink);border-radius:10px;padding:9px 12px;min-width:0;max-width:100%}
+button{cursor:pointer;font-size:14px;font-weight:600}
+button:hover{border-color:var(--v);color:var(--v)}
+button[aria-pressed=true]{background:var(--v);color:white;border-color:var(--v)}
+:focus-visible{outline:3px solid #927afa;outline-offset:3px}
+header{padding:56px 0 15px}
+.kicker{font-size:12px;color:var(--v);font-weight:750;letter-spacing:.105em;text-transform:uppercase}
+h1,h2,h3,p{margin:0 0 12px}
+h1,h2,h3{line-height:1.13;letter-spacing:-.045em}
+h1{font-size:clamp(38px,5vw,66px);max-width:940px;margin:12px 0 22px}
+h2{font-size:clamp(28px,3.6vw,39px);margin:6px 0 18px}
+h3{font-size:22px;letter-spacing:-.025em;margin:0 0 14px}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--sub);max-width:860px}
+section{padding:35px 0 20px;scroll-margin-top:18px}
+.grid,.metrics,.pair,.inputs{display:grid;gap:16px}
+.grid{grid-template-columns:1fr 1fr}
+.metrics{grid-template-columns:repeat(3,1fr);margin-top:26px}
+.card,.metric,.note{border-radius:20px;border:1px solid var(--line);padding:24px;background:white;min-width:0}
+.metric{padding:20px 22px}
+.metric b{display:block;font-size:clamp(28px,3.8vw,40px);letter-spacing:-.05em;line-height:1.12;margin:7px 0}
+.metric:first-child{color:#fff;background:#432897;border-color:#432897}
+.metric:first-child small{color:#ede9ff}
+small,.minor,.sources,footer{font-size:14px;color:var(--sub)}
+p:last-child{margin-bottom:0}
+p,li{max-width:78ch}
+ul,ol{padding-inline-start:21px;margin:0}
+li+li{margin-top:10px}
+.note{font-size:15px;background:var(--pale);border-color:#e2dafb;margin-top:16px;padding:18px 22px}
+.bar{display:grid;grid-template-columns:108px 1fr 52px;align-items:center;gap:9px;margin:12px 0;font-size:14px}
+.bar span{background:#ece9f3;overflow:hidden;border-radius:10px;height:10px}
+.bar i{background:#7654df;border-radius:10px;display:block;height:100%}
+.bar.weak i{background:#c57315}
+.bar b{text-align:right;white-space:nowrap}
+code{font: .9em/1.4 Consolas,monospace;overflow-wrap:anywhere}
+table{width:100%;font-size:15px;border-collapse:collapse;text-align:left}
+td,th{padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child,th{font-weight:650}
+td:last-child,th:last-child{text-align:right}
+tr:last-child td{border-bottom:0}
+th{color:var(--sub);font-size:13px}
+.scroll{overflow:auto;margin:0 -6px 10px}
+#timeline{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 36px}
+#timeline b{display:block;font-size:17px;margin-bottom:5px}
+#timeline p{color:#474554;font-size:15px}
+.pillbar{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 12px}
+.pair{grid-template-columns:1.1fr 1fr;align-items:start}
+.inputs{grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;color:var(--sub);font-weight:600;font-size:14px;min-width:0}
+input,select{display:block;width:100%;margin-top:5px;font-size:16px;font-weight:500}
+.wide{grid-column:1/-1}
+#bill{background:#26203f;color:#fff;border-color:#26203f}
+#bill .minor,#bill small{color:#d6cdef}
+#bill .kicker{color:#c6b4ff}
+#monthly{font-weight:750;font-size:49px;letter-spacing:-.055em;line-height:1.25}
+.billitem,.totalrow{display:flex;justify-content:space-between;gap:16px;padding:7px 0;font-size:15px}
+.billitem b,.totalrow b{white-space:nowrap}
+.totalrow{border-top:1px solid #514867;margin-top:12px;padding:16px 0 5px}
+.totalrow+.totalrow{border-top:0;margin:0;padding-top:5px}
+.totalrow b{font-size:20px;color:#d3c8ff}
+#detail{margin:16px 0 0}
+#split{display:flex;height:9px;overflow:hidden;border-radius:16px;margin:20px 0}
+#split i{display:block}
+.dot{display:inline-block;border-radius:50%;width:9px;height:9px;margin-right:8px}
+#stack{font-weight:600;color:var(--v);margin:12px 0 18px}
+#notice{font-size:14px;margin:14px 0 0;color:#7a4300;background:#fff4e1;border-radius:10px;padding:12px}
+#notice:empty{display:none}
+#cost .card+ .card{margin-top:0}
+details{border:1px solid var(--line);border-radius:14px;padding:15px 20px;background:white;margin-top:16px}
+summary{font-weight:650;cursor:pointer}
+details[open] summary{margin-bottom:13px}
+.sources a{display:inline}
+footer{padding:24px 0 48px;margin-top:20px;border-top:1px solid var(--line)}
+@media(max-width:805px){.grid,.pair{grid-template-columns:1fr}.metrics{gap:9px}.metric{padding:16px}.metric small{font-size:13px}nav div{gap:10px}header{padding-top:34px}#timeline{grid-template-columns:1fr}.card{padding:20px}}
+@media(max-width:610px){.metrics{grid-template-columns:1fr}.metric{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 12px}.metric small:last-child{grid-column:1/-1}nav a:not(:last-of-type),nav button{display:none}.metric b{margin:0}.inputs{gap:12px}.bar{grid-template-columns:99px 1fr 46px}.card{padding:16px}td,th{padding:9px 6px;font-size:13px}.inputs label{font-size:13px}section{padding:24px 0 10px}.pillbar button{flex:1 0 40%}.row{flex-wrap:wrap}#monthly{font-size:43px}}
+@media print{body{font-size:11pt;background:white}nav div:not(.brand),.pillbar,button{display:none}.wrap{width:100%}header,section{padding:12px 0}.card,.metric,table,details,.note,#timeline>div{break-inside:avoid}h2,h3{break-after:avoid}h1{font-size:32pt}h2{font-size:23pt}details>*{display:block!important}.pair,.grid{grid-template-columns:1fr 1fr}.card{padding:12px}.metric:first-child,#bill{background:white!important;color:#201e33!important}#bill *, .metric:first-child small{color:#201e33!important}.scroll{overflow:visible}.inputs{gap:6px}td,th{font-size:9pt}#cost{break-before:page}input,select{font-size:10pt}}
+.bar{grid-template-columns:108px minmax(0,1fr) max-content}
+@media(max-width:610px){.bar{grid-template-columns:99px minmax(0,1fr) max-content}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Report sections">
+<div class="brand"><svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><g fill="#7953ed"><rect id="petal" x="15.5" y="0" width="9" height="40" rx="4.5"/><use href="#petal" transform="rotate(45 20 20)"/><use href="#petal" transform="rotate(90 20 20)"/><use href="#petal" transform="rotate(135 20 20)"/></g><circle cx="20" cy="20" r="4.3" fill="white"/></svg>Violet</div>
+<div><a href="#model">Model</a><a href="#launch">Launch plan</a><a href="#cost">Cost calculator ↓</a><button type="button" onclick="window.print()">Print / PDF</button></div>
+</nav>
+<header>
+<div class="kicker">Engineering review · 28 December 2026</div>
+<h1>Launch text first. Test voice with Lebanese speakers.</h1>
+<p class="lead">Violet’s Purchase ensemble can run on a small CPU server shared by the website and mobile app. The main obstacles to a public launch are account and expense storage, slow mixed dictation and an Android build tied to the developer’s PC.</p>
+<div class="metrics">
+<div class="metric"><small>Public beta estimate</small><b>$48.15<span style="font-size:16px"> / mo</span></b><small>1,000 active users · hosted voice trial</small></div>
+<div class="metric"><small>Category accuracy</small><b>85.5%</b><small>479 of 560 · current local replay</small></div>
+<div class="metric"><small>Complete notes</small><b>92.7%</b><small>115 of 124 · includes 40 negatives</small></div>
+</div>
+</header>
+<section id="model">
+<div class="kicker">01 / Model quality</div><h2>What the classifier gets right</h2>
+<div class="grid">
+<article class="card">
+<h3>Correct categories out of 80</h3>
+<div class="bar">Bills<span><i style="width:95%"></i></span><b>76 / 80</b></div>
+<div class="bar">Health<span><i style="width:92.5%"></i></span><b>74 / 80</b></div>
+<div class="bar">Food<span><i style="width:85%"></i></span><b>68 / 80</b></div>
+<div class="bar">Transport<span><i style="width:85%"></i></span><b>68 / 80</b></div>
+<div class="bar">Other<span><i style="width:83.75%"></i></span><b>67 / 80</b></div>
+<div class="bar weak">Entertainment<span><i style="width:80%"></i></span><b>64 / 80</b></div>
+<div class="bar weak">Shopping<span><i style="width:77.5%"></i></span><b>62 / 80</b></div>
+<p class="minor">English 238/280 (85.0%) · Arabic 241/280 (86.1%). Macro-F1 across seven categories was 0.8548. The v4 test has no mixed-language group.</p>
+</article>
+<article class="card">
+<h3>Keep Purchase ensemble as the default</h3>
+<p>The parser splits purchases and attaches amounts and currencies. Three small models vote using word and character patterns. This design makes category and extraction errors easier to trace separately.</p>
+<p>With the same classifier file as the earlier 475/560 run, the current pipeline fixed four English examples and lost none. The gains include fabric softener after lunch and an airport bus payment.</p>
+<p><b>34 of the 81 remaining misses</b> came from Shopping and Entertainment. Food and Shopping were confused in both directions seven times each. Six entertainment notes went to Transport and six to Other.</p>
+</article>
+</div>
+<div class="note"><b>The 92.7% figure measures a different task.</b> Exact matches require the correct ordered categories, amounts and currencies. The set includes 40/40 no-purchase cases, 45/50 single purchases, 11/13 multi-purchase notes and 19/21 receipts. On the 84 positive notes alone, Violet got 75 right (89.3%). These are familiar project tests. Independent real-user accuracy is still unknown.</div>
+</section>
+<section>
+<div class="kicker">02 / Product experiments</div><h2>Where the next gains could come from</h2>
+<div class="grid">
+<article class="card"><h3>Ask fewer unnecessary questions</h3>
+<p>At the current 75% score threshold, Violet would ask for confirmation on 123 of 560 notes. It catches 56 of the 81 errors, but 67 prompts concern correct answers. Another 25 errors pass without that prompt.</p>
+<p>Treat the displayed percentage as a model score. Measure how often each score band is right on fresh notes and tune the prompt based on mistakes avoided per extra tap. Always make the amount and currency easy to edit.</p></article>
+<article class="card"><h3>Check speech and classification separately</h3>
+<p>In the saved 5,000-note simulation, Purchase got 4,583 fully correct, including 1,504/1,666 mixed notes. On 376 <em>typed simulations</em> of speech errors, Plus got 234 right versus 188 for Purchase. Plus scored lower overall at 4,543/5,000.</p>
+<p>Test Plus on consented transcripts in the background. Score the typed reference, the raw transcript and the final purchases separately to locate the failure.</p></article>
+</div>
+<div class="note"><b>Best existing category experiment.</b> A small supplemental classifier previously moved 478/560 to 493/560 on its own paired run (25 fixes, 10 new errors). Its exact matches rose from 115 to 118 out of 124. On the separate simulated mixed set, the gain was only 2/1,666. Re-evaluate it against today’s parser on new notes before considering promotion.</div>
+</section>
+<section id="launch">
+<div class="kicker">03 / Shipping plan</div><h2>One backend for web and mobile</h2>
+<div class="card" id="timeline">
+<div><b>1 &nbsp; Decide what gets saved</b><p>The current chat lives in memory. A browser token identifies SQLite feedback, so a person cannot rely on seeing a spending history on another device. For a tracker, add sign-in, explicit confirmation, a user-owned expense table in PostgreSQL and export/delete controls. For a private calculator, keep notes temporary and say so up front.</p></div>
+<div><b>2 &nbsp; Put the public API behind HTTPS</b><p>Deploy a minimal Linux image with a reverse proxy, Uvicorn and the Purchase-only app. Restrict training, review and comparison routes separately. Add per-account authorization, rate limits, short timeouts, bounded queues and spending alerts. Keep keys on the server and raw expenses out of logs. <a href="https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html">OWASP API guidance</a></p></div>
+<div><b>3 &nbsp; Protect interactive response times</b><p>One slot per process currently serves text, CSV and learning comparisons. A Groq call can hold it for up to 30 seconds. Move bulk and training jobs into a queue, isolate speech workers, and return an editable draft even if assistance fails. Make the currently checked Groq setting opt-in. Explain what leaves the server and review <a href="https://console.groq.com/docs/your-data">provider retention settings</a>.</p></div>
+<div><b>4 &nbsp; Release the mobile website first</b><p>Test microphone permissions, RTL layout, recording and CSV on physical iPhones and Android phones over mobile data. Use <a href="https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia">HTTPS for browser microphone access</a>. Add an installable web manifest and offline drafts later. Measure network latency from Lebanon before choosing a region.</p></div>
+<div><b>5 &nbsp; Prepare the Android release</b><p>The Studio WebView trusts only 127.0.0.1:8544. Change the URL, origin check and network configuration together. Remove the PC setup instructions, replace the example package ID, update target SDK 34 to <a href="https://developer.android.com/google/play/requirements/target-sdk">API 36 or the current required level</a>, sign a release bundle and complete <a href="https://support.google.com/googleplay/android-developer/answer/10787469?hl=en">Data safety</a>. For newer personal accounts, plan a <a href="https://support.google.com/googleplay/android-developer/answer/14151465?hl=en">closed test with 12 testers for 14 continuous days</a> before applying for production access.</p></div>
+<div><b>6 &nbsp; Decide whether iOS merits its own app</b><p>iPhone users can start on the website. There is no ready iOS project. Budget separately for development, signing, Mac build access and physical testing. Offline entry and receipt capture could justify an app. Apple expects <a href="https://developer.apple.com/app-store/review/guidelines/#minimum-functionality">more than a web wrapper</a> and asks for <a href="https://developer.apple.com/app-store/app-privacy-details/">privacy details</a>.</p></div>
+</div>
+<div class="note"><b>Suggested release gate.</b> Ask 20–30 people for about 600 original notes, balanced across English, Lebanese Arabic and mixed speech or text. Include negatives, multiple items, spelling variation and USD/LBP switches. Collect at least 100 paired voice clips and typed references with permission. Label purchases before predictions, keep speakers and related scenarios together, and seal a third for blind evaluation. Agree on acceptable amount errors, false purchases, category macro-F1 and latency before opening it. Keep the current classifier available for rollback.</div>
+</section>
+<section>
+<div class="kicker">04 / Capacity</div><h2>Speech is the first bottleneck</h2>
+<div class="card">
+<div class="scroll"><table>
+<thead><tr><th>Measured workload</th><th>Local result</th><th>Planning implication</th></tr></thead>
+<tbody>
+<tr><td>Text, 560 sequential requests</td><td>12.6 ms median · 15.1 ms p95</td><td>Start small and preload the model</td></tr>
+<tr><td>Text, first request</td><td>1.15 s</td><td>Warm up before accepting traffic</td></tr>
+<tr><td>5.26 s mixed clip, three warm runs</td><td>14.1–16.7 s · median 14.7 s</td><td>Trial hosted speech or a separate worker</td></tr>
+<tr><td>One test process, peak working set</td><td>234 MiB text · 881 MiB with voice</td><td>Allow RAM for OS, bursts and extra workers</td></tr>
+<tr><td>Classifier and voice files</td><td>39.3 MB + 486.2 MB</td><td>About 526 MB before runtime and data</td></tr>
+</tbody></table></div>
+<p class="minor">Windows, Core i7-13650HX, 15.7 GiB usable RAM. Sequential Starlette requests with Groq and personalization off. Three separate calls to the running server took 15.0–15.2 seconds on the same synthetic clip. It kept the $20 price and misheard <bdi lang="ar">قوس قزح</bdi>. Neither series is a cloud capacity guarantee or a speech accuracy estimate.</p>
+</div>
+<div class="grid" style="margin-top:16px">
+<article class="card"><h3>Keep storage predictable</h3>
+<p>30,000 saved notes a month at an assumed 2 KB each are about 60 MB before indexes, replicas and backups. A 12-second mono PCM clip at 16 kHz occupies 384 KB. Keeping 6,000 would add about 2.3 GB every month. Discard audio after transcription by default.</p>
+<p>Each distinct approved feedback snapshot can write a full model bundle. At 39 MB apiece, 1,000 would consume about 39 GB. Keep reviewed labels, store only changes to the affected component and expire stale candidates.</p></article>
+<article class="card"><h3>Measure before scaling</h3>
+<p>One voice slot at 15 seconds per job processes roughly four of these clips per minute before queuing. Ten at once could make the last person wait about 150 seconds. This estimate applies to the sampled workload only.</p>
+<p>Load-test 1, 5 and 20 simultaneous requests with real phones and CSV running. Suggested targets are text p95 under 500 ms and a five-second recording transcribed within three seconds after upload at p95. Measure errors, queue time, peak memory and daily spend. Rehearse restoring a backup before accepting real records.</p></article>
+</div>
+<details><summary>Reproduction and packaging notes</summary>
+<p>Checkout 3bec37a with local Studio UI changes. From the root, use the project environment to run <code>python -m reports.deployment_review.measure</code> and <code>python -m reports.deployment_review.check_review</code>. For voice add <code>--wav tmp/voice-check-20261228/short.wav</code> to the first command. The synthetic clip is local and ignored by Git. The script also accepts another 16 kHz mono PCM16 test file. See <a href="measurements.json">timings and hashes</a> and <a href="clarifications.json">review counts</a>.</p>
+<p>In <code>src/violet_v3_models.py</code>, the default averages logistic regression, Complement Naive Bayes and a neural network on word and character TF-IDF. The parser is in <code>src/conversation.py</code>. The 560-note replay uses <code>purchase_unseen_v4.txt</code> and the exact tests use <code>phase1_fresh.txt</code> plus <code>phase1_followup.txt</code>. Other comparisons use saved files in <code>reports/item_data/</code> and <code>reports/live_complex_5k/</code>. They predate the latest parser edits.</p>
+<p>Start from <code>app.violet_v3:purchase_app</code>. Build a Linux dependency lock without notebooks or Windows-only pywinpty. Include the PE bundle, purchase aliases, comparison metadata and review policy JSON used at startup. Pin and verify Whisper Small and faster-whisper for self-hosted voice. Check model digests during deployment and warm up both paths. Keep standby models and training assets outside the public service.</p>
+<p>The current service uses SQLite and self-hosted speech. Managed PostgreSQL, external transcription, sign-in and workload isolation each require integration. Groq text assistance already exists and has separate billing. No public deployment, new training or model promotion was performed.</p>
+</details>
+</section>
+<section id="cost">
+<div class="kicker">05 / Budget in USD</div><h2>What it costs to go live</h2>
+<p class="lead">Pick a setup, then change usage or store access. The estimate covers one shared service. Plans fix server size until you change them. Larger audiences still need load testing.</p>
+<div class="pillbar" id="plans" role="group" aria-label="Deployment scenario">
+<button data-plan="pilot" aria-pressed="false">Text pilot</button>
+<button data-plan="beta" aria-pressed="true">Public beta</button>
+<button data-plan="local" aria-pressed="false">Self-hosted voice</button>
+<button data-plan="scale" aria-pressed="false">Redundant setup</button>
+</div>
+<p id="stack"></p>
+<div class="pair">
+<div class="card">
+<div class="row"><h3 style="margin:0">Monthly usage</h3><button id="reset">Reset</button></div>
+<div class="inputs" style="margin-top:18px">
+<label>Active users<input id="users" type="number" value="1000" min="0" max="10000000"></label>
+<label>Notes per user<input id="notes" type="number" value="30" min="0" max="3000"></label>
+<label>Voice share (%)<input id="voice" type="number" value="20" min="0" max="100"></label>
+<label>Seconds per clip<input id="secs" type="number" value="12" min="1" max="30"></label>
+<label class="wide">Speech processing<select id="speech"><option value="api">Hosted Whisper Turbo · trial</option><option value="local">Own server · Whisper Small</option><option value="off">Text only</option></select></label>
+<label>Groq text share (%)<input id="llm" type="number" min="0" max="100" value="0"></label>
+<label>Other services ($/mo)<input id="ops" type="number" min="0" step="0.01" value="0"></label>
+<label>Extra GPU hours<input id="gpu" min="0" max="730" type="number" value="0"></label>
+<label>Domain ($/year)<input id="domain" type="number" min="0" step="0.01" value="12"></label>
+<label class="wide">Distribution<select id="stores"><option value="web">Web only, including phone browsers</option><option value="android" selected>Web + Google Play</option><option value="both">Web + Google Play + iOS App Store</option><option value="ios">Web + iOS App Store</option></select></label>
+</div>
+<p id="detail" class="minor"></p><p id="notice"></p>
+</div>
+<div class="card" id="bill">
+<div class="kicker">Monthly running cost</div><div id="monthly" aria-live="polite">$48.15</div>
+<p class="minor">Includes the annual domain spread over 12 months. Store fees are counted below.</p>
+<div id="split" aria-hidden="true"></div><div id="lines"></div>
+<div class="totalrow"><span>Store fees in year one</span><b id="fee"></b></div>
+<div class="totalrow"><span>First year</span><b id="first"></b></div>
+<div class="totalrow"><span>Following year</span><b id="next"></b></div>
+<p id="unit" class="minor" style="margin-top:16px"></p>
+</div>
+</div>
+<article class="card" style="margin-top:16px">
+<h3>Reference budgets at the preset volumes</h3>
+<div class="scroll"><table>
+<thead><tr><th>Scenario</th><th>App server</th><th>Database / speech</th><th>Monthly</th></tr></thead>
+<tbody>
+<tr><td>Private text pilot</td><td>1 vCPU · 2 GiB · 50 GiB</td><td>SQLite · 3,000 typed notes</td><td>$16.60</td></tr>
+<tr><td>Public beta</td><td>2 vCPUs · 4 GiB · 80 GiB</td><td>PostgreSQL · 6,000 hosted clips</td><td>$48.15</td></tr>
+<tr><td>Self-hosted voice</td><td>4 vCPUs · 8 GiB · 160 GiB</td><td>PostgreSQL · same voice volume on CPU</td><td>$78.55</td></tr>
+<tr><td>Redundant setup</td><td>2 × 2 vCPUs · 4 GiB each</td><td>PostgreSQL with standby · 60,000 hosted clips</td><td>$144.30</td></tr>
+</tbody></table></div>
+<p class="minor">These are planning estimates for US-dollar list prices, before tax, credits and regional differences. The first three setups each have a single app server. The public beta database is single-node. The redundant example adds a load balancer and database standby. Its higher traffic assumption is illustrative, not proven capacity.</p>
+</article>
+<article class="card sources" style="margin-top:16px">
+<h3>Rates and assumptions</h3>
+<ul>
+<li><a href="https://www.digitalocean.com/pricing/droplets">DigitalOcean Basic shared CPU</a> at $12, $24 or $48 per month includes 2,000, 4,000 or 5,000 GiB of outbound transfer respectively. <a href="https://docs.digitalocean.com/platform/billing/bandwidth/">Additional outbound traffic</a> is $0.01/GiB. No overage assumed. For steady voice workloads, benchmark <a href="https://www.digitalocean.com/pricing/droplets">dedicated CPU</a> before committing to shared capacity.</li>
+<li><a href="https://www.digitalocean.com/pricing/backups">Daily server backups</a> at 30% of compute and a <a href="https://www.digitalocean.com/pricing/load-balancers">regional load balancer</a> at $12/month for the redundant setup. Use database-consistent exports in addition to machine snapshots.</li>
+<li><a href="https://www.digitalocean.com/pricing/managed-databases">Managed PostgreSQL</a> at $15.15 for 1 GiB and a 10 GiB starting disk, or two 2 GiB nodes at $30.45 each for redundancy. <a href="https://docs.digitalocean.com/products/databases/postgresql/details/pricing/">Seven-day recovery</a> is included. Optional encrypted exports can fit in <a href="https://developers.cloudflare.com/r2/pricing/">R2’s 10 GB-month free Standard tier</a> within operation limits. Budget larger archives separately.</li>
+<li>Allow $12/year for a standard domain based on <a href="https://porkbun.com/products/domains/com">.com pricing</a>. Use bundled DNS and a <a href="https://letsencrypt.org/">free TLS certificate</a>. This model assumes no separate frontend host, no paid logs, no SMS, no paid identity service and no retained recordings. Add actual email, alerting, storage, billing, CI and support costs under Other services.</li>
+<li><a href="https://console.groq.com/docs/speech-to-text">Groq Whisper Large v3 Turbo</a> costs $0.04 per audio hour with a 10-second minimum per request. One request per recording is assumed. Test language switching and consent before routing any user audio externally. The current server uses local Whisper Small, so this is a proposed alternative.</li>
+<li><a href="https://console.groq.com/docs/model/openai/gpt-oss-120b">Optional Groq GPT-OSS 120B</a> uses $0.33 per million input and $0.71 per million output tokens. This estimate assumes 500 uncached input and 100 billable output tokens per assisted note, one request each. Actual reasoning, retries and longer prompts increase usage. Measure tokens with the intended configuration.</li>
+<li><a href="https://www.digitalocean.com/pricing/gpu-droplets">Optional RTX 4000 Ada</a> at $0.76/hour, 20 GB GPU memory. Ten hours cost $7.60. At 730 hours this is $554.80 extra. The current speech code explicitly uses CPU. Renting a GPU alone will not accelerate it.</li>
+<li><a href="https://support.google.com/googleplay/android-developer/answer/6112435?hl=en">Google Play</a> registration is $25 once. <a href="https://developer.apple.com/help/account/membership/program-enrollment/">Apple Developer Program</a> costs $99 each year. These fees assume new accounts. Engineering time, devices, store commissions, taxes, legal review and paid support are excluded.</li>
+</ul>
+</article>
+<div class="note"><b>Budget engineering separately.</b> My rough planning allowance is 60–120 hours for a single-region web beta with accounts, saved expenses, queues, testing and deployment, plus 16–40 hours for Android packaging and device QA. At an illustrative $30/hour, that is $2,280–$4,800 before iOS development. This is a scope estimate, not a vendor quote. Store review time is separate.</div>
+</section>
+<footer>Violet · Engineering review and cost model · Prices checked 28 December 2026, local time. The calculator runs in this page and does not send your inputs anywhere.</footer>
+</div>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const usd = value => value.toLocaleString('en-US',{style:'currency',currency:'USD'});
+const qty = value => value.toLocaleString('en-US',{maximumFractionDigits:2});
+const plans = {
+  pilot:{cpu:12,db:0,lb:0,users:100,voice:0,speech:'off',store:'web',title:'1 shared vCPU · 2 GiB RAM · 50 GiB SSD · SQLite · private use'},
+  beta:{cpu:24,db:15.15,lb:0,users:1000,voice:20,speech:'api',store:'android',title:'2 shared vCPUs · 4 GiB RAM · 80 GiB SSD · managed PostgreSQL'},
+  local:{cpu:48,db:15.15,lb:0,users:1000,voice:20,speech:'local',store:'android',title:'4 shared vCPUs · 8 GiB RAM · 160 GiB SSD · managed PostgreSQL'},
+  scale:{cpu:48,db:60.90,lb:12,users:10000,voice:20,speech:'api',store:'both',title:'2 app servers · 2 shared vCPUs, 4 GiB RAM and 80 GiB SSD each · database standby'}
+};
+let active = 'beta';
+function num(id){
+  const el=$(id);
+  return Math.max(Number(el.min),Math.min(Number(el.max || 1e9),Number(el.value)||0));
+}
+function compute(key, users, notes, voice, seconds, speech, llm, other, gpu, domain, stores){
+  const plan=plans[key], count=Math.round(users*notes);
+  const clips=speech==='off'?0:Math.round(count*voice/100);
+  const hours=clips*Math.max(10,seconds)/3600;
+  const textRequests=Math.round(count*llm/100);
+  const cost=[
+    ['CPU, RAM, disk & transfer',plan.cpu,'#ac96ff'],
+    ['Daily server backups',plan.cpu*.30,'#7ae3c2'],
+    ['PostgreSQL',plan.db,'#ffcd8d'],
+    ['Load balancer',plan.lb,'#89b1fa'],
+    ['Domain',domain/12,'#f4aaea'],
+    ['Hosted dictation',speech==='api'?hours*.04:0,'#ffe888'],
+    ['Groq text assistance',textRequests*(500*.33+100*.71)/1e6,'#86d2f9'],
+    ['GPU rental',gpu*.76,'#f4a38f'],
+    ['Other services',other,'#bbd5a2']
+  ];
+  const monthly=cost.reduce((sum,row)=>sum+row[1],0);
+  const google=['android','both'].includes(stores)?25:0;
+  const apple=['ios','both'].includes(stores)?99:0;
+  return {monthly,year1:monthly*12+apple+google,year2:monthly*12+apple,store:apple+google,count,clips,hours,cost};
+}
+function update(){
+  const speech=$('speech').value;
+  $('voice').disabled=$('secs').disabled=speech==='off';
+  const users=num('users');
+  const b=compute(active,users,num('notes'),num('voice'),num('secs'),speech,num('llm'),num('ops'),num('gpu'),num('domain'),$('stores').value);
+  $('monthly').textContent=usd(b.monthly);
+  $('first').textContent=usd(b.year1);
+  $('next').textContent=usd(b.year2);
+  $('fee').textContent=usd(b.store);
+  $('unit').textContent=users ? '$'+(b.monthly/users).toLocaleString('en-US',{minimumFractionDigits:4,maximumFractionDigits:4})+' per active user each month at this volume. Annual totals use unrounded inputs.' : 'Fixed hosting costs apply even with no active users.';
+  $('detail').textContent=qty(b.count)+' notes · '+qty(b.clips)+' clips'+(speech==='api'?' · '+qty(b.hours)+' billable audio hours':'')+'.';
+  const warnings=[];
+  if(speech==='local' && b.clips>0) warnings.push('Local voice uses the selected server. Benchmark concurrency and peak CPU before relying on this price.');
+  if(speech==='api' && b.clips>0) warnings.push('Hosted speech requires an API integration, user consent and a mixed-language accuracy check.');
+  if(b.count>plans[active].users*30) warnings.push('Usage exceeds this example. Server count is fixed. Retest for peak load.');
+  if(num('gpu')>0) warnings.push('GPU cost is added to the app bill. GPU inference needs a separate configuration.');
+  $('notice').textContent=warnings.join(' ');
+  $('split').replaceChildren();
+  $('lines').replaceChildren();
+  b.cost.forEach(([label,amount,color])=>{
+    if(amount===0 && label!=='GPU rental') return;
+    const segment=document.createElement('i');
+    segment.style.width=amount/b.monthly*100+'%';
+    segment.style.backgroundColor=color;
+    $('split').append(segment);
+    const row=document.createElement('div');
+    row.className='billitem';
+    const name=document.createElement('span');
+    const dot=document.createElement('i');
+    dot.className='dot';
+    dot.style.backgroundColor=color;
+    name.append(dot,label);
+    const price=document.createElement('b');
+    price.textContent=usd(amount);
+    row.append(name,price);
+    $('lines').append(row);
+  });
+}
+function preset(key){
+  active=key;
+  const plan=plans[key];
+  $('stack').textContent=plan.title;
+  for(const [id,value] of Object.entries({users:plan.users,notes:30,voice:plan.voice,secs:12,speech:plan.speech,llm:0,ops:0,gpu:0,domain:12,stores:plan.store})) $(id).value=value;
+  document.querySelectorAll('[data-plan]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.plan===key)));
+  update();
+}
+document.querySelectorAll('[data-plan]').forEach(btn=>btn.addEventListener('click',()=>preset(btn.dataset.plan)));
+document.querySelectorAll('input,select').forEach(el=>{
+  el.addEventListener('input',update);
+  el.addEventListener('change',()=>{if(el.type==='number') el.value=num(el.id);update()});
+});
+$('reset').addEventListener('click',()=>preset('beta'));
+window.addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(el=>el.open=true));
+preset('beta');
+</script>
+</body>
+</html>
