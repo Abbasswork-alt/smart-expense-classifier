@@ -187,12 +187,13 @@
     setText("send-label", current.learning ? "Save feedback" : "Analyze");
     setText("mode-label", names[effectiveMode()]);
     setText("thread-title", current.title || "New chat");
-    get("description").placeholder = ["multiple","phase5","bilingual","learned","semantic","purchases","plus"].includes(effectiveMode()) ? "Try “دفعت 10 دولار عالبنزين و5 دولار عالقهوة”" : "What did you buy or pay for?";
+    get("description").placeholder = "Describe your expenses…";
     if (current.learning) get("description").placeholder = "Include the item and what Violet should learn from it…";
     syncComposer();
   }
 
   function showView(view) {
+    if (workspace !== view) window.scrollTo?.(0, 0);
     if (view !== "chat") cancelVoice();
     workspace = view;
     get("chat-view").hidden = view !== "chat";
@@ -211,7 +212,7 @@
       else button.removeAttribute("aria-current");
     }
     setText("thread-title", view === "batch" ? "Batch CSV" : current.title || "New chat");
-    setText("page-label", {batch: "Batch CSV", chat: "Expense chat", sum: "Sum expenses", review: "Feedback review"}[view]);
+    setText("page-label", {batch: "Batch CSV", chat: "Expense chat", sum: "Expense totals", review: "Feedback review"}[view]);
   }
 
   function drawReview() {
@@ -221,7 +222,7 @@
     const visible = reviewRows.filter(row => filter === "all" || row.status === filter);
     if (!visible.length) {
       list.append(element("p", "review-empty", reviewRows.length ? "No entries in this view." :
-        "Your queue is empty. In Expense chat, check “Share this message as learning feedback” to add an entry."));
+        "No feedback yet. Choose “Save as feedback” in Expense chat to submit a note."));
     }
     const labels = {pending: "Pending", approved: "Approved", rejected: "Rejected"};
     for (const row of visible) {
@@ -326,13 +327,28 @@
       const header = table.createTHead().insertRow();
       header.append(element("th", "", "Category"), element("th", "", "Amount"));
       const body = table.createTBody();
-      for (const [category, amount] of categories) {
-        body.insertRow().append(element("td", "", category), element("td", "", format(amount)));
+      for (const [category, amount] of [...categories].sort((a, b) => b[1] - a[1])) {
+        const name = element("td", "", category);
+        const bar = element("span", "category-bar");
+        bar.style.width = (total ? amount / total * 100 : 0) + "%";
+        bar.dataset.category = category;
+        name.append(bar);
+        body.insertRow().append(name, element("td", "", format(amount)));
       }
       card.append(summary, table);
       output.append(card);
     }
-    if (!groups.size) output.append("No purchase amounts in this chat yet.");
+    if (!groups.size) {
+      const empty = element("div", "totals-empty");
+      const back = element("button", "action", "Go to expense chat");
+      back.onclick = () => {
+        showView("chat");
+        get("description").focus();
+      };
+      empty.append(element("h2", "", "No amounts yet"),
+        element("p", "", "Include a price in your expense note to see your totals here."), back);
+      output.append(empty);
+    }
     if (missing) output.append(element("p", "", "Purchases excluded because the amount is missing: " + missing));
   }
 
@@ -587,14 +603,34 @@
           refresh();
         }
       } : null;
-      category.textContent = result.confirmedCategory || result.category || "Unclassified";
+      const label = result.confirmedCategory || result.category || "Unclassified";
+      const chip = element("span", "category-chip", label);
+      chip.dataset.category = label;
+      category.append(chip);
       if (result.confirmedCategory) {
         category.append(element("small", "purchase-review", "Confirmed by you"));
         if (saveAnswer) category.append(element("small", "purchase-review", "Saved to Feedback review"));
       } else if (result.personalized) {
         category.append(element("small", "purchase-review", "Saved correction · model predicted " + result.original_category));
+      } else if (saveAnswer) {
+        const actions = element("div", "answer-actions");
+        const confirm = element("button", "retry", "Confirm " + result.category);
+        confirm.type = "button";
+        confirm.disabled = !!result.savingAnswer;
+        confirm.onclick = () => saveAnswer(result.category);
+        const change = element("select");
+        change.setAttribute("aria-label", "Correct category for " + result.description);
+        change.append(new Option("Change…", ""));
+        for (const label of Object.values(result.clarification.options)) {
+          if (label !== result.category) change.append(new Option(label, label));
+        }
+        change.disabled = !!result.savingAnswer;
+        change.onchange = () => { if (change.value) saveAnswer(change.value); };
+        actions.append(confirm, change);
+        category.replaceChildren(actions, element("small", "answer-note",
+          result.savingAnswer ? "Saving…" : "Your answer goes to Feedback review."));
       } else if (result.clarification) {
-        category.textContent = result.clarification.question;
+        category.replaceChildren(element("p", "clarification", result.clarification.question));
         const confirm = (label, reason) => {
           if (result.confirmedCategory) return;
           result.confirmedCategory = label;
@@ -605,8 +641,7 @@
         for (const [meaning, label] of Object.entries(result.clarification.options)) {
           const button = element("button", "retry", meaning);
           button.type = "button";
-          button.disabled = !!result.savingAnswer;
-          button.onclick = () => saveAnswer ? saveAnswer(label) : confirm(label, meaning);
+          button.onclick = () => confirm(label, meaning);
           category.append(button);
         }
         if (useGrok && result.clarification.kind === "musakhan") {
@@ -662,7 +697,9 @@
             if (!select.value) return;
             result.confirmedCategory = select.value;
             renderTotals();
-            category.textContent = select.value;
+            chip.textContent = select.value;
+            chip.dataset.category = select.value;
+            category.replaceChildren(chip);
             category.append(element("small", "purchase-review", "Confirmed by you"));
           };
           category.append(select);
@@ -737,7 +774,10 @@
     const previous = thread.children[chat.turns.indexOf(turn)];
     if (previous) previous.replaceWith(node);
     else thread.append(node);
-    if (workspace === "chat" && scroll) node.scrollIntoView({block: "nearest"});
+    if (workspace === "chat" && scroll) {
+      const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+      node.scrollIntoView({block: "nearest", behavior: reduce ? "instant" : "smooth"});
+    }
   }
 
   async function performAnalysis(chat, turn) {
@@ -933,6 +973,7 @@
     get("description").focus();
   });
   for (const button of all("[data-view]")) button.addEventListener("click", () => showView(button.dataset.view));
+  get("show-totals").addEventListener("click", () => showView("sum"));
   get("composer").addEventListener("submit", submit);
   get("review-refresh").addEventListener("click", () => loadReview());
   async function compareApproved() {

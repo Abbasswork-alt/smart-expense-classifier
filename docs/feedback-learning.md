@@ -1,6 +1,6 @@
 # Learning from Violet chat feedback
 
-Check **Share this message as learning feedback**, choose **Correction**, **Recommendation**, or **Note**, and send a self-contained message. For example, “Violet called my coffee grinder Food. It should be Shopping.” Only the checked message and its type go into the review queue. Include the relevant purchase in the message if a reviewer will need it. Violet resets the checkbox after sending. Clearing the temporary chat leaves submitted feedback in the queue.
+Turn on **Save as feedback**, choose **Correction**, **Recommendation**, or **Note**, and send a self-contained message. For example, “Violet called my coffee grinder Food. It should be Shopping.” Only the selected message and its type go into the review queue. Include the relevant purchase in the message if a reviewer will need it. Violet resets the switch after sending. Clearing the temporary chat leaves submitted feedback in the queue.
 
 ## Review the queue
 
@@ -8,7 +8,7 @@ When Purchase Ensemble or Plus predicts a category below 75% confidence and asks
 
 Approving a structured answer in the review page automatically runs a comparison. **Retrain and compare** repeats it on demand. Each run starts from the deployed Purchase Ensemble, updates a copy of its Complement Naive Bayes component with this profile’s currently approved item labels, then compares the original and candidate ensemble on the same fixed English/Arabic synthetic benchmark. Repeated inputs are counted once. Conflicting or unrecognized inputs are skipped. Matching benchmark items and their translation pairs are excluded. Counts are classifier accuracy on that benchmark. To establish improvement on your own spending, use independent real notes as a separate evaluation. Private candidate snapshots are stored beside the feedback database in `learning_candidates/`. Deployment is a separate decision.
 
-To try a repeatable example, use Purchase Ensemble with Groq off and enter **I paid $5 for a coffee grinder**. Choose **Shopping**, open **Feedback review**, and approve the pending answer to see the comparison.
+To try a repeatable example, use Purchase Ensemble with Groq off and enter **I paid $5 for a coffee grinder**. Select **Change…** and choose **Shopping**, open **Feedback review**, and approve the pending answer to see the comparison.
 
 Open **Feedback review** in the sidebar of the same browser and port where you submitted the message. New and previously unreviewed entries appear under **Pending**. Use **Approve** to select an entry for future learning or **Reject** to exclude it. Switch the filter to inspect decisions or return an entry to pending. Changes persist after refreshing the page.
 

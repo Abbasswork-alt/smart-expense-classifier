@@ -1,6 +1,21 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Violet Purchase Ensemble</title>
-<style>body{font:1rem/1.5 system-ui;max-width:42rem;margin:8vh auto;padding:1rem;color:#292138}textarea,button{font:inherit;padding:.7rem}textarea{box-sizing:border-box;width:100%}button{margin:1rem 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style>
-<h1>Violet Purchase Ensemble</h1><form><label for="note">Describe your expense</label><textarea id="note" dir="auto" rows="4" required></textarea><button>Analyze expense</button></form><pre aria-live="polite" id="result"></pre>
+<link rel="stylesheet" href="/static/workspace.css?v=studio4">
+<style>
+  body { max-width: 42rem; margin: 8vh auto; padding: 1rem; }
+  h1 { letter-spacing: -.045em; margin-bottom: 20px; }
+  h1 img { vertical-align: middle; margin-right: 8px; }
+  textarea { margin: 12px 0; padding: 12px; width: 100%; border: 1px solid var(--stroke); border-radius: 10px; }
+  pre { white-space: pre-wrap; overflow-wrap: anywhere; }
+</style>
+<main>
+  <h1><img src="/static/mark.svg?v=4" width="32" alt="">Violet <em>Purchase Ensemble</em></h1>
+  <form class="composer-box">
+    <label for="note">Describe your expense</label>
+    <textarea id="note" dir="auto" rows="4" required></textarea>
+    <button class="action">Analyze expense</button>
+  </form>
+  <pre aria-live="polite" id="result"></pre>
+</main>
 <script>
 document.querySelector("form").onsubmit = async event => {
   event.preventDefault();

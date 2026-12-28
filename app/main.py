@@ -28,7 +28,8 @@ def reset_page():
 
 
 pages = {"Unified": "unified", "English": "english", "العربية": "arabic", "Arabic + English": "mixed"}
-page = st.sidebar.radio("Classifier page", list(pages), on_change=reset_page)
+st.sidebar.title("Violet")
+page = st.sidebar.radio("Classifier", list(pages), on_change=reset_page)
 language = pages[page]
 if language == "unified":
     EXAMPLES = ["paid the electricity bill", "دفعت فاتورة الإنترنت", "طلبت pizza للبيت"]
@@ -39,24 +40,44 @@ elif language == "mixed":
 
 st.markdown('''
 <style>
-[data-testid="stAppViewContainer"] {background: linear-gradient(130deg,#f4efff,#ffffff,#edf5ff); color:#25213d;}
-.block-container {max-width:1120px; padding-top:2.5rem;}
-[data-testid="stSidebar"] {background:#eee8fa;}
+[data-testid="stAppViewContainer"] {background:#fcfbff; color:#211e33;}
+.block-container {max-width:1100px; padding-top:3.5rem;}
+[data-testid="stSidebar"] {background:white; border-right:1px solid #e9e7f0;}
+[data-testid="stSidebar"] h1 {color:#6a42dc;}
 [data-testid="stHeader"] {background:transparent;}
-h1,h2,h3,p,label {color:#25213d;}
-.hero {border-left:6px solid #f3c944; padding:.4rem 1.5rem; margin-bottom:2rem;}
-.hero .eyebrow {color:#6941c6; font-weight:800; letter-spacing:.14em; font-size:.8rem;}
-.hero h1 {font-size:clamp(2rem,4vw,3.2rem); letter-spacing:-.04em;}
-.hero p {color:#625d78; max-width:650px; font-size:1.08rem;}
-.pill {display:inline-block; background:#e5efff; color:#2459ae; border-radius:20px; padding:.35rem .8rem; margin:.2rem; font-size:.8rem;}
-div.stButton > button[kind="primary"] {background:#6d42c8; color:white; border:0; border-radius:12px; padding:.7rem 1.2rem;}
-div.stButton > button[kind="primary"]:hover {background:#5530a5; color:white;}
+h1,h2,h3 {letter-spacing:-.035em;}
+.hero h1 {font-size:clamp(2.2rem,4vw,3.55rem); line-height:1.08; letter-spacing:-.055em;}
+.hero span {color:#6a42dc;}
+.hero p {color:#534f65; font-size:1rem;}
+[data-testid="stVerticalBlockBorderWrapper"] {border-radius:18px;}
+div.stButton > button[kind="primary"] {
+    background:#7147e5; color:white; border:0; border-radius:12px; padding:.7rem 1.2rem;
+}
+div.stButton > button[kind="primary"]:hover {background:#5e35d4; color:white;}
+@media (prefers-reduced-motion:no-preference) {
+    @keyframes welcome {from {transform:translateY(9px); opacity:0;}}
+    @keyframes float {50% {transform:translateY(-5px) rotate(-2deg);}}
+    .hero,[data-testid="stMetric"] {animation:welcome .35s ease-out;}
+    [data-testid="stImage"] {animation:float 5s ease-in-out infinite;}
+    div.stButton > button {transition:transform .2s,background .2s;}
+    div.stButton > button:hover {transform:translateY(-2px);}
+}
+@media (max-width:640px) {
+    [data-testid="stImage"] {display:none;}
+}
 </style>
-<div class="hero"><div class="eyebrow">VIOLET · AI &amp; ML INTERNSHIP</div>
-<h1>Small descriptions.<br>Clearer spending.</h1>
-<p>Turn an expense description into a category. Explore a prediction and see how confident the model is.</p>
-<span class="pill">7 categories</span><span class="pill">''' + page + '''</span><span class="pill">Local learning demo</span></div>
 ''', unsafe_allow_html=True)
+
+intro, art = st.columns([2, 1], vertical_alignment="center")
+with intro:
+    st.markdown("""
+<div class="hero">
+  <h1>Where does this<br><span>expense belong?</span></h1>
+  <p>Enter a purchase to see its category and the words behind the prediction.</p>
+</div>
+""", unsafe_allow_html=True)
+with art:
+    st.image(str(PROJECT_PATH / "app/violet_v3_web/receipt.webp"), width=240)
 
 with st.sidebar:
     st.header('Expense categories')
@@ -76,7 +97,7 @@ def choose_example():
 
 left, right = st.columns([1.4,1], gap='large')
 with left:
-    st.subheader('What did you spend on?')
+    st.subheader('Your expense')
     st.selectbox(f'Try one of {len(EXAMPLES)} examples', [''] + EXAMPLES,
         format_func=lambda value: value or 'Choose an example…',
         key='example_choice', on_change=choose_example)
