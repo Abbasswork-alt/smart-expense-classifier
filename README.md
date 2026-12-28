@@ -15,6 +15,20 @@ Individual classifiers predict one category per description. Violet's experiment
 Multiple Unified mode splits first and classifies each segment; see the [handoff](HANDOFF.md)
 for its later end-to-end audits and limitations. Existing datasets and models are preserved.
 
+## Open Violet Studio after pulling updates
+
+Stop any previous Studio process on port 8544 with Ctrl+C in its terminal. Run these commands from the repository root with your project Python environment active.
+
+```powershell
+git switch main
+git pull --ff-only origin main
+python -m uvicorn app.violet_v3:app --host 127.0.0.1 --port 8544
+```
+
+Open [Violet Studio](http://127.0.0.1:8544/) on the same computer. A new chat shows the receipt illustration and a **Shuffle** button. If an older tab still shows the previous layout, copy any temporary notes you need before pressing **Ctrl+F5**. The server loads the interface directly from `app/violet_v3_web/` without a frontend build.
+
+The Streamlit classifier in `app/main.py` and the engineering report on port 8550 are separate from Studio.
+
 ## Run Violet on Android Studio
 
 1. In Android Studio, choose **File → Open** and select `mobile/studio`. Let Gradle sync. This project uses JDK 17, Android SDK Platform 35, Build Tools 35.0.0 and an Android 8.0 (API 26) or newer device. Use SDK Manager to install missing SDK components.

@@ -2,6 +2,8 @@
 
 ## Work log
 
+- **28 December 2026** — GitHub `main` was still at the review commit `52b2fbf`. Pushed the missing Studio redesign `41e9a28` and verified the remote branch. In a clean temporary copy of the published app and source files, Starlette TestClient found the new welcome screen and Shuffle button. Both scripts, CSS, receipt illustration, DM Sans and the models endpoint returned HTTP 200. Added instructions to `README.md` for updating an existing checkout and starting the full Studio on port 8544.
+
 - **28 December 2026** — Prepared all remaining Studio, Streamlit and Expense Lab design changes, bundled artwork and font license, feedback documentation and dictation notes for commit on `main`. All 49 targeted Python tests and four Node tests passed, including the mixed speech test with Whisper installed. The local speech weights and private feedback database remain ignored by Git.
 
 - **28 December 2026** — Saved the review site and cost calculator in `reports/deployment_review/` with its two measurement reports and replay scripts. Added a link and local serving instructions to `README.md`. Verified the local report links and four budget presets. The report runs in a browser without the Studio backend. Hosting it publicly remains a separate step.
